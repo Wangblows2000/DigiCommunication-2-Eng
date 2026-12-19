@@ -31,6 +31,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 os.chdir(ROOT)
 
 import codec  # noqa: E402
+import colour  # noqa: E402
 import fit  # noqa: E402
 import script  # noqa: E402
 
@@ -183,7 +184,7 @@ def build_records(rom: bytearray, orig: bytes, arena: Arena, en: dict, rec_en: d
             for (a, b), ins in zip(zip(offs, offs[1:]), scripts):
                 repl = {}
                 for pos, op, args, tx in ins:
-                    if op != script.OP_TEXT:
+                    if op not in script.TEXT_OPS:
                         continue
                     mid = f"{mcm:#x}:{a + pos}"
                     s = None
@@ -201,8 +202,14 @@ def build_records(rom: bytearray, orig: bytes, arena: Arena, en: dict, rec_en: d
                         if mid in known or any(0x81 <= c for c in tx):
                             untranslated.append(mid)
                         continue
+                    if any(1 <= c <= 7 for c in tx) and "{c" not in s:
+                        s, cw = colour.carry(tx, s)
+                        for w in cw:
+                            report.setdefault("colour", []).append(f"{mid}: {w}")
                     if s.startswith("RAW:"):  # test override: no wrapping (measure the engine)
                         txt, warn = s[4:], []
+                    elif op == script.OP_CHOICE:  # inline choice list: one option per line
+                        txt, warn = fit.normalize(s), []
                     else:
                         txt, warn = fit.fit(mid, s, boxes)
                     for w in warn:

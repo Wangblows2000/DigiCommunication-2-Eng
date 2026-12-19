@@ -1,0 +1,28 @@
+# Tutorial record 0xd31d54 (colour codes) via the opening slot. Build:
+#   python3 tools/qa/swapdsc.py build/nyo_en.gba build/test_tut.gba 0xd303fc 0xd31d54
+# Run from work/qa/engine2: ../../../tools/gbarun/gbarun ../../../build/test_tut.gba < ../../../tools/qa/tutorial_tour.txt
+wait 300
+mash A 18 60
+shot u01.png
+tap A 60
+shot u02.png
+tap A 60
+shot u03.png
+tap A 60
+shot u04.png
+tap A 60
+shot u05.png
+tap A 60
+shot u06.png
+tap A 60
+shot u07.png
+tap A 60
+shot u08.png
+tap A 60
+shot u09.png
+tap A 60
+shot u10.png
+tap A 60
+shot u11.png
+tap A 60
+shot u12.png

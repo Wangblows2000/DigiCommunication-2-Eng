@@ -1,0 +1,42 @@
+0xd31d54:1094	engine-written (no English existed: extractor skipped colour-coded lines). Tutorial record uses the first game's job set: 会員 Members, 販売 Selling, 商品 Merchandise (not "goods": グッズ owns that), 広告 Advertising; stats 店力 Store Power, 評判 Reputation. Same terms for all 0xd31d54 lines below
+0xd31d54:1260	engine-written; colour span kept on "green card on the far right"
+0xd31d54:1524	engine-written
+0xd31d54:1840	engine-written; second 『会員』 was uncoloured in Japanese, kept uncoloured
+0xd31d54:1974	engine-written
+0xd31d54:2236	engine-written
+0xd31d54:2364	engine-written
+0xd31d54:2458	engine-written
+0xd31d54:2712	engine-written
+0xd31d54:3774	engine-written
+0xd31d54:3862	engine-written
+0xd31d54:4130	engine-written
+0xd31d54:4308	engine-written
+0xd31d54:4798	engine-written; stat 販売 = Selling (same word as the job in Japanese)
+0xd31d54:4908	engine-written
+0xd31d54:4994	engine-written
+0xd31d54:5104	engine-written
+0xd31d54:5160	engine-written
+0xd31d54:5260	engine-written
+0xd31d54:5384	engine-written
+0xd31d54:5716	engine-written
+0xd31d54:5786	engine-written
+0xd31d54:5884	engine-written; sentence continues in 0xd31d54:5962
+0xd31d54:8502	engine-written
+0xd31d54:8838	engine-written
+0xd31d54:8934	engine-written
+0xd31d54:9600	engine-written; 暴発（ぼうはつ） reading gloss dropped: "Backfire" (glossary)
+0xd31d54:10260	engine-written; continues in 0xd31d54:10356
+0xd31d54:10356	engine-written
+0xd31d54:10536	engine-written
+0xd31d54:11162	engine-written; 1000万円 = 10,000,000 yen
+0xd31d54:11774	engine-written
+0xd14d78:188	engine-written half-width-kana card label [ﾋﾞｯｸﾞｽﾀｰ] -> skill name from 0xd14d78:114; same for all [..] label rows (d15160 d1534c d15508 d157ec d15c9c d15e4c d160cc d16ab8 d16b88 d16c74 d16e34 d16f10 d16fec); slot width not measured
+0xd1534c:12	engine-written full-name label (half-width kana, '=' as name separator); also d15adc:14 d15e4c:12
+0xd16698:84	engine-written label ﾌﾞﾛｯｺﾘ- = Broccoli (record name is "Tasty Broccoli"); also d16934:96 d174d8:128 d17660:132
+0xd18d64:52	engine-written: ？？？？よ？ -> "It's... ????" (name not yet known), then 0xd18d64:72 "It's "$0"!"
+0xd2913c:36	engine-written: ………こ is a fragment of でじこ called from afar, next line ……じこ = "......jiko"; kept as "......ko"
+0xd2913c:1146	engine-written: 【完】 = [THE END]
+0xd303fc:1120	engine-written: 「$0」しゃん… -> "$0"... (しゃん dropped, glossary)
+0xd277c8:4100	engine-written: う…… -> Ugh....
+0xd1b388:942	dot-only lines (… x n -> '.' x 2n, same pixel width), ？ -> ?, ！ -> !; all remaining 0xd1..0xd7 dot rows in engine.tsv
+0xd2f428:14	engine-written profile-card record (op 9 interpreter); all 17 lines + 2 inline choice lists (0xd2f428:184, :282) are new English. りれきしょ = Resume

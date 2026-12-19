@@ -19,6 +19,10 @@ ROM_BASE = 0x08000000
 ARGC = {0: 0, 1: 3, 2: 1, 4: 0, 5: 2, 6: 1, 7: 1, 8: 6, 12: 1, 23: 1, 24: 1, 28: 1, 29: 1,
         30: 0, 33: 1, 35: 1, 36: 2, 37: 1, 38: 0}
 OP_END, OP_TEXT, OP_SWITCH = 0, 3, 10
+# op 9 (profile-card interpreter, record 0xD2F428 only): inline choice list
+#   u16 9, u16 n_options, u16 len, len bytes "opt1\nopt2\0" padded even. No jump targets.
+OP_CHOICE = 9
+TEXT_OPS = (OP_TEXT, OP_CHOICE)
 
 
 class ScriptError(Exception):
@@ -55,6 +59,12 @@ def parse(seg: bytes):
             ins.append((pos, op, [ln], seg[pos + 4:pos + 4 + ln]))
             pos += 4 + ((ln + 1) & ~1)
             continue
+        if op == OP_CHOICE:
+            k = int.from_bytes(seg[pos + 2:pos + 4], "little")
+            ln = int.from_bytes(seg[pos + 4:pos + 6], "little")
+            ins.append((pos, op, [k, ln], seg[pos + 6:pos + 6 + ln]))
+            pos += 6 + ((ln + 1) & ~1)
+            continue
         if op == OP_SWITCH:
             k = int.from_bytes(seg[pos + 2:pos + 4], "little")
             args = [k] + [int.from_bytes(seg[pos + 4 + 2 * i:pos + 6 + 2 * i], "little") for i in range(k)]
@@ -83,6 +93,9 @@ def assemble(ins, new_text: dict[int, bytes]) -> bytes:
         if op == OP_TEXT:
             payload = new_text.get(pos, text)
             p += 4 + len(payload) + (len(payload) & 1)
+        elif op == OP_CHOICE:
+            payload = new_text.get(pos, text)
+            p += 6 + len(payload) + (len(payload) & 1)
         else:
             p += 2 + 2 * len(args)
     end = p
@@ -93,6 +106,12 @@ def assemble(ins, new_text: dict[int, bytes]) -> bytes:
             if len(payload) & 1:
                 payload += b"\x00"
             out += struct.pack("<HH", op, len(payload)) + payload
+        elif op == OP_CHOICE:
+            payload = new_text.get(pos, text)
+            if len(payload) & 1:
+                payload += b"\x00"
+            n_opt = payload.rstrip(b"\0").count(b"\n") + 1
+            out += struct.pack("<HHH", op, n_opt, len(payload)) + payload
         elif op == OP_SWITCH:
             tg = []
             for t in args[1:]:

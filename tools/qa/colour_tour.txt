@@ -1,0 +1,20 @@
+# Colour markup proof (cold boot). Build: python3 tools/build.py --out build/test_colour.gba --extra tools/qa/colour_extra.tsv
+# Run from work/qa/engine2: ../../../tools/gbarun/gbarun ../../../build/test_colour.gba < ../../../tools/qa/colour_tour.txt
+wait 300
+shot c01_jobcards.png
+tap A 60
+shot c01b_jobcards_p2.png
+tap A 60
+shot c02_stats.png
+tap A 60
+shot c02b_stats_p2.png
+tap A 60
+shot c03_card_effect.png
+tap A 60
+shot c04_customers.png
+tap A 60
+shot c04b_customers_p2.png
+tap A 60
+shot c05_backfire.png
+tap A 60
+shot c05b_backfire_p2.png

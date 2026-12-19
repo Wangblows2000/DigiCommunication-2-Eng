@@ -20,6 +20,8 @@ BOXES = ROOT / "text" / "boxes.json"
 # worst-case widths (units) of run-time substitutions (docs/re/substitutions.md)
 TOKEN_W = {"$0": 10, "$1": 12, "$2": 12, "$3": 10, "$4": 16, "%s": 10, "%d": 4}
 TOKEN_RE = re.compile(r"\$\d|%s|%d")
+# colour markup (tools/colour.py): {c1}..{c7} start, {/c} end; zero width
+COLOUR_RE = re.compile(r"\{c([1-7])\}|\{/c\}")
 
 SUBST = {"\u2018": "'", "\u2019": "'", "\u201c": '"', "\u201d": '"', "\u2013": "-", "\u2014": "-",
          "\u00a0": " "}
@@ -42,6 +44,10 @@ def text_w(s: str) -> int:
     w = 0
     i = 0
     while i < len(s):
+        m = COLOUR_RE.match(s, i)
+        if m:
+            i = m.end()
+            continue
         m = TOKEN_RE.match(s, i)
         if m:
             w += TOKEN_W[m.group()]
@@ -58,6 +64,14 @@ def normalize(s: str) -> str:
 
 def encode(s: str) -> bytes:
     out = bytearray()
+    parts = COLOUR_RE.split(s)  # text, colour digit|None, text, ...
+    if len(parts) > 1:
+        for k, p in enumerate(parts):
+            if k % 2 == 0:
+                out += encode(p)
+            else:
+                out.append(int(p) if p else 0x1A)
+        return bytes(out)
     for ch in s:
         if ch == "\n":
             out.append(0x0A)
@@ -151,6 +165,7 @@ def load_english() -> dict[str, str]:
         import tlcheck
         en = {}
         names = sorted({Path(f).name.split(".")[0] for f in glob.glob("work/tl/out/batch*.tsv")})
+        names.append("engine")  # engine-owned lines (tools/untl.py ids; work/tl/flags/engine.tsv)
         for n in names:
             d, _ = tlcheck.load_named(n)
             en.update(d)
