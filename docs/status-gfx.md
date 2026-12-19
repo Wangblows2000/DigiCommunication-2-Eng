@@ -1,5 +1,12 @@
 # Graphics status (graphics engineer, context handback 2026-12-19, session 2)
 
+## Unlock tool (shared with engine)
+`python3 tools/gfx/qa/unlock.py DEST [--rom R] [--then SCRIPT]`: cold boot, empty save, RAM flag writes
+at the title (save mirror base 0x02002198: stage bitsets +0x776/+0x77E/+0x786, menu flags +0x7E7),
+then a menu route. DEST: title menu game stage friends coll card shopcoll mini puchi party shop.
+Writes DIR/DEST.st + .png. Minigames = Collection > ミニゲーム > ぷちゲーム / パーティゲーム.
+Proof (JA ROM): work/gfx/proof/unlock_routes_ja.png.
+
 ## Done
 - Pipeline: tools/gfx/mbm.py, gbacomp.py, insert.py (`apply(rom)` + CLI), test_codec.py, extract.py
   (all MBM -> work/gfx/ja/mbm, untracked; rerun it), redraw.py (JSON spec ops; new this session:
