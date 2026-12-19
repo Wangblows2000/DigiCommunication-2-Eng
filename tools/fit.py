@@ -32,12 +32,20 @@ class FitError(Exception):
     pass
 
 
+CELL = 6  # px per box-width unit (boxes.json widths are in 6 px cells)
+VWF = True  # half-width ASCII uses the variable-width font (tools/vwf.py)
+
+
 def char_w(ch: str) -> int:
+    """Pixel advance of one character."""
     if ch == "\n":
         return 0
     if ord(ch) < 0x80:
-        return 1
-    return 2
+        if VWF:
+            import vwf
+            return vwf.widths().get(ord(ch), CELL)
+        return CELL
+    return 2 * CELL
 
 
 def text_w(s: str) -> int:
@@ -50,7 +58,7 @@ def text_w(s: str) -> int:
             continue
         m = TOKEN_RE.match(s, i)
         if m:
-            w += TOKEN_W[m.group()]
+            w += TOKEN_W[m.group()] * CELL
             i = m.end()
             continue
         w += char_w(s[i])
@@ -146,11 +154,12 @@ class Boxes:
 def fit(mid: str, en: str, boxes: Boxes) -> tuple[str, list[str]]:
     """Return (wrapped text, warnings)."""
     g = boxes.geometry(mid)
-    lines = wrap(normalize(en), g["width"])
+    px = g["width"] * CELL  # engine wraps when x + glyph > box px (0x08070FC8)
+    lines = wrap(normalize(en), px)
     warn = []
     for ln in lines:
-        if not TOKEN_RE.search(ln) and text_w(ln) > g["width"]:
-            warn.append(f"line over {g['width']}: {ln!r}")
+        if not TOKEN_RE.search(ln) and text_w(ln) > px:
+            warn.append(f"line over {px}px: {ln!r}")
     return "\n".join(lines), warn
 
 
