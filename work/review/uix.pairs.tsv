@@ -1,0 +1,413 @@
+ui:0x94e04	『%-s』\n勝利条件：%-s\nEX勝利条件：%-s	"%-s"\nWin Condition: %-s\nEX Win Condition: %-s
+ui:0x95504	－－－－－－－－	--------
+ui:0x958c8	勝利	Victory
+ui:0x9596c	逆転	Turnaround
+ui:0x95a6c	第%d話     %10s	Ep. %d     %10s
+ui:0x95a7c	第%d章     %10s	Ch. %d     %10s
+ui:0x95a8c	最終話    %10s	Final Ep. %10s
+ui:0x95b3c	０	0
+ui:0x95b40	お店%s	Shop %s
+ui:0x95bd8	保存場所 %-s	Save Slot %-s
+ui:0x95bf8	名前  %-s	Name  %-s
+ui:0x95c34	お店を見る	View Shop
+ui:0x95ec0	『%s』	"%s"
+ui:0x9634c	　ドットキャラ／マップグラフィック	  Sprites/Map Graphics
+ui:0x963ec	　　　　Ｊ.Ｃ.ＳＴＡＦＦ	        J.C.STAFF
+ui:0x96414	　　　　HEAD LIGHTS 	        HEAD LIGHTS
+ui:0x9648c	シナリオ	Scenario
+ui:0x96524	　　　　岩田  匡治(Basiscape) 	        Masaharu Iwata (Basiscape)
+ui:0x96544	　　　　並木　学(Basiscape) 	        Manabu Namiki (Basiscape)
+ui:0x965a8	　　　　Ｂａｓｉｓｃａｐｅ	        Basiscape
+ui:0x96694	「Ｗｅｌｃｏｍｅ！ 2000」	"Welcome! 2000"
+ui:0x966b0	　　　　作詞：コゲどんぼ	        Lyrics: Koge-Donbo
+ui:0x966cc	　　　　作曲：坂本　裕介	        Music: Yusuke Sakamoto
+ui:0x966e8	　　　　　歌：真田　アサミ	          Vocals: Asami Sanada
+ui:0x96720	ＣＡＳＴ	CAST
+ui:0x967b4	　ゲマ	  Gema
+ui:0x967d0	　ピョコラ＝アナローグⅢ世	  Pyocola Analogue III
+ui:0x96804	　リク＝ハイゼンベルク	  Rik Heisenberg
+ui:0x96830	　カイ＝シュヴァイツァー	  Ky Schweitzer
+ui:0x96860	　クウ＝エアハルト	  Coo Erhard
+ui:0x969b0	        渡邊  剛	        Tsuyoshi Watanabe
+ui:0x96a18	　ＳＹＳＴＥＭ　ＥＮＧＩＮＥ	  SYSTEM ENGINE
+ui:0x96a38	　Hephaestus V2（Ｃ）Ｍ２	  Hephaestus V2 (C) M2
+ui:0x96a54	　ＳＯＵＮＤ ＤＲＩＶＥＲ	  SOUND DRIVER
+ui:0x96a70	　ＳＣＭ３ＬＴ（Ｃ）Ｍ２／斉藤彰良	  SCM3LT (C) M2/Akiyoshi Saito
+ui:0x9714c	「ＰＡＲＴＹ☆ＮＩＧＨＴ」	"PARTY☆NIGHT"
+ui:0x97168	　　　　作詞：森　ユキ	        Lyrics: Yuki Mori
+ui:0xfc314	店長	Manager
+ui:0xfc31c	でじこ	Dejiko
+ui:0xfc324	うさだ	Usada
+ui:0xfc32c	ぷちこ	Puchiko
+ui:0xfc334	ぴよこ	Piyoko
+ui:0xfc33c	あかり	Akari
+ui:0xfc344	－－－	---
+ui:0xfc364	－－－－－－－－	--------
+ui:0x11a69c	０	0
+ui:0x11a6a0	山札%s	Deck %s
+ui:0x11a738	使用山札　 %-s	Deck in Use  %-s
+ui:0x11a758	名前  %-s	Name  %-s
+ui:0x11a798	編集する	Edit
+ui:0x11a7b4	コピー	Copy
+ui:0x11a7d0	０	0
+ui:0x11a7d4	お店%s	Shop %s
+ui:0x11a86c	使用お店 %-s	Shop in Use %-s
+ui:0x11a88c	名前  %-s	Name  %-s
+ui:0x11a8c8	お店を見る	View Shop
+ui:0x11a8e4	コピー	Copy
+ui:0x11a8fc	お店拡張(棚6)	Expand Shop (6 Shelves)
+ui:0x11a924	お店拡張(棚8)	Expand Shop (8 Shelves)
+ui:0x11a94c	お店拡張(棚10)	Expand Shop (10 Shelves)
+ui:0x1430f0	とおり	ways
+ui:0x1432dc	人気%+d金額%+d	Pop%+d Funds%+d
+ui:0x1432ec	人気%+d	Pop%+d
+ui:0x1432f4	金額%+d	Funds%+d
+ui:0x143340	　　　	KEEP
+ui:0x143348	　　　　　　　	KEEP
+ui:0x143370	よび+%d	Tout+%d
+ui:0x143378	整と+%d	Tidy+%d
+ui:0x143380	販売+%d	Sell+%d
+ui:0x143388	会員+%d	Memb+%d
+ui:0x1433c8	グッドヘルパー	Good Helper
+ui:0x1433d8	ターボチャージ	Turbo Charge
+ui:0x1433e8	オールランダー	All-Rounder
+ui:0x1433f8	ロウルーレット	Low Roulette
+ui:0x143408	ラッキースター	Lucky Star
+ui:0x1453dc	仕事ｶ-ﾄﾞ	Job Card
+ui:0x1453e8	おｼﾞｬﾏ	Nuisance
+ui:0x1453fc	店長ｶ-ﾄﾞ	Manager Card
+ui:0x145490	おｼﾞｬﾏ	Nuisance
+ui:0x1454ac	←%d/%d→	←%d/%d→
+ui:0x1456f8	よびこみ	Touting
+ui:0x1458cc	人	ppl
+ui:0x1458d0	回	times
+ui:0x1458d4	残り	Left
+ui:0x1458dc	日	days
+ui:0x145970	←%d/%d→	←%d/%d→
+ui:0x15d670	　　 %s	    %s
+ui:0x15d678	%10d点	%10d pts
+ui:0x15d690	%10s点	%10s pts
+ui:0xaaff00	神様店長	Divine Manager
+ui:0xab1158	でじこ大仏	Great Dejiko Buddha
+ui:0xab1190	やすし＆きよし	Yasushi & Kiyoshi
+ui:0xab1220	バレンタイン	Valentine's Day
+ui:0xab1278	おやすみ	Day Off
+ui:0xab140c	うさだヒカル	Hikaru Usada
+ui:0xab1488	スーパーおもちゃん	Super Omochan
+ui:0xab149c	あんころ堂	Ankorodo
+ui:0xab14d4	海の家	Beach Hut
+ui:0xab1508	ゲーマーズ	Gamers
+ui:0xab1514	ブラックゲーマーズ	Black Gamers
+ui:0xab154c	空	Sky
+ui:0xab1550	黒	Black
+ui:0xab1578	白	White
+ui:0xab23b4	ゲーマーズ%s店	Gamers %s Store
+ui:0xab2564	ザ・ゲーマーズ%s	The Gamers %s
+ui:0xab258c	フラワーショップ%s	Flower Shop %s
+ui:0xab25b0	花のマーケット%s	Flower Market %s
+ui:0xab25fc	おもちゃの%s	%s Toys
+ui:0xab2618	トイパーク%s	Toy Park %s
+ui:0xab263c	おもちゃデパート%s	Toy Department Store %s
+ui:0xab2678	ワンダー%sランド	Wonder %s Land
+ui:0xab269c	ゲームパレス%s	Game Palace %s
+ui:0xab26ac	ケーキ屋さん	Cake Shop
+ui:0xab26bc	ケーキの%s	%s Cakes
+ui:0xab26d4	お菓子工房%s	Sweets Workshop %s
+ui:0xab26f4	パティスリー%s	Patisserie %s
+ui:0xab2740	ＨＡＮＤＳ	HANDS
+ui:0xab2a90	バラの花	Rose
+ui:0xab2ae8	おもちゃのロボット	Toy Robot
+ui:0xab2afc	だるまおとし	Daruma Otoshi
+ui:0xab2b0c	おもちゃのピアノ	Toy Piano
+ui:0xab2b2c	クリスマスケーキ	Christmas Cake
+ui:0xab2b40	ぷちこ焼き	Puchiko-yaki
+ui:0xab2ba0	猿の手	Monkey's Paw
+ui:0xab2ba8	うねうねしたもの	Wriggly Thing
+ui:0xab2bbc	ぴくぴくしたもの	Twitchy Thing
+ui:0xab2bd0	ラッキースター	Lucky Star
+ui:0xab2be0	アクエリアンエイジ	Aquarian Age
+ui:0xab2bf4	ギャラクシーエンジェル	Galaxy Angel
+ui:0xab2c0c	でじこミュニケーション	DigiCommunication
+ui:0xab2c24	売れ残りケーキ	Leftover Cake
+ui:0xab2c34	でじこペンケース	Dejiko Pen Case
+ui:0xab2c48	ぷちこペンケース	Puchiko Pen Case
+ui:0xab2c5c	うさだペンケース	Usada Pen Case
+ui:0xab2c70	ぴよこペンケース	Piyoko Pen Case
+ui:0xab2c84	でじこ消しゴム	Dejiko Eraser
+ui:0xab2c94	ぷちこ消しゴム	Puchiko Eraser
+ui:0xab2ca4	うさだ消しゴム	Usada Eraser
+ui:0xab2cb4	ぴよこ消しゴム	Piyoko Eraser
+ui:0xab2cc4	でじこマグカップ	Dejiko Mug
+ui:0xab2cd8	ぷちこマグカップ	Puchiko Mug
+ui:0xab2cec	うさだマグカップ	Usada Mug
+ui:0xab2d00	ぴよこマグカップ	Piyoko Mug
+ui:0xab2d14	でじこバッジ	Dejiko Badge
+ui:0xab2d24	ぷちこバッジ	Puchiko Badge
+ui:0xab2d34	うさだバッジ	Usada Badge
+ui:0xab2d44	ぴよこバッジ	Piyoko Badge
+ui:0xab2d54	でじこポスター	Dejiko Poster
+ui:0xab2d84	ぷちこポスター	Puchiko Poster
+ui:0xab2db4	うさだポスター	Usada Poster
+ui:0xab2de4	ぴよこポスター	Piyoko Poster
+ui:0xab2e14	でじこぬいぐるみ	Dejiko Plushie
+ui:0xab2e48	ぷちこぬいぐるみ	Puchiko Plushie
+ui:0xab2e7c	うさだぬいぐるみ	Usada Plushie
+ui:0xab2eb0	ぴよこぬいぐるみ	Piyoko Plushie
+ui:0xab2ee4	でじこＴシャツ	Dejiko T-Shirt
+ui:0xab2f10	ぷちこＴシャツ	Puchiko T-Shirt
+ui:0xab2f3c	うさだＴシャツ	Usada T-Shirt
+ui:0xab2f68	ぴよこＴシャツ	Piyoko T-Shirt
+ui:0xab2f94	でじこ腕時計	Dejiko Watch
+ui:0xab2fc0	ぷちこ腕時計	Puchiko Watch
+ui:0xab2fec	うさだ腕時計	Usada Watch
+ui:0xab3018	ぴよこ腕時計	Piyoko Watch
+ui:0xab3044	でじこ人形	Dejiko Doll
+ui:0xab3050	【ジャミング】	[Jamming]
+ui:0xab3060	ぷちこ人形	Puchiko Doll
+ui:0xab306c	【ターボチャージ】	[Turbo Charge]
+ui:0xab3080	うさだ人形	Usada Doll
+ui:0xab308c	【グッドヘルパー】	[Good Helper]
+ui:0xab30a0	ゲマ人形	Gema Doll
+ui:0xab30ac	【ロウルーレット】	[Low Roulette]
+ui:0xab30c0	ぴよこ人形	Piyoko Doll
+ui:0xab30cc	リク人形	Rik Doll
+ui:0xab30d8	カイ人形	Ky Doll
+ui:0xab30e4	【オールランダー】	[All-Rounder]
+ui:0xab30f8	クウ人形	Coo Doll
+ui:0xd33998	ゲーマーズ	Gamers
+ui:0xd33d70	ブラックゲーマーズ	Black Gamers
+ui:0xd340c9	300万円かせぐ	Earn 3,000,000 yen
+ui:0xd34ba0	ゲーマーズ	Gamers
+ui:0xd34f70	ブラックゲーマーズ	Black Gamers
+ui:0xd352c0	クウ	Coo
+ui:0xd352c5	500万円かせぐ	Earn 5,000,000 yen
+ui:0xd352db	かせげ！	Earn!
+ui:0xd35d94	ゲーマーズ	Gamers
+ui:0xd36174	ブラックゲーマーズ	Black Gamers
+ui:0xd364c4	カイ	Ky
+ui:0xd364c9	500万円かせぐ	Earn 5,000,000 yen
+ui:0xd364df	かせげ！	Earn!
+ui:0xd36fa0	ゲーマーズ	Gamers
+ui:0xd37380	ブラックゲーマーズ	Black Gamers
+ui:0xd376d0	リク	Rik
+ui:0xd376d5	500万円かせぐ	Earn 5,000,000 yen
+ui:0xd376eb	かせげ！	Earn!
+ui:0xd38194	ゲーマーズ	Gamers
+ui:0xd38580	ブラックゲーマーズ	Black Gamers
+ui:0xd388d0	ＰＫＯ	PKO
+ui:0xd388ef	かせげ！	Earn!
+ui:0xd388f8	ゲーマーズ店員の仕事レベルを合計10以上にする	Raise Gamers staff's total job level to 10 or more
+ui:0xd393dc	ゲーマーズ	Gamers
+ui:0xd397e8	ブラックゲーマーズ	Black Gamers
+ui:0xd39b41	300万円かせぐ	Earn 3,000,000 yen
+ui:0xd39b57	かせげ！	Earn!
+ui:0xd39b60	相手より150万円多く稼ぐ	Earn 1,500,000 yen more than the rival
+ui:0xd3a6e8	ゲーマーズ	Gamers
+ui:0xd3aaec	ブラックゲーマーズ	Black Gamers
+ui:0xd3ae5b	かせげ！	Earn!
+ui:0xd3b9d8	ゲーマーズ	Gamers
+ui:0xd3bddc	ブラックゲーマーズ	Black Gamers
+ui:0xd3c12c	クリスマスケーキ	Christmas Cake
+ui:0xd3c13d	客を3000人呼ぶ	Draw 3,000 customers
+ui:0xd3c14c	3000人	3,000 customers
+ui:0xd3cc34	ゲーマーズ	Gamers
+ui:0xd3d03c	ブラックゲーマーズ	Black Gamers
+ui:0xd3d3b8	1000万円	10,000,000 yen
+ui:0xd3d3c1	かせげ！	Earn!
+ui:0xd3de8c	ゲーマーズ	Gamers
+ui:0xd3e298	ブラックゲーマーズ	Black Gamers
+ui:0xd3e5e8	ぴくぴくしたもの	Twitchy Thing
+ui:0xd3e608	1000万円	10,000,000 yen
+ui:0xd3e611	かせげ！	Earn!
+ui:0xd3f0e4	ゲーマーズ	Gamers
+ui:0xd3f4e8	ブラックゲーマーズ	Black Gamers
+ui:0xd3f863	かせげ！	Earn!
+ui:0xd3f86c	相手より500万円多く稼ぐ	Earn 5,000,000 yen more than the rival
+ui:0xd40344	ゲーマーズ	Gamers
+ui:0xd4074c	ブラックゲーマーズ	Black Gamers
+ui:0xd40abc	1000万円	10,000,000 yen
+ui:0xd40ac5	かせげ！	Earn!
+ui:0xd415ac	ゲーマーズ	Gamers
+ui:0xd419b4	ブラックゲーマーズ	Black Gamers
+ui:0xd41d2b	かせげ！	Earn!
+ui:0xd41d34	相手より500万円多く稼ぐ	Earn 5,000,000 yen more than the rival
+ui:0xd42804	ゲーマーズ	Gamers
+ui:0xd42c1c	ブラックゲーマーズ	Black Gamers
+ui:0xd43a58	ゲーマーズ	Gamers
+ui:0xd43e80	ブラックゲーマーズ	Black Gamers
+ui:0xd441f0	2000万円	20,000,000 yen
+ui:0xd441f9	かせげ！	Earn!
+ui:0xd44eec	ゲーマーズ	Gamers
+ui:0xd45630	2000万円	20,000,000 yen
+ui:0xd45639	かせげ！	Earn!
+ui:0xd45642	10日以内にクリアする	Clear within 10 days
+ui:0xd46100	ゲーマーズ	Gamers
+ui:0xd464e4	ブラックゲーマーズ	Black Gamers
+ui:0xd4685f	かせげ！	Earn!
+ui:0xd47340	ゲーマーズ	Gamers
+ui:0xd47720	正統ゲーマーズ	Orthodox Gamers
+ui:0xd47a8c	2000万円	20,000,000 yen
+ui:0xd47a95	かせげ！	Earn!
+ui:0xd48620	ゲーマーズ	Gamers
+ui:0xd48a00	正統ゲーマーズ	Orthodox Gamers
+ui:0xd48d6a	10日で	In 10 days
+ui:0xd48d71	より多くかせげ！	Earn more!
+ui:0xd48d82	ゲーマーズ店員の仕事レベルを合計30以上にする	Raise Gamers staff's total job level to 30 or more
+ui:0xd498f8	ゲーマーズ	Gamers
+ui:0xd49cd8	正統ゲーマーズ	Orthodox Gamers
+ui:0xd4a048	2000万円	20,000,000 yen
+ui:0xd4a051	かせげ！	Earn!
+ui:0xd4ab38	ゲーマーズ	Gamers
+ui:0xd4af0c	ブラックゲーマーズ	Black Gamers
+ui:0xd4b25c	バレンタイン	Valentine's Day
+ui:0xd4b278	1000万円	10,000,000 yen
+ui:0xd4b281	かせげ！	Earn!
+ui:0xd4bd80	ゲーマーズ	Gamers
+ui:0xd4c16c	ブラックゲーマーズ	Black Gamers
+ui:0xd4c4dc	1000万円	10,000,000 yen
+ui:0xd4c4e5	かせげ！	Earn!
+ui:0xd4cfd8	ゲーマーズ	Gamers
+ui:0xd4d3b0	ブラックゲーマーズ	Black Gamers
+ui:0xd4d722	10日で	In 10 days
+ui:0xd4d729	より多くかせげ！	Earn more!
+ui:0xd4d73a	ターボカードを6枚以上使う	Use 6 or more Turbo Cards
+ui:0xd4e208	ゲーマーズ	Gamers
+ui:0xd4e5e0	ブラックゲーマーズ	Black Gamers
+ui:0xd4e939	100万円かせぐ	Earn 1,000,000 yen
+ui:0xd4e94f	かせげ！	Earn!
+ui:0xd4f4c4	ゲーマーズ	Gamers
+ui:0xd4f88c	ブラックゲーマーズ	Black Gamers
+ui:0xd4fbe7	一日で300万円かせぐ	Earn 3,000,000 yen in a day
+ui:0xd506bc	ゲーマーズ	Gamers
+ui:0xd50a7c	ブラックゲーマーズ	Black Gamers
+ui:0xd50dd7	1日でより多くかせぐ	Earn more in 1 day
+ui:0xd50deb	1日で	In 1 day
+ui:0xd50df1	より多くかせげ！	Earn more!
+ui:0xd50e02	相手より50万円多く稼ぐ	Earn 500,000 yen more than the rival
+ui:0xd5196c	ゲーマーズ	Gamers
+ui:0xd51d3c	ブラックゲーマーズ	Black Gamers
+ui:0xd5208c	大寒波	Big Freeze
+ui:0xd52093	7日でより多くかせぐ	Earn more in 7 days
+ui:0xd520a7	7日で	In 7 days
+ui:0xd520ad	より多くかせげ！	Earn more!
+ui:0xd52c2c	ゲーマーズ	Gamers
+ui:0xd53004	ブラックゲーマーズ	Black Gamers
+ui:0xd53354	帰り道	The Way Home
+ui:0xd53373	かせげ！	Earn!
+ui:0xd5337c	相手より2000万円多く稼ぐ	Earn 20,000,000 yen more than the rival
+ui:0xd53e64	ゲーマーズ	Gamers
+ui:0xd545db	かせげ！	Earn!
+ui:0xd5512c	ゲーマーズ	Gamers
+ui:0xd55508	ブラックゲーマーズ	Black Gamers
+ui:0xd55858	ぴよこにおまかせぴょ	Leave It to Piyoko, pyo
+ui:0xd5587c	1000万円	10,000,000 yen
+ui:0xd55885	かせげ！	Earn!
+ui:0xd5635c	ゲーマーズ	Gamers
+ui:0xd56774	ブラックゲーマーズ	Black Gamers
+ui:0xd56af2	10日で	In 10 days
+ui:0xd56af9	より多くかせげ！	Earn more!
+ui:0xd575bc	ゲーマーズ	Gamers
+ui:0xd579a4	ブラックゲーマーズ	Black Gamers
+ui:0xd57d2f	かせげ！	Earn!
+ui:0xd58804	ゲーマーズ	Gamers
+ui:0xd58b98	ブラックゲーマーズ	Black Gamers
+ui:0xd58f1a	10日で	In 10 days
+ui:0xd58f21	より多くかせげ！	Earn more!
+ui:0xd58f32	相手より1000万円多く稼ぐ	Earn 10,000,000 yen more than the rival
+ui:0xd59a28	ゲーマーズ	Gamers
+ui:0xd59e00	ブラックゲーマーズ	Black Gamers
+ui:0xd5a150	激しい雨	Heavy Rain
+ui:0xd5a159	300万円かせぐ	Earn 3,000,000 yen
+ui:0xd5a16f	かせげ！	Earn!
+ui:0xd5ad18	ゲーマーズ	Gamers
+ui:0xd5b0f8	ブラックゲーマーズ	Black Gamers
+ui:0xd5b448	暑い日	Hot Day
+ui:0xd5b467	かせげ！	Earn!
+ui:0xd5b470	相手より500万円多く稼ぐ	Earn 5,000,000 yen more than the rival
+ui:0xd5bff4	ゲーマーズ	Gamers
+ui:0xd5c3c8	ブラックゲーマーズ	Black Gamers
+ui:0xd5c718	クリスマスケーキ	Christmas Cake
+ui:0xd5c729	客を3000人呼ぶ	Draw 3,000 customers
+ui:0xd5c738	3000人	3,000 customers
+ui:0xd5c73f	客を呼べ！	Draw Customers!
+ui:0xd5d234	ゲーマーズ	Gamers
+ui:0xd5d614	ブラックゲーマーズ	Black Gamers
+ui:0xd5d964	売れ残ったケーキを投げ売れ！	Fire-sale the leftover cakes!
+ui:0xd5d990	1000万円	10,000,000 yen
+ui:0xd5d999	かせげ！	Earn!
+ui:0xd5e484	ゲーマーズ	Gamers
+ui:0xd5e868	ブラックゲーマーズ	Black Gamers
+ui:0xd5ebb8	ぴくぴくしたもの	Twitchy Thing
+ui:0xd5ebd8	2000万円	20,000,000 yen
+ui:0xd5ebe1	かせげ！	Earn!
+ui:0xd5ebea	店長カードを7枚以上使う	Use 7 or more Manager Cards
+ui:0xd5f764	ゲーマーズ	Gamers
+ui:0xd5fb30	ブラックゲーマーズ	Black Gamers
+ui:0xd5fe80	ぴよこ	Piyoko
+ui:0xd5fe9f	かせげ！	Earn!
+ui:0xd61380	ゲーマーズ	Gamers
+ui:0xd6175c	ブラックゲーマーズ	Black Gamers
+ui:0xd61aac	ミルフィーユ	Milfeulle
+ui:0xd61ac8	1000万円	10,000,000 yen
+ui:0xd61ad1	かせげ！	Earn!
+ui:0xd6376c	ゲーマーズ	Gamers
+ui:0xd63b4c	ゲーマーズ	Gamers
+ui:0xd63eb7	かせげ！	Earn!
+ui:0xd64e90	ゲーマーズ	Gamers
+ui:0xd65224	ブラックゲーマーズ	Black Gamers
+ui:0xd65584	1000万円	10,000,000 yen
+ui:0xd6558d	かせげ！	Earn!
+ui:0xd66020	ゲーマーズ	Gamers
+ui:0xd663bc	ブラックゲーマーズ	Black Gamers
+ui:0xd6671c	1000万円	10,000,000 yen
+ui:0xd66725	かせげ！	Earn!
+ui:0xd671b8	ゲーマーズ	Gamers
+ui:0xd67554	ブラックゲーマーズ	Black Gamers
+ui:0xd678bf	より多くかせげ！	Earn more!
+ui:0xd6835c	ゲーマーズ	Gamers
+ui:0xd686f8	ブラックゲーマーズ	Black Gamers
+ui:0xd68a5b	かせげ！	Earn!
+ui:0xd694e8	ゲーマーズ	Gamers
+ui:0xd6987c	ブラックゲーマーズ	Black Gamers
+ui:0xd69bdc	5000万円	50,000,000 yen
+ui:0xd69be5	かせげ！	Earn!
+ui:0xd6a6a0	ゲーマーズ	Gamers
+ui:0xd6aa5c	ブラックゲーマーズ	Black Gamers
+ui:0xd6adbf	かせげ！	Earn!
+ui:0xd6b870	ゲーマーズ	Gamers
+ui:0xd6bf5f	かせげ！	Earn!
+ui:0xd6c9fc	ゲーマーズ	Gamers
+ui:0xd6cda8	ブラックゲーマーズ	Black Gamers
+ui:0xd6d106	10万円	100,000 yen
+ui:0xd6d10d	かせげ！	Earn!
+ui:0xd6e508	ブラックゲーマーズ	Black Gamers
+ui:0xd6e86b	かせげ！	Earn!
+ui:0xd6fa07	一日で300人呼ぶ	Draw 300 customers in a day
+ui:0xd717f4	でじこ屋	Dejiko Shop
+ui:0xd71b84	うさだ屋	Usada Shop
+ui:0xd71ee9	一日で300人呼ぶ	Draw 300 customers in a day
+ui:0xd71ef9	300人	300 customers
+ui:0xd71eff	一日で呼べ！	Draw them in a day!
+ui:0xd738e8	でじこ屋	Dejiko Shop
+ui:0xd73c78	うさだ屋	Usada Shop
+ui:0xd73fd9	一日で300人呼ぶ	Draw 300 customers in a day
+ui:0xd73fe9	300人	300 customers
+ui:0xd73fef	一日で呼べ！	Draw them in a day!
+ui:0xd757b4	でじこ屋	Dejiko Shop
+ui:0xd75b4c	うさだ屋	Usada Shop
+ui:0xd75eaf	一日で50万円かせぐ	Earn 500,000 yen in a day
+ui:0xd75ec2	50万円	500,000 yen
+ui:0xd75ec9	一日でかせげ！	Earn in a day!
+ui:0xd7758c	でじこ屋	Dejiko Shop
+ui:0xd77920	うさだ屋	Usada Shop
+ui:0xd77c83	一日で150万円かせぐ	Earn 1,500,000 yen in a day
+ui:0xd77c9f	一日でかせげ！	Earn in a day!
+ui:0xd79298	でじこ屋	Dejiko Shop
+ui:0xd7962c	うさだ屋	Usada Shop
+ui:0xd79991	一日で150万円かせぐ	Earn 1,500,000 yen in a day
+ui:0xd799a5	150万円	1,500,000 yen
+ui:0xd799ad	一日でかせげ！	Earn in a day!
+ui:0xd7b32c	でじこ屋	Dejiko Shop
+ui:0xd7b6e4	うさだ屋	Usada Shop
+ui:0xd7ba45	500万円かせぐ	Earn 5,000,000 yen
+ui:0xd7ba5b	かせげ！	Earn!

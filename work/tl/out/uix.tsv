@@ -1,0 +1,413 @@
+ui:0x94e04	"%-s"\nWin Condition: %-s\nEX Win Condition: %-s
+ui:0x95504	--------
+ui:0x958c8	Victory
+ui:0x9596c	Turnaround
+ui:0x95a6c	Ep. %d     %10s
+ui:0x95a7c	Ch. %d     %10s
+ui:0x95a8c	Final Ep. %10s
+ui:0x95b3c	0
+ui:0x95b40	Shop %s
+ui:0x95bd8	Save Slot %-s
+ui:0x95bf8	Name  %-s
+ui:0x95c34	View Shop
+ui:0x95ec0	"%s"
+ui:0x9634c	  Sprites/Map Graphics
+ui:0x963ec	        J.C.STAFF
+ui:0x96414	        HEAD LIGHTS
+ui:0x9648c	Scenario
+ui:0x96524	        Masaharu Iwata (Basiscape)
+ui:0x96544	        Manabu Namiki (Basiscape)
+ui:0x965a8	        Basiscape
+ui:0x96694	"Welcome! 2000"
+ui:0x966b0	        Lyrics: Koge-Donbo
+ui:0x966cc	        Music: Yusuke Sakamoto
+ui:0x966e8	          Vocals: Asami Sanada
+ui:0x96720	CAST
+ui:0x967b4	  Gema
+ui:0x967d0	  Pyocola Analogue III
+ui:0x96804	  Rik Heisenberg
+ui:0x96830	  Ky Schweitzer
+ui:0x96860	  Coo Erhard
+ui:0x969b0	        Tsuyoshi Watanabe
+ui:0x96a18	  SYSTEM ENGINE
+ui:0x96a38	  Hephaestus V2 (C) M2
+ui:0x96a54	  SOUND DRIVER
+ui:0x96a70	  SCM3LT (C) M2/Akiyoshi Saito
+ui:0x9714c	"PARTY☆NIGHT"
+ui:0x97168	        Lyrics: Yuki Mori
+ui:0xfc314	Manager
+ui:0xfc31c	Dejiko
+ui:0xfc324	Usada
+ui:0xfc32c	Puchiko
+ui:0xfc334	Piyoko
+ui:0xfc33c	Akari
+ui:0xfc344	---
+ui:0xfc364	--------
+ui:0x11a69c	0
+ui:0x11a6a0	Deck %s
+ui:0x11a738	Deck in Use  %-s
+ui:0x11a758	Name  %-s
+ui:0x11a798	Edit
+ui:0x11a7b4	Copy
+ui:0x11a7d0	0
+ui:0x11a7d4	Shop %s
+ui:0x11a86c	Shop in Use %-s
+ui:0x11a88c	Name  %-s
+ui:0x11a8c8	View Shop
+ui:0x11a8e4	Copy
+ui:0x11a8fc	Expand Shop (6 Shelves)
+ui:0x11a924	Expand Shop (8 Shelves)
+ui:0x11a94c	Expand Shop (10 Shelves)
+ui:0x1430f0	ways
+ui:0x1432dc	Pop%+d Funds%+d
+ui:0x1432ec	Pop%+d
+ui:0x1432f4	Funds%+d
+ui:0x143340	KEEP
+ui:0x143348	KEEP
+ui:0x143370	Tout+%d
+ui:0x143378	Tidy+%d
+ui:0x143380	Sell+%d
+ui:0x143388	Memb+%d
+ui:0x1433c8	Good Helper
+ui:0x1433d8	Turbo Charge
+ui:0x1433e8	All-Rounder
+ui:0x1433f8	Low Roulette
+ui:0x143408	Lucky Star
+ui:0x1453dc	Job Card
+ui:0x1453e8	Nuisance
+ui:0x1453fc	Manager Card
+ui:0x145490	Nuisance
+ui:0x1454ac	←%d/%d→
+ui:0x1456f8	Touting
+ui:0x1458cc	ppl
+ui:0x1458d0	times
+ui:0x1458d4	Left
+ui:0x1458dc	days
+ui:0x145970	←%d/%d→
+ui:0x15d670	    %s
+ui:0x15d678	%10d pts
+ui:0x15d690	%10s pts
+ui:0xaaff00	Divine Manager
+ui:0xab1158	Great Dejiko Buddha
+ui:0xab1190	Yasushi & Kiyoshi
+ui:0xab1220	Valentine's Day
+ui:0xab1278	Day Off
+ui:0xab140c	Hikaru Usada
+ui:0xab1488	Super Omochan
+ui:0xab149c	Ankorodo
+ui:0xab14d4	Beach Hut
+ui:0xab1508	Gamers
+ui:0xab1514	Black Gamers
+ui:0xab154c	Sky
+ui:0xab1550	Black
+ui:0xab1578	White
+ui:0xab23b4	Gamers %s Store
+ui:0xab2564	The Gamers %s
+ui:0xab258c	Flower Shop %s
+ui:0xab25b0	Flower Market %s
+ui:0xab25fc	%s Toys
+ui:0xab2618	Toy Park %s
+ui:0xab263c	Toy Department Store %s
+ui:0xab2678	Wonder %s Land
+ui:0xab269c	Game Palace %s
+ui:0xab26ac	Cake Shop
+ui:0xab26bc	%s Cakes
+ui:0xab26d4	Sweets Workshop %s
+ui:0xab26f4	Patisserie %s
+ui:0xab2740	HANDS
+ui:0xab2a90	Rose
+ui:0xab2ae8	Toy Robot
+ui:0xab2afc	Daruma Otoshi
+ui:0xab2b0c	Toy Piano
+ui:0xab2b2c	Christmas Cake
+ui:0xab2b40	Puchiko-yaki
+ui:0xab2ba0	Monkey's Paw
+ui:0xab2ba8	Wriggly Thing
+ui:0xab2bbc	Twitchy Thing
+ui:0xab2bd0	Lucky Star
+ui:0xab2be0	Aquarian Age
+ui:0xab2bf4	Galaxy Angel
+ui:0xab2c0c	DigiCommunication
+ui:0xab2c24	Leftover Cake
+ui:0xab2c34	Dejiko Pen Case
+ui:0xab2c48	Puchiko Pen Case
+ui:0xab2c5c	Usada Pen Case
+ui:0xab2c70	Piyoko Pen Case
+ui:0xab2c84	Dejiko Eraser
+ui:0xab2c94	Puchiko Eraser
+ui:0xab2ca4	Usada Eraser
+ui:0xab2cb4	Piyoko Eraser
+ui:0xab2cc4	Dejiko Mug
+ui:0xab2cd8	Puchiko Mug
+ui:0xab2cec	Usada Mug
+ui:0xab2d00	Piyoko Mug
+ui:0xab2d14	Dejiko Badge
+ui:0xab2d24	Puchiko Badge
+ui:0xab2d34	Usada Badge
+ui:0xab2d44	Piyoko Badge
+ui:0xab2d54	Dejiko Poster
+ui:0xab2d84	Puchiko Poster
+ui:0xab2db4	Usada Poster
+ui:0xab2de4	Piyoko Poster
+ui:0xab2e14	Dejiko Plushie
+ui:0xab2e48	Puchiko Plushie
+ui:0xab2e7c	Usada Plushie
+ui:0xab2eb0	Piyoko Plushie
+ui:0xab2ee4	Dejiko T-Shirt
+ui:0xab2f10	Puchiko T-Shirt
+ui:0xab2f3c	Usada T-Shirt
+ui:0xab2f68	Piyoko T-Shirt
+ui:0xab2f94	Dejiko Watch
+ui:0xab2fc0	Puchiko Watch
+ui:0xab2fec	Usada Watch
+ui:0xab3018	Piyoko Watch
+ui:0xab3044	Dejiko Doll
+ui:0xab3050	[Jamming]
+ui:0xab3060	Puchiko Doll
+ui:0xab306c	[Turbo Charge]
+ui:0xab3080	Usada Doll
+ui:0xab308c	[Good Helper]
+ui:0xab30a0	Gema Doll
+ui:0xab30ac	[Low Roulette]
+ui:0xab30c0	Piyoko Doll
+ui:0xab30cc	Rik Doll
+ui:0xab30d8	Ky Doll
+ui:0xab30e4	[All-Rounder]
+ui:0xab30f8	Coo Doll
+ui:0xd33998	Gamers
+ui:0xd33d70	Black Gamers
+ui:0xd340c9	Earn 3,000,000 yen
+ui:0xd34ba0	Gamers
+ui:0xd34f70	Black Gamers
+ui:0xd352c0	Coo
+ui:0xd352c5	Earn 5,000,000 yen
+ui:0xd352db	Earn!
+ui:0xd35d94	Gamers
+ui:0xd36174	Black Gamers
+ui:0xd364c4	Ky
+ui:0xd364c9	Earn 5,000,000 yen
+ui:0xd364df	Earn!
+ui:0xd36fa0	Gamers
+ui:0xd37380	Black Gamers
+ui:0xd376d0	Rik
+ui:0xd376d5	Earn 5,000,000 yen
+ui:0xd376eb	Earn!
+ui:0xd38194	Gamers
+ui:0xd38580	Black Gamers
+ui:0xd388d0	PKO
+ui:0xd388ef	Earn!
+ui:0xd388f8	Raise Gamers staff's total job level to 10 or more
+ui:0xd393dc	Gamers
+ui:0xd397e8	Black Gamers
+ui:0xd39b41	Earn 3,000,000 yen
+ui:0xd39b57	Earn!
+ui:0xd39b60	Earn 1,500,000 yen more than the rival
+ui:0xd3a6e8	Gamers
+ui:0xd3aaec	Black Gamers
+ui:0xd3ae5b	Earn!
+ui:0xd3b9d8	Gamers
+ui:0xd3bddc	Black Gamers
+ui:0xd3c12c	Christmas Cake
+ui:0xd3c13d	Draw 3,000 customers
+ui:0xd3c14c	3,000 customers
+ui:0xd3cc34	Gamers
+ui:0xd3d03c	Black Gamers
+ui:0xd3d3b8	10,000,000 yen
+ui:0xd3d3c1	Earn!
+ui:0xd3de8c	Gamers
+ui:0xd3e298	Black Gamers
+ui:0xd3e5e8	Twitchy Thing
+ui:0xd3e608	10,000,000 yen
+ui:0xd3e611	Earn!
+ui:0xd3f0e4	Gamers
+ui:0xd3f4e8	Black Gamers
+ui:0xd3f863	Earn!
+ui:0xd3f86c	Earn 5,000,000 yen more than the rival
+ui:0xd40344	Gamers
+ui:0xd4074c	Black Gamers
+ui:0xd40abc	10,000,000 yen
+ui:0xd40ac5	Earn!
+ui:0xd415ac	Gamers
+ui:0xd419b4	Black Gamers
+ui:0xd41d2b	Earn!
+ui:0xd41d34	Earn 5,000,000 yen more than the rival
+ui:0xd42804	Gamers
+ui:0xd42c1c	Black Gamers
+ui:0xd43a58	Gamers
+ui:0xd43e80	Black Gamers
+ui:0xd441f0	20,000,000 yen
+ui:0xd441f9	Earn!
+ui:0xd44eec	Gamers
+ui:0xd45630	20,000,000 yen
+ui:0xd45639	Earn!
+ui:0xd45642	Clear within 10 days
+ui:0xd46100	Gamers
+ui:0xd464e4	Black Gamers
+ui:0xd4685f	Earn!
+ui:0xd47340	Gamers
+ui:0xd47720	Orthodox Gamers
+ui:0xd47a8c	20,000,000 yen
+ui:0xd47a95	Earn!
+ui:0xd48620	Gamers
+ui:0xd48a00	Orthodox Gamers
+ui:0xd48d6a	In 10 days
+ui:0xd48d71	Earn more!
+ui:0xd48d82	Raise Gamers staff's total job level to 30 or more
+ui:0xd498f8	Gamers
+ui:0xd49cd8	Orthodox Gamers
+ui:0xd4a048	20,000,000 yen
+ui:0xd4a051	Earn!
+ui:0xd4ab38	Gamers
+ui:0xd4af0c	Black Gamers
+ui:0xd4b25c	Valentine's Day
+ui:0xd4b278	10,000,000 yen
+ui:0xd4b281	Earn!
+ui:0xd4bd80	Gamers
+ui:0xd4c16c	Black Gamers
+ui:0xd4c4dc	10,000,000 yen
+ui:0xd4c4e5	Earn!
+ui:0xd4cfd8	Gamers
+ui:0xd4d3b0	Black Gamers
+ui:0xd4d722	In 10 days
+ui:0xd4d729	Earn more!
+ui:0xd4d73a	Use 6 or more Turbo Cards
+ui:0xd4e208	Gamers
+ui:0xd4e5e0	Black Gamers
+ui:0xd4e939	Earn 1,000,000 yen
+ui:0xd4e94f	Earn!
+ui:0xd4f4c4	Gamers
+ui:0xd4f88c	Black Gamers
+ui:0xd4fbe7	Earn 3,000,000 yen in a day
+ui:0xd506bc	Gamers
+ui:0xd50a7c	Black Gamers
+ui:0xd50dd7	Earn more in 1 day
+ui:0xd50deb	In 1 day
+ui:0xd50df1	Earn more!
+ui:0xd50e02	Earn 500,000 yen more than the rival
+ui:0xd5196c	Gamers
+ui:0xd51d3c	Black Gamers
+ui:0xd5208c	Big Freeze
+ui:0xd52093	Earn more in 7 days
+ui:0xd520a7	In 7 days
+ui:0xd520ad	Earn more!
+ui:0xd52c2c	Gamers
+ui:0xd53004	Black Gamers
+ui:0xd53354	The Way Home
+ui:0xd53373	Earn!
+ui:0xd5337c	Earn 20,000,000 yen more than the rival
+ui:0xd53e64	Gamers
+ui:0xd545db	Earn!
+ui:0xd5512c	Gamers
+ui:0xd55508	Black Gamers
+ui:0xd55858	Leave It to Piyoko, pyo
+ui:0xd5587c	10,000,000 yen
+ui:0xd55885	Earn!
+ui:0xd5635c	Gamers
+ui:0xd56774	Black Gamers
+ui:0xd56af2	In 10 days
+ui:0xd56af9	Earn more!
+ui:0xd575bc	Gamers
+ui:0xd579a4	Black Gamers
+ui:0xd57d2f	Earn!
+ui:0xd58804	Gamers
+ui:0xd58b98	Black Gamers
+ui:0xd58f1a	In 10 days
+ui:0xd58f21	Earn more!
+ui:0xd58f32	Earn 10,000,000 yen more than the rival
+ui:0xd59a28	Gamers
+ui:0xd59e00	Black Gamers
+ui:0xd5a150	Heavy Rain
+ui:0xd5a159	Earn 3,000,000 yen
+ui:0xd5a16f	Earn!
+ui:0xd5ad18	Gamers
+ui:0xd5b0f8	Black Gamers
+ui:0xd5b448	Hot Day
+ui:0xd5b467	Earn!
+ui:0xd5b470	Earn 5,000,000 yen more than the rival
+ui:0xd5bff4	Gamers
+ui:0xd5c3c8	Black Gamers
+ui:0xd5c718	Christmas Cake
+ui:0xd5c729	Draw 3,000 customers
+ui:0xd5c738	3,000 customers
+ui:0xd5c73f	Draw Customers!
+ui:0xd5d234	Gamers
+ui:0xd5d614	Black Gamers
+ui:0xd5d964	Fire-sale the leftover cakes!
+ui:0xd5d990	10,000,000 yen
+ui:0xd5d999	Earn!
+ui:0xd5e484	Gamers
+ui:0xd5e868	Black Gamers
+ui:0xd5ebb8	Twitchy Thing
+ui:0xd5ebd8	20,000,000 yen
+ui:0xd5ebe1	Earn!
+ui:0xd5ebea	Use 7 or more Manager Cards
+ui:0xd5f764	Gamers
+ui:0xd5fb30	Black Gamers
+ui:0xd5fe80	Piyoko
+ui:0xd5fe9f	Earn!
+ui:0xd61380	Gamers
+ui:0xd6175c	Black Gamers
+ui:0xd61aac	Milfeulle
+ui:0xd61ac8	10,000,000 yen
+ui:0xd61ad1	Earn!
+ui:0xd6376c	Gamers
+ui:0xd63b4c	Gamers
+ui:0xd63eb7	Earn!
+ui:0xd64e90	Gamers
+ui:0xd65224	Black Gamers
+ui:0xd65584	10,000,000 yen
+ui:0xd6558d	Earn!
+ui:0xd66020	Gamers
+ui:0xd663bc	Black Gamers
+ui:0xd6671c	10,000,000 yen
+ui:0xd66725	Earn!
+ui:0xd671b8	Gamers
+ui:0xd67554	Black Gamers
+ui:0xd678bf	Earn more!
+ui:0xd6835c	Gamers
+ui:0xd686f8	Black Gamers
+ui:0xd68a5b	Earn!
+ui:0xd694e8	Gamers
+ui:0xd6987c	Black Gamers
+ui:0xd69bdc	50,000,000 yen
+ui:0xd69be5	Earn!
+ui:0xd6a6a0	Gamers
+ui:0xd6aa5c	Black Gamers
+ui:0xd6adbf	Earn!
+ui:0xd6b870	Gamers
+ui:0xd6bf5f	Earn!
+ui:0xd6c9fc	Gamers
+ui:0xd6cda8	Black Gamers
+ui:0xd6d106	100,000 yen
+ui:0xd6d10d	Earn!
+ui:0xd6e508	Black Gamers
+ui:0xd6e86b	Earn!
+ui:0xd6fa07	Draw 300 customers in a day
+ui:0xd717f4	Dejiko Shop
+ui:0xd71b84	Usada Shop
+ui:0xd71ee9	Draw 300 customers in a day
+ui:0xd71ef9	300 customers
+ui:0xd71eff	Draw them in a day!
+ui:0xd738e8	Dejiko Shop
+ui:0xd73c78	Usada Shop
+ui:0xd73fd9	Draw 300 customers in a day
+ui:0xd73fe9	300 customers
+ui:0xd73fef	Draw them in a day!
+ui:0xd757b4	Dejiko Shop
+ui:0xd75b4c	Usada Shop
+ui:0xd75eaf	Earn 500,000 yen in a day
+ui:0xd75ec2	500,000 yen
+ui:0xd75ec9	Earn in a day!
+ui:0xd7758c	Dejiko Shop
+ui:0xd77920	Usada Shop
+ui:0xd77c83	Earn 1,500,000 yen in a day
+ui:0xd77c9f	Earn in a day!
+ui:0xd79298	Dejiko Shop
+ui:0xd7962c	Usada Shop
+ui:0xd79991	Earn 1,500,000 yen in a day
+ui:0xd799a5	1,500,000 yen
+ui:0xd799ad	Earn in a day!
+ui:0xd7b32c	Dejiko Shop
+ui:0xd7b6e4	Usada Shop
+ui:0xd7ba45	Earn 5,000,000 yen
+ui:0xd7ba5b	Earn!

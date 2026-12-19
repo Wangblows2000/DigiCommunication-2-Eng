@@ -1,0 +1,8 @@
+ui:0x143340	3 full-width spaces (blank padding): left as KEEP, checker rejects all-space English
+ui:0x143348	7 full-width spaces (blank padding): left as KEEP, checker rejects all-space English
+ui:0x1430f0	とおり (count of ways/routes?) context unclear; "ways" guessed
+ui:0x1458cc	unit labels 人/回/残り/日 -> ppl/times/Left/days; check on screen order (残り N 日)
+ui:0xab1278	おやすみ in stage/BG title list: "Day Off" guessed (could be "Good Night")
+ui:0xab1488	スーパーおもちゃん: romanized "Super Omochan" (likely toy-shop name pun on おもちゃ)
+ui:0xab1190	やすし＆きよし: comedy duo reference, kept as "Yasushi & Kiyoshi"
+ui:0xab154c	空/黒/白 likely background names: Sky/Black/White
