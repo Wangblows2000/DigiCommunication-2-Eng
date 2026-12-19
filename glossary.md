@@ -17,7 +17,7 @@ only translation source. The Korean patch is a technical reference, never a text
 | クウ | Coo | Coo Erhard |
 | でじこママ | Dejiko's Mama | |
 | ミルフィーユ | Milfeulle | Galaxy Angel |
-| ブラック・ゲマゲマ団 / ブラゲマ団 / ブラゲマ | Black Gema Gema Gang / BGG Gang only if space forces it | |
+| ブラック・ゲマゲマ団 / ブラゲマ団 / ブラゲマ | Black Gema Gema Gang / "BGG" only in tight UI labels | never "BG Gang" or "BGG Gang"; ブラゲマ編 = Black Gema Gema Gang Arc |
 | ブラゲマ団員 | Black Gema Gema Gang member | |
 | ゲーマーズ | Gamers | the store |
 | ブラックゲーマーズ | Black Gamers | rival store |
@@ -37,6 +37,9 @@ only translation source. The Korean patch is a technical reference, never a text
 | 元帥 | Marshal | |
 | ブラゲマ (short form in dialogue) | Black Gema Gema Gang; "BGG" only in speaker labels / short UI | never "BG Gang" |
 | 正統ゲマゲマ団 | Orthodox Gema Gema Gang | |
+| 三幹部 / 中将 / 少佐 | the three executives / Lieutenant General / Major | |
+| 海の家 | beach hut | |
+| 元祖ぷちこ屋 / 本家でじこ屋 | Original Puchiko's / True Dejiko's | shop names |
 | お姉さま / おねえちゃん (to Dejiko, Akari, Usada) | Big Sis <name> | one form everywhere |
 
 ## Game terms

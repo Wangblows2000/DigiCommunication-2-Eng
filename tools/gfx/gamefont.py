@@ -51,6 +51,10 @@ def load(name):
 
 def code_of(name, ch):
     w, h, g = load(name)
+    try:
+        ch.encode('cp932')
+    except UnicodeEncodeError:
+        return None
     for enc in ([ch.encode('cp932')] if ord(ch) > 0x7f else
                 [bytes([ord(ch)]), chr(ord(ch) + 0xFEE0).encode('cp932') if 0x21 <= ord(ch) <= 0x7e else b'\x81\x40']):
         c = enc[0] | (enc[1] << 8) if len(enc) == 2 else enc[0]

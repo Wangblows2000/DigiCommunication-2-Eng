@@ -1,0 +1,346 @@
+"""Redraw lettering in extracted MBM images from JSON specs.
+
+usage: redraw.py SPEC.json [SPEC..] [--only NAME] [--sheet OUT.png]
+Spec: list of {"name": "0ab43a4_240x160", "src": optional other image name to start from, "ops": [...]}
+Source: work/gfx/ja/mbm/<name>.png (indices); output gfx/en/mbm/<name>.png.
+Ops (rects are [x0,y0,x1,y1] inclusive):
+  fill {rect, i}                        solid fill
+  rowfill {rect, side: l|r}             each row = pixel just outside the rect on that side
+  colfill {rect, side: t|b}
+  copy {rect, to:[x,y], from: name?}    copy original pixels (from another image if given)
+  erase {rect, ink:[idx..], grow:n}     pixels with ink indices (dilated by grow) -> nearest other pixel in row
+  pixels {i, pts:[[x,y]..]}
+  text {text, font, rect, i (fill), o (outline idx), o8 (bool), s (shadow idx), sdx, sdy,
+        align: c|l|r, valign: c|t|b, sp (letter spacing), lines (list) / lh (line height),
+        grad: [[row, idx]..], bold: 1}
+     font: game font name (k12, k10, h6x12, h5x10, h4x8) or "ttf:FILE:SIZE" (fonts/ dir).
+"""
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import gamefont
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+JA = os.path.join(ROOT, 'work', 'gfx', 'ja', 'mbm')
+EN = os.path.join(ROOT, 'gfx', 'en', 'mbm')
+FONTDIR = os.path.join(ROOT, 'fonts')
+
+
+def load(name, d=JA):
+    from PIL import Image
+    im = Image.open(os.path.join(d, name + '.png'))
+    w, h = im.size
+    data = list(im.getdata())
+    return [data[y * w:(y + 1) * w] for y in range(h)], im.getpalette()
+
+
+def R(r, px):
+    h, w = len(px), len(px[0])
+    x0, y0, x1, y1 = r
+    return max(0, x0), max(0, y0), min(w - 1, x1), min(h - 1, y1)
+
+
+_ttf = {}
+
+
+def ttf_glyph(spec, ch):
+    from PIL import Image, ImageDraw, ImageFont
+    _, f, size = spec.split(':')
+    key = (f, int(size))
+    if key not in _ttf:
+        _ttf[key] = ImageFont.truetype(os.path.join(FONTDIR, f), int(size))
+    font = _ttf[key]
+    asc, desc = font.getmetrics()
+    H = asc + desc
+    if ch == ' ':
+        sp = max(2, int(size) // 4)
+        return [[0] * sp for _ in range(H)], sp
+    im = Image.new('L', (int(size) * 2, H), 0)
+    dr = ImageDraw.Draw(im)
+    dr.fontmode = '1'
+    dr.text((int(size) // 2, 0), ch, font=font, fill=255)
+    rows = [[1 if im.getpixel((x, y)) > 127 else 0 for x in range(im.width)] for y in range(H)]
+    cols = [x for x in range(im.width) if any(r[x] for r in rows)]
+    if not cols:
+        return [[0] * 2 for _ in range(H)], 2
+    return [r[cols[0]:cols[-1] + 1] for r in rows], cols[-1] - cols[0] + 1
+
+
+CUSTOM = {  # glyphs missing from the game fonts, drawn by hand (top-aligned to a 10px cell)
+    '♥': (None, ['.##.##.', '#######', '#######', '.#####.', '..###..', '...#...']),
+    "'": (0, ['#', '#', '#']),
+}
+
+
+def glyph(font, ch):
+    if ch in CUSTOM and not font.startswith('ttf:') and not (ch == "'" and font != 'k10'):
+        top, art = CUSTOM[ch]
+        rows = [[1 if c == '#' else 0 for c in r] for r in art]
+        _, h, _ = gamefont.load(font)
+        if top is None:
+            top = max(0, (h - len(rows)) // 2 - 1)
+        full = [[0] * len(rows[0]) for _ in range(top)] + rows
+        full += [[0] * len(rows[0]) for _ in range(h - len(full))]
+        return full[:h], len(rows[0])
+    if font.startswith('ttf:'):
+        return ttf_glyph(font, ch)
+    try:
+        return gamefont.glyph(font, ch)
+    except KeyError:
+        alt = {"'": '’', '"': '”', '~': '～'}.get(ch)
+        if not alt:
+            raise
+        return gamefont.glyph(font, alt)
+
+
+def render_line(text, font, sp=1, bold=0, kern=None):
+    gl = [glyph(font, c) for c in text]
+    H = len(gl[0][0])
+    W = sum(a + bold for _, a in gl) + sp * (len(gl) - 1)
+    m = [[0] * W for _ in range(H)]
+    x = 0
+    for k, (rows, a) in enumerate(gl):
+        for y in range(H):
+            for xx, v in enumerate(rows[y]):
+                if v:
+                    for b in range(bold + 1):
+                        m[y][x + xx + b] = 1
+        x += a + bold + sp + (kern or {}).get(k, 0)
+    # trim blank rows
+    ys = [y for y in range(H) if any(m[y])]
+    return m, (ys[0], ys[-1]) if ys else (0, H - 1)
+
+
+def op_text(px, o):
+    lines = o.get('lines') or [o['text']]
+    font = o['font']
+    rend = [render_line(t, font, o.get('sp', 1), o.get('bold', 0)) for t in lines]
+    x0, y0, x1, y1 = o['rect']
+    pad = max([1 if o.get('o') is not None else 0] + [r for _, r in o.get('rings', [])])
+    if o.get('trim', True):
+        boxes = [(m, a, b) for m, (a, b) in rend]
+    else:
+        boxes = [(m, 0, len(m) - 1) for m, _ in rend]
+    lh = o.get('lh') or max(b - a + 1 for _, a, b in boxes) + 2 * pad + o.get('lgap', 0)
+    total = lh * (len(boxes) - 1) + (boxes[-1][2] - boxes[-1][1] + 1)
+    va = o.get('valign', 'c')
+    ty = y0 + pad if va == 't' else (y1 - pad - total + 1 if va == 'b' else y0 + ((y1 - y0 + 1) - total) // 2)
+    ty += o.get('dy', 0)
+    ink = set()
+    for li, (m, a, b) in enumerate(boxes):
+        W = len(m[0])
+        al = o.get('align', 'c')
+        tx = x0 + pad if al == 'l' else (x1 - pad - W + 1 if al == 'r' else x0 + ((x1 - x0 + 1) - W + (o.get('cbias', 0))) // 2)
+        tx += o.get('dx', 0)
+        yy = ty + li * lh
+        for y in range(a, b + 1):
+            for x in range(W):
+                if m[y][x]:
+                    ink.add((tx + x, yy + y - a, y - a))
+    H, Wd = len(px), len(px[0])
+    pts = {(x, y) for x, y, _ in ink}
+    if o.get('s') is not None:
+        dx, dy = o.get('sdx', 1), o.get('sdy', 1)
+        sh = {(x + dx, y + dy) for x, y in pts}
+        if o.get('o') is not None:
+            sh |= {(x + dx + ex, y + dy + ey) for x, y in pts for ex in (-1, 0, 1) for ey in (-1, 0, 1)
+                   if o.get('o8', True) or ex == 0 or ey == 0}
+        for x, y in sh:
+            if 0 <= x < Wd and 0 <= y < H:
+                px[y][x] = o['s']
+    for idx, rad in sorted(o.get('rings', []), key=lambda t: -t[1]):
+        offs = [(ex, ey) for ex in range(-rad, rad + 1) for ey in range(-rad, rad + 1)
+                if ex * ex + ey * ey <= rad * rad + (rad if o.get('square') else 0)]
+        for x, y in pts:
+            for ex, ey in offs:
+                if 0 <= x + ex < Wd and 0 <= y + ey < H:
+                    px[y + ey][x + ex] = idx
+    if o.get('o') is not None:
+        for x, y in pts:
+            for ex in (-1, 0, 1):
+                for ey in (-1, 0, 1):
+                    if not o.get('o8', True) and ex and ey:
+                        continue
+                    if 0 <= x + ex < Wd and 0 <= y + ey < H:
+                        px[y + ey][x + ex] = o['o']
+    grad = o.get('grad')
+    for x, y, r in ink:
+        if 0 <= x < Wd and 0 <= y < H:
+            c = o['i']
+            if grad:
+                for row, idx in grad:
+                    if r >= row:
+                        c = idx
+            px[y][x] = c
+    bx = [x for x, _ in pts] or [0]
+    by = [y for _, y in pts] or [0]
+    o['_bbox'] = (min(bx) - pad, min(by) - pad, max(bx) + pad, max(by) + pad)
+    if min(bx) - pad < x0 or max(bx) + pad > x1 or min(by) - pad < y0 or max(by) + pad > y1:
+        print('  WARN text %r overflows rect %s: ink %s' % (o.get('text') or lines, o['rect'], o['_bbox']))
+
+
+def op_aatext(px, o):
+    """Antialiased TTF text: coverage mapped onto a palette ramp (ramp[0] faintest .. ramp[-1] ink).
+    Lines centred in rect. Optional 'sx' horizontal squash factor."""
+    from PIL import Image, ImageDraw, ImageFont
+    _, f, size = o['font'].split(':')
+    font = ImageFont.truetype(os.path.join(FONTDIR, f), int(size))
+    lines = o.get('lines') or [o['text']]
+    covs = []
+    for t in lines:
+        l, tp, r, b = font.getbbox(t)
+        im = Image.new('L', (r - l + 4, b - tp + 4), 0)
+        ImageDraw.Draw(im).text((2 - l, 2 - tp), t, font=font, fill=255)
+        if o.get('sx'):
+            im = im.resize((max(1, int(im.width * o['sx'])), im.height), Image.LANCZOS)
+        bb = im.getbbox()
+        covs.append(im.crop(bb))
+    x0, y0, x1, y1 = o['rect']
+    lh = o.get('lh') or max(c.height for c in covs) + 2
+    total = lh * (len(covs) - 1) + covs[-1].height
+    ty = y0 + ((y1 - y0 + 1) - total) // 2 + o.get('dy', 0)
+    ramp = o['ramp']
+    for li, c in enumerate(covs):
+        tx = x0 + ((x1 - x0 + 1) - c.width) // 2 + o.get('dx', 0)
+        if o.get('align') == 'l':
+            tx = x0 + o.get('dx', 0)
+        yy = ty + li * lh
+        if tx < x0 or tx + c.width - 1 > x1 or yy < y0 or yy + c.height - 1 > y1:
+            print('  WARN aatext %r overflows %s' % (lines[li], o['rect']))
+        for y in range(c.height):
+            for x in range(c.width):
+                v = c.getpixel((x, y))
+                if v > o.get('cut', 24):
+                    px[yy + y][tx + x] = ramp[min(len(ramp) - 1, v * len(ramp) // 256)]
+
+
+def apply(spec):
+    px, pal = load(spec.get('src', spec['name']))
+    orig = [r[:] for r in px]
+    for o in spec['ops']:
+        k = o['op']
+        if k == 'fill':
+            x0, y0, x1, y1 = R(o['rect'], px)
+            for y in range(y0, y1 + 1):
+                for x in range(x0, x1 + 1):
+                    px[y][x] = o['i']
+        elif k == 'rowfill':
+            x0, y0, x1, y1 = R(o['rect'], px)
+            for y in range(y0, y1 + 1):
+                v = px[y][x0 - 1] if o.get('side', 'l') == 'l' else px[y][x1 + 1]
+                for x in range(x0, x1 + 1):
+                    px[y][x] = v
+        elif k == 'colfill':
+            x0, y0, x1, y1 = R(o['rect'], px)
+            for x in range(x0, x1 + 1):
+                v = px[y0 - 1][x] if o.get('side', 't') == 't' else px[y1 + 1][x]
+                for y in range(y0, y1 + 1):
+                    px[y][x] = v
+        elif k == 'copy':
+            src = load(o['from'])[0] if o.get('from') else orig
+            x0, y0, x1, y1 = o['rect']
+            tx, ty = o.get('to', [x0, y0])
+            for y in range(y0, y1 + 1):
+                for x in range(x0, x1 + 1):
+                    px[ty + y - y0][tx + x - x0] = src[y][x]
+        elif k == 'erase':
+            x0, y0, x1, y1 = R(o['rect'], px)
+            ink = set(o['ink'])
+            g = o.get('grow', 1)
+            mask = set()
+            for y in range(y0, y1 + 1):
+                for x in range(x0, x1 + 1):
+                    if px[y][x] in ink:
+                        for ey in range(-g, g + 1):
+                            for ex in range(-g, g + 1):
+                                if x0 <= x + ex <= x1 and y0 <= y + ey <= y1:
+                                    mask.add((x + ex, y + ey))
+            src = [r[:] for r in px]
+            for x, y in mask:
+                for dd in range(1, 64):
+                    cands = [(x - dd, y), (x + dd, y)] if o.get('dir', 'h') == 'h' else [(x, y - dd), (x, y + dd)]
+                    hit = [src[cy][cx] for cx, cy in cands
+                           if 0 <= cx < len(px[0]) and 0 <= cy < len(px) and (cx, cy) not in mask]
+                    if hit:
+                        px[y][x] = hit[0]
+                        break
+        elif k == 'tilefill':
+            # periodic background: rect filled from the original by period [pw,ph] anchored at sample [sx,sy]
+            x0, y0, x1, y1 = R(o['rect'], px)
+            sx, sy = o['sample']
+            pw, ph = o['period']
+            for y in range(y0, y1 + 1):
+                for x in range(x0, x1 + 1):
+                    px[y][x] = orig[sy + (y - sy) % ph][sx + (x - sx) % pw]
+        elif k == 'pixels':
+            for x, y in o['pts']:
+                px[y][x] = o['i']
+        elif k == 'text':
+            op_text(px, o)
+        elif k == 'aatext':
+            op_aatext(px, o)
+        elif k == 'map':
+            # recolour: {from: [..], to: idx} within rect
+            x0, y0, x1, y1 = R(o['rect'], px)
+            fr = set(o['from'])
+            for y in range(y0, y1 + 1):
+                for x in range(x0, x1 + 1):
+                    if px[y][x] in fr:
+                        px[y][x] = o['to']
+        else:
+            raise ValueError(k)
+    return px, pal
+
+
+def save(name, px, pal):
+    from PIL import Image
+    os.makedirs(EN, exist_ok=True)
+    im = Image.new('P', (len(px[0]), len(px)))
+    im.putdata([v for r in px for v in r])
+    im.putpalette(pal)
+    im.save(os.path.join(EN, name + '.png'))
+
+
+def main():
+    a = sys.argv[1:]
+    only = None
+    if '--only' in a:
+        i = a.index('--only'); only = a[i + 1]; del a[i:i + 2]
+    sheet = None
+    if '--sheet' in a:
+        i = a.index('--sheet'); sheet = a[i + 1]; del a[i:i + 2]
+    done = []
+    for f in a:
+        for spec in json.load(open(f, encoding='utf-8')):
+            if only and only not in spec['name']:
+                continue
+            px, pal = apply(spec)
+            save(spec['name'], px, pal)
+            done.append(spec['name'])
+    print('drew', len(done))
+    if sheet:
+        compare(done, sheet)
+
+
+def compare(names, out, zoom=2):
+    from PIL import Image
+    ims = []
+    for n in names:
+        a = Image.open(os.path.join(JA, n + '.png')).convert('RGB')
+        b = Image.open(os.path.join(EN, n + '.png')).convert('RGB')
+        ims.append((a, b))
+    W = max(a.width for a, _ in ims) * 2 * zoom + 12
+    H = sum(a.height * zoom + 4 for a, _ in ims)
+    S = Image.new('RGB', (W, H), (255, 0, 255))
+    y = 0
+    for a, b in ims:
+        S.paste(a.resize((a.width * zoom, a.height * zoom), Image.NEAREST), (0, y))
+        S.paste(b.resize((b.width * zoom, b.height * zoom), Image.NEAREST), (a.width * zoom + 8, y))
+        y += a.height * zoom + 4
+    S.save(out)
+
+
+if __name__ == '__main__':
+    main()

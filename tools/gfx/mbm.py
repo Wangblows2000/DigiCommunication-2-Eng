@@ -234,10 +234,9 @@ def encode_section(raw, outer, inner, orig_stream=None):
         t = C.huff_encode(mid, bits, tree=orig_stream[4:4 + tl])
         if t:
             cands.append(t)
-    for b in sorted({bits, 4, 8}):
-        t = C.huff_encode(mid, b)
-        if t:
-            cands.append(t)
+    t = C.huff_encode(mid, bits)  # keep the original symbol width (Korean patch: 4->8 bit broke a screen)
+    if t:
+        cands.append(t)
     best = min(cands, key=len)
     chk, _ = C.decode(best)
     if inner:

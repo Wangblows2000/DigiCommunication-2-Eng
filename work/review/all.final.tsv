@@ -17,10 +17,10 @@
 00	0xfeb1c:676	やれやれ、結局ひやかしですかにょ…	Good grief, just browsing after all, nyo...
 00	0xfeb1c:728	てすとにょ～！	Test, nyo~!
 00	0x117e54:8	この顔はどういう亊にょ！	What is this face supposed to be, nyo!
-00	0x117e54:52	目からビーム！	Eye beams!
+00	0x117e54:52	目からビーム！	Eye Beam!
 00	0x117e54:88	なんの冗談ですかにょ…	What kind of joke is this, nyo...
 00	0x117e54:126	次はしっかりやるにょ！	Do it properly next time, nyo!
-00	0x117e54:172	ぷ～ぷっぷ～	Pfff, pff-pff~
+00	0x117e54:172	ぷ～ぷっぷ～	Pff~ pfft pff~
 00	0x117e54:200	でじこ様をモデルにして、この程度ですかにょ…	You had the great Dejiko as your model, and this is the best you can do, nyo...
 00	0x117e54:268	まぁまぁですかにょ	So-so, I guess, nyo.
 00	0x117e54:302	次はもっと頑張るにょ！	Try harder next time, nyo!
@@ -40,7 +40,7 @@
 00	0x117fe4:320	おっほっほっ！	Oh-ho-ho-ho!
 00	0x117fe4:354	あたしをモデルにしたんだもん、当然よね？	You used me as the model, so of course it's good, right?
 00	0x11815c:30	お前、嫌いにゅ	I don't like you, nyu.
-00	0x11815c:86	次はないと思えにゅ	Don't expect a next time, nyu.
+00	0x11815c:86	次はないと思えにゅ	There's no next time, nyu.
 00	0x11815c:128	にゅ…	Nyu...
 00	0x11815c:150	お前、センスないにゅ	You have no taste, nyu.
 00	0x11815c:192	まぁまぁにゅ	So-so, nyu.
@@ -48,7 +48,7 @@
 00	0x11815c:272	にゅ	Nyu.
 00	0x11815c:296	合格点にゅ	A passing grade, nyu.
 00	0x118268:8	うぅ…	Uuu...
-00	0x118268:34	口からバズーカ！	Mouth bazooka!
+00	0x118268:34	口からバズーカ！	Mouth Bazooka!
 00	0x118268:72	これはないっぴょ！	This is just wrong, pyo!
 00	0x118268:106	次はしっかりやるぴょ！	Do it properly next time, pyo!
 00	0x118268:152	ぴょ？	Pyo?
@@ -57,13 +57,13 @@
 00	0x118268:250	次はもっと、も～っと頑張るぴょ	Try harder, much harder next time, pyo.
 00	0x118268:304	ぴょ～	Pyo~
 00	0x118268:330	やっぱり、ぴよこが一番ぴょ	Piyoko is the best after all, pyo.
-00	0x1183a0:12	ひどい…	How awful...
+00	0x1183a0:12	ひどい…	That's mean...
 00	0x1183a0:36	落ちこんじゃうかも…	I might get depressed...
 00	0x1183a0:80	う、う～ん…	Uh, um...
 00	0x1183a0:108	次はしっかりね	Do it right next time, okay?
 00	0x1183a0:144	あはは…	Ahaha...
 00	0x1183a0:168	ま、まぁ…しかたないよね	W-well... it can't be helped, right?
-00	0x1183a0:216	いい感じ	Looks nice.
+00	0x1183a0:216	いい感じ	Looking good.
 00	0x1183a0:240	次もがんばってね！	Keep it up next time!
 00	0x1183a0:280	まぁ、素敵！	Oh, how lovely!
 00	0x1183a0:312	うまく作ってもらえてうれしいわ！	I'm so happy you made me look this good!
@@ -432,7 +432,7 @@
 00	0xd16278:394	ふふ…、こちらは構いませんよ。	Heh heh... That's fine by us.
 00	0xd16278:440	何度やっても結果は同じですからね。	The result will be the same no matter how many times you try.
 00	0xd16278:490	つまり、ぴよこの勝ちってことだ！	In other words, Piyoko wins!
-00	0xd16438:4	売れ残りケーキ	Leftover Cake
+00	0xd16438:4	売れ残りケーキ	Leftover Cakes
 00	0xd16488:0	でじこ\nバッジ	Dejiko Badge
 00	0xd16488:20	でじこのバッジ	Dejiko's badge
 00	0xd16488:72	でじこバッジ	Dejiko Badge
@@ -464,7 +464,7 @@
 00	0xd168a8:48	【効果】\n人気＋１	[Effect]\nPopularity +1
 00	0xd168a8:76	チョコケーキ	Choco Cake
 00	0xd16934:0	クリスマス\nケーキ	Christmas Cake
-00	0xd16934:24	BG特製クリスマスケーキ	BGG special Christmas cake
+00	0xd16934:24	BG特製クリスマスケーキ	Black Gema Gema Gang special Christmas cake
 01	0xd169d0:0	でじこ\n人形	Dejiko Doll
 01	0xd169d0:18	でじこの等身大人形	A life-size Dejiko doll
 01	0xd169d0:82	【ジャミング】\nでじこの特殊能力\nおジャマカードのルー\nレットの失敗の目が成\n功の目になる	[Jamming]\nDejiko's special ability\nFailure slots on Nuisance Card roulettes become success slots.
@@ -557,7 +557,7 @@
 01	0xd17bd8:0	猿の手	Monkey's Paw
 01	0xd17bd8:14	ぶきみな猿の手の置物\n不幸をよぶという言い\n伝えがある	A creepy monkey's paw ornament. Legend says it brings misfortune.
 01	0xd17bd8:74	【効果】	[Effect]
-01	0xd17bd8:90	相手のお仕事のコンビ\nネーションを無効化す\nる	Cancels your opponent's job combinations.
+01	0xd17bd8:90	相手のお仕事のコンビ\nネーションを無効化す\nる	Nullifies the rival's job combinations.
 01	0xd17c9c:0	でじこ\nペンケース	Dejiko Pencil Case
 01	0xd17c9c:24	でじこのペンケース	A Dejiko pencil case
 01	0xd17d2c:0	ぴよこ\nペンケース	Piyoko Pencil Case
@@ -979,7 +979,7 @@
 02	0xd1ae1c:2202	この勝利、\nピョコラさまに\nささげるゲバ！	We dedicate this victory to Lady Pyocola, geba!
 02	0xd1ae1c:2264	ピョコラさま\nばんざいゲバ！	Hooray for Lady Pyocola, geba!
 02	0xd1b388:22	ブラックゲマゲマ\n団との最初の戦い\nを終えたところ\nゲマ！	We've just finished our first battle with the Black Gema Gema Gang, gema!
-02	0xd1b388:92	しかし、相手は\nブラゲマ団員だけ、\nぴよこどころか、\n三幹部すら\nいなかったゲマ！	But the enemy was only gang members. Never mind Piyoko, not even the three executives were there, gema!
+02	0xd1b388:92	しかし、相手は\nブラゲマ団員だけ、\nぴよこどころか、\n三幹部すら\nいなかったゲマ！	But the enemy was only Black Gema Gema Gang members. Never mind Piyoko, not even the three executives were there, gema!
 02	0xd1b388:186	前回弱かったから\nといって、気を\n抜いてはいけない\nゲマよ！	Just because they were weak last time doesn't mean you can let your guard down, gema!
 02	0xd1b388:280	う～ん…	Hmm...
 02	0xd1b388:304	どうしたの、\nでじこ？	What's wrong, Dejiko?
@@ -1233,7 +1233,7 @@
 02	0xd1c644:7162	うぷぷ、いや、それとも、負け犬の皆さんとお呼びするべきですかにょ？	Pfft, or rather, should I call you all the losers, nyo?
 02	0xd1c644:7244	こんなはずじゃ\nなかったのに…\nブツブツブツ…	It wasn't supposed to go like this... mutter mutter mutter...
 02	0xd1c644:7304	ああ～っ、\nここはひとまず\n退散ですっ！	Aaah, let's retreat for now!
-02	0xd1c644:7358	わ、私も急用を\n思い出したので\n失礼する！	I-I've just remembered urgent business, so excuse me!
+02	0xd1c644:7358	わ、私も急用を\n思い出したので\n失礼する！	I-I too have remembered urgent business, so excuse me!
 02	0xd1c644:7406	さらばだ、ゲーマ\nーズの諸君っ！	Farewell, people of Gamers!
 02	0xd1c644:7452	へへっ、なんだよ\nちょっと勝った\nぐらいでいい気に\nなんなよ！	Heh, what, don't get cocky just because you won a little!
 02	0xd1c644:7518	ばーかばーか、\nお前のかーちゃんでーべーそー！	Dummy dummy, your mama's got an outie belly button!
@@ -1243,7 +1243,7 @@
 02	0xd1c644:7736	かくして、でじこたちとブラックゲーマーズの最初の戦いは幕を下ろしたゲマ	And so, the first battle between Dejiko and the others and Black Gamers came to a close, gema.
 02	0xd1c644:7822	しかし、ひとつの\n戦いの終わりは、\n次の戦いの始まり\nにすぎないゲマ	But the end of one battle is only the beginning of the next, gema.
 02	0xd1c644:7902	次の戦いまで、\nゆっくり休むゲマ、\nみんな…	Until the next battle, rest well, everyone, gema...
-02	0xd1c644:7980	するとお前たち、でじこお姉ちゃんに、こてんぱんに負かされたうえに、	So you lot were beaten to a pulp by Big Sister Dejiko, and on top of that,
+02	0xd1c644:7980	するとお前たち、でじこお姉ちゃんに、こてんぱんに負かされたうえに、	So you lot were beaten to a pulp by Big Sis Dejiko, and on top of that,
 02	0xd1c644:8054	お店を後にして、おめおめと逃げ帰ってきた…という\nわけなのかぴょ？	you abandoned the store and shamelessly came running home... is that it, pyo?
 02	0xd1c644:8134	い、いえっ、\n決しておめおめと\n逃げ帰ってきた\nわけでは…	N-no, we by no means shamelessly came running home...
 02	0xd1c644:8204	そーだぜ、「悪」\nらしく、ちゃんと\n捨てゼリフも\n残してったからな！	That's right, like proper "villains", we even left a parting shot!
@@ -1256,7 +1256,7 @@
 02	0xd1c644:8592	…は近所にめいわくだから、やめておいてやるぴょ	...would bother the neighbors, so I'll let you off, pyo.
 02	0xd1c644:8660	ほっ…	Phew...
 02	0xd1c644:8682	あ～、命びろい\nしたぜ…	Ahh, that was a close one...
-02	0xd1c644:8792	でじこ\nお姉ちゃん、\nお覚悟ぴょ！	Big Sister Dejiko, prepare yourself, pyo!
+02	0xd1c644:8792	でじこ\nお姉ちゃん、\nお覚悟ぴょ！	Big Sis Dejiko, prepare yourself, pyo!
 02	0xd1c644:8832	これからは、\nぴよこが\n店長さんぴょ	From now on, Piyoko is the Manager, pyo.
 02	0xd1c644:8882	ぴよこがいれ\nば、百人力\nだぜっ！	With Piyoko here, we're as strong as a hundred!
 02	0xd1c644:8930	ピョコラさま\n我々を導いて\nください！	Lady Pyocola, please lead us!
@@ -1279,99 +1279,99 @@
 02	0xd1c644:10068	ど～せ、でじこは負け犬ですよだにょ～	Dejiko's just a loser anyway, nyo~
 02	0xd1c644:10112	やる気ナッシングだにょ～	Motivation: nothing, nyo~
 02	0xd1c644:10168	でじこ～、ひきこもってないで早く戻って来るゲマ～！	Dejiko~, stop shutting yourself in and hurry back, gema~!
-02	0xd1dd78:36	ひどい雨…	What awful rain...
-02	0xd1dd78:54	なんだか…\nずっと	Somehow... it feels like
-02	0xd1dd78:78	降り続きそう\nなかんじ…	it's going to keep raining forever...
+02	0xd1dd78:36	ひどい雨…	Awful rain...
+02	0xd1dd78:54	なんだか…\nずっと	Somehow... it feels
+02	0xd1dd78:78	降り続きそう\nなかんじ…	like it'll keep on raining...
 02	0xd1dd78:150	え～い、もう\n濡れてもいい\nから	Oh, forget it, I don't care if I get wet,
-02	0xd1dd78:188	思い切って\n走って帰っちゃ\nおっと…	I'll just make a run for it and head home...
-02	0xd1dd78:258	ごめんくださ～い！	Hello~!
-02	0xd1dd78:292	いらっしゃ～いませにょ…	Welco~me, nyo...
-02	0xd1dd78:324	な～んだ、うさだかにょ～\nあいさつして損したにょ	Oh, it's just Usada, nyo~ What a waste of a greeting, nyo.
-02	0xd1dd78:386	「な～んだ」はないでしょ、\n「な～んだ」は…	Don't "oh, it's just" me, "oh, it's just"...
-02	0xd1dd78:436	そんなにたるんだあいさつして、\nもしあたしじゃなくてお客さんだったらどうするのよ	Greeting people that sloppily, what would you do if it was a customer and not me?
-02	0xd1dd78:530	いや～、それが、今日はまだお客さんがひとりも来てないゲマ…	Well, actually, not a single customer has come today, gema...
+02	0xd1dd78:188	思い切って\n走って帰っちゃ\nおっと…	I'll just make a dash for home...
+02	0xd1dd78:258	ごめんくださ～い！	Hello-o!
+02	0xd1dd78:292	いらっしゃ～いませにょ…	Welcome-e, nyo...
+02	0xd1dd78:324	な～んだ、うさだかにょ～\nあいさつして損したにょ	Oh, it's only Usada, nyo~\nWhat a waste of a greeting, nyo
+02	0xd1dd78:386	「な～んだ」はないでしょ、\n「な～んだ」は…	Don't "oh, it's only" me, "oh, it's only"...
+02	0xd1dd78:436	そんなにたるんだあいさつして、\nもしあたしじゃなくてお客さんだったらどうするのよ	With a greeting that sloppy, what would you do if it had been a customer and not me?
+02	0xd1dd78:530	いや～、それが、今日はまだお客さんがひとりも来てないゲマ…	Well, the thing is, not a single customer has come in yet today, gema...
 02	0xd1dd78:604	えっ、そうなの？	Huh, really?
-02	0xd1dd78:636	雨のせいで、お客さんが来ないにゅ…	Customers aren't coming because of the rain, nyu...
+02	0xd1dd78:636	雨のせいで、お客さんが来ないにゅ…	The rain is keeping customers away, nyu...
 02	0xd1dd78:702	ぜんぜんお客さんが来ないぴょ～	No customers are coming at all, pyo~
 02	0xd1dd78:748	客足が鈍いですな…	Business is slow...
-02	0xd1dd78:782	これは適切な仕事をする必要がありますね…	We need to do the right jobs for this...
+02	0xd1dd78:782	これは適切な仕事をする必要がありますね…	We'll need to pick the right jobs for this...
 02	0xd1dd78:838	こりゃ積極的にお客さんを呼ばないと、どうしよーもねーなー！	Unless we go out and actively bring in customers, there's nothing we can do!
-02	0xd1dd78:928	今日は天気が悪いゲマっ！	The weather is bad today, gema!
-02	0xd1dd78:968	いつもと同じようにプレイしたら、にっちもさっちもいかなくなるから注意が必要ゲマ！	If you play the same as usual, you'll get completely stuck, so be careful, gema!
+02	0xd1dd78:928	今日は天気が悪いゲマっ！	The weather's bad today, gema!
+02	0xd1dd78:968	いつもと同じようにプレイしたら、にっちもさっちもいかなくなるから注意が必要ゲマ！	If you play the same as always, you'll get completely stuck, so be careful, gema!
 02	0xd1dd78:1086	雨があがったわ！	The rain has stopped!
 02	0xd1dd78:1118	やっぱり、お天気なのが一番ね！	Good weather really is the best!
-02	0xd1dd78:1186	ピョコラさま、見てください。空が晴れてまいりました！	Lady Pyocola, look. The sky has cleared up!
-02	0xd1dd78:1254	ぴょぴょ～、まるで、ぴよこの勝利を祝ってくれてるみたいだぴょ～	Pyopyo~, it's as if it's celebrating Piyoko's victory, pyo~
-02	0xd1e114:36	先週までとは\nうってかわっ\nて	Completely different from last week,
-02	0xd1e114:72	もうれつな\n暑さだにょ～	it's terribly hot, nyo~
+02	0xd1dd78:1186	ピョコラさま、見てください。空が晴れてまいりました！	Lady Pyocola, look. The sky is clearing up!
+02	0xd1dd78:1254	ぴょぴょ～、まるで、ぴよこの勝利を祝ってくれてるみたいだぴょ～	Pyo-pyo~, it's as if it's celebrating Piyoko's victory, pyo~
+02	0xd1e114:36	先週までとは\nうってかわっ\nて	In complete contrast to last week,
+02	0xd1e114:72	もうれつな\n暑さだにょ～	it's fiercely hot, nyo~
 02	0xd1e114:118	あつ～い…\nにょ～～～	So hooot... nyo~~~
-02	0xd1e114:170	あ～、\nそれに引き換え、\nお店の中はクーラー\nが効いてて\n天国だにょ～	Ahh, but in contrast, inside the store the air conditioner is on and it's heaven, nyo~
-02	0xd1e114:252	んもう、でじこったら！\nクーラーをひとりじめにするのはよしてよ！	Honestly, Dejiko! Stop hogging the air conditioner!
-02	0xd1e114:380	停電にゅ	Blackout, nyu.
-02	0xd1e114:404	クーラーの\nつけすぎが\n原因ゲマね…	Running the air conditioner too much must have caused it, gema...
+02	0xd1e114:170	あ～、\nそれに引き換え、\nお店の中はクーラー\nが効いてて\n天国だにょ～	Ahh, but by contrast, inside the shop the air conditioner is on and it's heaven, nyo~
+02	0xd1e114:252	んもう、でじこったら！\nクーラーをひとりじめにするのはよしてよ！	Honestly, Dejiko!\nStop hogging the air conditioner!
+02	0xd1e114:380	停電にゅ	Power outage, nyu
+02	0xd1e114:404	クーラーの\nつけすぎが\n原因ゲマね…	Running the air conditioner too much caused it, gema...
 02	0xd1e114:454	しかたない、\nクーラーを\n切りましょ	It can't be helped. Let's turn off the air conditioner.
-02	0xd1e114:536	ぎゃお～っ、あ、暑いにょ～っ！	Gyaooo, i-it's hot, nyo~!
+02	0xd1e114:536	ぎゃお～っ、あ、暑いにょ～っ！	Gyaooo, i-it's hot, nyo!
 02	0xd1e114:582	お代官さま、\nクーラーだけは、\nクーラーだけは、\nかんべんしてほしいにょ～	My lord magistrate, not the air conditioner, anything but the air conditioner, have mercy, nyo~
-02	0xd1e114:668	わがままいわないの…	Don't be so selfish...
-02	0xd1e114:720	む～、この暑さは\n異常ぴょ！\nお店の品物が\n焼けてしまうぴょ！	Mmm, this heat is not normal, pyo! The store's goods will get scorched, pyo!
+02	0xd1e114:668	わがままいわないの…	Don't be selfish...
+02	0xd1e114:720	む～、この暑さは\n異常ぴょ！\nお店の品物が\n焼けてしまうぴょ！	Mmm, this heat isn't normal, pyo! The shop's goods will get scorched, pyo!
 02	0xd1e114:794	せっかくグッズ\n買いそろえたのに、\nひっこめなきゃ\nなんないなんてよ	We went to the trouble of stocking up on goods, and now we have to pull them?
-02	0xd1e114:874	残念だが、\nひっこめる\nしかあるまい！	It's a shame, but we have no choice but to pull them!
-02	0xd1e114:942	いやー、\n異常気象には\n困ったものゲマ！	Well, this abnormal weather is a real nuisance, gema!
-02	0xd1e114:996	店長さん、\nめげずにがんばっ\nて欲しいゲマ…	Manager, please don't lose heart and do your best, gema...
+02	0xd1e114:874	残念だが、\nひっこめる\nしかあるまい！	Regrettably, we have no choice but to pull them!
+02	0xd1e114:942	いやー、\n異常気象には\n困ったものゲマ！	Well, this freak weather is a real nuisance, gema!
+02	0xd1e114:996	店長さん、\nめげずにがんばっ\nて欲しいゲマ…	Manager, please don't lose heart and keep at it, gema...
 02	0xd1e114:1078	ふぅ～っ、\n勝ったにょ～	Phew, we won, nyo~
-02	0xd1e114:1116	ごほうびに\nクーラーつける\nにょっ！	As a reward, I'm turning on the air conditioner, nyo!
-02	0xd1e114:1166	あのー、もう\n涼しくなってるん\nだけど…	Um, it's already cooled down, though...
-02	0xd1e114:1220	にょにょにょ～、\nそんなにょ～	Nyo nyo nyo~, no way, nyo~
-02	0xd1e114:1286	わ～い、\n勝ったぴょ～っ！	Yay, we won, pyo~!
+02	0xd1e114:1116	ごほうびに\nクーラーつける\nにょっ！	As a reward, I'll turn on the air conditioner, nyo!
+02	0xd1e114:1166	あのー、もう\n涼しくなってるん\nだけど…	Um, it's already cooled off, though...
+02	0xd1e114:1220	にょにょにょ～、\nそんなにょ～	Nyo-nyo-nyo~, no way, nyo~
+02	0xd1e114:1286	わ～い、\n勝ったぴょ～っ！	Yaaay, we won, pyo~!
 02	0xd1e114:1326	やりましたね、\nピョコラさまっ！	We did it, Lady Pyocola!
-02	0xd1e4b4:22	ぴょぴょぴょ…\nもうすぐクリスマスぴょ…	Pyo pyo pyo... It's almost Christmas, pyo...
-02	0xd1e4b4:68	ぴよこはこのときのために、ひとつの作戦を準備してきたぴょっ！	Piyoko has prepared a plan just for this time, pyo!
-02	0xd1e4b4:144	リク、カイ、クウ！\n準備はＯＫかぴょ？	Rik, Ky, Coo! Are you ready, pyo?
+02	0xd1e4b4:22	ぴょぴょぴょ…\nもうすぐクリスマスぴょ…	Pyo-pyo-pyo...\nChristmas is almost here, pyo...
+02	0xd1e4b4:68	ぴよこはこのときのために、ひとつの作戦を準備してきたぴょっ！	Piyoko has prepared a plan for just this moment, pyo!
+02	0xd1e4b4:144	リク、カイ、クウ！\n準備はＯＫかぴょ？	Rik, Ky, Coo!\nAre you ready, pyo?
 02	0xd1e4b4:196	はっ、ぬかりなく！	Yes, all set!
 02	0xd1e4b4:230	問題ありません！	No problems!
 02	0xd1e4b4:262	ばっちしだぜ！	Perfect!
-02	0xd1e4b4:350	見よ、ＢＧ団\nの力を結集し\nて作った、	Behold, made by combining all the power of the BG Gang,
+02	0xd1e4b4:350	見よ、ＢＧ団\nの力を結集し\nて作った、	Behold, made by uniting the power of the Black Gema Gema Gang,
 02	0xd1e4b4:394	特製のクリス\nマスケーキ！	our special Christmas cake!
-02	0xd1e4b4:434	このケーキさ\nえあれば、	With this cake,
-02	0xd1e4b4:464	ゲーマーズな\nど恐れるに足\nりず！	there's nothing to fear from Gamers!
-02	0xd1e4b4:512	あ～、うまそ\nうだな～	Ahh, that looks tasty~
-02	0xd1e4b4:564	これは、いちだいじにゅ…	This is a serious matter, nyu...
-02	0xd1e4b4:604	ゲーマーズでも、\n急いでケーキを\n用意するにょ！	Gamers needs to get cakes ready too, quickly, nyo!
+02	0xd1e4b4:434	このケーキさ\nえあれば、	As long as we have this cake,
+02	0xd1e4b4:464	ゲーマーズな\nど恐れるに足\nりず！	Gamers is nothing to fear!
+02	0xd1e4b4:512	あ～、うまそ\nうだな～	Ahh, looks tasty~
+02	0xd1e4b4:564	これは、いちだいじにゅ…	This is a crisis, nyu...
+02	0xd1e4b4:604	ゲーマーズでも、\n急いでケーキを\n用意するにょ！	Gamers will hurry and get cakes ready too, nyo!
 02	0xd1e4b4:666	ケーキは\n女の子の夢よっ！	Cake is every girl's dream!
 02	0xd1e4b4:698	ブラゲマなんかに\n負けてたまるもん\nですか～！	As if we'd lose to the Black Gema Gema Gang~!
-02	0xd1e4b4:782	な、なんとか\n勝ったにょっ！	W-we somehow won, nyo!
+02	0xd1e4b4:782	な、なんとか\n勝ったにょっ！	W-we barely won, nyo!
 02	0xd1e4b4:846	どーだ、\n見たかぴょっ！\nぴよこの作戦勝ち\nだぴょっ！	How's that, did you see, pyo! Piyoko's plan won the day, pyo!
-02	0xd1e778:28	ピ、ピョコラさま、たいへんです！	L-Lady Pyocola, this is terrible!
-02	0xd1e778:76	どーしたぴょ？	What is it, pyo?
-02	0xd1e778:106	調子に乗って、\nケーキを作り\nすぎてしまった\nようです！	It seems we got carried away and made too many cakes!
-02	0xd1e778:166	あれだけ売った\nにもかかわらず、\nケーキが山のよう\nに残っています！	Even after selling all that, there's a mountain of cakes left!
-02	0xd1e778:246	うひゃーっ、\nケーキったら\n生ものじゃん！	Yikes, cake spoils!
+02	0xd1e778:28	ピ、ピョコラさま、たいへんです！	L-Lady Pyocola, we have a problem!
+02	0xd1e778:76	どーしたぴょ？	What's wrong, pyo?
+02	0xd1e778:106	調子に乗って、\nケーキを作り\nすぎてしまった\nようです！	We got carried away and seem to have made too many cakes!
+02	0xd1e778:166	あれだけ売った\nにもかかわらず、\nケーキが山のよう\nに残っています！	Even after selling all that, we've got mountains of cake left!
+02	0xd1e778:246	うひゃーっ、\nケーキったら\n生ものじゃん！	Yikes, cake goes off fast!
 02	0xd1e778:294	なんとかして売り切っちまわないと、売れ残ったら大損だぜ！？	We've got to sell them all somehow, or if they're left over we'll take a huge loss!
 02	0xd1e778:374	赤字覚悟の値段で\n売りさばくぴょ～！	Sell them off at a loss, pyo~!
-02	0xd1e778:446	でじこ！\n余ったケーキを\n売り切ってしまわ\nないと大変よ！	Dejiko! We're in trouble if we don't sell off the leftover cakes!
+02	0xd1e778:446	でじこ！\n余ったケーキを\n売り切ってしまわ\nないと大変よ！	Dejiko! If we don't sell off the leftover cakes, we're in trouble!
 02	0xd1e778:522	言われなくても\nそうするにょ！	You don't have to tell me, nyo!
 02	0xd1e778:590	はぁはぁ…\nくたびれたにょ～	Huff, huff... I'm worn out, nyo~
-02	0xd1e778:632	せっかくの\nクリスマスが\nだいなしだわ～	Our Christmas is ruined~
-02	0xd1e778:710	ピョコラさま！\nなんとか、ケーキを売り切りました！	Lady Pyocola! We somehow sold out the cakes!
-02	0xd1e778:774	あ～、もうケーキなんか見たくないぴょ…	Ahh, I never want to see cake again, pyo...
-02	0xd1e778:828	こ、これからは\n商品の在庫には\n気をつけよう…	F-from now on, let's be careful with our stock...
+02	0xd1e778:632	せっかくの\nクリスマスが\nだいなしだわ～	Christmas is ruined~
+02	0xd1e778:710	ピョコラさま！\nなんとか、ケーキを売り切りました！	Lady Pyocola! We somehow managed to sell out the cakes!
+02	0xd1e778:774	あ～、もうケーキなんか見たくないぴょ…	Ugh, I never want to see cake again, pyo...
+02	0xd1e778:828	こ、これからは\n商品の在庫には\n気をつけよう…	F-from now on, I'll keep an eye on our stock...
 02	0xd1ea24:22	まったく、\nケーキの件では、\nえらいめに合って\nしまったぴょ！	Honestly, that cake business was a real ordeal, pyo!
-02	0xd1ea24:96	も、もうしわけ\nありません…	W-we're terribly sorry...
+02	0xd1ea24:96	も、もうしわけ\nありません…	W-we are terribly sorry...
 02	0xd1ea24:144	もうぴよこは\n怒ったぴょ！	Now Piyoko is angry, pyo!
 02	0xd1ea24:176	今日で、\nゲーマーズとの\n勝負に決着を\nつけてやるぴょ！	Today, Piyoko will settle the contest with Gamers once and for all, pyo!
 02	0xd1ea24:244	そ、それは\nムチャです！	Th-that's reckless!
 02	0xd1ea24:282	やかましいぴょ！ぴよこの言うことがきけないぴょ？	Quiet, pyo! You won't listen to what Piyoko says, pyo?
-02	0xd1ea24:346	いえ…決して、\nそういうわけでは…	No... that's not it at all...
-02	0xd1ea24:394	あ～あ、ぴよこ、\n言い出したら、\nきかないもんな～	Ahh, once Piyoko says something, she won't listen~
-02	0xd1ea24:458	ううっ…\nしかたがない…	Ugh... It can't be helped...
+02	0xd1ea24:346	いえ…決して、\nそういうわけでは…	No... it's certainly not that...
+02	0xd1ea24:394	あ～あ、ぴよこ、\n言い出したら、\nきかないもんな～	Aw man, once Piyoko says something, she won't listen~
+02	0xd1ea24:458	ううっ…\nしかたがない…	Ugh... it can't be helped...
 02	0xd1ea24:496	ピョコラさまの\nおおせのままに\nいたします…	We will do as Lady Pyocola commands...
-02	0xd1ea24:570	そーゆーわけで…\n今度の勝負で\n負けた方は、\nお店をたたんで、\nこの町から出て\n行くぴょっ！	And so... whoever loses the next match closes up their store and leaves this town, pyo!
-02	0xd1ea24:672	このでじこさまにそんな勝負を申し込むとは、まったくいい度胸してるにょ！	Challenging the great Dejiko to a match like that, you've really got some nerve, nyo!
+02	0xd1ea24:570	そーゆーわけで…\n今度の勝負で\n負けた方は、\nお店をたたんで、\nこの町から出て\n行くぴょっ！	So... whoever loses this match closes their shop and leaves this town, pyo!
+02	0xd1ea24:672	このでじこさまにそんな勝負を申し込むとは、まったくいい度胸してるにょ！	Challenging the great Dejiko to a match like that, you've got some nerve, nyo!
 02	0xd1ea24:750	わかったにょ、\nこの勝負、うけて\nたつにょ！	Fine, nyo, I accept this challenge, nyo!
 02	0xd1ea24:808	…ちょっと、\nそんなに簡単に\n決めちゃって\nいいの？	...Hey, is it okay to decide that so easily?
-02	0xd1ea24:872	売られたケンカはぜんぶ買うっ！	I buy every fight that's sold to me!
-02	0xd1ea24:918	それがプリンセス\nのたしなみにょ！	That is a princess's proper conduct, nyo!
-02	0xd1ea24:966	そんな話、聞いたことないにゅ…	I've never heard of that, nyu...
+02	0xd1ea24:872	売られたケンカはぜんぶ買うっ！	A fight offered is a fight accepted!
+02	0xd1ea24:918	それがプリンセス\nのたしなみにょ！	That's a princess's proper conduct, nyo!
+02	0xd1ea24:966	そんな話、聞いたことないにゅ…	Never heard of that, nyu...
 02	0xd1ea24:1034	あわわ…\nま、負けちゃった\nぴょ…	Awawa... I-I lost, pyo...
 02	0xd1ea24:1082	ピョコラさまっ、\n気をたしかにっ！	Lady Pyocola, pull yourself together!
 02	0xd1ea24:1130	こ、ここは退けっ、いったん退くんだ！	R-retreat, we're retreating for now!
@@ -1382,24 +1382,24 @@
 02	0xd1ea24:1428	うう～、\nせっかくの作戦が、\n裏目に出て\nしまったぴょ…	Ugh~, Piyoko's carefully made plan backfired, pyo...
 02	0xd1ea24:1488	ぴよこは、これから、いったいどうしたらいいぴょ…？	What on earth should Piyoko do now, pyo...?
 02	0xd1ea24:1554	ピョコラさま、\n心配することは\nありません！	Lady Pyocola, there's nothing to worry about!
-02	0xd1ea24:1612	われらブラック\nゲマゲマ団、\n貧乏ぐらしなら、\nもはやプロ級！	When it comes to living in poverty, we of the Black Gema Gema Gang are already pros!
+02	0xd1ea24:1612	われらブラック\nゲマゲマ団、\n貧乏ぐらしなら、\nもはやプロ級！	We of the Black Gema Gema Gang are practically pros at living poor!
 02	0xd1ea24:1686	まぁ、もう一回\nはじめっから、\nやり直せばいいだけのことさっ！	Well, we just have to start over from the beginning!
-02	0xd1ea24:1762	おまえたち…	You guys...
-02	0xd1ea24:1814	ちょっと待った、今のなし！\n今の勝負は、なしにょっ！	Wait, that didn't count! That match doesn't count, nyo!
+02	0xd1ea24:1762	おまえたち…	You lot...
+02	0xd1ea24:1814	ちょっと待った、今のなし！\n今の勝負は、なしにょっ！	Wait, that doesn't count!\nThat match doesn't count, nyo!
 02	0xd1ea24:1880	フッ…なんとも\n見苦しい言いわけ\nだな…	Heh... What an unsightly excuse...
 02	0xd1ea24:1934	まぁまぁ、\nここはひとつ、\nその言いわけ\nとやらを聞いて\nやるぴょ	Now, now, let's hear this so-called excuse, pyo.
 02	0xd1ea24:2012	そ、その余裕、\nなんか、みょ～に\nにくたらしいにょ～	Th-that composure of yours is strangely infuriating, nyo~
 02	0xd1ea24:2078	ぴょぴょぴょ、\nそれが勝者の余裕\nというやつぴょ	Pyo pyo pyo, that's what you call the composure of a winner, pyo.
 02	0xd1ea24:2132	ぴょぴょ～、\n負けた言いわけな\nら、いっくらでも\n聞いてやるぴょ！	Pyo pyo~, if it's an excuse for losing, Piyoko will listen as much as you like, pyo!
-02	0xd1ea24:2202	ほらほら、言うぴょ言うぴょ～～♪	Come on, come on, say it, pyo, say it, pyo~♪
-02	0xd1ea24:2256	いきなりっ、\n目からビーム！	Out of nowhere, Eye Beam!
-02	0xd1ea24:2350	目からビーム！\n目からビーム！\n目からビーム！	Eye Beam! Eye Beam! Eye Beam!
-02	0xd1ea24:2464	目からビィィィィ～～～～ムッ！！！	Eye Beeeeeaaaam!!!
+02	0xd1ea24:2202	ほらほら、言うぴょ言うぴょ～～♪	Go on, go on, say it, pyo, say it, pyo~~♪
+02	0xd1ea24:2256	いきなりっ、\n目からビーム！	Out of nowhere,\nEye Beam!
+02	0xd1ea24:2350	目からビーム！\n目からビーム！\n目からビーム！	Eye Beam!\nEye Beam!\nEye Beam!
+02	0xd1ea24:2464	目からビィィィィ～～～～ムッ！！！	Eye Beeeeeam!!!
 02	0xd1ea24:2534	…ふ～っ、\nこれですべて、\nチャラだにょ！	...Phew, now that wipes the slate clean, nyo!
 02	0xd1ea24:2582	めでたし、\nめでたしっ！！	And they all lived happily ever after!!
-02	0xd1ea24:2628	…鬼だわ	...She's a demon.
-02	0xd1ea24:2658	…鬼にゅ	...A demon, nyu.
-02	0xd1ea24:2698	おのれ、でじこ\nお姉ちゃん…	Curse you, Big Sister Dejiko...
+02	0xd1ea24:2628	…鬼だわ	...She's a demon
+02	0xd1ea24:2658	…鬼にゅ	...A demon, nyu
+02	0xd1ea24:2698	おのれ、でじこ\nお姉ちゃん…	Curse you, Big Sis Dejiko...
 02	0xd1ea24:2732	この仕打ち、\nぴよこは絶対に、\n忘れないぴょ～	Piyoko will never forget this treatment, pyo~
 03	0xd1f098:22	前回までの\nあらすじゲマ	The story so far, gema.
 03	0xd1f098:52	いろいろあって、\nゲーマーズは\nブラックゲーマー\nズに負けて\nしまったゲマ！	A lot happened, and Gamers lost to Black Gamers, gema!
@@ -1790,7 +1790,7 @@
 03	0xd213a8:7180	こうなったら、あ\nのニセモノヤロー\nをとことんまで追\nい込んでやるにょ\nぉぉぉぉぉぉっ！	Now that it's come to this, I'll hunt that fake bastard down to the bitter end, nyo-oooooo!
 03	0xd22334:28	にょにょぉぉっ！	Nyonyooo!
 03	0xd22334:52	こうなったら、あ\nのニセモノヤロー\nをとことんまで追\nい込んでやるにょ\nぉぉぉぉぉぉっ！	Now that it's come to this, I'll hunt that fake bastard down to the bitter end, nyo-oooooo!
-03	0xd22334:152	によによによ…	Nyoh nyoh nyoh...
+03	0xd22334:152	によによによ…	Nyoh-nyoh-nyoh...
 03	0xd22334:174	その勢いだけは、\nなかなかのもので\nすによ！	That vigor alone is quite something, nyoh!
 03	0xd22334:224	しかし、若さだけ\nで世間の荒波を渡っ\nていけると思った\nら大間違いによ！	But if you think youth alone will carry you through the rough seas of the world, you're dead wrong, nyoh!
 03	0xd22334:300	そのことをとくと\n思い知らせてやり\nますによ！	I'll make sure you learn that lesson well, nyoh!
@@ -1825,7 +1825,7 @@
 03	0xd22334:1960	くらうがいいによ！	Take this, nyoh!
 03	0xd22334:1986	××から怪電波！	Strange radio waves from ××!
 03	0xd22334:2098	しっ、しまった、\n油断したにょ…	D-darn it, I let my guard down, nyo...
-03	0xd22334:2144	によによによ…\nよい眠りをによ…	Nyoh nyoh nyoh... Sweet dreams, nyoh...
+03	0xd22334:2144	によによによ…\nよい眠りをによ…	Nyoh-nyoh-nyoh...\nSweet dreams, nyoh...
 03	0xd22334:2182	この世にデ・ジ・\nキャラットはひと\nりで充分ですによ…	One Di Gi Charat in this world is plenty, nyoh...
 03	0xd22334:2270	でじこ、遅いわね…	Dejiko sure is late...
 03	0xd22334:2296	お向かいなんだか\nら、どこかで道草\nくってるわけもな\nし…	It's right across the street, so she can't be dawdling along the way...
@@ -1863,12 +1863,12 @@
 03	0xd22334:4054	ぴぴぴぴ\nよよよよ	Pi-pi-pi-pi\nyo-yo-yo-yo
 03	0xd22334:4102	店長さん、納得が\nいかないことがた\nくさんあるだろう\nけど、	Manager, there's probably a lot that doesn't make sense to you, but
 03	0xd22334:4166	ここはひとまず復\n活したブラックゲ\nマゲマ団をやっつ\nけることに専念す\nるにゅ…	for now let's focus on beating the revived Black Gema Gema Gang, nyu...
-03	0xd22334:4282	によによによ…	Nyoh nyoh nyoh...
+03	0xd22334:4282	によによによ…	Nyoh-nyoh-nyoh...
 03	0xd22334:4304	でじこは大女優を\nめざすによ！	Dejiko is aiming to be a great actress, nyoh!
 03	0xd22334:4402	ぴよぴよぴよ…	Piyo piyo piyo...
 03	0xd22334:4424	今回ぴよこが勝て\nたのは、ほんの偶\n然ぴよ！	Piyoko only won this time by sheer chance, piyo!
 03	0xd22334:4474	やっぱり、でじこ\nお姉ちゃんは強い\nなぁ…ぴよ	Big Sis Dejiko really is strong after all... piyo
-03	0xd22334:4534	によによによ…	Nyoh nyoh nyoh...
+03	0xd22334:4534	によによによ…	Nyoh-nyoh-nyoh...
 03	0xd22334:4556	ぴよこにもやっと\nでじこの偉大さが\n分かるようになり\nましたかによ！	Has Piyoko finally come to understand Dejiko's greatness, nyoh!
 04	0xd22de4:100	うわ～っ、ここは\n誰だにょ、わたし\nはドコにょ？	Waaah! Who is this place, nyo? Where am I, nyo?
 04	0xd22de4:168	暗いにょ、せまい\nにょ、恐いにょ\n～っ！	It's dark, nyo, it's cramped, nyo, it's scary, nyo~!
@@ -1914,7 +1914,7 @@
 04	0xd22de4:2332	ワタクシ、ニセで\nじこの目的？	My goal, as the Fake Dejiko?
 04	0xd22de4:2368	それをあえて言葉\nにするなら、まぁ、\nプリンセス修行で\nすかによ！	If I dare to put it into words, well, I suppose it's princess training, nyoh!
 04	0xd22de4:2452	ふざけるなにょ！	Quit joking, nyo!
-04	0xd22de4:2506	いやいやいや！	My, my, my!
+04	0xd22de4:2506	いやいやいや！	Oh dear, oh dear!
 04	0xd22de4:2528	なかなかやります\nによ、その努力、\n賞賛に値しますに\nよ！	You're quite good, nyoh. Your effort deserves praise, nyoh!
 04	0xd22de4:2590	しかし、世の中に\nはムダな努力とい\nう言葉があります\nによ！	However, there is such a thing in this world as wasted effort, nyoh!
 04	0xd22de4:2654	こちら側にでじこ\n大仏がある限り、\nそちらに勝ち目は\nないですによ	As long as the Great Dejiko Buddha is on our side, you have no chance of winning, nyoh.
@@ -2013,11 +2013,11 @@
 04	0xd235a4:4818	によほほほ…	Nyohohoho...
 04	0xd235a4:4852	あいつをやっつけるにょ！	I'm going to beat that one, nyo!
 04	0xd23f10:22	ぴぴっ！	Pipi!
-04	0xd23f10:46	ぴぴぴぴ\n　よよよよ\n　　・・・・	Pi pi pi pi\n yo yo yo yo\n  . . . .
-04	0xd23f10:134	ぴぴ、ぴぴ…。	Pipi, pipi...
-04	0xd23f10:156	…あ、あれっ？\n今まで、ぴよこは何をしてたぴょ？	...Huh? What?\nWhat has Piyoko been doing all this time, pyo?
-04	0xd23f10:218	むむ…ここはどこ…わたしは誰…	Hmm... where is this... who am I...
-04	0xd23f10:264	じ、自分はカイ＝シュヴァイツァー…ブラックゲマゲマ団の中将です…	I-I am Ky Schweitzer... a lieutenant general of the Black Gema Gema Gang...
+04	0xd23f10:46	ぴぴぴぴ\n　よよよよ\n　　・・・・	Pi-pi-pi-pi\n yo-yo-yo-yo\n  ....
+04	0xd23f10:134	ぴぴ、ぴぴ…。	Pi-pi, pi-pi...
+04	0xd23f10:156	…あ、あれっ？\n今まで、ぴよこは何をしてたぴょ？	...Huh, what? What has Piyoko been doing all this time, pyo?
+04	0xd23f10:218	むむ…ここはどこ…わたしは誰…	Mm... where am I... who am I...
+04	0xd23f10:264	じ、自分はカイ＝シュヴァイツァー…ブラックゲマゲマ団の中将です…	I-I am Ky Schweitzer... Lieutenant General of the Black Gema Gema Gang...
 04	0xd23f10:344	ふはっ！\nなんだか、頭が\nくらくらするぜ…	Whoa!\nMy head's spinning for some reason...
 04	0xd23f10:422	これは前に経験したことがあるぴょ…	I've been through this before, pyo...
 04	0xd23f10:472	思い出したぴょ！	I remember now, pyo!
@@ -2070,7 +2070,7 @@
 04	0xd23f10:3098	そうね、不思議だわ	That's right, it's strange.
 04	0xd23f10:3132	というか、そもそ\nもあなたは何って\nいうか誰なの？	Or rather, what, or who, are you in the first place?
 04	0xd23f10:3196	あっ、わたし、でじこの母です	Oh, me? I'm Dejiko's mother.
-04	0xd23f10:3246	えっ？	Eh?
+04	0xd23f10:3246	えっ？	Huh?
 04	0xd23f10:3274	にゅ？	Nyu?
 04	0xd23f10:3302	ゲマ？	Gema?
 04	0xd23f10:3330	にょ？	Nyo?
@@ -2179,7 +2179,7 @@
 04	0xd2564c:74	ミッション25勝利ゲマ	Mission 25 victory, gema
 04	0xd2564c:130	ミッション25敗北ゲマ	Mission 25 defeat, gema
 04	0xd256d8:22	「青い空に、\n　白い雲…\n　そして、\n　きらめく太陽…	"Blue sky, white clouds... and the sparkling sun...
-04	0xd256d8:88	「気がつくと、\n　でじこは海に\n　いたにょ…	"When she came to, Dejiko was at the sea, nyo...
+04	0xd256d8:88	「気がつくと、\n　でじこは海に\n　いたにょ…	"Before she knew it, Dejiko was at the sea, nyo...
 04	0xd256d8:146	「おかしいにょ、\n　でじこは\n　さっきまで\n　ゲーマーズに\n　いたはずなのに\n　にょ…	"Strange, nyo. Dejiko should have been at Gamers just a moment ago, nyo...
 04	0xd256d8:242	「しかし、\n　そんな疑問は\n　海の青さの\n　前には無力\n　だったにょ…	"But such doubts were powerless before the blue of the sea, nyo...
 04	0xd256d8:324	「気がつくと、\n　でじこは、\n　海に向かって\n　駆け出して\n　いたにょ…	"Before she knew it, Dejiko was running toward the sea, nyo...
@@ -2354,11 +2354,11 @@
 04	0xd26aec:972	その後は、勢いで\n進んでしまったの\nです	After that, I just got carried away.
 04	0xd26aec:1026	気になるシーン？	A scene that bothered you?
 04	0xd26aec:1058	具体的には次のやりとりです	Specifically, the following exchange.
-04	0xd26aec:1116	ああ～っ、\nここはひとまず\n退散ですっ！	Ahhh, we'll retreat for now!
+04	0xd26aec:1116	ああ～っ、\nここはひとまず\n退散ですっ！	Aaah, let's retreat for now!
 04	0xd26aec:1170	わ、私も急用を\n思い出したので\n失礼する！	I-I too have remembered urgent business, so excuse me!
-04	0xd26aec:1218	さらばだ、ゲーマ\nーズの諸君っ！	Farewell, gentlemen of Gamers!
+04	0xd26aec:1218	さらばだ、ゲーマ\nーズの諸君っ！	Farewell, people of Gamers!
 04	0xd26aec:1264	へへっ、なんだよ\nちょっと勝った\nぐらいでいい気に\nなんなよ！	Heh, what, don't get cocky just because you won a little!
-04	0xd26aec:1330	ばーかばーか、\nお前のかーちゃんでーべーそー！	Stupid, stupid, your mom's got an outie belly button!
+04	0xd26aec:1330	ばーかばーか、\nお前のかーちゃんでーべーそー！	Dummy dummy, your mama's got an outie belly button!
 04	0xd26aec:1408	ここです	This part.
 04	0xd26aec:1432	わたしはでべそではありませんから…	I do not have an outie belly button, you know...
 04	0xd26aec:1594	そうそう、そこの物陰にいる、ブラックゲマゲマ団の人たち！	Oh yes, you people of the Black Gema Gema Gang, hiding in the shadows over there!
@@ -2502,7 +2502,7 @@
 05	0xd277c8:4202	はなれて見てわかっ\nたぴょ	Being apart made me understand, pyo
 05	0xd277c8:4242	たいせつなのはブ\nラックゲマゲマ団\nじゃなくて、	What matters isn't the Black Gema Gema Gang,
 05	0xd277c8:4296	みんながいっしょ\nにいることなんだ\nぴょ！	it's all of us being together, pyo!
-05	0xd277c8:4352	ピョコラ様……	Lady Pyocola......
+05	0xd277c8:4352	ピョコラ様……	Lady Pyocola...
 05	0xd277c8:4382	自分は、\n自分はあっ！	I... I...!
 05	0xd277c8:4418	へ…へへっ\nへへへへっ！	He... heh heh, heh heh heh!
 05	0xd277c8:4456	ぴよこも今日から\nここでおまえ達と\nいっしょに住む\nぴょ！	Starting today, Piyoko will live here with you all, pyo!
@@ -2538,8 +2538,8 @@
 05	0xd28460:622	話を聞いてやるにょ	We'll hear you out, nyo
 05	0xd28460:656	ううっ、じつは…	Ugh, the truth is...
 05	0xd28460:708	ぴぴぴぴ\nよよよよ	Pi-pi-pi-pi\nyo-yo-yo-yo
-05	0xd28460:740	ゲーマーズには、正しいゲーマーズと悪いゲーマーズがあるぴよ	Among Gamers, there are right Gamers and wrong Gamers, piyo
-05	0xd28460:806	そして、ブラックゲーマーズにも、正しいブラックゲーマーズと悪いブラックゲーマーズがあるぴよ	And among Black Gamers too, there are right Black Gamers and wrong Black Gamers, piyo
+05	0xd28460:740	ゲーマーズには、正しいゲーマーズと悪いゲーマーズがあるぴよ	There's a right Gamers and a wrong Gamers, piyo.
+05	0xd28460:806	そして、ブラックゲーマーズにも、正しいブラックゲーマーズと悪いブラックゲーマーズがあるぴよ	And there's a right Black Gamers and a wrong Black Gamers too, piyo.
 05	0xd28460:912	ぴぴぴぴ\nよよよよ	Pi-pi-pi-pi\nyo-yo-yo-yo
 05	0xd28460:944	ああっ、まったくその通りです、ピョコラさま…	Ah, exactly so, Lady Pyocola...
 05	0xd28460:996	私たちはピョコラさまのような聡明な統率者を持って、本当に幸せです	We are truly happy to have so wise a commander as Lady Pyocola
@@ -2584,7 +2584,7 @@
 05	0xd28460:3412	ほっ、正気に\n戻ったようだわ	Phew, she seems to be back to her senses
 05	0xd28460:3454	むむ…ここはどこ…わたしは誰…	Mm... where am I... who am I...
 05	0xd28460:3500	じ、自分はカイ＝シュヴァイツァー…ブラックゲマゲマ団の中将です…	I-I am Ky Schweitzer... Lieutenant General of the Black Gema Gema Gang...
-05	0xd28460:3580	ふはっ！\nなんだか、頭が\nくらくらするぜ…	Whoa! My head's spinning...
+05	0xd28460:3580	ふはっ！\nなんだか、頭が\nくらくらするぜ…	Whoa!\nMy head's spinning for some reason...
 05	0xd28460:3636	こっちも\n大丈夫そうにゅ	These two look fine too, nyu
 05	0xd28460:3674	ピョコラさま～、よくご無事で～	Lady Pyocola~, thank goodness you're safe~
 05	0xd28460:3720	ぴょっ？？？	Pyo???
@@ -2727,7 +2727,7 @@
 05	0xd29a08:702	ぜんぜんお客さんが来ないぴょ～	No customers are coming at all, pyo~
 05	0xd29a08:748	客足が鈍いですな…	Business is slow...
 05	0xd29a08:782	これは適切な仕事をする必要がありますね…	We'll need to pick the right jobs for this...
-05	0xd29a08:838	こりゃ積極的にお客さんを呼ばないと、どうしよーもねーなー！	We gotta go out and bring in customers, or there's nothing we can do!
+05	0xd29a08:838	こりゃ積極的にお客さんを呼ばないと、どうしよーもねーなー！	Unless we go out and actively bring in customers, there's nothing we can do!
 05	0xd29a08:928	今日は天気が悪いゲマっ！	The weather's bad today, gema!
 05	0xd29a08:968	いつもと同じようにプレイしたら、にっちもさっちもいかなくなるから注意が必要ゲマ！	If you play the same as always, you'll get completely stuck, so be careful, gema!
 05	0xd29a08:1086	雨があがったわ！	The rain has stopped!
@@ -2741,16 +2741,16 @@
 05	0xd29dac:252	んもう、でじこったら！\nクーラーをひとりじめにするのはよしてよ！	Honestly, Dejiko!\nStop hogging the air conditioner!
 05	0xd29dac:380	停電にゅ	Power outage, nyu
 05	0xd29dac:404	クーラーの\nつけすぎが\n原因ゲマね…	Running the air conditioner too much caused it, gema...
-05	0xd29dac:454	しかたない、\nクーラーを\n切りましょ	No choice, let's turn off the air conditioner
+05	0xd29dac:454	しかたない、\nクーラーを\n切りましょ	It can't be helped. Let's turn off the air conditioner.
 05	0xd29dac:536	ぎゃお～っ、あ、暑いにょ～っ！	Gyaooo, i-it's hot, nyo!
 05	0xd29dac:582	お代官さま、\nクーラーだけは、\nクーラーだけは、\nかんべんしてほしいにょ～	My lord magistrate, not the air conditioner, anything but the air conditioner, have mercy, nyo~
 05	0xd29dac:668	わがままいわないの…	Don't be selfish...
 05	0xd29dac:720	む～、この暑さは\n異常ぴょ！\nお店の品物が\n焼けてしまうぴょ！	Mmm, this heat isn't normal, pyo! The shop's goods will get scorched, pyo!
-05	0xd29dac:794	せっかくグッズ\n買いそろえたのに、\nひっこめなきゃ\nなんないなんてよ	We went and stocked up on all those goods, and now we gotta pull them?
+05	0xd29dac:794	せっかくグッズ\n買いそろえたのに、\nひっこめなきゃ\nなんないなんてよ	We went to the trouble of stocking up on goods, and now we have to pull them?
 05	0xd29dac:874	残念だが、\nひっこめる\nしかあるまい！	Regrettably, we have no choice but to pull them!
 05	0xd29dac:942	いやー、\n異常気象には\n困ったものゲマ！	Well, this freak weather is a real nuisance, gema!
 05	0xd29dac:996	店長さん、\nめげずにがんばっ\nて欲しいゲマ…	Manager, please don't lose heart and keep at it, gema...
-05	0xd29dac:1078	ふぅ～っ、\n勝ったにょ～	Phew, I won, nyo~
+05	0xd29dac:1078	ふぅ～っ、\n勝ったにょ～	Phew, we won, nyo~
 05	0xd29dac:1116	ごほうびに\nクーラーつける\nにょっ！	As a reward, I'll turn on the air conditioner, nyo!
 05	0xd29dac:1166	あのー、もう\n涼しくなってるん\nだけど…	Um, it's already cooled off, though...
 05	0xd29dac:1220	にょにょにょ～、\nそんなにょ～	Nyo-nyo-nyo~, no way, nyo~
@@ -2759,9 +2759,9 @@
 05	0xd2a14c:22	ぴょぴょぴょ…\nもうすぐクリスマスぴょ…	Pyo-pyo-pyo...\nChristmas is almost here, pyo...
 05	0xd2a14c:68	ぴよこはこのときのために、ひとつの作戦を準備してきたぴょっ！	Piyoko has prepared a plan for just this moment, pyo!
 05	0xd2a14c:144	リク、カイ、クウ！\n準備はＯＫかぴょ？	Rik, Ky, Coo!\nAre you ready, pyo?
-05	0xd2a14c:196	はっ、ぬかりなく！	Yes, all in order!
+05	0xd2a14c:196	はっ、ぬかりなく！	Yes, all set!
 05	0xd2a14c:230	問題ありません！	No problems!
-05	0xd2a14c:262	ばっちしだぜ！	Ready to go!
+05	0xd2a14c:262	ばっちしだぜ！	Perfect!
 05	0xd2a14c:350	見よ、ＢＧ団\nの力を結集し\nて作った、	Behold, made by uniting the power of the Black Gema Gema Gang,
 05	0xd2a14c:394	特製のクリス\nマスケーキ！	our special Christmas cake!
 05	0xd2a14c:434	このケーキさ\nえあれば、	As long as we have this cake,
@@ -2770,16 +2770,16 @@
 05	0xd2a14c:564	これは、いちだいじにゅ…	This is a crisis, nyu...
 05	0xd2a14c:604	ゲーマーズでも、\n急いでケーキを\n用意するにょ！	Gamers will hurry and get cakes ready too, nyo!
 05	0xd2a14c:666	ケーキは\n女の子の夢よっ！	Cake is every girl's dream!
-05	0xd2a14c:698	ブラゲマなんかに\n負けてたまるもん\nですか～！	As if we'd lose to the Black Gema Gema Gang!
+05	0xd2a14c:698	ブラゲマなんかに\n負けてたまるもん\nですか～！	As if we'd lose to the Black Gema Gema Gang~!
 05	0xd2a14c:788	さあ、\nじゃんじゃん\n売るわよ！	Now, let's sell, sell, sell!
 05	0xd2a14c:858	な、なんとか\n勝ったにょっ！	W-we barely won, nyo!
-05	0xd2a14c:922	どーだ、\n見たかぴょっ！\nぴよこの作戦勝ち\nだぴょっ！	How's that, did you see, pyo! Piyoko's strategy won, pyo!
+05	0xd2a14c:922	どーだ、\n見たかぴょっ！\nぴよこの作戦勝ち\nだぴょっ！	How's that, did you see, pyo! Piyoko's plan won the day, pyo!
 05	0xd2a438:28	ピ、ピョコラさま、たいへんです！	L-Lady Pyocola, we have a problem!
 05	0xd2a438:76	どーしたぴょ？	What's wrong, pyo?
 05	0xd2a438:106	調子に乗って、\nケーキを作り\nすぎてしまった\nようです！	We got carried away and seem to have made too many cakes!
 05	0xd2a438:166	あれだけ売った\nにもかかわらず、\nケーキが山のよう\nに残っています！	Even after selling all that, we've got mountains of cake left!
 05	0xd2a438:246	うひゃーっ、\nケーキったら\n生ものじゃん！	Yikes, cake goes off fast!
-05	0xd2a438:294	なんとかして売り切っちまわないと、売れ残ったら大損だぜ！？	We gotta sell them all somehow! If they don't sell, it's a huge loss, y'know!?
+05	0xd2a438:294	なんとかして売り切っちまわないと、売れ残ったら大損だぜ！？	We've got to sell them all somehow, or if they're left over we'll take a huge loss!
 05	0xd2a438:374	赤字覚悟の値段で\n売りさばくぴょ～！	Sell them off at a loss, pyo~!
 05	0xd2a438:446	でじこ！\n余ったケーキを\n売り切ってしまわ\nないと大変よ！	Dejiko! If we don't sell off the leftover cakes, we're in trouble!
 05	0xd2a438:522	言われなくても\nそうするにょ！	You don't have to tell me, nyo!
@@ -2863,7 +2863,7 @@
 05	0xd2a6ec:4470	によによによ…\n蚊が刺したほどにも感じませんによ…	Nyoh-nyoh-nyoh...\nThat didn't even feel like a mosquito bite, nyoh...
 05	0xd2a6ec:4534	ぜ、ぜんぜん効果なしぴょっ？	N-no effect at all, pyo?
 05	0xd2a6ec:4578	によによによ…\nでは、お返しに…	Nyoh-nyoh-nyoh...\nNow, in return...
-05	0xd2a6ec:4630	××から怪電波！	Weird waves from the ××!
+05	0xd2a6ec:4630	××から怪電波！	Strange radio waves from ××!
 05	0xd2a6ec:4680	ぴょ～～っ！	Pyo~~!
 05	0xd2a6ec:4726	ぐわああっ！	Gwaaah!
 05	0xd2a6ec:4772	ピョコラ\nさま～！	Lady Pyocola~!
@@ -2958,7 +2958,7 @@
 06	0xd2be18:116	にょにょにょにょっ、さすが店長しゃんにょ！	Nyonyonyonyo, that's my Manager, nyo!
 06	0xd2be18:176	やられたにょーっ	They got me, nyo!
 06	0xd2be18:212	にょー…、残念にょっ	Nyo... What a shame, nyo.
-06	0xd2be18:252	にょっにょっにょっ	Nyo, nyo, nyo.
+06	0xd2be18:252	にょっにょっにょっ	Nyo-nyo-nyo.
 06	0xd2be18:288	こ、ここで暴発かにょーっ！	A b-backfire, now of all times, nyo!
 06	0xd2be18:332	ラッキーにょ！	Lucky, nyo!
 06	0xd2bf40:8	店長しゃん、でじこがかわりにルーレット回そうかにょ？	Manager, shall Dejiko spin the roulette for you, nyo?
@@ -2991,7 +2991,7 @@
 06	0xd2c464:44	自分はどうすればいいのでしょう？	What should I do?
 06	0xd2c464:96	成功してしまいました…	I went and succeeded...
 06	0xd2c464:136	（さすがです、ピョコラ様…）	(Impressive, Lady Pyocola...)
-06	0xd2c464:184	申し訳ありません	My apologies.
+06	0xd2c464:184	申し訳ありません	I'm terribly sorry.
 06	0xd2c464:220	（ピョコラ様、気を落とさないでください…）	(Lady Pyocola, please don't lose heart...)
 06	0xd2c464:280	ぼ、暴発っ！？	B-backfire!?
 06	0xd2c464:312	えーっと、その、自分は、自分は…	Um, well, I... I...
@@ -3119,7 +3119,7 @@
 06	0xd2da3c:124	によによによっ、さすが店長さンですによ！	Nyohnyohnyoh, that's my Manager, nyoh!
 06	0xd2da3c:184	してやられましたによ…	I've been outdone, nyoh...
 06	0xd2da3c:224	しくじったですによ…	I blew it, nyoh...
-06	0xd2da3c:264	によによによ…	Nyoh nyoh nyoh...
+06	0xd2da3c:264	によによによ…	Nyoh-nyoh-nyoh...
 06	0xd2da3c:296	…ありえないですによ	...That's impossible, nyoh.
 06	0xd2da3c:336	自滅ですによ	Self-destruction, nyoh.
 06	0xd2db54:8	店長さン、でじこがかわりにルーレット回そうかによ？	Manager, shall Dejiko spin the roulette for you, nyoh?
@@ -3486,7 +3486,7 @@
 07	0xd315dc:1302	店長さん、\nゲームクリア、\nおめでとうゲマ！	Manager, congratulations on clearing the game, gema!
 07	0xd315dc:1360	ではまた、新しく\n増えた要素につい\nて説明するゲマ！	Now, once again, I'll explain the newly added features, gema!
 07	0xd315dc:1426	まず初めに、\n新しいステージが\n増えたゲマ！	First, new stages have been added, gema!
-07	0xd315dc:1476	＜ＰＫＯ編＞の\n第５話で勝って、\nそれからさらに\n＜ブラゲマ編＞の\n第５話でも勝つと、	Win Episode 5 of the "PKO" arc, then also win Episode 5 of the "Black Gema Gema" arc,
+07	0xd315dc:1476	＜ＰＫＯ編＞の\n第５話で勝って、\nそれからさらに\n＜ブラゲマ編＞の\n第５話でも勝つと、	Win Episode 5 of the "PKO" arc, then also win Episode 5 of the "Black Gema Gema Gang" arc,
 07	0xd315dc:1566	新しい章へ行ける\nゲマ！	and you can go to a new chapter, gema!
 07	0xd315dc:1604	その２ゲマ！\n新しいグッズが\n増えたゲマ！	Number 2, gema!\nNew goods have been added, gema!
 07	0xd315dc:1660	増えたグッズには\nもっとすごい効果\nが秘められている\nゲマ！	The added goods hold even more amazing effects, gema!
@@ -3649,8 +3649,8 @@
 07	0xd337bc:364	たいへんゲマっ！\nブラックゲーマーズに逆転されたゲマーっ！\nはやく追いつくゲマっ！	Oh no, gema!\nBlack Gamers turned it around, gema!\nCatch up quick, gema!
 07	0xd3a41c:8	雨がひどいからお客さんが\nぜんぜん来ないゲマ	The rain is so bad that no customers are coming at all, gema
 07	0xd3a41c:66	会員さんは雨でも来てくれ\nるから、会員をどれだけ集\nめられるかが鍵ゲマよ	Members come even in the rain, so the key is how many Members you can gather, gema
-07	0xd3b730:8	ひどい日照りで、グッズが\n焼けてしまうゲマ！	There's such a drought that the goods will get scorched, gema!
-07	0xd3b730:58	今回はグッズ無しでの勝負\nにするゲマ！	This time the match is without goods, gema!
+07	0xd3b730:8	ひどい日照りで、グッズが\n焼けてしまうゲマ！	A terrible drought is scorching the goods, gema!
+07	0xd3b730:58	今回はグッズ無しでの勝負\nにするゲマ！	This time we compete without goods, gema!
 07	0xd44ae0:14	ぴよこ～～～っ！	Piyokooo~!
 07	0xd44ae0:46	これはこれはでじこお姉ちゃ\nん、ハワイは楽しかったで\nすかぴょ？	Well, well, Big Sis Dejiko, did you enjoy Hawaii, pyo?
 07	0xd44ae0:124	よくも…\nよくもでじこをだましてく\nれたにょーっ！？	How dare...\nHow dare you trick Dejiko, nyo!?
@@ -3667,14 +3667,14 @@
 07	0xd49670:8	でじこ大仏の効果でむこう\nのお店は常に人気が＋２０\nされているゲマ！	Thanks to the Great Dejiko Buddha, the other shop always has +20 Popularity, gema!
 07	0xd4f234:8	海の家だから売り上げがあ\nんまりのびないゲマ	It's a beach hut, so sales won't grow much, gema
 07	0xd4f234:58	がんばって売るゲマよ！	Do your best to sell, gema!
-07	0xd516f0:8	なつやすみ最後の日だから\nお客さんがたくさん来るゲ\nマ！	It's the last day of summer vacation, so lots of customers are coming, gema!
+07	0xd516f0:8	なつやすみ最後の日だから\nお客さんがたくさん来るゲ\nマ！	It's the last day of summer vacation, so lots of customers will come, gema!
 07	0xd529bc:8	雪のせいでお客さんがぜん\nぜん来ないゲマ！	The snow means no customers are coming at all, gema!
-07	0xd54e94:8	今回は、いつもよりお\n客さんがいっぱい来る\nゲマ	This time, more customers than usual are coming, gema
+07	0xd54e94:8	今回は、いつもよりお\n客さんがいっぱい来る\nゲマ	This time, more customers than usual will come, gema
 07	0xd54e94:62	がんばってお金を稼ぐ\nゲマ！	Work hard and earn money, gema!
 07	0xd5aa4c:8	雨がひどいからお客さんが\nぜんぜん来ないゲマ	The rain is so bad that no customers are coming at all, gema
 07	0xd5aa4c:66	会員さんは雨でも来てくれ\nるから、会員をどれだけ集\nめられるかが鍵ゲマよ	Members come even in the rain, so the key is how many Members you can gather, gema
-07	0xd5bd4c:8	ひどい日照りで、グッズが\n焼けてしまうゲマ！	There's such a drought that the goods will get scorched, gema!
-07	0xd5bd4c:58	今回はグッズ無しでの勝負\nにするゲマ！	This time the match is without goods, gema!
+07	0xd5bd4c:8	ひどい日照りで、グッズが\n焼けてしまうゲマ！	A terrible drought is scorching the goods, gema!
+07	0xd5bd4c:58	今回はグッズ無しでの勝負\nにするゲマ！	This time we compete without goods, gema!
 07	0xd60830:8	いらっしゃいませゲマ～！	Welcome, gema~!
 07	0xd60830:48	＜ゲーマーズ＞へようこそ\nゲマ～！	Welcome to Gamers, gema~!
 07	0xd60830:96	…え、お客さんじゃないゲ\nマか？	...Huh, you're not a customer, gema?
@@ -3716,7 +3716,7 @@
 07	0xd60830:2130	なんだか、逆にしてやられ\nてしまったような…	Somehow, it feels like we got outplayed instead...
 07	0xd60830:2192	さてさて、それじゃあ仕事\nをはじめますかにょ	Well then, shall we get to work, nyo
 07	0xd60830:2250	ぴょっ！？\nでじこお姉ちゃんがどうし\nてそこにいるぴょ！？	Pyo!?\nWhy is Big Sis Dejiko here, pyo!?
-07	0xd60830:2322	にょっにょっにょっ	Nyo nyo nyo
+07	0xd60830:2322	にょっにょっにょっ	Nyo-nyo-nyo
 07	0xd60830:2348	「ブラックゲーマーズ」も\n「ゲーマーズ」の内、今日\nからこのお店はでじこ達の\nものにょ	"Black Gamers" is one of the "Gamers" too. From today, this shop belongs to Dejiko and friends, nyo
 07	0xd60830:2446	ゲーマーズをのっとったつ\nもりがブラックゲーマーズ\nを、のっとられてしまった\nぴょ！	We meant to take over Gamers, but Black Gamers got taken over instead, pyo!
 07	0xd60830:2542	む～っ…	Hmmph...
@@ -3744,12 +3744,12 @@
 07	0xd60830:3706	バ、バカな！	I-impossible!
 07	0xd60830:3734	何がまちがっていたのでしょ\nう？	Where did we go wrong?
 07	0xd60830:3780	ちくしょーっ！\n覚えてやがれ！	Dammit!\nYou'll pay for this!
-07	0xd60830:3828	にょっにょっにょっ	Nyo nyo nyo
+07	0xd60830:3828	にょっにょっにょっ	Nyo-nyo-nyo
 07	0xd60830:3854	ブラックゲマゲマ団のすご\nさを見せてやる？	"Show you how amazing the Black Gema Gema Gang is"?
 07	0xd60830:3902	お姉ちゃんよりもよい成績\nをあげる？	"Get better results than Big Sis"?
 07	0xd60830:3944	ぴよこさん、大口を叩いた\n割には口ほどにも無いです\nにょ～～～～	Miss Piyoko, for all your big talk, you weren't much at all, were you, nyo~~~~
 07	0xd60830:4022	でじこってこういう時はほ\nんと元気よね	Dejiko really is full of energy at times like this
-07	0xd60830:4074	にゅ	Nyu
+07	0xd60830:4074	にゅ	Nyu.
 07	0xd60830:4136	そこまで言われたら\nだまってられないぴょ！	If you're going to say that much, I can't stay quiet, pyo!
 07	0xd60830:4184	店長さん！\nもう１回チャレンジする\nぴょ～～～～～～！	Manager!\nLet's challenge them once more, pyo~~~~~~!
 08	0xd624d8:8	きゅうっ！	Kyuuh!
@@ -3806,7 +3806,7 @@
 08	0xd624d8:2984	この黄色い光沢、\nまあるいボディ、\nそこはかとなくロストテク\nノロジー感がただよいます！	This yellow sheen, this round body... it just oozes a Lost Technology feel!
 08	0xd624d8:3084	そ、そんなに誉められると\n照れるゲマ……	B-being praised that much makes me blush, gema...
 08	0xd624d8:3138	これ、もらっていってもい\nいですか？	May I take this with me?
-08	0xd624d8:3194	ゲマっ！？	Gema?!
+08	0xd624d8:3194	ゲマっ！？	Gema!?
 08	0xd624d8:3220	にょーっ……	Nyooo...
 08	0xd624d8:3248	で、でじこ！\n人さらいゲマ！\n助けてゲマーっ！	D-Dejiko!\nIt's a kidnapper, gema!\nHelp me, gema!
 08	0xd624d8:3308	別にゲマがいなくなろう\nがどうでもいい…………\n…っていうか	I don't really care if Gema disappears... or rather,
@@ -3824,7 +3824,7 @@
 08	0xd624d8:4092	まぶしい笑顔に、よごれきっ\nたじぶんを思い知らされた\nにゅ	That dazzling smile made her realize how thoroughly corrupted she is, nyu.
 08	0xd624d8:4204	と、とにかく勝負にょ！	A-anyway, it's a match, nyo!
 08	0xd624d8:4244	みんな、こんにちは！	Hello, everyone!
-08	0xd624d8:4280	あかり姉様！？	Big Sister Akari?!
+08	0xd624d8:4280	あかり姉様！？	Big Sis Akari?!
 08	0xd624d8:4310	今日は私、ブラックゲーマー\nズさんの一日店長なのよ	Today I'm Black Gamers' manager for a day.
 08	0xd624d8:4366	正々堂々、\nお互いがんばりましょう！	Fair and square, let's both do our best!
 08	0xd624d8:4420	でじこ～～～、\nちゃんとやってる？\n様子を見に来たわよ～～	Dejiko~\nAre you behaving yourself?\nI came to see how you're doing~
@@ -3838,7 +3838,7 @@
 08	0xd624d8:4892	われながら、よく勝てたわ\nよねえ……	I can't believe we actually won...
 08	0xd624d8:4942	あっ、もうこんな時間	Oh, look at the time.
 08	0xd624d8:4978	それじゃあ番組の収録があ\nるからみんな、またね♪	I have a show to record, so see you later, everyone♪
-08	0xd624d8:5040	あ、あかり姉様！	B-Big Sister Akari!
+08	0xd624d8:5040	あ、あかり姉様！	B-Big Sis Akari!
 08	0xd624d8:5076	でじこも\nなかなかやるわね	Not bad, Dejiko.
 08	0xd624d8:5116	にょーっ……	Nyooo...
 08	0xd624d8:5144	それじゃあまた\nちょくちょく様子を見に\n来るからね～～～	Well then, I'll drop by to check on you every now and then~
@@ -3875,7 +3875,7 @@
 08	0xd624d8:6844	もはや反則よね……	That's basically cheating...
 08	0xd624d8:6878	あっ、もうこんな時間	Oh, look at the time.
 08	0xd624d8:6914	それじゃあ番組の収録があ\nるからみんな、またね♪	I have a show to record, so see you later, everyone♪
-08	0xd624d8:6976	あ、あかり姉様！	B-Big Sister Akari!
+08	0xd624d8:6976	あ、あかり姉様！	B-Big Sis Akari!
 08	0xd624d8:7012	でじこも\nまだまだね	You've still got a long way to go, Dejiko.
 08	0xd624d8:7046	にょーっ	Nyooo!
 08	0xd624d8:7070	それじゃあまた\nちょくちょく様子を見に\n来るからね～～～	Well then, I'll drop by to check on you every now and then~
@@ -3883,9 +3883,9 @@
 08	0xd624d8:7184	それじゃ、約束通りロスト\nテクノロジーは回収させて\nもらいます	Well then, as promised, I'll be recovering the Lost Technology.
 08	0xd624d8:7260	任務への御協力、どうもあ\nりがとうございました！	Thank you very much for your cooperation with my mission!
 08	0xd624d8:7476	帰って、ぷちこ焼きでもた\nべるにゅ	Let's go home and eat some Puchiko-yaki or something, nyu.
-08	0xd624d8:7528	はあ………\nあかり姉様、もっとお話し\nたかったな………	Sigh...\nI wish I could've talked with Big Sister Akari more...
+08	0xd624d8:7528	はあ………\nあかり姉様、もっとお話し\nたかったな………	Sigh...\nI wish I could've talked with Big Sis Akari more...
 08	0xd624d8:7636	でじこも帰って\n飯食って寝るにょ～～	Dejiko's going home to eat and sleep too, nyo~
-08	0xd624d8:7688	でじこお姉ちゃん、\nいざ勝負ぴょ！	Big Sister Dejiko, let's have our match, pyo!
+08	0xd624d8:7688	でじこお姉ちゃん、\nいざ勝負ぴょ！	Big Sis Dejiko, let's have our match, pyo!
 08	0xd624d8:7736	ピョ、ピョコラ様！	L-Lady Pyocola!
 08	0xd624d8:7770	病み上がりなんだから\nあんまり走るなっての！	You just got better, so quit running around so much!
 08	0xd624d8:7828	どうかご自愛ください…	Please take care of yourself...
@@ -3983,11 +3983,11 @@
 08	0xd6dbfc:1620	どうゲマ？	How's that, gema?
 08	0xd6dbfc:1646	そこの黄色くて丸い物体は、何を自慢気に語っているのかにょーっ！？	What's that yellow round thing over there bragging about, nyo?!
 08	0xd6dbfc:1728	お店フェイズの終わりゲマ！	The store phase is over, gema!
-08	0xd704fc:8	カードを全部置かなくても、お店は開けられるゲマ	You can open the store without placing all your cards, gema.
-08	0xd704fc:62	でも、今はいっぱいカードをつけないと負けちゃうゲマよ！	But right now, if you don't attach lots of cards, you'll lose, gema!
+08	0xd704fc:8	カードを全部置かなくても、お店は開けられるゲマ	You can open the shop without placing all your cards, gema.
+08	0xd704fc:62	でも、今はいっぱいカードをつけないと負けちゃうゲマよ！	But right now you'll lose if you don't play lots of cards, gema!
 08	0xd704fc:136	そこは捨て札ゲマ！	That's the discard pile, gema!
 08	0xd704fc:162	いらないカードを捨てることができるゲマ	You can throw away cards you don't need, gema.
-08	0xd704fc:208	でも、今はいっぱいカードをつけないと負けちゃうゲマよ！	But right now, if you don't attach lots of cards, you'll lose, gema!
+08	0xd704fc:208	でも、今はいっぱいカードをつけないと負けちゃうゲマよ！	But right now you'll lose if you don't play lots of cards, gema!
 08	0xd704fc:280	少しはぷちこにも仕事させろにゅ	Let Puchiko do some work too, nyu.
 08	0xd704fc:334	次！	Next!
 08	0xd704fc:364	次！	Next!
@@ -4001,7 +4001,7 @@
 08	0xd704fc:812	あ、あははは\nごめんね……	A-ahaha...\nSorry...
 08	0xd704fc:852	でじこ、今日も一日中、こ\nたつでテレビ見ながらごろ\nごろしてただけにゅ	Dejiko just lazed around under the kotatsu watching TV all day today too, nyu.
 08	0xd704fc:1022	こんなに健気なでじこに\nこの仕打ち！\nうさだはオニにょ！\nアクマにょ！	To treat a devoted Dejiko like this!\nUsada, you're a demon, nyo!\nA devil, nyo!
-08	0xd704fc:1110	ちょっと、\nそこまで言う！？	Hey, isn't that going too far?!
+08	0xd704fc:1110	ちょっと、\nそこまで言う！？	Hey, you didn't have to go that far!?
 08	0xd704fc:1152	勝負にょ！\nお仕事で決着をつけるにょ！	It's a match, nyo!\nWe'll settle this with work, nyo!
 08	0xd704fc:1204	いーわよ\n受けて立ちましょう！	Fine!\nI accept your challenge!
 08	0xd704fc:1240	でも、ふだんお仕事をさぼっ\nてばかりのでじこにあたし\nの相手がつとまるかしら！？	But can Dejiko, who always slacks off at work, really take me on?!
@@ -4015,7 +4015,7 @@
 08	0xd704fc:1962	よろしくね！	Pleased to meet you!
 08	0xd704fc:1990	気軽に『うさだ』って呼ぶ\nといいにょ！	Feel free to call her "Usada," nyo!
 08	0xd704fc:2048	うさだって言うなー！	Don't call me Usada!
-08	0xd704fc:2084	ぷちこにゅ	Puchiko, nyu.
+08	0xd704fc:2084	ぷちこにゅ	It's Puchiko, nyu.
 08	0xd704fc:2110	ゲマゲマ！	Gema gema!
 08	0xd704fc:2136	そして、でじこにょ！	And Dejiko, nyo!
 08	0xd704fc:2172	店長しゃん、どうぞよろし\nくお願いするにょ～～～～	Manager, I look forward to working with you, nyo~
@@ -4064,7 +4064,7 @@
 08	0xd704fc:4670	『よびこみ』は何枚も重ね\nてつけることで、どんどん\nレベルアップして強くなる\nゲマ！	By stacking several "Touting" cards, it levels up and gets stronger and stronger, gema!
 08	0xd704fc:4774	ここまでの説明はわかったゲマ？	Did you understand everything so far, gema?
 08	0xd704fc:4834	１日の内には３枚まで『よ\nびこみ』をつけられるから\n残りのカードもでじこにつ\nけてみるゲマ！	You can attach up to 3 "Touting" cards in one day, so try attaching the remaining cards to Dejiko too, gema!
-08	0xd704fc:4940	じゃあ、もう一回まとめて\n説明するゲマ！	Now, I'll sum it all up once more, gema!
+08	0xd704fc:4940	じゃあ、もう一回まとめて\n説明するゲマ！	Then I'll sum it all up one more time, gema!
 08	0xd704fc:4994	でじこにお仕事をさせるた\nめ『よびこみ』をつけるゲ\nマ	To make Dejiko work, attach "Touting," gema.
 08	0xd704fc:5054	そうすると、ゲーマーズの\n『人気』が上がるゲマ	That raises Gamers' "Popularity," gema.
 08	0xd704fc:5106	お客さんは『人気』の高い\nお店に来るゲマ	Customers come to stores with high "Popularity," gema.
@@ -4121,25 +4121,25 @@
 08	0xd704fc:8090	むーっ！	Mmmph!
 08	0xd704fc:8114	イケイケにょ！	Go go, nyo!
 08	0xd704fc:8144	イケイケにゅ！	Go go, nyu!
-08	0xd704fc:8176	おめでとうゲマ～～！	Congratulations, gema~!
+08	0xd704fc:8176	おめでとうゲマ～～！	Congratulations, gema~~!
 08	0xd704fc:8216	お客さんの数が３００人に\nなったゲマ！	The customer count reached 300, gema!
-08	0xd704fc:8272	にょっにょっにょっ\nま、こんなもんですかにょ\nうさださんや	Nyo nyo nyo!\nWell, that's about how it goes, nyo, my dear Usada.
+08	0xd704fc:8272	にょっにょっにょっ\nま、こんなもんですかにょ\nうさださんや	Nyo-nyo-nyo!\nWell, that's about how it goes, nyo, my dear Usada.
 08	0xd704fc:8354	きーっ！\nくーやーしーっ！	Grrr!\nThis is so frustrating!
 08	0xd704fc:8398	ぷちこのおかげにゅ	It's all thanks to Puchiko, nyu.
 08	0xd704fc:8432	まんじゅ、わすれるなにゅ	Don't forget the manju, nyu.
 08	0xd704fc:8472	にょにょっ！？	Nyonyo?!
-08	0xd7298c:8	カードを全部置かなくても、お店は開けられるゲマ	You can open the store without placing all your cards, gema.
-08	0xd7298c:62	でも、今はいっぱいカードをつけないと負けちゃうゲマよ！	But right now, if you don't attach lots of cards, you'll lose, gema!
+08	0xd7298c:8	カードを全部置かなくても、お店は開けられるゲマ	You can open the shop without placing all your cards, gema.
+08	0xd7298c:62	でも、今はいっぱいカードをつけないと負けちゃうゲマよ！	But right now you'll lose if you don't play lots of cards, gema!
 08	0xd7298c:136	そこは捨て札ゲマ！	That's the discard pile, gema!
 08	0xd7298c:162	いらないカードを捨てることができるゲマ	You can throw away cards you don't need, gema.
-08	0xd7298c:208	でも、今はいっぱいカードをつけないと負けちゃうゲマよ！	But right now, if you don't attach lots of cards, you'll lose, gema!
+08	0xd7298c:208	でも、今はいっぱいカードをつけないと負けちゃうゲマよ！	But right now you'll lose if you don't play lots of cards, gema!
 08	0xd7298c:286	でじこ－－－っ！	Dejikooo!
 08	0xd7298c:318	……にょっ？	...Nyo?
 08	0xd7298c:346	……にゅっ？	...Nyu?
-08	0xd7298c:378	勝負よ、でじこ！	It's a match, Dejiko!
+08	0xd7298c:378	勝負よ、でじこ！	Let's have a match, Dejiko!
 08	0xd7298c:410	……しょうぶ？	...A match?
 08	0xd7298c:440	菖蒲湯（しょうぶゆ）はも\nともと中国のふうしゅうだっ\nたというにゅ	The friction match is said to have been invented in England, nyu.
-08	0xd7298c:524	昨日の勝負の続きよ！	The rest of yesterday's match!
+08	0xd7298c:524	昨日の勝負の続きよ！	We're finishing yesterday's match!
 08	0xd7298c:560	それならもう結果は出てい\nるにょ	The result of that is already in, nyo.
 08	0xd7298c:606	うさださんもたいがい負け\nず嫌いですにょ～～～	Miss Usada sure is a sore loser, nyo~
 08	0xd7298c:666	なによ、二人がかりなんて\nズルじゃない！	What? Two against one is cheating!
@@ -4147,7 +4147,7 @@
 08	0xd7298c:754	ま、どうせでじこの勝ちな\nんだから、相手をしてやら\nないこともないにょ！	Well, Dejiko's going to win anyway, so I wouldn't mind taking you on, nyo!
 08	0xd7298c:840	ないにゅ！	Wouldn't, nyu!
 08	0xd7298c:870	言ったわね？	You said it, didn't you?
-08	0xd7298c:898	にょっ！？	Nyo?!
+08	0xd7298c:898	にょっ！？	Nyo!?
 08	0xd7298c:924	勝負するって言ったわね？\n言ったわよね！？	You said you'd have a match, didn't you?\nYou said it, right?!
 08	0xd7298c:980	言ったにょ？	I said it, nyo?
 08	0xd7298c:1014	ウェールカム！	Welllcome!
@@ -4218,7 +4218,7 @@
 08	0xd7298c:5014	でじこは混乱して、自分の\nお店の『よびこみ』をジャ\nマしちゃうゲマ！	Dejiko gets confused and gets in the way of her own store's "Touting," gema!
 08	0xd7298c:5096	『にせよびこみ』はそのへ\nんをじゅうぶん注意して使\nうゲマよ！	Be very careful about that when you use "Fake Touting," gema!
 08	0xd7298c:5180	ここまでの説明はわかったゲマ？	Did you understand everything so far, gema?
-08	0xd7298c:5242	じゃあ、もう一回まとめて\n説明するゲマ！	Now, I'll sum it all up once more, gema!
+08	0xd7298c:5242	じゃあ、もう一回まとめて\n説明するゲマ！	Then I'll sum it all up one more time, gema!
 08	0xd7298c:5296	でじこにつけられるカード\nは『よびこみ』だけじゃな\nいゲマ	"Touting" isn't the only card you can attach to Dejiko, gema.
 08	0xd7298c:5360	違うカードをつけると今ま\nでつけていたカードは捨て\n札になるゲマ	If you attach a different card, the card that was attached goes to the discard pile, gema.
 08	0xd7298c:5430	『にせよびこみ』は相手の\nお店の『人気』を０にする\nカードゲマ	"Fake Touting" is a card that drops the opponent's store's "Popularity" to 0, gema.
@@ -4227,9 +4227,9 @@
 08	0xd7298c:5644	『どくろ』に止めて『暴発』\nすると自分のお店の『人気』\nが０になるゲマ	If it stops on the "skull" and "Backfires," your own store's "Popularity" drops to 0, gema.
 08	0xd7298c:5736	さあ、お客さんが来るゲマ\nよ	Here come the customers, gema.
 08	0xd7298c:5778	『にせよびこみ』の力をそ\nの目で確かめるゲマ！	See the power of "Fake Touting" with your own eyes, gema!
-08	0xd7298c:5840	おめでとうゲマ～～！	Congratulations, gema~!
+08	0xd7298c:5840	おめでとうゲマ～～！	Congratulations, gema~~!
 08	0xd7298c:5880	お客さんの数が５００人に\nなったゲマ！	The customer count reached 500, gema!
-08	0xd7298c:5936	にょっにょっにょっ\nま、こんなもんですかにょ\nうさださんや	Nyo nyo nyo!\nWell, that's about how it goes, nyo, my dear Usada.
+08	0xd7298c:5936	にょっにょっにょっ\nま、こんなもんですかにょ\nうさださんや	Nyo-nyo-nyo!\nWell, that's about how it goes, nyo, my dear Usada.
 08	0xd7298c:6012	うっ……	Ugh...
 08	0xd7298c:6040	おやおや\nうさださんのお店にはひと\nりもお客さんがいかなかっ\nたようですにょ	Oh my, oh my,\nit seems not a single customer went to Miss Usada's store, nyo.
 08	0xd7298c:6120	このでじこさんともあろう\nものが、ちょっとおとなげ\nなかったですかにょ？	Was that a bit childish for someone of Dejiko's stature, nyo?
@@ -4290,13 +4290,13 @@
 09	0xd74a4c:2836	どうせ『にせよびこみ』を\n外した瞬間にあたしは負け\nるんだもの	The moment I take off "Fake Touting", I lose anyway.
 09	0xd74a4c:2904	アンタにも倒れるまで付き\n合ってもらうわよ！	So you're sticking with me till you drop!
 09	0xd74a4c:2962	い、いやがらせかにょ～～\n～～～～っ！？	I-Is this harassment, nyo~~~~~~!?
-09	0xd74a4c:3020	や、やったゲマ！	W-We did it, gema!
+09	0xd74a4c:3020	や、やったゲマ！	W-we did it, gema!
 09	0xd74a4c:3044	勝利のカギになるカードを\n引いて来たゲマ！	You drew the card that's the key to victory, gema!
 09	0xd74a4c:3100	このカードは『会員』とい\nうカードゲマ	This card is called "Members", gema.
 09	0xd74a4c:3144	『会員』はいつもの５００\n人のお客さんとは別に、で\nじこのお店に来てくれる会\n員を増やすお仕事ゲマ	"Members" is a job that gains members who come to Dejiko's shop on top of the usual 500 customers, gema.
 09	0xd74a4c:3254	さっそく、カードをつけて\nみるゲマ！	Let's play the card right away, gema!
 09	0xd74a4c:3308	『会員』をつけたゲマね	You played "Members", gema.
-09	0xd74a4c:3338	じゃあ、ここ……	Now, look...
+09	0xd74a4c:3338	じゃあ、ここ……	Now, look here...
 09	0xd74a4c:3372	を見ているゲマ！	here, gema!
 09	0xd74a4c:3408	数字が変わったゲマ！	The number changed, gema!
 09	0xd74a4c:3436	じゃあ説明するゲマ	Now I'll explain, gema.
@@ -4322,7 +4322,7 @@
 09	0xd74a4c:4694	『会員』が増えるとお店に\n来るお客さんも５００人よ\nり増えるゲマ	When Members increase, more than 500 customers come to the shop, gema.
 09	0xd74a4c:4780	おめでとうゲマ～～！	Congratulations, gema~~!
 09	0xd74a4c:4820	お客さんの数が３００人を\n越えたゲマ！	Your customers went over 300, gema!
-09	0xd74a4c:4876	にょっにょっにょっ\nま、こんなもんですかにょ\nうさださんや	Nyo-nyo-nyo!\nWell, that's about how it goes, nyo, Miss Usada.
+09	0xd74a4c:4876	にょっにょっにょっ\nま、こんなもんですかにょ\nうさださんや	Nyo-nyo-nyo!\nWell, that's about how it goes, nyo, my dear Usada.
 09	0xd74a4c:4952	うっ……	Ugh...
 09	0xd74a4c:4980	でじこには、でじこを応援\nしてくれる強いファンがい\nる、そのへんがうさださん\nとの勝負を分けましたかにょ	Dejiko has strong fans who cheer her on. I'd say that's what decided the match with Miss Usada, nyo.
 09	0xd74a4c:5100	ううっ……\nこんなに負けるなんて星の\nめぐり合わせでも悪いのか\nしら………	Ugh...\nLosing this much... Are my stars just badly aligned or something...?
@@ -4374,7 +4374,7 @@
 09	0xd76924:2372	にょっ……？	Nyo...?
 09	0xd76924:2392	なんだかうさだのお店の\n売り上げがさっきより増え\nているような……？	Somehow Usada's shop's sales seem higher than before...?
 09	0xd76924:2478	ふふふ……	Heh heh heh...
-09	0xd76924:2508	にょにょっ！	Nyonyo!
+09	0xd76924:2508	にょにょっ！	Nyo-nyo!
 09	0xd76924:2528	うさだのお店の売り上げが\n確かに増えていってるにょ！	Usada's shop's sales really are going up, nyo!
 09	0xd76924:2598	ふふふふふ	Heh heh heh heh heh.
 09	0xd76924:2624	これが後からじわじわ効い\nて来る『会員』の真の効果\nよ！	This is the true effect of "Members", which kicks in gradually later on!
@@ -4530,7 +4530,7 @@
 09	0xd7a434:1704	ぷちこもお仕事するにゅ	Puchiko will work too, nyu.
 09	0xd7a434:1744	でじこもお仕事するにょ！	Dejiko will work too, nyo!
 09	0xd7a434:1798	こんなもんかにょ？	Is this about right, nyo?
-09	0xd7a434:1838	こんなもんにゅ	About right, nyu.
+09	0xd7a434:1838	こんなもんにゅ	That's about it, nyu.
 09	0xd7a434:1904	やっぱり…勝てないのかなぁ	I guess... I really can't win...
 09	0xd7a434:1956	そろそろいいにょ？	Is it time yet, nyo?
 09	0xd7a434:1996	まだちょっとはやいにゅ	Still a little early, nyu.
@@ -4634,7 +4634,7 @@
 09	0xd7c3d4:1190	今回は、この『総売上』が\n先に５００万円を越えた方\nが勝ちゲマ！	This time, whoever's "Total Sales" passes 5,000,000 yen first wins, gema!
 09	0xd7c3d4:1260	『店長カード』も色々出て\n来るから、どんどん使って\nみるといいゲマ！	All sorts of Manager Cards will show up too, so use them freely, gema!
 09	0xd7c3d4:1342	さて、勝負を面白くするた\nめに今回は特別ゲストを呼\nんであるゲマ！	Now, to make the match more fun, I've invited a special guest this time, gema!
-09	0xd7c3d4:1424	こ、こんにちはゲバ	H-Hello, geba.
+09	0xd7c3d4:1424	こ、こんにちはゲバ	H-hello, geba.
 09	0xd7c3d4:1458	わざわざお忙しいところを\nどうもありがとうゲマ	Thank you for taking time out of your busy schedule to come, gema.
 09	0xd7c3d4:1518	どういたしましてゲバ	You're welcome, geba.
 09	0xd7c3d4:1546	ところで約束の……	By the way, about what you promised...
@@ -4889,10 +4889,10 @@ ui	ui:0xab1344	ミニゲーム、ゲットぴょ！	Got a Minigame, pyo!
 ui	ui:0xab1360	日本一の店長さん	Japan's Top Manager
 ui	ui:0xab1374	ゲーマーズの勝ち	Gamers Wins
 ui	ui:0xab1388	ゲーマーズ、破産	Gamers Bankrupt
-ui	ui:0xab139c	ブラゲマ、破産	BGG Gang Bankrupt
+ui	ui:0xab139c	ブラゲマ、破産	BGG Bankrupt
 ui	ui:0xab13ac	幕開け	Opening
 ui	ui:0xab13b4	ＰＫＯ編	PKO Arc
-ui	ui:0xab13c0	ブラゲマ編	Black Gema Gema Arc
+ui	ui:0xab13c0	ブラゲマ編	Black Gema Gema Gang Arc
 ui	ui:0xab13cc	商店街編	Shopping Street Arc
 ui	ui:0xab13d8	ニセでじこ編	Fake Dejiko Arc
 ui	ui:0xab13e8	ぴよこ編	Piyoko Arc
@@ -4906,7 +4906,7 @@ ui	ui:0xab1460	ゲーマーズ前	Outside Gamers
 ui	ui:0xab1470	ブラックゲーマーズ前	Outside Black Gamers
 ui	ui:0xab14a8	刈巣魔	Charisma
 ui	ui:0xab14b0	まねき猫商店街	Maneki Neko Street
-ui	ui:0xab14c0	ブラゲマのＵＦＯ	BGG Gang's UFO
+ui	ui:0xab14c0	ブラゲマのＵＦＯ	BGG's UFO
 ui	ui:0xab14dc	店長さん、世界一！	World's Best Manager!
 ui	ui:0xab14f0	ひと休み	Break Time
 ui	ui:0xab14fc	引き分け	Draw
@@ -4927,7 +4927,7 @@ ui	ui:0xab2414	でじこランド・	Dejiko Land -
 ui	ui:0xab2428	ぷちこの店	Puchiko's
 ui	ui:0xab2434	ぷちこの店・	Puchiko's -
 ui	ui:0xab2444	元祖ぷちこ屋	Original Puchiko's
-ui	ui:0xab2454	元祖ぷちこ屋・	First Puchiko's -
+ui	ui:0xab2454	元祖ぷちこ屋・	Original Puchiko's -
 ui	ui:0xab2468	ぷちこランド	Puchiko Land
 ui	ui:0xab2478	ぷちこランド・	Puchiko Land -
 ui	ui:0xab248c	うさだの店	Usada's
@@ -5069,8 +5069,8 @@ rec	rec:005	相手のお仕事のコンビ\nネーションを無効化す\nる	
 rec	rec:006	ひどい日照りで、グッズが\n焼けてしまうゲマ！	A terrible drought is scorching the goods, gema!
 rec	rec:007	今回はグッズ無しでの勝負\nにするゲマ！	This time we compete without goods, gema!
 rec	rec:008	でじこ大仏の効果でむこう\nのお店は常に人気が＋２０\nされているゲマ！	Thanks to the Great Dejiko Buddha, the other shop always has +20 Popularity, gema!
-rec	rec:009	海の家だから売り上げがあ\nんまりのびないゲマ	It's a beach house, so sales won't grow much, gema
-rec	rec:010	がんばって売るゲマよ！	Sell your hardest, gema!
+rec	rec:009	海の家だから売り上げがあ\nんまりのびないゲマ	It's a beach hut, so sales won't grow much, gema
+rec	rec:010	がんばって売るゲマよ！	Do your best to sell, gema!
 rec	rec:011	なつやすみ最後の日だから\nお客さんがたくさん来るゲ\nマ！	It's the last day of summer vacation, so lots of customers will come, gema!
 rec	rec:012	雪のせいでお客さんがぜん\nぜん来ないゲマ！	The snow means no customers are coming at all, gema!
 rec	rec:013	今回は、いつもよりお\n客さんがいっぱい来る\nゲマ	This time, more customers than usual will come, gema
@@ -5207,7 +5207,7 @@ cap	cap:025	空色candy	Sky-Blue candy
 cap	cap:026	花見にマル	Full Marks for Hanami
 cap	cap:027	整理整とん	Neat and Tidy
 cap	cap:028	くたびれもうけ	All Pain, No Gain
-cap	cap:029	GBA版編曲:斉藤彰良	GBA Arr: Akira Saito
+cap	cap:029	GBA版編曲:斉藤彰良	GBA Arr: Akiyoshi Saito
 cap	cap:030	作・編曲:坂本裕介	Comp/Arr: Yusuke Sakamoto
 cap	cap:031	作詞:森ユキ	Lyrics: Yuki Mori
 cap	cap:032	編曲:岩本正樹	Arr: Masaki Iwamoto
