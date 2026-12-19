@@ -24,4 +24,19 @@ The brief proposed two letters per kanji cell because the Korean notes said half
 Tested: ASCII renders cleanly at 6 px in dialogue bubbles (work/qa/engine/01_first_dialogue.png).
 ASCII costs 1 byte per letter (digraphs 1 byte per letter too, but need a font cell per pair and a
 pair table), needs no font cells, and keeps spaces anywhere. So the build writes plain ASCII.
-A VWF would fit ~20-22 letters per bubble line instead of 16; it needs a renderer hook and is not done.
+
+## VWF (done, `tools/vwf.py`, applied by build.py)
+- Renderer facts (gbadbg): TEXT bytes -> u16 char array (0x08070D6C); per-frame draw loop 0x08070EB0.
+  Codes < 0x20 go to a window-class virtual first (0x08070F40, vtable +0xC: colour handling lives
+  there, so colour shows only in window classes that implement it). Each glyph: measure via the
+  composite font (0x0806966C -> sub-font method), x advance = returned width. Wrap is **pixel based**:
+  0x08070FC8 `x + w + 12 > box_px` -> new line (story bubble box_px = 108, so text <= 96 px).
+- The MFM measure method 0x08069298 returned header w,h for every glyph. Hook (0xFC0000, 44 bytes +
+  95-byte width table at 0xFC0040): for the h6x12 header and codes 0x20..0x7E return the table width.
+- Glyphs: h6x12 ASCII bitmaps (not digits, not `~`) replaced by the game's own h5x10 glyphs, one row
+  down, ink starting at column 1 (the blitter drops column 0: glyphs aligned at column 0 lost their
+  left column in game). Advance = ink width + 1: most letters 5 px, i/l 4, punctuation 2-3, space 4,
+  m 6; digits stay 6 px (number columns).
+- Fitter: `fit.py` measures in pixels (`vwf.widths()`), box px = boxes.json width x 6.
+  Story bubble now holds ~19 letters per line (was 16). Proof: work/qa/engine2/vwf/, vwf_sheet.png.
+- The same font draws UI strings (map header etc.): they just get narrower.

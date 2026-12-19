@@ -56,8 +56,21 @@ target (`script.assemble`). All 284 text records parse with no unknown opcode, e
 lands on an instruction, and re-assembly with no edits is byte-identical. The first choice
 (0xD303FC, はい/いいえ) was tested in the emulator: both scripts continue correctly
 (work/qa/engine/02-03).
-One DSC record (0xD2F428, profile card / erase data) uses another interpreter (op 9 inline choice
-lists); it is not in messages.json and the build only supports same-length replacement there.
+One DSC record (0xD2F428, profile card / erase data) uses another interpreter. Its only extra op is
+9 = inline choice list: u16 9, u16 n_options, u16 len, "opt1\nopt2\0" padded even (no jump targets).
+`script.py` parses and re-assembles it (OP_CHOICE), so its 17 lines + 2 choice lists are rebuilt at any
+length like other scripts (no switch ops in it). All 1,776 parsable scripts re-assemble byte-identical.
+Not yet seen in game (route: profile/erase-data menu).
+
+Colour: English markup `{cN}..{/c}` (fit.py zero width, encoded as 0x0N / 0x1A). `tools/colour.py`
+carries the Japanese spans to the glossary term in translated lines automatically (TERMS); lines it
+cannot place are listed in build_report.json `colour`. Colour is drawn only by window classes whose
+control-code virtual implements it: the story bubble, the opening bubble and the shop-board Gema box
+ignore it even for the original Japanese (work/qa/engine2/c*, z_c10.png). The tutorial record
+0xD31D54 run in the opening's slot (`tools/qa/swapdsc.py`, tools/qa/tutorial_tour.txt) also shows no
+colour, so the colour-capable window is a card-detail/tutorial window not reached yet.
+Debug warp: `tools/qa/swapdsc.py IN OUT SLOT_REC TARGET_REC` makes a script-table slot run another
+record (opening slot 0xAB1E14 -> any record, cold boot).
 
 ## Text inside TEXT ops
 CP932. 0x0A = line break. Inline single-byte controls: 0x01..0x07 start a colour, 0x1A ends it

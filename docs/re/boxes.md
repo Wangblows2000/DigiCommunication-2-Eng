@@ -12,6 +12,10 @@ card-record message ids -> context. `python3 tools/fit.py --width ID` shows one 
 | card18 | 18 | 6 | guess (job/manager card effect texts break at 9 full-width) |
 | name12 | 12 | 2 | guess: card name labels |
 
+Engine wrap is in pixels: `x + glyph_w + 12 > box_px` (0x08070FC8); story bubble box_px = 108, so a
+"16-cell" box holds 96 px of text. With the VWF the fitter wraps by pixels (width x 6 px). The battle
+Gema box (0xD786F4 tutorial, work/qa/engine2/b2-b3.png) shows 24+ cells per line, consistent with wide24.
+
 How the guesses are made: the Japanese authors broke lines by hand at the box width; mkboxes takes the
 most common hand-broken line width per record (one hanging punctuation mark ignored) and snaps it to
 12/16/18/20/24. Card records (0xD12000..0xD18FFF) hold several boxes, so each message is classed alone.
