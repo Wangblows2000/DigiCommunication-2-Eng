@@ -1,0 +1,22 @@
+[
+ {"name": "0ad093c_240x160", "ops": [
+  {"op": "fill", "rect": [0, 40, 239, 115], "i": 17},
+  {"op": "aatext", "font": "ttf:Inter-Bold.otf:18", "lines": ["Initializing", "backup memory"], "rect": [10, 44, 229, 110], "lh": 36,
+   "ramp": [16, 14, 13, 11, 10, 9, 7, 5, 3, 2, 1]}
+ ]},
+ {"name": "0aca74c_456x32", "ops": [
+  {"op": "fill", "rect": [0, 0, 455, 31], "i": 1},
+  {"op": "aatext", "font": "ttf:Inter-Bold.otf:27", "text": "Player entry in progress.", "rect": [0, 0, 455, 31],
+   "ramp": [2, 3, 4, 6, 8, 9, 11, 12, 13, 14, 15]}
+ ]},
+ {"name": "0ab7630_240x160", "ops": [
+  {"op": "fill", "rect": [0, 30, 239, 130], "i": 0},
+  {"op": "text", "font": "ttf:Inter-Black.otf:25", "lines": ["Waiting for", "your opponent"], "rect": [4, 36, 235, 124], "lh": 38,
+   "i": 6, "rings": [[4, 3], [2, 1]], "sp": 1}
+ ]},
+ {"name": "0acbbac_240x160", "ops": [
+  {"op": "tilefill", "rect": [0, 20, 239, 135], "sample": [0, 0], "period": [16, 16]},
+  {"op": "text", "font": "ttf:Inter-Black.otf:29", "lines": ["Communication", "error occurred"], "rect": [1, 26, 238, 130], "lh": 46,
+   "i": 1, "rings": [[15, 2]], "sp": 0}
+ ]}
+]
