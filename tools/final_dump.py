@@ -4,7 +4,7 @@ import os, sys, glob
 sys.path.insert(0, os.path.dirname(__file__))
 import tlcheck
 
-SETS = [os.path.basename(f)[5:7] for f in sorted(glob.glob('work/tl/batch??.json'))] + ['ui', 'rec', 'cap']
+SETS = [os.path.basename(f)[5:7] for f in sorted(glob.glob('work/tl/batch??.json'))] + ['ui', 'rec', 'cap', 'engine']
 
 
 def merged():

@@ -414,7 +414,7 @@
 00	0xd15fe8:136	ゲマゲマ団員	Gema Gema Gang Member
 00	0xd15fe8:156	[とくになし]	[None]
 00	0xd160cc:0	うさだ	Usada
-00	0xd160cc:14	ラ・ビ・\nアン・ローズ	Rabi~en~Rose
+00	0xd160cc:14	ラ・ビ・\nアン・ローズ	Rabi~en~\nRose
 00	0xd160cc:42	本名うさだヒカル\n本人はうさだと呼ぶと\n怒る。いつも、でじこ\nとケンカをしている	Real name Hikaru Usada. Gets angry if you call her Usada. Always fighting with Dejiko.
 00	0xd160cc:126	【グッドヘルパー】\nお仕事の相乗効果をア\nップする\n要うさだ人形	[Good Helper]\nBoosts the synergy between jobs. Requires Usada Doll.
 00	0xd160cc:196	うさだ	Usada
@@ -4778,11 +4778,11 @@ ui	ui:0x96744	　　　　真田　アサミ	        Asami Sanada
 ui	ui:0x9675c	　ラ・ビ・アン・ローズ	  Rabi~en~Rose
 ui	ui:0x96774	　　　　氷上　恭子	        Kyoko Hikami
 ui	ui:0x96788	　プチ・キャラット	  Petit Charat
-ui	ui:0x9679c	　　　　沢城　みゆき	Miyuki Sawashiro
-ui	ui:0x9679c	沢城　みゆき	Miyuki Sawashiro
+ui	ui:0x9679c	　　　　沢城　みゆき	        Miyuki Sawashiro
+ui	ui:0x9679c	沢城　みゆき	        Miyuki Sawashiro
 ui	ui:0x967bc	　　　　亀井　芳子	        Yoshiko Kamei
-ui	ui:0x967ec	　　　　林原　めぐみ	Megumi Hayashibara
-ui	ui:0x967ec	林原　めぐみ	Megumi Hayashibara
+ui	ui:0x967ec	　　　　林原　めぐみ	        Megumi Hayashibara
+ui	ui:0x967ec	林原　めぐみ	        Megumi Hayashibara
 ui	ui:0x9681c	　　　　鳥海　浩輔	        Kosuke Toriumi
 ui	ui:0x9684c	　　　　鈴木　千尋	        Chihiro Suzuki
 ui	ui:0x96874	　　　　サエキトモ	        Tomo Saeki
@@ -5043,7 +5043,7 @@ ui	ui:0xd5a178	さぼりカードを	Slacking Cards
 ui	ui:0xd5c74a	相手より人気が無い状態でクリアする	Clear with less Popularity than the rival
 ui	ui:0xd5d9a2	販売をつけたゲーマーズ店員の仕事レベルを	Job levels of Gamers staff on Selling
 ui	ui:0xd5fea8	店長カードを使うのは３枚以内	Use 3 or fewer Manager Cards
-ui	ui:0xd61ada	客いれかえ、返品、ぶんどり、１００万円、	Customer Swap, Returns, Plunder, 1,000,000 yen,
+ui	ui:0xd61ada	客いれかえ、返品、ぶんどり、１００万円、	Don't use Customer Swap, Returns, Plunder, 1,000,000 yen, Infinite Cost, Curse
 ui	ui:0xd61b04	コスト、呪いを使わない	Cost, Curse: don't use
 ui	ui:0xd63e94	ターボ５倍	Turbo x5
 ui	ui:0xd63ec0	ターボカードを７枚以上使う	Use 7 or more Turbo Cards
@@ -5060,6 +5060,419 @@ ui	ui:0xd77c68	ターボ２倍でゴーゴーにょ！	Go go with Turbo x2, nyo!
 ui	ui:0xd79974	イベントカードで大忙しにょ！	Busy busy with Event Cards, nyo!
 ui	ui:0xd7ba2c	いざ、しんけん勝負にょ！	Now for a real showdown, nyo!
 ui	ui:0xfabf6c	　。「」、・ヲァィゥェォャュョッーアイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワン゛゜	KEEP
+ui	ui:0x94e04	『%-s』\n勝利条件：%-s\nEX勝利条件：%-s	"%-s"\nWin Condition: %-s\nEX Win Condition: %-s
+ui	ui:0x95504	－－－－－－－－	--------
+ui	ui:0x958c8	勝利	Victory
+ui	ui:0x9596c	逆転	Turnaround
+ui	ui:0x95a6c	第%d話     %10s	Ep. %d     %10s
+ui	ui:0x95a7c	第%d章     %10s	Ch. %d     %10s
+ui	ui:0x95a8c	最終話    %10s	Final Ep. %10s
+ui	ui:0x95b3c	０	0
+ui	ui:0x95b40	お店%s	Shop %s
+ui	ui:0x95bd8	保存場所 %-s	Save Slot %-s
+ui	ui:0x95bf8	名前  %-s	Name  %-s
+ui	ui:0x95c34	お店を見る	View Shop
+ui	ui:0x95ec0	『%s』	"%s"
+ui	ui:0x9634c	　ドットキャラ／マップグラフィック	  Sprites/Map Graphics
+ui	ui:0x963ec	　　　　Ｊ.Ｃ.ＳＴＡＦＦ	        J.C.STAFF
+ui	ui:0x96414	　　　　HEAD LIGHTS 	        HEAD LIGHTS
+ui	ui:0x9648c	シナリオ	Scenario
+ui	ui:0x96524	　　　　岩田  匡治(Basiscape) 	        Masaharu Iwata (Basiscape)
+ui	ui:0x96544	　　　　並木　学(Basiscape) 	        Manabu Namiki (Basiscape)
+ui	ui:0x965a8	　　　　Ｂａｓｉｓｃａｐｅ	        Basiscape
+ui	ui:0x96694	「Ｗｅｌｃｏｍｅ！ 2000」	"Welcome! 2000"
+ui	ui:0x966b0	　　　　作詞：コゲどんぼ	        Lyrics: Koge-Donbo
+ui	ui:0x966cc	　　　　作曲：坂本　裕介	        Music: Yusuke Sakamoto
+ui	ui:0x966e8	　　　　　歌：真田　アサミ	          Vocals: Asami Sanada
+ui	ui:0x96720	ＣＡＳＴ	CAST
+ui	ui:0x967b4	　ゲマ	  Gema
+ui	ui:0x967d0	　ピョコラ＝アナローグⅢ世	  Pyocola Analogue III
+ui	ui:0x96804	　リク＝ハイゼンベルク	  Rik Heisenberg
+ui	ui:0x96830	　カイ＝シュヴァイツァー	  Ky Schweitzer
+ui	ui:0x96860	　クウ＝エアハルト	  Coo Erhard
+ui	ui:0x969b0	        渡邊  剛	        Tsuyoshi Watanabe
+ui	ui:0x96a18	　ＳＹＳＴＥＭ　ＥＮＧＩＮＥ	  SYSTEM ENGINE
+ui	ui:0x96a38	　Hephaestus V2（Ｃ）Ｍ２	  Hephaestus V2 (C) M2
+ui	ui:0x96a54	　ＳＯＵＮＤ ＤＲＩＶＥＲ	  SOUND DRIVER
+ui	ui:0x96a70	　ＳＣＭ３ＬＴ（Ｃ）Ｍ２／斉藤彰良	  SCM3LT (C) M2/Akiyoshi Saito
+ui	ui:0x9714c	「ＰＡＲＴＹ☆ＮＩＧＨＴ」	"PARTY☆NIGHT"
+ui	ui:0x97168	　　　　作詞：森　ユキ	        Lyrics: Yuki Mori
+ui	ui:0xfc314	店長	Manager
+ui	ui:0xfc31c	でじこ	Dejiko
+ui	ui:0xfc324	うさだ	Usada
+ui	ui:0xfc32c	ぷちこ	Puchiko
+ui	ui:0xfc334	ぴよこ	Piyoko
+ui	ui:0xfc33c	あかり	Akari
+ui	ui:0xfc344	－－－	---
+ui	ui:0xfc364	－－－－－－－－	--------
+ui	ui:0x11a69c	０	0
+ui	ui:0x11a6a0	山札%s	Deck %s
+ui	ui:0x11a738	使用山札　 %-s	Deck in Use  %-s
+ui	ui:0x11a758	名前  %-s	Name  %-s
+ui	ui:0x11a798	編集する	Edit
+ui	ui:0x11a7b4	コピー	Copy
+ui	ui:0x11a7d0	０	0
+ui	ui:0x11a7d4	お店%s	Shop %s
+ui	ui:0x11a86c	使用お店 %-s	Shop in Use %-s
+ui	ui:0x11a88c	名前  %-s	Name  %-s
+ui	ui:0x11a8c8	お店を見る	View Shop
+ui	ui:0x11a8e4	コピー	Copy
+ui	ui:0x11a8fc	お店拡張(棚6)	Expand Shop (6 Shelves)
+ui	ui:0x11a924	お店拡張(棚8)	Expand Shop (8 Shelves)
+ui	ui:0x11a94c	お店拡張(棚10)	Expand Shop (10 Shelves)
+ui	ui:0x1430f0	とおり	ways
+ui	ui:0x1432dc	人気%+d金額%+d	Pop%+d Funds%+d
+ui	ui:0x1432ec	人気%+d	Pop%+d
+ui	ui:0x1432f4	金額%+d	Funds%+d
+ui	ui:0x143340	　　　	KEEP
+ui	ui:0x143348	　　　　　　　	KEEP
+ui	ui:0x143370	よび+%d	Tout+%d
+ui	ui:0x143378	整と+%d	Tidy+%d
+ui	ui:0x143380	販売+%d	Sell+%d
+ui	ui:0x143388	会員+%d	Memb+%d
+ui	ui:0x1433c8	グッドヘルパー	Good Helper
+ui	ui:0x1433d8	ターボチャージ	Turbo Charge
+ui	ui:0x1433e8	オールランダー	All-Rounder
+ui	ui:0x1433f8	ロウルーレット	Low Roulette
+ui	ui:0x143408	ラッキースター	Lucky Star
+ui	ui:0x1453dc	仕事ｶ-ﾄﾞ	Job Card
+ui	ui:0x1453e8	おｼﾞｬﾏ	Nuisance
+ui	ui:0x1453fc	店長ｶ-ﾄﾞ	Manager Card
+ui	ui:0x145490	おｼﾞｬﾏ	Nuisance
+ui	ui:0x1454ac	←%d/%d→	←%d/%d→
+ui	ui:0x1456f8	よびこみ	Touting
+ui	ui:0x1458cc	人	ppl
+ui	ui:0x1458d0	回	times
+ui	ui:0x1458d4	残り	Left
+ui	ui:0x1458dc	日	days
+ui	ui:0x145970	←%d/%d→	←%d/%d→
+ui	ui:0x15d670	　　 %s	    %s
+ui	ui:0x15d678	%10d点	%10d pts
+ui	ui:0x15d690	%10s点	%10s pts
+ui	ui:0xaaff00	神様店長	God Manager
+ui	ui:0xab1158	でじこ大仏	Great Dejiko Buddha
+ui	ui:0xab1190	やすし＆きよし	Yasushi & Kiyoshi
+ui	ui:0xab1220	バレンタイン	Valentine's Day
+ui	ui:0xab1278	おやすみ	Day Off
+ui	ui:0xab140c	うさだヒカル	Hikaru Usada
+ui	ui:0xab1488	スーパーおもちゃん	Super Omochan
+ui	ui:0xab149c	あんころ堂	Ankorodo
+ui	ui:0xab14d4	海の家	Beach Hut
+ui	ui:0xab1508	ゲーマーズ	Gamers
+ui	ui:0xab1514	ブラックゲーマーズ	Black Gamers
+ui	ui:0xab154c	空	Sky
+ui	ui:0xab1550	黒	Black
+ui	ui:0xab1578	白	White
+ui	ui:0xab23b4	ゲーマーズ%s店	Gamers %s Store
+ui	ui:0xab2564	ザ・ゲーマーズ%s	The Gamers %s
+ui	ui:0xab258c	フラワーショップ%s	Flower Shop %s
+ui	ui:0xab25b0	花のマーケット%s	Flower Market %s
+ui	ui:0xab25fc	おもちゃの%s	%s Toys
+ui	ui:0xab2618	トイパーク%s	Toy Park %s
+ui	ui:0xab263c	おもちゃデパート%s	Toy Department Store %s
+ui	ui:0xab2678	ワンダー%sランド	Wonder %s Land
+ui	ui:0xab269c	ゲームパレス%s	Game Palace %s
+ui	ui:0xab26ac	ケーキ屋さん	Cake Shop
+ui	ui:0xab26bc	ケーキの%s	%s Cakes
+ui	ui:0xab26d4	お菓子工房%s	Sweets Workshop %s
+ui	ui:0xab26f4	パティスリー%s	Patisserie %s
+ui	ui:0xab2740	ＨＡＮＤＳ	HANDS
+ui	ui:0xab2a90	バラの花	Rose
+ui	ui:0xab2ae8	おもちゃのロボット	Toy Robot
+ui	ui:0xab2afc	だるまおとし	Daruma Otoshi
+ui	ui:0xab2b0c	おもちゃのピアノ	Toy Piano
+ui	ui:0xab2b2c	クリスマスケーキ	Christmas Cake
+ui	ui:0xab2b40	ぷちこ焼き	Puchiko-yaki
+ui	ui:0xab2ba0	猿の手	Monkey's Paw
+ui	ui:0xab2ba8	うねうねしたもの	Wiggly Thing
+ui	ui:0xab2bbc	ぴくぴくしたもの	Twitchy Thing
+ui	ui:0xab2bd0	ラッキースター	Lucky Star
+ui	ui:0xab2be0	アクエリアンエイジ	Aquarian Age
+ui	ui:0xab2bf4	ギャラクシーエンジェル	Galaxy Angel
+ui	ui:0xab2c0c	でじこミュニケーション	DigiCommunication
+ui	ui:0xab2c24	売れ残りケーキ	Leftover Cakes
+ui	ui:0xab2c34	でじこペンケース	Dejiko Pencil Case
+ui	ui:0xab2c48	ぷちこペンケース	Puchiko Pencil Case
+ui	ui:0xab2c5c	うさだペンケース	Usada Pencil Case
+ui	ui:0xab2c70	ぴよこペンケース	Piyoko Pencil Case
+ui	ui:0xab2c84	でじこ消しゴム	Dejiko Eraser
+ui	ui:0xab2c94	ぷちこ消しゴム	Puchiko Eraser
+ui	ui:0xab2ca4	うさだ消しゴム	Usada Eraser
+ui	ui:0xab2cb4	ぴよこ消しゴム	Piyoko Eraser
+ui	ui:0xab2cc4	でじこマグカップ	Dejiko Mug
+ui	ui:0xab2cd8	ぷちこマグカップ	Puchiko Mug
+ui	ui:0xab2cec	うさだマグカップ	Usada Mug
+ui	ui:0xab2d00	ぴよこマグカップ	Piyoko Mug
+ui	ui:0xab2d14	でじこバッジ	Dejiko Badge
+ui	ui:0xab2d24	ぷちこバッジ	Puchiko Badge
+ui	ui:0xab2d34	うさだバッジ	Usada Badge
+ui	ui:0xab2d44	ぴよこバッジ	Piyoko Badge
+ui	ui:0xab2d54	でじこポスター	Dejiko Poster
+ui	ui:0xab2d84	ぷちこポスター	Puchiko Poster
+ui	ui:0xab2db4	うさだポスター	Usada Poster
+ui	ui:0xab2de4	ぴよこポスター	Piyoko Poster
+ui	ui:0xab2e14	でじこぬいぐるみ	Dejiko Plush
+ui	ui:0xab2e48	ぷちこぬいぐるみ	Puchiko Plush
+ui	ui:0xab2e7c	うさだぬいぐるみ	Usada Plush
+ui	ui:0xab2eb0	ぴよこぬいぐるみ	Piyoko Plush
+ui	ui:0xab2ee4	でじこＴシャツ	Dejiko T-Shirt
+ui	ui:0xab2f10	ぷちこＴシャツ	Puchiko T-Shirt
+ui	ui:0xab2f3c	うさだＴシャツ	Usada T-Shirt
+ui	ui:0xab2f68	ぴよこＴシャツ	Piyoko T-Shirt
+ui	ui:0xab2f94	でじこ腕時計	Dejiko Watch
+ui	ui:0xab2fc0	ぷちこ腕時計	Puchiko Watch
+ui	ui:0xab2fec	うさだ腕時計	Usada Watch
+ui	ui:0xab3018	ぴよこ腕時計	Piyoko Watch
+ui	ui:0xab3044	でじこ人形	Dejiko Doll
+ui	ui:0xab3050	【ジャミング】	[Jamming]
+ui	ui:0xab3060	ぷちこ人形	Puchiko Doll
+ui	ui:0xab306c	【ターボチャージ】	[Turbo Charge]
+ui	ui:0xab3080	うさだ人形	Usada Doll
+ui	ui:0xab308c	【グッドヘルパー】	[Good Helper]
+ui	ui:0xab30a0	ゲマ人形	Gema Doll
+ui	ui:0xab30ac	【ロウルーレット】	[Low Roulette]
+ui	ui:0xab30c0	ぴよこ人形	Piyoko Doll
+ui	ui:0xab30cc	リク人形	Rik Doll
+ui	ui:0xab30d8	カイ人形	Ky Doll
+ui	ui:0xab30e4	【オールランダー】	[All-Rounder]
+ui	ui:0xab30f8	クウ人形	Coo Doll
+ui	ui:0xd33998	ゲーマーズ	Gamers
+ui	ui:0xd33d70	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd340c9	300万円かせぐ	Earn 3,000,000 yen
+ui	ui:0xd34ba0	ゲーマーズ	Gamers
+ui	ui:0xd34f70	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd352c0	クウ	Coo
+ui	ui:0xd352c5	500万円かせぐ	Earn 5,000,000 yen
+ui	ui:0xd352db	かせげ！	Earn!
+ui	ui:0xd35d94	ゲーマーズ	Gamers
+ui	ui:0xd36174	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd364c4	カイ	Ky
+ui	ui:0xd364c9	500万円かせぐ	Earn 5,000,000 yen
+ui	ui:0xd364df	かせげ！	Earn!
+ui	ui:0xd36fa0	ゲーマーズ	Gamers
+ui	ui:0xd37380	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd376d0	リク	Rik
+ui	ui:0xd376d5	500万円かせぐ	Earn 5,000,000 yen
+ui	ui:0xd376eb	かせげ！	Earn!
+ui	ui:0xd38194	ゲーマーズ	Gamers
+ui	ui:0xd38580	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd388d0	ＰＫＯ	PKO
+ui	ui:0xd388ef	かせげ！	Earn!
+ui	ui:0xd388f8	ゲーマーズ店員の仕事レベルを合計10以上にする	Raise Gamers staff's total job level to 10 or more
+ui	ui:0xd393dc	ゲーマーズ	Gamers
+ui	ui:0xd397e8	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd39b41	300万円かせぐ	Earn 3,000,000 yen
+ui	ui:0xd39b57	かせげ！	Earn!
+ui	ui:0xd39b60	相手より150万円多く稼ぐ	Earn 1,500,000 yen more than the rival
+ui	ui:0xd3a6e8	ゲーマーズ	Gamers
+ui	ui:0xd3aaec	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd3ae5b	かせげ！	Earn!
+ui	ui:0xd3b9d8	ゲーマーズ	Gamers
+ui	ui:0xd3bddc	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd3c12c	クリスマスケーキ	Christmas Cake
+ui	ui:0xd3c13d	客を3000人呼ぶ	Draw 3,000 customers
+ui	ui:0xd3c14c	3000人	3,000 customers
+ui	ui:0xd3cc34	ゲーマーズ	Gamers
+ui	ui:0xd3d03c	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd3d3b8	1000万円	10,000,000 yen
+ui	ui:0xd3d3c1	かせげ！	Earn!
+ui	ui:0xd3de8c	ゲーマーズ	Gamers
+ui	ui:0xd3e298	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd3e5e8	ぴくぴくしたもの	Twitchy Thing
+ui	ui:0xd3e608	1000万円	10,000,000 yen
+ui	ui:0xd3e611	かせげ！	Earn!
+ui	ui:0xd3f0e4	ゲーマーズ	Gamers
+ui	ui:0xd3f4e8	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd3f863	かせげ！	Earn!
+ui	ui:0xd3f86c	相手より500万円多く稼ぐ	Earn 5,000,000 yen more than the rival
+ui	ui:0xd40344	ゲーマーズ	Gamers
+ui	ui:0xd4074c	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd40abc	1000万円	10,000,000 yen
+ui	ui:0xd40ac5	かせげ！	Earn!
+ui	ui:0xd415ac	ゲーマーズ	Gamers
+ui	ui:0xd419b4	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd41d2b	かせげ！	Earn!
+ui	ui:0xd41d34	相手より500万円多く稼ぐ	Earn 5,000,000 yen more than the rival
+ui	ui:0xd42804	ゲーマーズ	Gamers
+ui	ui:0xd42c1c	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd43a58	ゲーマーズ	Gamers
+ui	ui:0xd43e80	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd441f0	2000万円	20,000,000 yen
+ui	ui:0xd441f9	かせげ！	Earn!
+ui	ui:0xd44eec	ゲーマーズ	Gamers
+ui	ui:0xd45630	2000万円	20,000,000 yen
+ui	ui:0xd45639	かせげ！	Earn!
+ui	ui:0xd45642	10日以内にクリアする	Clear within 10 days
+ui	ui:0xd46100	ゲーマーズ	Gamers
+ui	ui:0xd464e4	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd4685f	かせげ！	Earn!
+ui	ui:0xd47340	ゲーマーズ	Gamers
+ui	ui:0xd47720	正統ゲーマーズ	Orthodox Gamers
+ui	ui:0xd47a8c	2000万円	20,000,000 yen
+ui	ui:0xd47a95	かせげ！	Earn!
+ui	ui:0xd48620	ゲーマーズ	Gamers
+ui	ui:0xd48a00	正統ゲーマーズ	Orthodox Gamers
+ui	ui:0xd48d6a	10日で	In 10 days
+ui	ui:0xd48d71	より多くかせげ！	Earn more!
+ui	ui:0xd48d82	ゲーマーズ店員の仕事レベルを合計30以上にする	Raise Gamers staff's total job level to 30 or more
+ui	ui:0xd498f8	ゲーマーズ	Gamers
+ui	ui:0xd49cd8	正統ゲーマーズ	Orthodox Gamers
+ui	ui:0xd4a048	2000万円	20,000,000 yen
+ui	ui:0xd4a051	かせげ！	Earn!
+ui	ui:0xd4ab38	ゲーマーズ	Gamers
+ui	ui:0xd4af0c	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd4b25c	バレンタイン	Valentine's Day
+ui	ui:0xd4b278	1000万円	10,000,000 yen
+ui	ui:0xd4b281	かせげ！	Earn!
+ui	ui:0xd4bd80	ゲーマーズ	Gamers
+ui	ui:0xd4c16c	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd4c4dc	1000万円	10,000,000 yen
+ui	ui:0xd4c4e5	かせげ！	Earn!
+ui	ui:0xd4cfd8	ゲーマーズ	Gamers
+ui	ui:0xd4d3b0	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd4d722	10日で	In 10 days
+ui	ui:0xd4d729	より多くかせげ！	Earn more!
+ui	ui:0xd4d73a	ターボカードを6枚以上使う	Use 6 or more Turbo Cards
+ui	ui:0xd4e208	ゲーマーズ	Gamers
+ui	ui:0xd4e5e0	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd4e939	100万円かせぐ	Earn 1,000,000 yen
+ui	ui:0xd4e94f	かせげ！	Earn!
+ui	ui:0xd4f4c4	ゲーマーズ	Gamers
+ui	ui:0xd4f88c	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd4fbe7	一日で300万円かせぐ	Earn 3,000,000 yen in a day
+ui	ui:0xd506bc	ゲーマーズ	Gamers
+ui	ui:0xd50a7c	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd50dd7	1日でより多くかせぐ	Earn more in 1 day
+ui	ui:0xd50deb	1日で	In 1 day
+ui	ui:0xd50df1	より多くかせげ！	Earn more!
+ui	ui:0xd50e02	相手より50万円多く稼ぐ	Earn 500,000 yen more than the rival
+ui	ui:0xd5196c	ゲーマーズ	Gamers
+ui	ui:0xd51d3c	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd5208c	大寒波	Big Freeze
+ui	ui:0xd52093	7日でより多くかせぐ	Earn more in 7 days
+ui	ui:0xd520a7	7日で	In 7 days
+ui	ui:0xd520ad	より多くかせげ！	Earn more!
+ui	ui:0xd52c2c	ゲーマーズ	Gamers
+ui	ui:0xd53004	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd53354	帰り道	The Way Home
+ui	ui:0xd53373	かせげ！	Earn!
+ui	ui:0xd5337c	相手より2000万円多く稼ぐ	Earn 20,000,000 yen more than the rival
+ui	ui:0xd53e64	ゲーマーズ	Gamers
+ui	ui:0xd545db	かせげ！	Earn!
+ui	ui:0xd5512c	ゲーマーズ	Gamers
+ui	ui:0xd55508	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd55858	ぴよこにおまかせぴょ	Leave It to Piyoko, pyo
+ui	ui:0xd5587c	1000万円	10,000,000 yen
+ui	ui:0xd55885	かせげ！	Earn!
+ui	ui:0xd5635c	ゲーマーズ	Gamers
+ui	ui:0xd56774	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd56af2	10日で	In 10 days
+ui	ui:0xd56af9	より多くかせげ！	Earn more!
+ui	ui:0xd575bc	ゲーマーズ	Gamers
+ui	ui:0xd579a4	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd57d2f	かせげ！	Earn!
+ui	ui:0xd58804	ゲーマーズ	Gamers
+ui	ui:0xd58b98	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd58f1a	10日で	In 10 days
+ui	ui:0xd58f21	より多くかせげ！	Earn more!
+ui	ui:0xd58f32	相手より1000万円多く稼ぐ	Earn 10,000,000 yen more than the rival
+ui	ui:0xd59a28	ゲーマーズ	Gamers
+ui	ui:0xd59e00	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd5a150	激しい雨	Heavy Rain
+ui	ui:0xd5a159	300万円かせぐ	Earn 3,000,000 yen
+ui	ui:0xd5a16f	かせげ！	Earn!
+ui	ui:0xd5ad18	ゲーマーズ	Gamers
+ui	ui:0xd5b0f8	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd5b448	暑い日	Hot Day
+ui	ui:0xd5b467	かせげ！	Earn!
+ui	ui:0xd5b470	相手より500万円多く稼ぐ	Earn 5,000,000 yen more than the rival
+ui	ui:0xd5bff4	ゲーマーズ	Gamers
+ui	ui:0xd5c3c8	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd5c718	クリスマスケーキ	Christmas Cake
+ui	ui:0xd5c729	客を3000人呼ぶ	Draw 3,000 customers
+ui	ui:0xd5c738	3000人	3,000 customers
+ui	ui:0xd5c73f	客を呼べ！	Draw Customers!
+ui	ui:0xd5d234	ゲーマーズ	Gamers
+ui	ui:0xd5d614	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd5d964	売れ残ったケーキを投げ売れ！	Fire-sale the leftover cakes!
+ui	ui:0xd5d990	1000万円	10,000,000 yen
+ui	ui:0xd5d999	かせげ！	Earn!
+ui	ui:0xd5e484	ゲーマーズ	Gamers
+ui	ui:0xd5e868	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd5ebb8	ぴくぴくしたもの	Twitchy Thing
+ui	ui:0xd5ebd8	2000万円	20,000,000 yen
+ui	ui:0xd5ebe1	かせげ！	Earn!
+ui	ui:0xd5ebea	店長カードを7枚以上使う	Use 7 or more Manager Cards
+ui	ui:0xd5f764	ゲーマーズ	Gamers
+ui	ui:0xd5fb30	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd5fe80	ぴよこ	Piyoko
+ui	ui:0xd5fe9f	かせげ！	Earn!
+ui	ui:0xd61380	ゲーマーズ	Gamers
+ui	ui:0xd6175c	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd61aac	ミルフィーユ	Milfeulle
+ui	ui:0xd61ac8	1000万円	10,000,000 yen
+ui	ui:0xd61ad1	かせげ！	Earn!
+ui	ui:0xd6376c	ゲーマーズ	Gamers
+ui	ui:0xd63b4c	ゲーマーズ	Gamers
+ui	ui:0xd63eb7	かせげ！	Earn!
+ui	ui:0xd64e90	ゲーマーズ	Gamers
+ui	ui:0xd65224	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd65584	1000万円	10,000,000 yen
+ui	ui:0xd6558d	かせげ！	Earn!
+ui	ui:0xd66020	ゲーマーズ	Gamers
+ui	ui:0xd663bc	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd6671c	1000万円	10,000,000 yen
+ui	ui:0xd66725	かせげ！	Earn!
+ui	ui:0xd671b8	ゲーマーズ	Gamers
+ui	ui:0xd67554	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd678bf	より多くかせげ！	Earn more!
+ui	ui:0xd6835c	ゲーマーズ	Gamers
+ui	ui:0xd686f8	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd68a5b	かせげ！	Earn!
+ui	ui:0xd694e8	ゲーマーズ	Gamers
+ui	ui:0xd6987c	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd69bdc	5000万円	50,000,000 yen
+ui	ui:0xd69be5	かせげ！	Earn!
+ui	ui:0xd6a6a0	ゲーマーズ	Gamers
+ui	ui:0xd6aa5c	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd6adbf	かせげ！	Earn!
+ui	ui:0xd6b870	ゲーマーズ	Gamers
+ui	ui:0xd6bf5f	かせげ！	Earn!
+ui	ui:0xd6c9fc	ゲーマーズ	Gamers
+ui	ui:0xd6cda8	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd6d106	10万円	100,000 yen
+ui	ui:0xd6d10d	かせげ！	Earn!
+ui	ui:0xd6e508	ブラックゲーマーズ	Black Gamers
+ui	ui:0xd6e86b	かせげ！	Earn!
+ui	ui:0xd6fa07	一日で300人呼ぶ	Draw 300 customers in a day
+ui	ui:0xd717f4	でじこ屋	Dejiko Shop
+ui	ui:0xd71b84	うさだ屋	Usada Shop
+ui	ui:0xd71ee9	一日で300人呼ぶ	Draw 300 customers in a day
+ui	ui:0xd71ef9	300人	300 customers
+ui	ui:0xd71eff	一日で呼べ！	Draw them in a day!
+ui	ui:0xd738e8	でじこ屋	Dejiko Shop
+ui	ui:0xd73c78	うさだ屋	Usada Shop
+ui	ui:0xd73fd9	一日で300人呼ぶ	Draw 300 customers in a day
+ui	ui:0xd73fe9	300人	300 customers
+ui	ui:0xd73fef	一日で呼べ！	Draw them in a day!
+ui	ui:0xd757b4	でじこ屋	Dejiko Shop
+ui	ui:0xd75b4c	うさだ屋	Usada Shop
+ui	ui:0xd75eaf	一日で50万円かせぐ	Earn 500,000 yen in a day
+ui	ui:0xd75ec2	50万円	500,000 yen
+ui	ui:0xd75ec9	一日でかせげ！	Earn in a day!
+ui	ui:0xd7758c	でじこ屋	Dejiko Shop
+ui	ui:0xd77920	うさだ屋	Usada Shop
+ui	ui:0xd77c83	一日で150万円かせぐ	Earn 1,500,000 yen in a day
+ui	ui:0xd77c9f	一日でかせげ！	Earn in a day!
+ui	ui:0xd79298	でじこ屋	Dejiko Shop
+ui	ui:0xd7962c	うさだ屋	Usada Shop
+ui	ui:0xd79991	一日で150万円かせぐ	Earn 1,500,000 yen in a day
+ui	ui:0xd799a5	150万円	1,500,000 yen
+ui	ui:0xd799ad	一日でかせげ！	Earn in a day!
+ui	ui:0xd7b32c	でじこ屋	Dejiko Shop
+ui	ui:0xd7b6e4	うさだ屋	Usada Shop
+ui	ui:0xd7ba45	500万円かせぐ	Earn 5,000,000 yen
+ui	ui:0xd7ba5b	かせげ！	Earn!
 rec	rec:000	１００万円	1,000,000 yen
 rec	rec:001	売れ残りケーキ	Leftover Cakes
 rec	rec:002	猿の手	Monkey's Paw
@@ -5528,3 +5941,157 @@ cap	cap:346	うふふっ♡	Ufufu♥
 cap	cap:347	あのねぇ!	Listen here!
 cap	cap:348	ムキーッ!!	Grrr!!
 cap	cap:349	ふ～ん	Hmm~
+engine	0x11815c:8	…	...
+engine	0x11815c:64	…	...
+engine	0xd14d78:188	[ﾋﾞｯｸﾞｽﾀｰ]	[Big Star]
+engine	0xd15160:180	[ﾛｳﾙｰﾚｯﾄ]	[Low Roulette]
+engine	0xd1534c:12	ｶｲ=\nｼｭｳﾞｧｲﾂｧ-	Ky\nSchweitzer
+engine	0xd1534c:208	[ｵｰﾙﾗﾝﾀﾞｰ]	[All-Rounder]
+engine	0xd15508:200	[ﾀｰﾎﾞﾁｬｰｼﾞ]	[Turbo Charge]
+engine	0xd157ec:192	[ﾗｯｷ-ｽﾀ-]	[Lucky Star]
+engine	0xd15adc:14	ﾋﾟｮｺﾗ=\nｱﾅﾛ-ｸﾞ３世	Pyocola\nAnalogue III
+engine	0xd15c9c:210	[ﾀｰﾎﾞﾁｬｰｼﾞ]	[Turbo Charge]
+engine	0xd15e4c:12	ﾘｸ=\nﾊｲｾﾞﾝﾍﾞﾙｸ	Rik\nHeisenberg
+engine	0xd15e4c:192	[ｸﾞｯﾄﾞﾍﾙﾊﾟｰ]	[Good Helper]
+engine	0xd160cc:210	[ｸﾞｯﾄﾞﾍﾙﾊﾟｰ]	[Good Helper]
+engine	0xd16698:84	ﾌﾞﾛｯｺﾘ-	Broccoli
+engine	0xd16934:96	ｸﾘｽﾏｽｹｰｷ	Christmas Cake
+engine	0xd16ab8:164	[ﾛｳﾙｰﾚｯﾄ]	[Low Roulette]
+engine	0xd16b88:180	[ｵｰﾙﾗﾝﾀﾞｰ]	[All-Rounder]
+engine	0xd16c74:172	[ﾀｰﾎﾞﾁｬｰｼﾞ]	[Turbo Charge]
+engine	0xd16e34:178	[ﾀｰﾎﾞﾁｬｰｼﾞ]	[Turbo Charge]
+engine	0xd16f10:168	[ｸﾞｯﾄﾞﾍﾙﾊﾟｰ]	[Good Helper]
+engine	0xd16fec:174	[ｸﾞｯﾄﾞﾍﾙﾊﾟｰ]	[Good Helper]
+engine	0xd174d8:128	ｱｸｴﾘｱﾝｴｲｼﾞ	Aquarian Age
+engine	0xd17660:132	ｷﾞｬﾗｸｼ-ｴﾝｼﾞｪﾙ	Galaxy Angel
+engine	0xd18d64:52	？？？？よ？	It's ????, you know?
+engine	0xd18d64:72	「$0」よ	It's "$0"!
+engine	0xd1b388:942	…………	........
+engine	0xd1c644:2564	…………\n…………	........\n........
+engine	0xd1dd78:108	……	....
+engine	0xd1dd78:120	………	......
+engine	0xd1dd78:134	…………	........
+engine	0xd1e114:102	…………	........
+engine	0xd20598:612	………	......
+engine	0xd20598:2518	…………	........
+engine	0xd22334:852	……………………	................
+engine	0xd22334:2504	……………………	................
+engine	0xd22334:4348	…………………	..............
+engine	0xd22334:4636	…………………	..............
+engine	0xd22de4:20	…………………	..............
+engine	0xd22de4:42	…………………	..............
+engine	0xd235a4:2036	…………………	..............
+engine	0xd23f10:400	…………………	..............
+engine	0xd23f10:1250	…………………	..............
+engine	0xd23f10:1760	…………………	..............
+engine	0xd23f10:1846	…………………	..............
+engine	0xd23f10:2438	…………………	..............
+engine	0xd23f10:3462	…………………	..............
+engine	0xd246d8:1830	………	......
+engine	0xd246d8:1858	？？？	???
+engine	0xd24be0:28	？？？	???
+engine	0xd24f4c:22	………………\n………………\n………………\n………………\n………………	............\n............\n............\n............\n............
+engine	0xd24f4c:94	　　………………\n　　………………\n　　………………\n　　………………\n　　………………	  ............\n  ............\n  ............\n  ............\n  ............
+engine	0xd256d8:1566	…………………	..............
+engine	0xd261e0:1250	…………………	..............
+engine	0xd261e0:2246	…………………	..............
+engine	0xd26aec:1488	………	......
+engine	0xd26aec:1516	………	......
+engine	0xd26aec:1544	………	......
+engine	0xd26aec:1572	………	......
+engine	0xd26aec:3562	…………………	..............
+engine	0xd26aec:3766	…………………	..............
+engine	0xd277c8:3180	………………	............
+engine	0xd277c8:3402	………………	............
+engine	0xd277c8:4048	…………	........
+engine	0xd277c8:4100	う……	Ugh...
+engine	0xd28460:1802	…………\n…………	........\n........
+engine	0xd28460:1840	…………\n…………	........\n........
+engine	0xd28460:1878	…………\n…………	........\n........
+engine	0xd28460:1916	…………\n………！	........\n......!
+engine	0xd28460:1954	…………\n…………	........\n........
+engine	0xd28460:1992	…………\n………！	........\n......!
+engine	0xd2913c:36	………こ	......ko
+engine	0xd2913c:286	？？？	???
+engine	0xd2913c:1146	　【完】　	 [THE END]
+engine	0xd29650:306	…………	........
+engine	0xd29650:330	…………	........
+engine	0xd29650:728	…………	........
+engine	0xd29a08:108	……	....
+engine	0xd29a08:120	………	......
+engine	0xd29a08:134	…………	........
+engine	0xd29dac:102	…………	........
+engine	0xd2c1a8:300	…………！？	........!?
+engine	0xd2c1a8:332	…………	........
+engine	0xd303fc:134	……………………	................
+engine	0xd303fc:1120	「$0」しゃん…	"$0"...
+engine	0xd31d54:1094	『{c7}会員{/c}』『{c5}販売{/c}』『{c6}商品{/c}』\n『{c4}広告{/c}』…。\n仕事カードには４つのしゅ\nるいがあるゲマ。	"{c7}Members{/c}", "{c5}Selling{/c}", "{c6}Merchandise{/c}", "{c4}Advertising{/c}"... There are 4 kinds of Job Card, gema.
+engine	0xd31d54:1260	では、ためしに、でじこに\n『{c7}会員{/c}』をつけてみるゲマ。\n{c7}一番右のみどり色のカード{/c}\nゲマ。	So, as a test, let's attach "{c7}Members{/c}" to Dejiko, gema. It's the {c7}green card on the far right{/c}, gema.
+engine	0xd31d54:1524	それはちがうカードゲマ。\n『{c7}会員{/c}』って書いてある\nカードをえらんでＡボタン\nを押すゲマ！	That's the wrong card, gema. Choose the card that says "{c7}Members{/c}" and press the A Button, gema!
+engine	0xd31d54:1840	でじこに『{c7}会員{/c}』カードが\nついたゲマ！　\nでじこに「{c2}Lv1{/c}」って出て\nるゲマ。これで、でじこは\n『会員』の仕事をするゲマ！	The "{c7}Members{/c}" card is attached to Dejiko, gema! Dejiko shows "{c2}Lv1{/c}", gema. Now Dejiko will do the "Members" job, gema!
+engine	0xd31d54:1974	でじこにおまかせにょ。\n『{c7}会員{/c}』の仕事は、お店の\n会員をふやすことにょ。	Leave it to Dejiko, nyo. The "{c7}Members{/c}" job is to get the shop more Members, nyo.
+engine	0xd31d54:2236	たとえば、でじこに『{c7}会員{/c}\n』の仕事をもっとさせた\nかったら、でじこに『{c7}会員{/c}\n』のカードを２枚も３枚も\nつければいいゲマ！	For example, if you want Dejiko to do more of the "{c7}Members{/c}" job, just attach two or three "{c7}Members{/c}" cards to Dejiko, gema!
+engine	0xd31d54:2364	そうすれば、『{c7}会員{/c}』の仕\n事レベルがあがって、もっ\nともっとその仕事が上手に\nなるゲマ！	Then the "{c7}Members{/c}" job level goes up, and she gets better and better at that job, gema!
+engine	0xd31d54:2458	でじこに『{c7}会員{/c}』カードを\nもう１枚つけるといいかも\nしれないゲマ。	Maybe it'd be good to attach one more "{c7}Members{/c}" card to Dejiko, gema.
+engine	0xd31d54:2712	今回はとりあえずでじこに\nは『{c7}会員{/c}』をやらせてみる\nゲマ！	This time, let's just have Dejiko try "{c7}Members{/c}", gema!
+engine	0xd31d54:3774	そうそう、仕事カードは『\n{c7}会員{/c}』だけじゃないゲマ。\nその他の仕事も説明するゲ\nマ。	Oh yes, "{c7}Members{/c}" isn't the only Job Card, gema. I'll explain the other jobs too, gema.
+engine	0xd31d54:3862	『{c5}販売{/c}』をつかうと、お客\nさんがたくさん買い物する\nようになるゲマ！	Use "{c5}Selling{/c}" and customers will buy lots of things, gema!
+engine	0xd31d54:4130	そういうときは、『{c4}広告{/c}』\nをつかうゲマ！	At times like that, use "{c4}Advertising{/c}", gema!
+engine	0xd31d54:4308	『{c6}商品{/c}』は、なんと『{c4}広告{/c}\n』と『{c5}販売{/c}』をあわせた力\nがあるゲマ！　…でも、効\n果は半分しかないから、そ\nこは気をつけるゲマ。	"{c6}Merchandise{/c}" has the power of "{c4}Advertising{/c}" and "{c5}Selling{/c}" combined, gema! ...But its effect is only half, so be careful there, gema.
+engine	0xd31d54:4798	{c3}販売{/c}、{c3}店力{/c}、{c3}評判{/c}は、お店\nの売上がどれぐらいふえて\nいくのかを決める、とても\n大事な数字なんだゲマ。	{c3}Selling{/c}, {c3}Store Power{/c} and {c3}Reputation{/c} are very important numbers that decide how much the shop's sales grow, gema.
+engine	0xd31d54:4908	実は、仕事カードをつける\nと、{c3}販売{/c}、{c3}店力{/c}、{c3}評判{/c}のど\nれか上がっていくゲマ！	Actually, attaching Job Cards raises one of {c3}Selling{/c}, {c3}Store Power{/c} or {c3}Reputation{/c}, gema!
+engine	0xd31d54:4994	販売は、お客さん１人が払\nっていくお金のことゲマ。\n『{c5}販売{/c}』や『{c6}商品{/c}』の仕事\nをさせると増えてくゲマ。	Selling is the money each customer spends, gema. It goes up with the "{c5}Selling{/c}" and "{c6}Merchandise{/c}" jobs, gema.
+engine	0xd31d54:5104	{c3}店力{/c}と{c3}評判{/c}は、お客さんを\n集める力のことゲマ。	{c3}Store Power{/c} and {c3}Reputation{/c} are the power to draw customers, gema.
+engine	0xd31d54:5160	{c3}店力{/c}を上げるには『{c4}広告{/c}』\nの仕事、{c3}評判{/c}を上げるには\n『{c7}会員{/c}』の仕事をさせれば\nいいゲマ。	To raise {c3}Store Power{/c}, use the "{c4}Advertising{/c}" job; to raise {c3}Reputation{/c}, use the "{c7}Members{/c}" job, gema.
+engine	0xd31d54:5260	つまり、お客さんをたくさ\nん集めたい時には、『{c4}広告{/c}\n』と『{c7}会員{/c}』の仕事をさせ\nて{c3}店力{/c}と{c3}評判{/c}を上げればい\nいゲマ。	So when you want to draw lots of customers, use the "{c4}Advertising{/c}" and "{c7}Members{/c}" jobs to raise {c3}Store Power{/c} and {c3}Reputation{/c}, gema.
+engine	0xd31d54:5384	そして、『{c5}販売{/c}』の仕事を\nさせて{c3}販売{/c}を増やしていけ\nば、お客さんが少なくても\n売上が増えるゲマ。	And if you use the "{c5}Selling{/c}" job to raise {c3}Selling{/c}, sales grow even with few customers, gema.
+engine	0xd31d54:5716	お客さんをよく見てると、\n{c7}みどり色{/c}と{c5}あか色{/c}の人がい\nるゲマ。	If you watch the customers closely, there are {c7}green{/c} ones and {c5}red{/c} ones, gema.
+engine	0xd31d54:5786	{c7}みどり色のお客さん{/c}はこっ\nちのお店へ、{c5}赤色のお客さ\nん{/c}はぴよこのお店へ行くお\n客さんゲマ。	{c7}Green customers{/c} are headed for our shop, and {c5}red customers{/c} are headed for Piyoko's shop, gema.
+engine	0xd31d54:5884	だけど、こっちの{c3}店力{/c}と{c3}評\n判{/c}が、ぴよこのお店のより\nもすごく多いと、	But if our {c3}Store Power{/c} and {c3}Reputation{/c} are far higher than Piyoko's shop's,
+engine	0xd31d54:8502	{c5}一番右のピンク色のカード{/c}\nゲマ！	It's the {c5}pink card on the far right{/c}, gema!
+engine	0xd31d54:8838	店長カードを使うために外\nさなくちゃいけないカード\nの枚数のことを「{c2}コスト{/c}」\nというゲマ。	The number of cards you must remove to use a Manager Card is called its "{c2}Cost{/c}", gema.
+engine	0xd31d54:8934	『大セール』は{c2}コスト１{/c}だ\nから、仕事カードを１枚外\nすゲマ。	"Big Sale" is {c2}Cost 1{/c}, so remove 1 Job Card, gema.
+engine	0xd31d54:9600	ドクロが出ておそろしいこ\nとになってしまうことを\n「{c1}暴発（ぼうはつ）{/c}」と\nいうゲマ…！！	When a skull comes up and something terrible happens, that's called a "{c1}Backfire{/c}", gema...!!
+engine	0xd31d54:10260	たとえば、でじこが『{c7}会員{/c}\n』の仕事をしてて、レベル\nが３だったら、このカード\nをつけると、	For example, if Dejiko is doing the "{c7}Members{/c}" job at level 3 and you attach this card,
+engine	0xd31d54:10356	レベル３ｘ３＝９\nで、『{c7}会員{/c}』の仕事レベル\nが９になるゲマ！	Level 3 x 3 = 9, so the "{c7}Members{/c}" job level becomes 9, gema!
+engine	0xd31d54:10536	ターボカードは、\n『{c4}広告{/c}』『{c5}販売{/c}』『{c6}商品{/c}』\n『{c7}会員{/c}』の仕事カードにつ\nけることが出来るゲマ。	Turbo Cards can be attached to the "{c4}Advertising{/c}", "{c5}Selling{/c}", "{c6}Merchandise{/c}" and "{c7}Members{/c}" Job Cards, gema.
+engine	0xd31d54:11162	勝利条件は、\n{c5}先に売上を１０００万円\nにした方の勝ち{/c}ゲマ。	The victory condition: {c5}the first to reach 10,000,000 yen in sales wins{/c}, gema.
+engine	0xd31d54:11774	勝利条件は、\n{c5}先に売上を１０００万円\nにした方の勝ち{/c}ゲマ。	The victory condition: {c5}the first to reach 10,000,000 yen in sales wins{/c}, gema.
+engine	0xd624d8:708	………………………………	........................
+engine	0xd624d8:748	………………………………	........................
+engine	0xd624d8:4164	………………………………	........................
+engine	0xd624d8:6424	………………………………	........................
+engine	0xd624d8:7368	…………………………	....................
+engine	0xd624d8:7404	…………………………	....................
+engine	0xd624d8:7440	…………………………	....................
+engine	0xd624d8:7600	…………………………	....................
+engine	0xd647d0:488	………………………………	........................
+engine	0xd647d0:528	………………………………	........................
+engine	0xd647d0:2054	………………………………	........................
+engine	0xd647d0:2094	………………………………	........................
+engine	0xd704fc:936	………………………………	........................
+engine	0xd704fc:976	………………………………	........................
+engine	0xd704fc:1338	………………………………	........................
+engine	0xd704fc:1370	………………………………\n………………………………	........................\n........................
+engine	0xd704fc:1426	………………………………\n………………………………\n………………………………	........................\n........................\n........................
+engine	0xd704fc:3044	………………………………	........................
+engine	0xd704fc:3644	………………………………	........................
+engine	0xd704fc:7448	……………………	................
+engine	0xd704fc:7814	…………………！？	..............!?
+engine	0xd704fc:7848	………………………………	........................
+engine	0xd2f428:14	$0は、何ゲマ！	What's "$0" supposed to be, gema?!
+engine	0xd2f428:66	$0は、ちがう言葉にするゲマ！	Change "$0" to a different word, gema!
+engine	0xd2f428:128	これまでの店長さんのおもいでを、残しておくゲマ？	Shall I keep your memories as Manager so far, gema?
+engine	0xd2f428:184	残す\n消してしまう！	Keep\nErase it!
+engine	0xd2f428:220	ほ、ほんとうに思い出をぜんぶ消してしまっていいゲマ！？	Y-you really want to erase all your memories, gema!?
+engine	0xd2f428:282	やっぱり残す\n消す！！	Keep after all\nErase!!
+engine	0xd2f428:320	これまでの店長さんの思い出は、全部なくなってしまったゲマ…	All your memories as Manager are gone, gema...
+engine	0xd2f428:402	店長さん、なんてこと言うゲマ！	Manager, what are you saying, gema!
+engine	0xd2f428:488	『りれきしょ』を作るゲマ	Let's make your "Resume", gema
+engine	0xd2f428:524	名前を教えてほしいゲマ	Tell me your name, gema
+engine	0xd2f428:556	誕生日を教えてほしいゲマ	Tell me your birthday, gema
+engine	0xd2f428:588	血液型を教えてほしいゲマ	Tell me your blood type, gema
+engine	0xd2f428:620	好きな食べ物を教えてほしいゲマ	Tell me your favorite food, gema
+engine	0xd2f428:660	好きな動物を教えてほしいゲマ	Tell me your favorite animal, gema
+engine	0xd2f428:696	そんけいする人を教えてほしいゲマ	Tell me who you look up to, gema
+engine	0xd2f428:736	入力はおわりゲマ？	Are you done entering, gema?

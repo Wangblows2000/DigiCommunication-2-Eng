@@ -1,0 +1,11 @@
+ui:0xaaff00	Important	God Manager	神様店長: dialogue says "God Manager"; pairs with ビンボー神店長 "Poverty God Manager" in same title list
+ui:0xab2ba8	Important	Wiggly Thing	うねうねしたもの: other goods label/desc use "Wiggly Thing"
+ui:0xab2c24	Important	Leftover Cakes	売れ残りケーキ: identical JA elsewhere = "Leftover Cakes"
+ui:0xab2c34	Important	Dejiko Pencil Case	ペンケース: other goods labels use "Pencil Case" (shorten all if width tight)
+ui:0xab2c48	Important	Puchiko Pencil Case	ペンケース: other goods labels use "Pencil Case" (shorten all if width tight)
+ui:0xab2c5c	Important	Usada Pencil Case	ペンケース: other goods labels use "Pencil Case" (shorten all if width tight)
+ui:0xab2c70	Important	Piyoko Pencil Case	ペンケース: other goods labels use "Pencil Case" (shorten all if width tight)
+ui:0xab2e14	Minor	Dejiko Plush	ぬいぐるみ: other goods labels use "Plush"
+ui:0xab2e48	Minor	Puchiko Plush	ぬいぐるみ: other goods labels use "Plush"
+ui:0xab2e7c	Minor	Usada Plush	ぬいぐるみ: other goods labels use "Plush"
+ui:0xab2eb0	Minor	Piyoko Plush	ぬいぐるみ: other goods labels use "Plush"
