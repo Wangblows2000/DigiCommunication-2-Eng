@@ -35,12 +35,48 @@ def apply(rom: bytearray, orig: bytes, arena, marker: bool = False, strict: bool
     en = load_en()
     inplace = moved = kept = 0
     fails = []
+    merged = 0
     for u in ui:
+        if u.get("in_mcm") or u.get("part_of"):
+            merged += 1  # owned by the script rebuild / by the entry that starts the run
+            continue
         s = en.get(u["id"], "")
         if not s.strip() or s.strip() == "KEEP":
             kept += 1
             continue
         o = u["offset"]
+        if "head" in u:
+            # the pointer targets an earlier byte of the same string: relocate the whole run
+            h = u["head"]
+            whole = en.get(f"ui:{h:#x}")
+            if whole is None:
+                pre = bytes(orig[h:o])
+                if any(b >= 0x80 for b in pre):
+                    fails.append(f"{u['id']}: Japanese head {u['head_ja']!r} at {h:#x} needs a "
+                                 f"whole-string line ui:{h:#x}")
+                    continue
+                whole = pre.decode("ascii") + s
+            try:
+                raw = fit.encode(fit.normalize(whole))
+            except fit.FitError as e:
+                fails.append(f"{u['id']}: {e}")
+                continue
+            if len(raw) <= o - h + u["limit"]:
+                rom[h:o + u["limit"] + 1] = raw + bytes(o + u["limit"] + 1 - h - len(raw))
+                inplace += 1
+                continue
+            at = arena.take(len(raw) + 1)
+            if at + len(raw) + 1 > len(rom):
+                rom.extend(bytes(at + len(raw) + 1 - len(rom)))
+            rom[at:at + len(raw) + 1] = raw + b"\0"
+            for p in u["head_pointers"]:
+                p = int(p, 16)
+                if struct.unpack_from("<I", rom, p)[0] != 0x08000000 + h:
+                    fails.append(f"{u['id']}: pointer at {p:#x} changed")
+                    continue
+                struct.pack_into("<I", rom, p, 0x08000000 + at)
+            moved += 1
+            continue
         cur = bytes(rom[o:o + u["bytes"]])
         if cur != orig[o:o + u["bytes"]]:
             fails.append(f"{u['id']}: bytes changed by an earlier step")
@@ -69,7 +105,7 @@ def apply(rom: bytearray, orig: bytes, arena, marker: bool = False, strict: bool
             fails.append(f"{u['id']}: {len(raw)} bytes > in-place limit {u['limit']} and no pointer "
                          f"({s!r})")
     out = [f"ui strings: in place {inplace}, relocated {moved}, kept Japanese {kept}, "
-           f"problems {len(fails)}"]
+           f"merged {merged}, problems {len(fails)}"]
     out += [f"  UI OVERFLOW {f}" for f in fails]
     if strict and fails:
         raise SystemExit("BUILD FAILED: UI string overflow")

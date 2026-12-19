@@ -1,0 +1,29 @@
+# Cold boot -> opening -> name entry -> first shop day -> past "Did you understand?" -> day 2 card phase.
+# The choice needs a direction first: LEFT = はい (yes), RIGHT = いいえ (explanation again).
+# Plain A at the choice does nothing (the old engine_tour stall). Run from an output dir:
+#   ../../../../tools/gbarun/gbarun ../../../../build/nyo_en.gba < ../../../../tools/qa/battle_tour.txt
+# In the card phase: SELECT shows the mission goal banner; SELECT then A opens the character
+# detail window (docs/re/boxes.md detail20). The last steps below do not land in the card phase
+# yet (09 is the day-1 street); proofs used work/qa/engine3/long/s1025.state (mash route).
+wait 300
+mash A 13 60
+mash A 19 40
+mash A 3 50
+wait 60
+mash A 3 30
+shot 05_name_entry.png
+tap START 40
+tap A 60
+mash A 44 40
+shot 07_shop.png
+mash A 210 40
+shot 08_understand_choice.png
+tap LEFT 20
+mash A 180 40
+shot 09_day2.png
+save day2.state
+tap SEL 40
+shot 10_mission_goal.png
+tap A 10
+wait 60
+shot 11_detail_window.png

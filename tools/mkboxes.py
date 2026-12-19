@@ -23,6 +23,10 @@ CONTEXTS = {
     "card18": {"width": 18, "lines": 6, "note": "card effect text (job/manager cards)"},
     "talk20": {"width": 20, "lines": 6, "note": "mission talk / goods description"},
     "wide24": {"width": 24, "lines": 6, "note": "tutorial and minigame window"},
+    "detail20": {"width": 20, "lines": 5, "hard": True, "max_bytes": 74,
+                 "note": "character/card detail window (SELECT, A in the card phase): measured "
+                         "20 digits = 120 px per line, 5 lines; a 6th draws past the frame, 7+ or "
+                         "a 3-line name label corrupt the screen (docs/re/boxes.md)"},
 }
 BY_W = {12: "name12", 16: "bubble16", 18: "card18", 20: "talk20", 24: "wide24"}
 # measured in the emulator (record -> context); wins over the guess
@@ -80,6 +84,8 @@ def main():
                 ids[l["id"]] = "name12"
             elif bw:
                 ids[l["id"]] = BY_W[snap(max(bw))] if max(bw) > 12 else "card18"
+                if ids[l["id"]] == "talk20":
+                    ids[l["id"]] = "detail20"  # measured: 0xd14fbc:40/:120
     out = {"default": "bubble16", "contexts": CONTEXTS, "records": records, "ids": ids}
     (ROOT / "text/boxes.json").write_text(json.dumps(out, indent=1) + "\n", "utf-8")
     print(Counter(records.values()), Counter(ids.values()))

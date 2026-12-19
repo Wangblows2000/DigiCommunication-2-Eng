@@ -39,8 +39,9 @@ ROM_PATH = ROOT / "rom" / "DigiCommunication Nyo - Datou! Black Gemagema Dan (Ja
 ROM_SHA1 = "177a4d01a88a512cbc8dc5927b55999169359bbc"
 ROM_BASE = 0x08000000
 # free space for text (graphics owns 0x1800000..0x1FFFFFF, docs/graphics-brief.md)
-# 0xFC0000..0xFC0100 holds the VWF hook (tools/vwf.py)
-FREE = [(0xFC0100, 0x1000000), (0x1000000, 0x1800000)]
+# 0xFC0000..0xFC0100 holds the VWF hook (tools/vwf.py), 0xFC0100..0xFC1000 the Latin name entry
+# (tools/nameentry.py: hook, relocated 8x8 grid font, kana grid copy) up to 0xFC1400
+FREE = [(0xFC1400, 0x1000000), (0x1000000, 0x1800000)]
 
 H6X12 = 0xDD58E0
 H5X10 = 0xDD514C
@@ -300,6 +301,8 @@ def main():
     if fit.VWF:
         import vwf
         print(vwf.apply(rom))
+    import nameentry
+    print(nameentry.apply(rom))
     known, en, rec_en = load_sources()
     for extra in a.extra or []:  # test overrides: id<TAB>text
         for ln in Path(extra).read_text("utf-8").splitlines():

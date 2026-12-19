@@ -1518,20 +1518,6 @@
   "font": "unknown"
  },
  {
-  "id": "ui:0x9679c",
-  "offset": 616348,
-  "ja": "沢城　みゆき",
-  "bytes": 20,
-  "limit": 23,
-  "pointers": [
-   "0x96f18",
-   "0x975fc",
-   "0x97c6c",
-   "0x982f0"
-  ],
-  "font": "unknown"
- },
- {
   "id": "ui:0x967bc",
   "offset": 616380,
   "ja": "　　　　亀井　芳子",
@@ -1549,20 +1535,6 @@
   "id": "ui:0x967ec",
   "offset": 616428,
   "ja": "　　　　林原　めぐみ",
-  "bytes": 20,
-  "limit": 23,
-  "pointers": [
-   "0x96f30",
-   "0x97614",
-   "0x97c84",
-   "0x98308"
-  ],
-  "font": "unknown"
- },
- {
-  "id": "ui:0x967ec",
-  "offset": 616428,
-  "ja": "林原　めぐみ",
   "bytes": 20,
   "limit": 23,
   "pointers": [
@@ -2005,7 +1977,9 @@
   "ja": "この山札にする　",
   "bytes": 16,
   "limit": 19,
-  "pointers": [],
+  "pointers": [
+   "0x11a788"
+  ],
   "font": "unknown"
  },
  {
@@ -2048,7 +2022,12 @@
   "bytes": 12,
   "limit": 13,
   "pointers": [],
-  "font": "unknown"
+  "font": "unknown",
+  "head": 1157468,
+  "head_ja": "お店を棚10",
+  "head_pointers": [
+   "0x11a990"
+  ]
  },
  {
   "id": "ui:0x1433b8",
@@ -2134,7 +2113,12 @@
   "bytes": 20,
   "limit": 20,
   "pointers": [],
-  "font": "unknown"
+  "font": "unknown",
+  "head": 1333324,
+  "head_ja": "%d",
+  "head_pointers": [
+   "0x8ff0c"
+  ]
  },
  {
   "id": "ui:0x14586a",
@@ -2143,7 +2127,12 @@
   "bytes": 22,
   "limit": 23,
   "pointers": [],
-  "font": "unknown"
+  "font": "unknown",
+  "head": 1333352,
+  "head_ja": "%d",
+  "head_pointers": [
+   "0x8fdbc"
+  ]
  },
  {
   "id": "ui:0x15bde0",
@@ -3905,7 +3894,8 @@
   "bytes": 13,
   "limit": 13,
   "pointers": [],
-  "font": "unknown"
+  "font": "unknown",
+  "in_mcm": true
  },
  {
   "id": "ui:0xd340c0",
@@ -3913,7 +3903,9 @@
   "ja": "ＢＧ団員",
   "bytes": 8,
   "limit": 8,
-  "pointers": [],
+  "pointers": [
+   "0xd340ac"
+  ],
   "font": "unknown"
  },
  {
@@ -3922,7 +3914,9 @@
   "ja": "かせげ！",
   "bytes": 8,
   "limit": 8,
-  "pointers": [],
+  "pointers": [
+   "0xd340b8"
+  ],
   "font": "unknown"
  },
  {
@@ -3931,7 +3925,9 @@
   "ja": "ゲーマーズ店員の仕事レベルを合計",
   "bytes": 43,
   "limit": 43,
-  "pointers": [],
+  "pointers": [
+   "0xd340bc"
+  ],
   "font": "unknown"
  },
  {
@@ -3941,7 +3937,12 @@
   "bytes": 12,
   "limit": 15,
   "pointers": [],
-  "font": "unknown"
+  "font": "unknown",
+  "head": 13849316,
+  "head_ja": "相手より150",
+  "head_pointers": [
+   "0xd352bc"
+  ]
  },
  {
   "id": "ui:0xd364e8",
@@ -3949,7 +3950,9 @@
   "ja": "１日の間、相手のお店にお客さんを入れない",
   "bytes": 40,
   "limit": 43,
-  "pointers": [],
+  "pointers": [
+   "0xd364c0"
+  ],
   "font": "unknown"
  },
  {
@@ -3959,7 +3962,12 @@
   "bytes": 18,
   "limit": 19,
   "pointers": [],
-  "font": "unknown"
+  "font": "unknown",
+  "head": 13858548,
+  "head_ja": "4",
+  "head_pointers": [
+   "0xd376cc"
+  ]
  },
  {
   "id": "ui:0xd39b38",
@@ -3967,7 +3975,9 @@
   "ja": "激しい雨",
   "bytes": 8,
   "limit": 8,
-  "pointers": [],
+  "pointers": [
+   "0xd39b24"
+  ],
   "font": "unknown"
  },
  {
@@ -3976,7 +3986,9 @@
   "ja": "暑い日",
   "bytes": 6,
   "limit": 6,
-  "pointers": [],
+  "pointers": [
+   "0xd3ae28"
+  ],
   "font": "unknown"
  },
  {
@@ -3985,7 +3997,9 @@
   "ja": "客を呼べ！",
   "bytes": 10,
   "limit": 10,
-  "pointers": [],
+  "pointers": [
+   "0xd3c124"
+  ],
   "font": "unknown"
  },
  {
@@ -3994,7 +4008,9 @@
   "ja": "店長カードを使い、暴発させる",
   "bytes": 28,
   "limit": 31,
-  "pointers": [],
+  "pointers": [
+   "0xd3c128"
+  ],
   "font": "unknown"
  },
  {
@@ -4003,7 +4019,9 @@
   "ja": "売れ残ったケーキを投げ売れ！",
   "bytes": 28,
   "limit": 28,
-  "pointers": [],
+  "pointers": [
+   "0xd3d378"
+  ],
   "font": "unknown"
  },
  {
@@ -4012,7 +4030,9 @@
   "ja": "相手を破産させる",
   "bytes": 16,
   "limit": 19,
-  "pointers": [],
+  "pointers": [
+   "0xd3d388"
+  ],
   "font": "unknown"
  },
  {
@@ -4021,7 +4041,9 @@
   "ja": "よびこみをつけたゲーマーズ店員の仕事レベルを",
   "bytes": 55,
   "limit": 55,
-  "pointers": [],
+  "pointers": [
+   "0xd3e5e4"
+  ],
   "font": "unknown"
  },
  {
@@ -4030,7 +4052,9 @@
   "ja": "でじこ、へこたれる",
   "bytes": 18,
   "limit": 18,
-  "pointers": [],
+  "pointers": [
+   "0xd3f824"
+  ],
   "font": "unknown"
  },
  {
@@ -4039,7 +4063,9 @@
   "ja": "ぷちこ焼きを売れ",
   "bytes": 16,
   "limit": 16,
-  "pointers": [],
+  "pointers": [
+   "0xd40a88"
+  ],
   "font": "unknown"
  },
  {
@@ -4049,7 +4075,12 @@
   "bytes": 48,
   "limit": 51,
   "pointers": [],
-  "font": "unknown"
+  "font": "unknown",
+  "head": 13896398,
+  "head_ja": "3",
+  "head_pointers": [
+   "0xd40a98"
+  ]
  },
  {
   "id": "ui:0xd41d04",
@@ -4057,7 +4088,9 @@
   "ja": "うさだときよし",
   "bytes": 14,
   "limit": 14,
-  "pointers": [],
+  "pointers": [
+   "0xd41cf0"
+  ],
   "font": "unknown"
  },
  {
@@ -4066,7 +4099,9 @@
   "ja": "お店に置く物",
   "bytes": 12,
   "limit": 12,
-  "pointers": [],
+  "pointers": [
+   "0xd42f58"
+  ],
   "font": "unknown"
  },
  {
@@ -4076,7 +4111,12 @@
   "bytes": 18,
   "limit": 18,
   "pointers": [],
-  "font": "unknown"
+  "font": "unknown",
+  "head": 13905785,
+  "head_ja": "7",
+  "head_pointers": [
+   "0xd42f5c"
+  ]
  },
  {
   "id": "ui:0xd42f93",
@@ -4084,7 +4124,9 @@
   "ja": "より多くかせげ！",
   "bytes": 16,
   "limit": 16,
-  "pointers": [],
+  "pointers": [
+   "0xd42f64"
+  ],
   "font": "unknown"
  },
  {
@@ -4093,7 +4135,9 @@
   "ja": "ターボカードを一度も使わずにクリアする",
   "bytes": 38,
   "limit": 39,
-  "pointers": [],
+  "pointers": [
+   "0xd42f68"
+  ],
   "font": "unknown"
  },
  {
@@ -4102,7 +4146,9 @@
   "ja": "負けられない戦い",
   "bytes": 16,
   "limit": 16,
-  "pointers": [],
+  "pointers": [
+   "0xd441bc"
+  ],
   "font": "unknown"
  },
  {
@@ -4112,7 +4158,12 @@
   "bytes": 18,
   "limit": 19,
   "pointers": [],
-  "font": "unknown"
+  "font": "unknown",
+  "head": 13910530,
+  "head_ja": "ルーレットを3",
+  "head_pointers": [
+   "0xd441cc"
+  ]
  },
  {
   "id": "ui:0xd452c4",
@@ -4120,7 +4171,9 @@
   "ja": "正統ゲーマーズ",
   "bytes": 14,
   "limit": 15,
-  "pointers": [],
+  "pointers": [
+   "0xd452c0"
+  ],
   "font": "unknown"
  },
  {
@@ -4129,7 +4182,9 @@
   "ja": "ニセでじこ登場！",
   "bytes": 16,
   "limit": 16,
-  "pointers": [],
+  "pointers": [
+   "0xd455fc"
+  ],
   "font": "unknown"
  },
  {
@@ -4138,7 +4193,9 @@
   "ja": "ニセモノはお前だ！",
   "bytes": 18,
   "limit": 18,
-  "pointers": [],
+  "pointers": [
+   "0xd46820"
+  ],
   "font": "unknown"
  },
  {
@@ -4148,7 +4205,12 @@
   "bytes": 20,
   "limit": 23,
   "pointers": [],
-  "font": "unknown"
+  "font": "unknown",
+  "head": 13920360,
+  "head_ja": "１日で1000",
+  "head_pointers": [
+   "0xd46830"
+  ]
  },
  {
   "id": "ui:0xd47a6c",
@@ -4156,7 +4218,9 @@
   "ja": "出現！でじこ大仏",
   "bytes": 16,
   "limit": 16,
-  "pointers": [],
+  "pointers": [
+   "0xd47a58"
+  ],
   "font": "unknown"
  },
  {
@@ -4165,7 +4229,9 @@
   "ja": "会員をつけたゲーマーズ店員の仕事レベルを",
   "bytes": 51,
   "limit": 51,
-  "pointers": [],
+  "pointers": [
+   "0xd47a68"
+  ],
   "font": "unknown"
  },
  {
@@ -4174,7 +4240,9 @@
   "ja": "戦うロボ",
   "bytes": 8,
   "limit": 8,
-  "pointers": [],
+  "pointers": [
+   "0xd48d38"
+  ],
   "font": "unknown"
  },
  {
@@ -4183,7 +4251,9 @@
   "ja": "ニセモノをやっつけろ",
   "bytes": 20,
   "limit": 20,
-  "pointers": [],
+  "pointers": [
+   "0xd4a010"
+  ],
   "font": "unknown"
  },
  {
@@ -4193,7 +4263,12 @@
   "bytes": 36,
   "limit": 39,
   "pointers": [],
-  "font": "unknown"
+  "font": "unknown",
+  "head": 13934682,
+  "head_ja": "2",
+  "head_pointers": [
+   "0xd4a020"
+  ]
  },
  {
   "id": "ui:0xd4b28a",
@@ -4201,7 +4276,9 @@
   "ja": "整とんをつけたゲーマーズ店員の仕事レベルを",
   "bytes": 53,
   "limit": 55,
-  "pointers": [],
+  "pointers": [
+   "0xd4b258"
+  ],
   "font": "unknown"
  },
  {
@@ -4210,7 +4287,9 @@
   "ja": "チョコの逆うらみ",
   "bytes": 16,
   "limit": 16,
-  "pointers": [],
+  "pointers": [
+   "0xd4c4a8"
+  ],
   "font": "unknown"
  },
  {
@@ -4219,7 +4298,9 @@
   "ja": "両方のお店についた仕事カードの合計枚数が",
   "bytes": 52,
   "limit": 55,
-  "pointers": [],
+  "pointers": [
+   "0xd4c4b8"
+  ],
   "font": "unknown"
  },
  {
@@ -4228,7 +4309,9 @@
   "ja": "残された人々",
   "bytes": 12,
   "limit": 12,
-  "pointers": [],
+  "pointers": [
+   "0xd4d6ec"
+  ],
   "font": "unknown"
  },
  {
@@ -4237,7 +4320,9 @@
   "ja": "新しい家",
   "bytes": 8,
   "limit": 8,
-  "pointers": [],
+  "pointers": [
+   "0xd4e91c"
+  ],
   "font": "unknown"
  },
  {
@@ -4246,7 +4331,9 @@
   "ja": "仕事カードを一度も使わずにクリアする",
   "bytes": 36,
   "limit": 39,
-  "pointers": [],
+  "pointers": [
+   "0xd4e92c"
+  ],
   "font": "unknown"
  },
  {
@@ -4255,7 +4342,9 @@
   "ja": "夏の日差し",
   "bytes": 10,
   "limit": 10,
-  "pointers": [],
+  "pointers": [
+   "0xd4fbc8"
+  ],
   "font": "unknown"
  },
  {
@@ -4264,7 +4353,9 @@
   "ja": "一日でかせげ！",
   "bytes": 14,
   "limit": 14,
-  "pointers": [],
+  "pointers": [
+   "0xd4fbd4"
+  ],
   "font": "unknown"
  },
  {
@@ -4273,7 +4364,9 @@
   "ja": "１日に店長カードを",
   "bytes": 29,
   "limit": 31,
-  "pointers": [],
+  "pointers": [
+   "0xd4fbd8"
+  ],
   "font": "unknown"
  },
  {
@@ -4282,7 +4375,9 @@
   "ja": "夏の終わり",
   "bytes": 10,
   "limit": 10,
-  "pointers": [],
+  "pointers": [
+   "0xd50db8"
+  ],
   "font": "unknown"
  },
  {
@@ -4292,7 +4387,12 @@
   "bytes": 26,
   "limit": 27,
   "pointers": [],
-  "font": "unknown"
+  "font": "unknown",
+  "head": 13967550,
+  "head_ja": "ルーレットを5",
+  "head_pointers": [
+   "0xd52088"
+  ]
  },
  {
   "id": "ui:0xd54258",
@@ -4300,7 +4400,9 @@
   "ja": "真・正統ゲーマーズ",
   "bytes": 18,
   "limit": 19,
-  "pointers": [],
+  "pointers": [
+   "0xd54254"
+  ],
   "font": "unknown"
  },
  {
@@ -4309,7 +4411,9 @@
   "ja": "母よ、やっぱりあなたは強かった！",
   "bytes": 32,
   "limit": 32,
-  "pointers": [],
+  "pointers": [
+   "0xd54594"
+  ],
   "font": "unknown"
  },
  {
@@ -4319,7 +4423,12 @@
   "bytes": 18,
   "limit": 19,
   "pointers": [],
-  "font": "unknown"
+  "font": "unknown",
+  "head": 13981838,
+  "head_ja": "相手と4",
+  "head_pointers": [
+   "0xd55854"
+  ]
  },
  {
   "id": "ui:0xd56ac4",
@@ -4327,7 +4436,9 @@
   "ja": "おわり　そして　はじまり",
   "bytes": 24,
   "limit": 24,
-  "pointers": [],
+  "pointers": [
+   "0xd56ab0"
+  ],
   "font": "unknown"
  },
  {
@@ -4336,7 +4447,9 @@
   "ja": "相手の店員が一人も仕事をしなくする",
   "bytes": 34,
   "limit": 35,
-  "pointers": [],
+  "pointers": [
+   "0xd56ac0"
+  ],
   "font": "unknown"
  },
  {
@@ -4345,7 +4458,9 @@
   "ja": "でじこの本当の戦いはこれからにょ！",
   "bytes": 34,
   "limit": 34,
-  "pointers": [],
+  "pointers": [
+   "0xd57ce0"
+  ],
   "font": "unknown"
  },
  {
@@ -4354,7 +4469,9 @@
   "ja": "呪いが暴発した状態で、店長カードを",
   "bytes": 45,
   "limit": 47,
-  "pointers": [],
+  "pointers": [
+   "0xd57cf0"
+  ],
   "font": "unknown"
  },
  {
@@ -4363,7 +4480,9 @@
   "ja": "でじこ・イン・ワンダーランド",
   "bytes": 28,
   "limit": 28,
-  "pointers": [],
+  "pointers": [
+   "0xd58ed4"
+  ],
   "font": "unknown"
  },
  {
@@ -4372,7 +4491,9 @@
   "ja": "さぼりカードを",
   "bytes": 25,
   "limit": 27,
-  "pointers": [],
+  "pointers": [
+   "0xd5a14c"
+  ],
   "font": "unknown"
  },
  {
@@ -4381,7 +4502,9 @@
   "ja": "相手より人気が無い状態でクリアする",
   "bytes": 34,
   "limit": 35,
-  "pointers": [],
+  "pointers": [
+   "0xd5c714"
+  ],
   "font": "unknown"
  },
  {
@@ -4390,7 +4513,9 @@
   "ja": "販売をつけたゲーマーズ店員の仕事レベルを",
   "bytes": 51,
   "limit": 51,
-  "pointers": [],
+  "pointers": [
+   "0xd5d960"
+  ],
   "font": "unknown"
  },
  {
@@ -4399,7 +4524,9 @@
   "ja": "店長カードを使うのは３枚以内",
   "bytes": 28,
   "limit": 31,
-  "pointers": [],
+  "pointers": [
+   "0xd5fe7c"
+  ],
   "font": "unknown"
  },
  {
@@ -4408,7 +4535,9 @@
   "ja": "客いれかえ、返品、ぶんどり、１００万円、",
   "bytes": 64,
   "limit": 67,
-  "pointers": [],
+  "pointers": [
+   "0xd61aa8"
+  ],
   "font": "unknown"
  },
  {
@@ -4418,7 +4547,8 @@
   "bytes": 22,
   "limit": 23,
   "pointers": [],
-  "font": "unknown"
+  "font": "unknown",
+  "part_of": "ui:0xd61ada"
  },
  {
   "id": "ui:0xd63e94",
@@ -4448,7 +4578,9 @@
   "ja": "ほげーまーず",
   "bytes": 12,
   "limit": 15,
-  "pointers": [],
+  "pointers": [
+   "0xd6bbfc"
+  ],
   "font": "unknown"
  },
  {
@@ -4457,7 +4589,9 @@
   "ja": "ゲマ屋",
   "bytes": 6,
   "limit": 7,
-  "pointers": [],
+  "pointers": [
+   "0xd6e150"
+  ],
   "font": "unknown"
  },
  {
@@ -4466,7 +4600,9 @@
   "ja": "でじこ屋",
   "bytes": 8,
   "limit": 11,
-  "pointers": [],
+  "pointers": [
+   "0xd6f30c"
+  ],
   "font": "unknown"
  },
  {
@@ -4475,7 +4611,9 @@
   "ja": "うさだ屋",
   "bytes": 8,
   "limit": 11,
-  "pointers": [],
+  "pointers": [
+   "0xd6f69c"
+  ],
   "font": "unknown"
  },
  {
@@ -4484,7 +4622,9 @@
   "ja": "よびこみカードで来い来いにょ！",
   "bytes": 30,
   "limit": 30,
-  "pointers": [],
+  "pointers": [
+   "0xd6f9d4"
+  ],
   "font": "unknown"
  },
  {
@@ -4493,7 +4633,9 @@
   "ja": "一日で呼べ！",
   "bytes": 12,
   "limit": 15,
-  "pointers": [],
+  "pointers": [
+   "0xd6f9e0"
+  ],
   "font": "unknown"
  },
  {
@@ -4502,7 +4644,9 @@
   "ja": "にせよびこみでおジャマにょ！",
   "bytes": 28,
   "limit": 28,
-  "pointers": [],
+  "pointers": [
+   "0xd71eb8"
+  ],
   "font": "unknown"
  },
  {
@@ -4511,7 +4655,9 @@
   "ja": "会員カードで人気者にょ！",
   "bytes": 24,
   "limit": 24,
-  "pointers": [],
+  "pointers": [
+   "0xd73fac"
+  ],
   "font": "unknown"
  },
  {
@@ -4520,7 +4666,9 @@
   "ja": "販売カードでウハウハにょ！",
   "bytes": 26,
   "limit": 26,
-  "pointers": [],
+  "pointers": [
+   "0xd75e80"
+  ],
   "font": "unknown"
  },
  {
@@ -4529,7 +4677,9 @@
   "ja": "ターボ２倍でゴーゴーにょ！",
   "bytes": 26,
   "limit": 26,
-  "pointers": [],
+  "pointers": [
+   "0xd77c54"
+  ],
   "font": "unknown"
  },
  {
@@ -4538,7 +4688,9 @@
   "ja": "イベントカードで大忙しにょ！",
   "bytes": 28,
   "limit": 28,
-  "pointers": [],
+  "pointers": [
+   "0xd79960"
+  ],
   "font": "unknown"
  },
  {
@@ -4547,7 +4699,9 @@
   "ja": "いざ、しんけん勝負にょ！",
   "bytes": 24,
   "limit": 24,
-  "pointers": [],
+  "pointers": [
+   "0xd7ba18"
+  ],
   "font": "unknown"
  },
  {

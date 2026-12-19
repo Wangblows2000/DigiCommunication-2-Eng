@@ -156,6 +156,9 @@ def fit(mid: str, en: str, boxes: Boxes) -> tuple[str, list[str]]:
     g = boxes.geometry(mid)
     px = g["width"] * CELL  # engine wraps when x + glyph > box px (0x08070FC8)
     lines = wrap(normalize(en), px)
+    if g.get("hard") and len(lines) > g["lines"] and re.match(r"\[[^\]\n]*\]\n", normalize(en)):
+        # a window that cannot page: run the "[Jamming]" header into the text to save a line
+        lines = wrap(re.sub(r"\]\n", "] ", normalize(en), count=1), px)
     warn = []
     for ln in lines:
         if not TOKEN_RE.search(ln) and text_w(ln) > px:
@@ -200,8 +203,21 @@ def main():
         txt, warn = fit(mid, s, boxes)
         g = boxes.geometry(mid)
         n = txt.count("\n") + 1
-        if n > g.get("lines", 99):
+        if n > g.get("lines", 99) and g.get("hard"):
+            bad += 1  # window cannot page: extra lines corrupt the screen
+            if a.report:
+                print(f"HARD {mid} [{boxes.context(mid)}] {n} lines > {g['lines']} (no paging)")
+        elif n > g.get("lines", 99):
             pages += 1
+        if g.get("max_bytes"):
+            try:
+                nb = len(encode(txt))
+            except FitError:
+                nb = 0
+            if nb > g["max_bytes"]:
+                bad += 1  # the window copies the text into a fixed buffer: overflow corrupts VRAM
+                if a.report:
+                    print(f"BYTES {mid} [{boxes.context(mid)}] {nb} bytes > {g['max_bytes']}")
             if a.report:
                 print(f"PAGES {mid} [{boxes.context(mid)}] {n} lines > {g['lines']}/page")
         for w in warn:
