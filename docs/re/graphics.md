@@ -48,5 +48,16 @@
 | Menu OBJ labels | 31 pairs | raw OBJ |
 | Card OBJ labels | 46 | raw OBJ |
 | Raw buttons, minigame HUD (日目, 万円, 名, status), name-entry buttons (カナ もどる きめる), title START drop | ? | raw, see ref/KOR_STATUS.md sections 2026-08-28 (8)/(9), 2026-08-29 |
+| Title START bell (スタート) | 1 | raw OBJ 64x64 0xFA686C, bank 15 (done) |
+| Card labels (banner/name/cost) + すすむ | 39+1 | raw OBJ 32x32, bank 15 (done, tools/gfx/cards.py) |
+| Name-entry / choice buttons | 6 | raw OBJ 32x16 0xE385A4.. stride 0x104 + 0xE393DC, bank 14 (done) |
+| Stage select stage buttons (商店街n), Bやめる | ? | runtime: unlock.py stage (todo) |
+| Fukuwarai part labels (ひだりめ ..) | ? | runtime: unlock.py party (todo) |
 | Broccoli logo 0x1197A8, 0xADBA94 | 2 | company logo: kept |
 Not yet done: a full visual sweep of the other ~800 MBMs (contact sheets in work/gfx/sheets/all/).
+
+## Save mirror / unlock
+EEPROM 8 KiB (8-byte blocks byte-reversed in .sav). EWRAM mirror: object [0x030011A4]=0x02002180,
+data base [obj+4]=0x02002198. Bit getters 0x08055B38 (+0x776), 0x08055B74 (+0x77E), 0x08055BB0
+(+0x786): stage bitsets; 0x08055CA4 (+0x7E7): menu flags (bit1 Friends/Collection/Continue, bit2
+Stage Select; main menu 0x08002DDC). tools/gfx/qa/unlock.py writes them at the title screen.

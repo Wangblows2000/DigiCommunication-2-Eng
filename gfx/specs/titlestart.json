@@ -1,0 +1,11 @@
+[
+ {"name": "FA686C_64x64", "dir": "obj", "_note": "title スタート bell (OBJ bank 15, work/gfx/pal/title.pal)", "ops": [
+  {"op": "fill", "rect": [5, 25, 58, 45], "i": 0},
+  {"op": "ellipse", "c": [31, 36], "r": [19, 13], "i": 12},
+  {"op": "ellipse", "c": [31, 36], "r": [18, 12], "i": 10},
+  {"op": "ellipse", "c": [30, 34], "r": [16, 9], "i": 9},
+  {"op": "copy", "rect": [14, 41, 50, 52]},
+  {"op": "text", "text": "START", "font": "ttf:Inter-Black.otf:12:1.0:1.0", "sp": 1, "rect": [4, 26, 59, 42],
+   "i": 2, "grad": [[0, 5], [2, 3], [5, 2], [8, 1]], "rings": [[12, 2], [6, 1]]}
+ ]}
+]

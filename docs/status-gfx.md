@@ -25,19 +25,34 @@ Proof (JA ROM): work/gfx/proof/unlock_routes_ja.png.
 - Runtime (cold boot, build/gfx_only.gba, 454 items, 43 relocated): work/gfx/proof/title.png
   (English logo), menu.png (English labels "Play Games", "New Game").
 
+## Session 3 (2026-12-19)
+- Logo ribbon: two lines in the new 5-row caps font (tools/gfx/tiny.py): "DEFEAT!" above the ribbon,
+  "BLACK GEMA GEMA GANG" on it (specs/logo.json; tile budget ok: 124/125, 3 stray JA pixels cleared).
+- Title START bell: raw OBJ 64x64 0xFA686C (OAM 123, bank 15, work/gfx/pal/title.pal),
+  specs/titlestart.json.
+- Card OBJ labels 39 + すすむ->NEXT (tools/gfx/cards.py, palette work/gfx/pal/card.pal = board,
+  bank 15): navy banner MANAGER/TURBO/JOB/NUISANCE, outlined name, COST n. 7 blank stripe slots
+  have no text. Flag: 客いれかえ drawn "CROWD SWAP" (script: Customer Swap) for width; 100万円 =
+  "MILLION YEN". Sheet work/gfx/sheets/cards_en.png.
+- Name-entry/choice buttons 32x16 (gfx/specs/buttons.json, bank 14, work/gfx/pal/name.pal):
+  決める Done, もどる Back, カナ ABC (switches to the new Latin page), かな Kana, はい Yes, いいえ No.
+  If the engine's mode cycle differs, change the text in buttons.json only.
+- New tools: rawobj.py (extract any raw OBJ), pxdump.py, tiny.py; redraw.py "dir": "obj" specs and
+  font "tiny".
+- Runtime (cold boot, build/nyo_en.gba, build.py rc 0): work/gfx/proof/title_en.png,
+  name_entry_en.png, board_cards_en.png, menus_en.png (menu, Collection>Profile cards, stage
+  select, board).
+
 ## Next (in order)
-1. Title logo polish: ribbon text "Defeat! Black Gema Gema Gang" in h4x8 is barely legible and a
-   ':' remnant of 打 sits at the ribbon's left end (x~60-66, y~131-140). Consider a hand-drawn 5px
-   caps font or a wider redrawn ribbon. Title START button (スタート, raw) still Japanese.
-2. Card OBJ labels (46, 32x32 at 0xE6D04C stride 0x204; 5 slots are blank stripes): dump palette
-   at a card screen to work/gfx/pal/card.pal first; banner (じゃま/ターボ/しごと..) + name + コスト n.
+1. Stage select tiles still Japanese: "商店街1..5" stage buttons, "Bやめる" button (unlock.py stage).
+   HUD "1日目" (k12 MFM 0xDA8DD4 日/目 slots, k10 0xD83730; ref/KOR_STATUS.md 2026-08-30), status
+   labels よび/整と/販売/会員 (k8 MFM 0xDD6808), 万円/人 (0xD7CBC4 minigame glyph sheet). Fukuwarai
+   labels (ひだりめ.., unlock.py party). Viewer buttons 0xF5FB80/0xF5FE8C/0xF5FF90 (32x16).
+2. Shots via unlock.py still missing: friend battle 0xACA74C (friends), how-to screens + Victory/
+   Defeat + result (mini/puchi/party), caption, HUD.
 3. Titles list 0xB452A4 (96x320), small UI 0xA27F0 0xA29C8 0xA2C18 0xAB9718, あなたとの/勝敗
    fragments 0xAE9BE4..0xAEF480 (24), 16x16 phrase cells 0xFD114..0xFEA44 (52).
-4. Raw buttons / minigame HUD (日目, 万円, 名, status) / name-entry buttons / START: ref/KOR_STATUS.md.
 5. Static sweep of remaining MBMs (work/gfx/sheets/all) for Japanese not in the 111 list.
-6. Runtime shots still missing: card screen, minigame HUD + caption, how-to screens, Victory/Defeat,
-   friend battle 0xACA74C. A fresh save has Play with Friends / Collection locked ("?" labels) and
-   New Game starts the story: needs a progressed save or the debug menu (label デバッグ exists).
 Tile budget: tilemapped images may not grow their tile count; run tools/gfx/tilebudget.py NAME
 after every edit (insert.py fails loudly otherwise). Copy whole 8x8 cells for background repair so
 tiles dedupe (see specs/stagesel.json).

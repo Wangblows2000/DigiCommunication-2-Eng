@@ -217,16 +217,36 @@
    },
    {
     "op": "text",
-    "text": "Defeat! Black Gema Gema Gang",
-    "font": "h4x8",
-    "sp": 0,
+    "text": "BLACK GEMA GEMA GANG",
+    "font": "tiny",
     "rect": [
-     66,
-     131,
-     160,
-     142
+     68,
+     133,
+     156,
+     139
     ],
-    "i": 62
+    "i": 62,
+    "o": 1
+   },
+   {
+    "op": "pixels",
+    "_note": "stray JA logo pixels; frees a tile for DEFEAT!",
+    "i": 0,
+    "pts": [[166, 125], [167, 125], [23, 104]]
+   },
+   {
+    "op": "text",
+    "text": "DEFEAT!",
+    "_note": "kept inside tile row 120..127 and 4 tile columns (title map tile budget)",
+    "font": "tiny",
+    "rect": [
+     72,
+     121,
+     102,
+     127
+    ],
+    "i": 62,
+    "o": 1
    },
    {
     "op": "erase",

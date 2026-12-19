@@ -84,6 +84,10 @@ CUSTOM = {  # glyphs missing from the game fonts, drawn by hand (top-aligned to 
 
 
 def glyph(font, ch):
+    if font == 'tiny':  # tools/gfx/tiny.py 5-row caps
+        import tiny
+        g = tiny.F[ch.upper()]
+        return [[1 if c == '#' else 0 for c in r] for r in g], len(g[0])
     if ch in CUSTOM and not font.startswith('ttf:') and not (ch == "'" and font != 'k10'):
         top, art = CUSTOM[ch]
         rows = [[1 if c == '#' else 0 for c in r] for r in art]
@@ -251,7 +255,7 @@ def op_aatext(px, o):
 
 
 def apply(spec):
-    px, pal = load(spec.get('src', spec['name']))
+    px, pal = load(spec.get('src', spec['name']), dirs(spec)[0])
     orig = [r[:] for r in px]
     for o in spec['ops']:
         k = o['op']
@@ -372,13 +376,21 @@ def apply(spec):
     return px, pal
 
 
-def save(name, px, pal):
+def save(name, px, pal, d=None):
     from PIL import Image
-    os.makedirs(EN, exist_ok=True)
+    d = d or EN
+    os.makedirs(d, exist_ok=True)
     im = Image.new('P', (len(px[0]), len(px)))
     im.putdata([v for r in px for v in r])
     im.putpalette(pal)
-    im.save(os.path.join(EN, name + '.png'))
+    im.save(os.path.join(d, name + '.png'))
+
+
+def dirs(spec):
+    """Spec "dir": "obj" -> raw OBJ sprites (work/gfx/ja/obj -> gfx/en/obj); default MBM."""
+    if spec.get('dir') == 'obj':
+        return os.path.join(ROOT, 'work', 'gfx', 'ja', 'obj'), os.path.join(ROOT, 'gfx', 'en', 'obj')
+    return JA, EN
 
 
 def main():
@@ -395,7 +407,7 @@ def main():
             if only and only not in spec['name']:
                 continue
             px, pal = apply(spec)
-            save(spec['name'], px, pal)
+            save(spec['name'], px, pal, dirs(spec)[1])
             done.append(spec['name'])
     print('drew', len(done))
     if sheet:

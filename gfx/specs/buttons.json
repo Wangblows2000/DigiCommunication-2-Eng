@@ -1,0 +1,20 @@
+[
+ {"name": "E385A4_32x16", "dir": "obj", "ops": [
+  {"op": "fill", "rect": [2, 2, 28, 13], "i": 4},
+  {"op": "text", "text": "Done", "font": "h5x10", "rect": [2, 2, 29, 13], "i": 15, "o": 7, "s": 5, "sdx": 1, "sdy": 1}]},
+ {"name": "E386A8_32x16", "dir": "obj", "ops": [
+  {"op": "fill", "rect": [2, 2, 28, 13], "i": 4},
+  {"op": "text", "text": "Back", "font": "h5x10", "rect": [2, 2, 29, 13], "i": 15, "o": 7, "s": 5, "sdx": 1, "sdy": 1}]},
+ {"name": "E387AC_32x16", "dir": "obj", "ops": [
+  {"op": "fill", "rect": [2, 2, 28, 13], "i": 4},
+  {"op": "text", "text": "Kana", "font": "h5x10", "rect": [2, 2, 29, 13], "i": 15, "o": 7, "s": 5, "sdx": 1, "sdy": 1}]},
+ {"name": "E388B0_32x16", "dir": "obj", "ops": [
+  {"op": "fill", "rect": [2, 2, 28, 13], "i": 4},
+  {"op": "text", "text": "ABC", "font": "h5x10", "rect": [2, 2, 29, 13], "i": 15, "o": 7, "s": 5, "sdx": 1, "sdy": 1}]},
+ {"name": "E389B4_32x16", "dir": "obj", "ops": [
+  {"op": "fill", "rect": [2, 2, 28, 13], "i": 4},
+  {"op": "text", "text": "No", "font": "h5x10", "rect": [2, 2, 29, 13], "i": 15, "o": 7, "s": 5, "sdx": 1, "sdy": 1}]},
+ {"name": "E393DC_32x16", "dir": "obj", "ops": [
+  {"op": "fill", "rect": [2, 2, 28, 13], "i": 4},
+  {"op": "text", "text": "Yes", "font": "h5x10", "rect": [2, 2, 29, 13], "i": 15, "o": 7, "s": 5, "sdx": 1, "sdy": 1}]}
+]
