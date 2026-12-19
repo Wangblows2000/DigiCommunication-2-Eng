@@ -24,6 +24,10 @@ ROM = ROOT / "rom" / "DigiCommunication Nyo - Datou! Black Gemagema Dan (Japan).
 def main():
     rom = ROM.read_bytes()
     ui = json.loads((ROOT / "ref/ui_strings.json").read_text("utf-8"))
+    extra = ROOT / "ref/ui_extra.json"  # strings ref missed (tools/sjisscan.py)
+    if extra.exists():
+        ui += [{"offset": e["offset"], "text": e["text"], "extra": True}
+               for e in json.loads(extra.read_text("utf-8"))]
     # compressed ranges (pointers found there are coincidences)
     comp = []
     for r in codec.iter_records(rom):

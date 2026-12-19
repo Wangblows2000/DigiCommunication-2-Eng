@@ -20,22 +20,42 @@
   ksheet.png ("Kai" in the farewell dialogue).
 - **"Did you understand?" stall**: the choice needs LEFT (yes) / RIGHT (no) before A.
   tools/qa/battle_tour.txt; work/qa/engine3/t1/ksheet.png, battle/bsheet.png.
-- **Detail window measured** (docs/re/boxes.md `detail20`): 120 px x 5 lines, no paging, ~74-byte buffer.
+- **Detail window fixed** (engine4, docs/re/boxes.md): no byte buffer; it draws in h5x10 on a
+  100x58 surface and line 6+ corrupted memory. VWF now covers h5x10; `tools/pager.py` splits
+  descriptions on 0x0C into the window's own pages ("<-1/2->"); label60 for its name label.
+  `fit.py --report` exits 0; the 4 shortened descriptions are back to the reviewed English.
+  Proof from cold boot (`tools/qa/cardphase_route.txt`): work/qa/engine4/csheet.png, l8z.png.
+  The detail window skips codes < 0x20: **no colour there** ({cN} dropped silently).
+- **Raw SJIS sweep** (`tools/sjisscan.py` -> ref/ui_extra.json, merged by `tools/ptrscan.py`):
+  413 pointered strings ref/ui_strings.json missed (ui.json 391 -> 804 entries, old entries
+  unchanged). Includes the graphics agent's finds: shop HUD 人/回/残り/日 (0x1458CC..), よび+%d
+  (0x143370..), ゲーマーズ%s店 and the other store-name formats (0xAB23B4..), stage-select
+  `『%-s』\n勝利条件：%-s\nEX勝利条件：%-s` (0x94E04), deck/shop menus (0x11A69C..), goods names
+  (0xAB2A90..), dolls/abilities (0xAB3044..), staff/cast lines (0x9634C..), mission store names
+  and goals in every mission record (ゲーマーズ x51, ブラックゲーマーズ x44, "300万円かせぐ",
+  "かせげ！" ...). The build keeps them Japanese ("kept Japanese 432") until English exists.
+
+## Build dependencies (item 6)
+`python3 tools/build.py` needs only: rom/ (hash-checked), Python 3 + Pillow (gfx insert), and
+**armips on PATH** (`shutil.which("armips")` in tools/nameentry.py and tools/pager.py; here
+/usr/local/bin/armips v0.11.0). Nothing else outside the repo. QA only: tools/gbarun/{gbarun,gbadbg}
+are built by tools/gbarun/build.sh against an mGBA source tree (`MGBA=`, default /home/user/mgba).
 
 ## Next / open (in order)
-1. **Bug: character detail window corrupts the screen** (SELECT, A in the card phase; 0xd14fbc etc.):
-   its text buffer holds ~74-79 bytes; 20 English descriptions are 75..127 bytes
-   (`python3 tools/fit.py --report | grep BYTES`). Find the buffer (gbadbg `watch` on the window's
-   text copy after SELECT+A from work/qa/engine3/long/s1025.state; JP shot z2.png) and enlarge or
-   relocate it; name label limit too (12 bytes ok, 24 corrupts). Only shorten if impossible.
-2. Card effect windows (card18, 15 PAGES; name12, 4 PAGES) not reached: deck edit (unlock.py
-   `friends`, Edit deck) or card detail. Japanese effect texts use up to 8 lines.
-3. Profile card / resume (record 0xD2F428: name, birthday, food... via name entry) not seen: find it
-   (unlock.py `card`: the list is a carousel, items Profile Cards / Card Trade / View Cards /
-   Manager Ranking / DigiComm trade). Check the Latin name there and the NG-word check ("What's $0").
-4. Minigames: unlock.py `mini` reaches Minigames / Petit Games / Party Games (work/qa/engine3/unlock/
-   s1.png); instruction/HUD shots of each game not taken yet.
-5. Colour: the detail window (Japanese) is the next candidate for a colour-drawing window; once item 1
-   is fixed, check {cN} there and on the tutorial page records.
-6. Font per UI string still unmapped except the screens listed in docs/re/ui.md.
+1. **Translate the 413 swept strings** (text/ja/ui.json entries not in ref; list: `python3 -X utf8
+   tools/sjisscan.py`) into work/tl/out/ui.engine.tsv (id `ui:0x...`), flag each in
+   work/tl/flags/engine.tsv, glossary spellings (Gamers, Black Gamers, Orthodox Gamers...). Check
+   each new string's font/limit (most are relocated by pointer; mission tables may need `head`
+   handling like ui.zzzfix). Then build, `ui strings ... problems 0`, look at stage select (unlock.py
+   `stage`), shop HUD, deck edit (`friends`), staff roll.
+2. **Banner glyph sheet 0xD7CBC4** (あと300万円 / 人 / 破産まで / サドンデス) is composed by code from
+   glyphs: find the composer (gbadbg watch on the OBJ/BG tiles when the banner shows; card-phase
+   route + SELECT shows "300人 / Draw them in a day!", work/qa/engine4/cp.state) and document glyph
+   indices in docs/re/graphics-banner.md for the graphics agent. Not started.
+3. Card effect windows (card18, 15 PAGES; name12, 4 PAGES) not reached: deck edit (unlock.py
+   `friends`, Edit deck) or card detail. Japanese effect texts use up to 8 lines. If they use the
+   same add_page pager (0x080414B0 callers 0x0803C9D8/0x0803CA3A only), 0x0C paging is ready.
+4. Profile card / resume (record 0xD2F428) with a Latin name; save, cold boot, load round trip.
+5. Minigames: unlock.py `mini`; instruction/HUD/results shots per game; list leftovers here.
+6. Colour: find a window that draws {cN} (story/opening/shop boxes and the detail window do not).
 7. emu.py --smoke needs Mesen (not installed); gbarun tours are the smoke for now.

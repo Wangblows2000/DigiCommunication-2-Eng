@@ -1,0 +1,3403 @@
+[
+ {
+  "offset": 609796,
+  "offset_hex": "0x94e04",
+  "text": "『%-s』\n勝利条件：%-s\nEX勝利条件：%-s",
+  "pointers": [
+   "0x50f0"
+  ]
+ },
+ {
+  "offset": 611588,
+  "offset_hex": "0x95504",
+  "text": "－－－－－－－－",
+  "pointers": [
+   "0x8880"
+  ]
+ },
+ {
+  "offset": 612552,
+  "offset_hex": "0x958c8",
+  "text": "勝利",
+  "pointers": [
+   "0x959b8"
+  ]
+ },
+ {
+  "offset": 612716,
+  "offset_hex": "0x9596c",
+  "text": "逆転",
+  "pointers": [
+   "0x95a20"
+  ]
+ },
+ {
+  "offset": 612972,
+  "offset_hex": "0x95a6c",
+  "text": "第%d話     %10s",
+  "pointers": [
+   "0xb8d0"
+  ]
+ },
+ {
+  "offset": 612988,
+  "offset_hex": "0x95a7c",
+  "text": "第%d章     %10s",
+  "pointers": [
+   "0xb8ec"
+  ]
+ },
+ {
+  "offset": 613004,
+  "offset_hex": "0x95a8c",
+  "text": "最終話    %10s",
+  "pointers": [
+   "0xb988"
+  ]
+ },
+ {
+  "offset": 613180,
+  "offset_hex": "0x95b3c",
+  "text": "０",
+  "pointers": [
+   "0xc078"
+  ]
+ },
+ {
+  "offset": 613184,
+  "offset_hex": "0x95b40",
+  "text": "お店%s",
+  "pointers": [
+   "0xc07c"
+  ]
+ },
+ {
+  "offset": 613336,
+  "offset_hex": "0x95bd8",
+  "text": "保存場所 %-s",
+  "pointers": [
+   "0x95be8"
+  ]
+ },
+ {
+  "offset": 613368,
+  "offset_hex": "0x95bf8",
+  "text": "名前  %-s",
+  "pointers": [
+   "0x95c04"
+  ]
+ },
+ {
+  "offset": 613428,
+  "offset_hex": "0x95c34",
+  "text": "お店を見る",
+  "pointers": [
+   "0x95c40"
+  ]
+ },
+ {
+  "offset": 614080,
+  "offset_hex": "0x95ec0",
+  "text": "『%s』",
+  "pointers": [
+   "0xdbc8"
+  ]
+ },
+ {
+  "offset": 615244,
+  "offset_hex": "0x9634c",
+  "text": "　ドットキャラ／マップグラフィック",
+  "pointers": [
+   "0x96ce0",
+   "0x97394",
+   "0x97a34",
+   "0x98088"
+  ]
+ },
+ {
+  "offset": 615404,
+  "offset_hex": "0x963ec",
+  "text": "　　　　Ｊ.Ｃ.ＳＴＡＦＦ",
+  "pointers": [
+   "0x96d24",
+   "0x973d8",
+   "0x97a78",
+   "0x980cc"
+  ]
+ },
+ {
+  "offset": 615444,
+  "offset_hex": "0x96414",
+  "text": "　　　　HEAD LIGHTS ",
+  "pointers": [
+   "0x96d38",
+   "0x973ec",
+   "0x97a8c",
+   "0x980e0"
+  ]
+ },
+ {
+  "offset": 615564,
+  "offset_hex": "0x9648c",
+  "text": "シナリオ",
+  "pointers": [
+   "0x96d90",
+   "0x97444",
+   "0x97ae4",
+   "0x98138"
+  ]
+ },
+ {
+  "offset": 615716,
+  "offset_hex": "0x96524",
+  "text": "　　　　岩田  匡治(Basiscape) ",
+  "pointers": [
+   "0x96df8",
+   "0x974ac",
+   "0x97b4c",
+   "0x981a0"
+  ]
+ },
+ {
+  "offset": 615748,
+  "offset_hex": "0x96544",
+  "text": "　　　　並木　学(Basiscape) ",
+  "pointers": [
+   "0x96e00",
+   "0x96e28",
+   "0x974b4",
+   "0x974dc",
+   "0x97b54",
+   "0x97b7c",
+   "0x981a8",
+   "0x981d0"
+  ]
+ },
+ {
+  "offset": 615848,
+  "offset_hex": "0x965a8",
+  "text": "　　　　Ｂａｓｉｓｃａｐｅ",
+  "pointers": [
+   "0x96e3c",
+   "0x974f0",
+   "0x97b90",
+   "0x981e4"
+  ]
+ },
+ {
+  "offset": 616084,
+  "offset_hex": "0x96694",
+  "text": "「Ｗｅｌｃｏｍｅ！ 2000」",
+  "pointers": [
+   "0x96ecc",
+   "0x97580",
+   "0x97c20",
+   "0x98274"
+  ]
+ },
+ {
+  "offset": 616112,
+  "offset_hex": "0x966b0",
+  "text": "　　　　作詞：コゲどんぼ",
+  "pointers": [
+   "0x96ed4",
+   "0x97588",
+   "0x97c28",
+   "0x9827c"
+  ]
+ },
+ {
+  "offset": 616140,
+  "offset_hex": "0x966cc",
+  "text": "　　　　作曲：坂本　裕介",
+  "pointers": [
+   "0x96edc",
+   "0x97590",
+   "0x975b8",
+   "0x97c30",
+   "0x98284",
+   "0x982ac"
+  ]
+ },
+ {
+  "offset": 616168,
+  "offset_hex": "0x966e8",
+  "text": "　　　　　歌：真田　アサミ",
+  "pointers": [
+   "0x96ee4",
+   "0x97598",
+   "0x975c0",
+   "0x97c38",
+   "0x9828c",
+   "0x982b4"
+  ]
+ },
+ {
+  "offset": 616224,
+  "offset_hex": "0x96720",
+  "text": "ＣＡＳＴ",
+  "pointers": [
+   "0x96ef4",
+   "0x975d8",
+   "0x97c48",
+   "0x982cc"
+  ]
+ },
+ {
+  "offset": 616372,
+  "offset_hex": "0x967b4",
+  "text": "　ゲマ",
+  "pointers": [
+   "0x96f20",
+   "0x97604",
+   "0x97c74",
+   "0x982f8"
+  ]
+ },
+ {
+  "offset": 616400,
+  "offset_hex": "0x967d0",
+  "text": "　ピョコラ＝アナローグⅢ世",
+  "pointers": [
+   "0x96f2c",
+   "0x97610",
+   "0x97c80",
+   "0x98304"
+  ]
+ },
+ {
+  "offset": 616452,
+  "offset_hex": "0x96804",
+  "text": "　リク＝ハイゼンベルク",
+  "pointers": [
+   "0x96f38",
+   "0x9761c",
+   "0x97c8c",
+   "0x98310"
+  ]
+ },
+ {
+  "offset": 616496,
+  "offset_hex": "0x96830",
+  "text": "　カイ＝シュヴァイツァー",
+  "pointers": [
+   "0x96f44",
+   "0x97628",
+   "0x97c98",
+   "0x9831c"
+  ]
+ },
+ {
+  "offset": 616544,
+  "offset_hex": "0x96860",
+  "text": "　クウ＝エアハルト",
+  "pointers": [
+   "0x96f50",
+   "0x97634",
+   "0x97ca4",
+   "0x98328"
+  ]
+ },
+ {
+  "offset": 616880,
+  "offset_hex": "0x969b0",
+  "text": "        渡邊  剛",
+  "pointers": [
+   "0x96fdc",
+   "0x976c0",
+   "0x97d3c",
+   "0x983c0"
+  ]
+ },
+ {
+  "offset": 616984,
+  "offset_hex": "0x96a18",
+  "text": "　ＳＹＳＴＥＭ　ＥＮＧＩＮＥ",
+  "pointers": [
+   "0x9702c",
+   "0x97710",
+   "0x97d8c",
+   "0x98410"
+  ]
+ },
+ {
+  "offset": 617016,
+  "offset_hex": "0x96a38",
+  "text": "　Hephaestus V2（Ｃ）Ｍ２",
+  "pointers": [
+   "0x97034",
+   "0x97718",
+   "0x97d94",
+   "0x98418"
+  ]
+ },
+ {
+  "offset": 617044,
+  "offset_hex": "0x96a54",
+  "text": "　ＳＯＵＮＤ ＤＲＩＶＥＲ",
+  "pointers": [
+   "0x97040",
+   "0x97724",
+   "0x97da0",
+   "0x98424"
+  ]
+ },
+ {
+  "offset": 617072,
+  "offset_hex": "0x96a70",
+  "text": "　ＳＣＭ３ＬＴ（Ｃ）Ｍ２／斉藤彰良",
+  "pointers": [
+   "0x97048",
+   "0x9772c",
+   "0x97da8",
+   "0x9842c"
+  ]
+ },
+ {
+  "offset": 618828,
+  "offset_hex": "0x9714c",
+  "text": "「ＰＡＲＴＹ☆ＮＩＧＨＴ」",
+  "pointers": [
+   "0x975a8",
+   "0x9829c"
+  ]
+ },
+ {
+  "offset": 618856,
+  "offset_hex": "0x97168",
+  "text": "　　　　作詞：森　ユキ",
+  "pointers": [
+   "0x975b0",
+   "0x982a4"
+  ]
+ },
+ {
+  "offset": 1032980,
+  "offset_hex": "0xfc314",
+  "text": "店長",
+  "pointers": [
+   "0x1ee48"
+  ]
+ },
+ {
+  "offset": 1032988,
+  "offset_hex": "0xfc31c",
+  "text": "でじこ",
+  "pointers": [
+   "0xfc34c"
+  ]
+ },
+ {
+  "offset": 1032996,
+  "offset_hex": "0xfc324",
+  "text": "うさだ",
+  "pointers": [
+   "0xfc350"
+  ]
+ },
+ {
+  "offset": 1033004,
+  "offset_hex": "0xfc32c",
+  "text": "ぷちこ",
+  "pointers": [
+   "0xfc354"
+  ]
+ },
+ {
+  "offset": 1033012,
+  "offset_hex": "0xfc334",
+  "text": "ぴよこ",
+  "pointers": [
+   "0xfc358"
+  ]
+ },
+ {
+  "offset": 1033020,
+  "offset_hex": "0xfc33c",
+  "text": "あかり",
+  "pointers": [
+   "0xfc35c"
+  ]
+ },
+ {
+  "offset": 1033028,
+  "offset_hex": "0xfc344",
+  "text": "－－－",
+  "pointers": [
+   "0x1eec0",
+   "0xfc360"
+  ]
+ },
+ {
+  "offset": 1033060,
+  "offset_hex": "0xfc364",
+  "text": "－－－－－－－－",
+  "pointers": [
+   "0x1eec4"
+  ]
+ },
+ {
+  "offset": 1156764,
+  "offset_hex": "0x11a69c",
+  "text": "０",
+  "pointers": [
+   "0x279fc"
+  ]
+ },
+ {
+  "offset": 1156768,
+  "offset_hex": "0x11a6a0",
+  "text": "山札%s",
+  "pointers": [
+   "0x27a00"
+  ]
+ },
+ {
+  "offset": 1156920,
+  "offset_hex": "0x11a738",
+  "text": "使用山札　 %-s",
+  "pointers": [
+   "0x11a748"
+  ]
+ },
+ {
+  "offset": 1156952,
+  "offset_hex": "0x11a758",
+  "text": "名前  %-s",
+  "pointers": [
+   "0x11a764"
+  ]
+ },
+ {
+  "offset": 1157016,
+  "offset_hex": "0x11a798",
+  "text": "編集する",
+  "pointers": [
+   "0x11a7a4"
+  ]
+ },
+ {
+  "offset": 1157044,
+  "offset_hex": "0x11a7b4",
+  "text": "コピー",
+  "pointers": [
+   "0x11a7bc"
+  ]
+ },
+ {
+  "offset": 1157072,
+  "offset_hex": "0x11a7d0",
+  "text": "０",
+  "pointers": [
+   "0x27d4c"
+  ]
+ },
+ {
+  "offset": 1157076,
+  "offset_hex": "0x11a7d4",
+  "text": "お店%s",
+  "pointers": [
+   "0x27d50"
+  ]
+ },
+ {
+  "offset": 1157228,
+  "offset_hex": "0x11a86c",
+  "text": "使用お店 %-s",
+  "pointers": [
+   "0x11a87c"
+  ]
+ },
+ {
+  "offset": 1157260,
+  "offset_hex": "0x11a88c",
+  "text": "名前  %-s",
+  "pointers": [
+   "0x11a898"
+  ]
+ },
+ {
+  "offset": 1157320,
+  "offset_hex": "0x11a8c8",
+  "text": "お店を見る",
+  "pointers": [
+   "0x11a8d4"
+  ]
+ },
+ {
+  "offset": 1157348,
+  "offset_hex": "0x11a8e4",
+  "text": "コピー",
+  "pointers": [
+   "0x11a8ec"
+  ]
+ },
+ {
+  "offset": 1157372,
+  "offset_hex": "0x11a8fc",
+  "text": "お店拡張(棚6)",
+  "pointers": [
+   "0x11a974"
+  ]
+ },
+ {
+  "offset": 1157412,
+  "offset_hex": "0x11a924",
+  "text": "お店拡張(棚8)",
+  "pointers": [
+   "0x11a980"
+  ]
+ },
+ {
+  "offset": 1157452,
+  "offset_hex": "0x11a94c",
+  "text": "お店拡張(棚10)",
+  "pointers": [
+   "0x11a98c"
+  ]
+ },
+ {
+  "offset": 1323248,
+  "offset_hex": "0x1430f0",
+  "text": "とおり",
+  "pointers": [
+   "0x87a70",
+   "0x87b20",
+   "0x895b4",
+   "0x89678"
+  ]
+ },
+ {
+  "offset": 1323740,
+  "offset_hex": "0x1432dc",
+  "text": "人気%+d金額%+d",
+  "pointers": [
+   "0x34898"
+  ]
+ },
+ {
+  "offset": 1323756,
+  "offset_hex": "0x1432ec",
+  "text": "人気%+d",
+  "pointers": [
+   "0x348c4"
+  ]
+ },
+ {
+  "offset": 1323764,
+  "offset_hex": "0x1432f4",
+  "text": "金額%+d",
+  "pointers": [
+   "0x34950"
+  ]
+ },
+ {
+  "offset": 1323840,
+  "offset_hex": "0x143340",
+  "text": "　　　",
+  "pointers": [
+   "0x358e8"
+  ]
+ },
+ {
+  "offset": 1323848,
+  "offset_hex": "0x143348",
+  "text": "　　　　　　　",
+  "pointers": [
+   "0x35948"
+  ]
+ },
+ {
+  "offset": 1323888,
+  "offset_hex": "0x143370",
+  "text": "よび+%d",
+  "pointers": [
+   "0x14339c"
+  ]
+ },
+ {
+  "offset": 1323896,
+  "offset_hex": "0x143378",
+  "text": "整と+%d",
+  "pointers": [
+   "0x1433a4"
+  ]
+ },
+ {
+  "offset": 1323904,
+  "offset_hex": "0x143380",
+  "text": "販売+%d",
+  "pointers": [
+   "0x1433ac"
+  ]
+ },
+ {
+  "offset": 1323912,
+  "offset_hex": "0x143388",
+  "text": "会員+%d",
+  "pointers": [
+   "0x1433b4"
+  ]
+ },
+ {
+  "offset": 1323976,
+  "offset_hex": "0x1433c8",
+  "text": "グッドヘルパー",
+  "pointers": [
+   "0x143444"
+  ]
+ },
+ {
+  "offset": 1323992,
+  "offset_hex": "0x1433d8",
+  "text": "ターボチャージ",
+  "pointers": [
+   "0x14344c"
+  ]
+ },
+ {
+  "offset": 1324008,
+  "offset_hex": "0x1433e8",
+  "text": "オールランダー",
+  "pointers": [
+   "0x143454"
+  ]
+ },
+ {
+  "offset": 1324024,
+  "offset_hex": "0x1433f8",
+  "text": "ロウルーレット",
+  "pointers": [
+   "0x14345c"
+  ]
+ },
+ {
+  "offset": 1324040,
+  "offset_hex": "0x143408",
+  "text": "ラッキースター",
+  "pointers": [
+   "0x143464"
+  ]
+ },
+ {
+  "offset": 1332188,
+  "offset_hex": "0x1453dc",
+  "text": "仕事ｶ-ﾄﾞ",
+  "pointers": [
+   "0x39ac0"
+  ]
+ },
+ {
+  "offset": 1332200,
+  "offset_hex": "0x1453e8",
+  "text": "おｼﾞｬﾏ",
+  "pointers": [
+   "0x39ac8"
+  ]
+ },
+ {
+  "offset": 1332220,
+  "offset_hex": "0x1453fc",
+  "text": "店長ｶ-ﾄﾞ",
+  "pointers": [
+   "0x39ad8"
+  ]
+ },
+ {
+  "offset": 1332368,
+  "offset_hex": "0x145490",
+  "text": "おｼﾞｬﾏ",
+  "pointers": [
+   "0x3c714"
+  ]
+ },
+ {
+  "offset": 1332396,
+  "offset_hex": "0x1454ac",
+  "text": "←%d/%d→",
+  "pointers": [
+   "0x3c81c"
+  ]
+ },
+ {
+  "offset": 1332984,
+  "offset_hex": "0x1456f8",
+  "text": "よびこみ",
+  "pointers": [
+   "0x14572c"
+  ]
+ },
+ {
+  "offset": 1333452,
+  "offset_hex": "0x1458cc",
+  "text": "人",
+  "pointers": [
+   "0x90908",
+   "0x90b60"
+  ]
+ },
+ {
+  "offset": 1333456,
+  "offset_hex": "0x1458d0",
+  "text": "回",
+  "pointers": [
+   "0x90ac0"
+  ]
+ },
+ {
+  "offset": 1333460,
+  "offset_hex": "0x1458d4",
+  "text": "残り",
+  "pointers": [
+   "0x90a40"
+  ]
+ },
+ {
+  "offset": 1333468,
+  "offset_hex": "0x1458dc",
+  "text": "日",
+  "pointers": [
+   "0x90a44"
+  ]
+ },
+ {
+  "offset": 1333616,
+  "offset_hex": "0x145970",
+  "text": "←%d/%d→",
+  "pointers": [
+   "0x41558"
+  ]
+ },
+ {
+  "offset": 1431152,
+  "offset_hex": "0x15d670",
+  "text": "　　 %s",
+  "pointers": [
+   "0x5249c"
+  ]
+ },
+ {
+  "offset": 1431160,
+  "offset_hex": "0x15d678",
+  "text": "%10d点",
+  "pointers": [
+   "0x524a0",
+   "0x52630"
+  ]
+ },
+ {
+  "offset": 1431184,
+  "offset_hex": "0x15d690",
+  "text": "%10s点",
+  "pointers": [
+   "0x52504"
+  ]
+ },
+ {
+  "offset": 11206400,
+  "offset_hex": "0xaaff00",
+  "text": "神様店長",
+  "pointers": [
+   "0xaaffc0"
+  ]
+ },
+ {
+  "offset": 11211096,
+  "offset_hex": "0xab1158",
+  "text": "でじこ大仏",
+  "pointers": [
+   "0xab1598"
+  ]
+ },
+ {
+  "offset": 11211152,
+  "offset_hex": "0xab1190",
+  "text": "やすし＆きよし",
+  "pointers": [
+   "0xab15b0"
+  ]
+ },
+ {
+  "offset": 11211296,
+  "offset_hex": "0xab1220",
+  "text": "バレンタイン",
+  "pointers": [
+   "0xab15f8"
+  ]
+ },
+ {
+  "offset": 11211384,
+  "offset_hex": "0xab1278",
+  "text": "おやすみ",
+  "pointers": [
+   "0xab1628"
+  ]
+ },
+ {
+  "offset": 11211788,
+  "offset_hex": "0xab140c",
+  "text": "うさだヒカル",
+  "pointers": [
+   "0xab16f0"
+  ]
+ },
+ {
+  "offset": 11211912,
+  "offset_hex": "0xab1488",
+  "text": "スーパーおもちゃん",
+  "pointers": [
+   "0xab1740"
+  ]
+ },
+ {
+  "offset": 11211932,
+  "offset_hex": "0xab149c",
+  "text": "あんころ堂",
+  "pointers": [
+   "0xab1748"
+  ]
+ },
+ {
+  "offset": 11211988,
+  "offset_hex": "0xab14d4",
+  "text": "海の家",
+  "pointers": [
+   "0xab1768"
+  ]
+ },
+ {
+  "offset": 11212040,
+  "offset_hex": "0xab1508",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xab1900",
+   "0xab2770",
+   "0xab2780",
+   "0xab2790",
+   "0xab27a0"
+  ]
+ },
+ {
+  "offset": 11212052,
+  "offset_hex": "0xab1514",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xab1908"
+  ]
+ },
+ {
+  "offset": 11212108,
+  "offset_hex": "0xab154c",
+  "text": "空",
+  "pointers": [
+   "0xab1938"
+  ]
+ },
+ {
+  "offset": 11212112,
+  "offset_hex": "0xab1550",
+  "text": "黒",
+  "pointers": [
+   "0xab1940",
+   "0xab1968"
+  ]
+ },
+ {
+  "offset": 11212152,
+  "offset_hex": "0xab1578",
+  "text": "白",
+  "pointers": [
+   "0xab1960"
+  ]
+ },
+ {
+  "offset": 11215796,
+  "offset_hex": "0xab23b4",
+  "text": "ゲーマーズ%s店",
+  "pointers": [
+   "0xab2774",
+   "0xab2784",
+   "0xab2794",
+   "0xab27a4"
+  ]
+ },
+ {
+  "offset": 11216228,
+  "offset_hex": "0xab2564",
+  "text": "ザ・ゲーマーズ%s",
+  "pointers": [
+   "0xab28c4",
+   "0xab28d4",
+   "0xab28e4"
+  ]
+ },
+ {
+  "offset": 11216268,
+  "offset_hex": "0xab258c",
+  "text": "フラワーショップ%s",
+  "pointers": [
+   "0xab2904"
+  ]
+ },
+ {
+  "offset": 11216304,
+  "offset_hex": "0xab25b0",
+  "text": "花のマーケット%s",
+  "pointers": [
+   "0xab2914"
+  ]
+ },
+ {
+  "offset": 11216380,
+  "offset_hex": "0xab25fc",
+  "text": "おもちゃの%s",
+  "pointers": [
+   "0xab2944"
+  ]
+ },
+ {
+  "offset": 11216408,
+  "offset_hex": "0xab2618",
+  "text": "トイパーク%s",
+  "pointers": [
+   "0xab2954"
+  ]
+ },
+ {
+  "offset": 11216444,
+  "offset_hex": "0xab263c",
+  "text": "おもちゃデパート%s",
+  "pointers": [
+   "0xab2964"
+  ]
+ },
+ {
+  "offset": 11216504,
+  "offset_hex": "0xab2678",
+  "text": "ワンダー%sランド",
+  "pointers": [
+   "0xab2994"
+  ]
+ },
+ {
+  "offset": 11216540,
+  "offset_hex": "0xab269c",
+  "text": "ゲームパレス%s",
+  "pointers": [
+   "0xab29a4"
+  ]
+ },
+ {
+  "offset": 11216556,
+  "offset_hex": "0xab26ac",
+  "text": "ケーキ屋さん",
+  "pointers": [
+   "0xab29c0"
+  ]
+ },
+ {
+  "offset": 11216572,
+  "offset_hex": "0xab26bc",
+  "text": "ケーキの%s",
+  "pointers": [
+   "0xab29c4"
+  ]
+ },
+ {
+  "offset": 11216596,
+  "offset_hex": "0xab26d4",
+  "text": "お菓子工房%s",
+  "pointers": [
+   "0xab29d4"
+  ]
+ },
+ {
+  "offset": 11216628,
+  "offset_hex": "0xab26f4",
+  "text": "パティスリー%s",
+  "pointers": [
+   "0xab29e4"
+  ]
+ },
+ {
+  "offset": 11216704,
+  "offset_hex": "0xab2740",
+  "text": "ＨＡＮＤＳ",
+  "pointers": [
+   "0xab2a20"
+  ]
+ },
+ {
+  "offset": 11217552,
+  "offset_hex": "0xab2a90",
+  "text": "バラの花",
+  "pointers": [
+   "0xab3164"
+  ]
+ },
+ {
+  "offset": 11217640,
+  "offset_hex": "0xab2ae8",
+  "text": "おもちゃのロボット",
+  "pointers": [
+   "0xab3224"
+  ]
+ },
+ {
+  "offset": 11217660,
+  "offset_hex": "0xab2afc",
+  "text": "だるまおとし",
+  "pointers": [
+   "0xab3244"
+  ]
+ },
+ {
+  "offset": 11217676,
+  "offset_hex": "0xab2b0c",
+  "text": "おもちゃのピアノ",
+  "pointers": [
+   "0xab3264"
+  ]
+ },
+ {
+  "offset": 11217708,
+  "offset_hex": "0xab2b2c",
+  "text": "クリスマスケーキ",
+  "pointers": [
+   "0xab32a4"
+  ]
+ },
+ {
+  "offset": 11217728,
+  "offset_hex": "0xab2b40",
+  "text": "ぷちこ焼き",
+  "pointers": [
+   "0xab32c4"
+  ]
+ },
+ {
+  "offset": 11217824,
+  "offset_hex": "0xab2ba0",
+  "text": "猿の手",
+  "pointers": [
+   "0xab33a4"
+  ]
+ },
+ {
+  "offset": 11217832,
+  "offset_hex": "0xab2ba8",
+  "text": "うねうねしたもの",
+  "pointers": [
+   "0xab33c4"
+  ]
+ },
+ {
+  "offset": 11217852,
+  "offset_hex": "0xab2bbc",
+  "text": "ぴくぴくしたもの",
+  "pointers": [
+   "0xab33e4"
+  ]
+ },
+ {
+  "offset": 11217872,
+  "offset_hex": "0xab2bd0",
+  "text": "ラッキースター",
+  "pointers": [
+   "0xab3404"
+  ]
+ },
+ {
+  "offset": 11217888,
+  "offset_hex": "0xab2be0",
+  "text": "アクエリアンエイジ",
+  "pointers": [
+   "0xab3424"
+  ]
+ },
+ {
+  "offset": 11217908,
+  "offset_hex": "0xab2bf4",
+  "text": "ギャラクシーエンジェル",
+  "pointers": [
+   "0xab3444"
+  ]
+ },
+ {
+  "offset": 11217932,
+  "offset_hex": "0xab2c0c",
+  "text": "でじこミュニケーション",
+  "pointers": [
+   "0xab3464"
+  ]
+ },
+ {
+  "offset": 11217956,
+  "offset_hex": "0xab2c24",
+  "text": "売れ残りケーキ",
+  "pointers": [
+   "0xab3484",
+   "0xab34a4",
+   "0xab34c4"
+  ]
+ },
+ {
+  "offset": 11217972,
+  "offset_hex": "0xab2c34",
+  "text": "でじこペンケース",
+  "pointers": [
+   "0xab34e4"
+  ]
+ },
+ {
+  "offset": 11217992,
+  "offset_hex": "0xab2c48",
+  "text": "ぷちこペンケース",
+  "pointers": [
+   "0xab3504"
+  ]
+ },
+ {
+  "offset": 11218012,
+  "offset_hex": "0xab2c5c",
+  "text": "うさだペンケース",
+  "pointers": [
+   "0xab3524"
+  ]
+ },
+ {
+  "offset": 11218032,
+  "offset_hex": "0xab2c70",
+  "text": "ぴよこペンケース",
+  "pointers": [
+   "0xab3544"
+  ]
+ },
+ {
+  "offset": 11218052,
+  "offset_hex": "0xab2c84",
+  "text": "でじこ消しゴム",
+  "pointers": [
+   "0xab3564"
+  ]
+ },
+ {
+  "offset": 11218068,
+  "offset_hex": "0xab2c94",
+  "text": "ぷちこ消しゴム",
+  "pointers": [
+   "0xab3584"
+  ]
+ },
+ {
+  "offset": 11218084,
+  "offset_hex": "0xab2ca4",
+  "text": "うさだ消しゴム",
+  "pointers": [
+   "0xab35a4"
+  ]
+ },
+ {
+  "offset": 11218100,
+  "offset_hex": "0xab2cb4",
+  "text": "ぴよこ消しゴム",
+  "pointers": [
+   "0xab35c4"
+  ]
+ },
+ {
+  "offset": 11218116,
+  "offset_hex": "0xab2cc4",
+  "text": "でじこマグカップ",
+  "pointers": [
+   "0xab35e4"
+  ]
+ },
+ {
+  "offset": 11218136,
+  "offset_hex": "0xab2cd8",
+  "text": "ぷちこマグカップ",
+  "pointers": [
+   "0xab3604"
+  ]
+ },
+ {
+  "offset": 11218156,
+  "offset_hex": "0xab2cec",
+  "text": "うさだマグカップ",
+  "pointers": [
+   "0xab3624"
+  ]
+ },
+ {
+  "offset": 11218176,
+  "offset_hex": "0xab2d00",
+  "text": "ぴよこマグカップ",
+  "pointers": [
+   "0xab3644"
+  ]
+ },
+ {
+  "offset": 11218196,
+  "offset_hex": "0xab2d14",
+  "text": "でじこバッジ",
+  "pointers": [
+   "0xab3664"
+  ]
+ },
+ {
+  "offset": 11218212,
+  "offset_hex": "0xab2d24",
+  "text": "ぷちこバッジ",
+  "pointers": [
+   "0xab3684"
+  ]
+ },
+ {
+  "offset": 11218228,
+  "offset_hex": "0xab2d34",
+  "text": "うさだバッジ",
+  "pointers": [
+   "0xab36a4"
+  ]
+ },
+ {
+  "offset": 11218244,
+  "offset_hex": "0xab2d44",
+  "text": "ぴよこバッジ",
+  "pointers": [
+   "0xab36c4"
+  ]
+ },
+ {
+  "offset": 11218260,
+  "offset_hex": "0xab2d54",
+  "text": "でじこポスター",
+  "pointers": [
+   "0xab36e4"
+  ]
+ },
+ {
+  "offset": 11218308,
+  "offset_hex": "0xab2d84",
+  "text": "ぷちこポスター",
+  "pointers": [
+   "0xab3704"
+  ]
+ },
+ {
+  "offset": 11218356,
+  "offset_hex": "0xab2db4",
+  "text": "うさだポスター",
+  "pointers": [
+   "0xab3724"
+  ]
+ },
+ {
+  "offset": 11218404,
+  "offset_hex": "0xab2de4",
+  "text": "ぴよこポスター",
+  "pointers": [
+   "0xab3744"
+  ]
+ },
+ {
+  "offset": 11218452,
+  "offset_hex": "0xab2e14",
+  "text": "でじこぬいぐるみ",
+  "pointers": [
+   "0xab3764"
+  ]
+ },
+ {
+  "offset": 11218504,
+  "offset_hex": "0xab2e48",
+  "text": "ぷちこぬいぐるみ",
+  "pointers": [
+   "0xab3784"
+  ]
+ },
+ {
+  "offset": 11218556,
+  "offset_hex": "0xab2e7c",
+  "text": "うさだぬいぐるみ",
+  "pointers": [
+   "0xab37a4"
+  ]
+ },
+ {
+  "offset": 11218608,
+  "offset_hex": "0xab2eb0",
+  "text": "ぴよこぬいぐるみ",
+  "pointers": [
+   "0xab37c4"
+  ]
+ },
+ {
+  "offset": 11218660,
+  "offset_hex": "0xab2ee4",
+  "text": "でじこＴシャツ",
+  "pointers": [
+   "0xab37e4"
+  ]
+ },
+ {
+  "offset": 11218704,
+  "offset_hex": "0xab2f10",
+  "text": "ぷちこＴシャツ",
+  "pointers": [
+   "0xab3804"
+  ]
+ },
+ {
+  "offset": 11218748,
+  "offset_hex": "0xab2f3c",
+  "text": "うさだＴシャツ",
+  "pointers": [
+   "0xab3824"
+  ]
+ },
+ {
+  "offset": 11218792,
+  "offset_hex": "0xab2f68",
+  "text": "ぴよこＴシャツ",
+  "pointers": [
+   "0xab3844"
+  ]
+ },
+ {
+  "offset": 11218836,
+  "offset_hex": "0xab2f94",
+  "text": "でじこ腕時計",
+  "pointers": [
+   "0xab3864"
+  ]
+ },
+ {
+  "offset": 11218880,
+  "offset_hex": "0xab2fc0",
+  "text": "ぷちこ腕時計",
+  "pointers": [
+   "0xab3884"
+  ]
+ },
+ {
+  "offset": 11218924,
+  "offset_hex": "0xab2fec",
+  "text": "うさだ腕時計",
+  "pointers": [
+   "0xab38a4"
+  ]
+ },
+ {
+  "offset": 11218968,
+  "offset_hex": "0xab3018",
+  "text": "ぴよこ腕時計",
+  "pointers": [
+   "0xab38c4"
+  ]
+ },
+ {
+  "offset": 11219012,
+  "offset_hex": "0xab3044",
+  "text": "でじこ人形",
+  "pointers": [
+   "0xab38e4"
+  ]
+ },
+ {
+  "offset": 11219024,
+  "offset_hex": "0xab3050",
+  "text": "【ジャミング】",
+  "pointers": [
+   "0xab38e8",
+   "0xab3968"
+  ]
+ },
+ {
+  "offset": 11219040,
+  "offset_hex": "0xab3060",
+  "text": "ぷちこ人形",
+  "pointers": [
+   "0xab3904"
+  ]
+ },
+ {
+  "offset": 11219052,
+  "offset_hex": "0xab306c",
+  "text": "【ターボチャージ】",
+  "pointers": [
+   "0xab3908",
+   "0xab39c8"
+  ]
+ },
+ {
+  "offset": 11219072,
+  "offset_hex": "0xab3080",
+  "text": "うさだ人形",
+  "pointers": [
+   "0xab3924"
+  ]
+ },
+ {
+  "offset": 11219084,
+  "offset_hex": "0xab308c",
+  "text": "【グッドヘルパー】",
+  "pointers": [
+   "0xab3928",
+   "0xab3988"
+  ]
+ },
+ {
+  "offset": 11219104,
+  "offset_hex": "0xab30a0",
+  "text": "ゲマ人形",
+  "pointers": [
+   "0xab3944"
+  ]
+ },
+ {
+  "offset": 11219116,
+  "offset_hex": "0xab30ac",
+  "text": "【ロウルーレット】",
+  "pointers": [
+   "0xab3948"
+  ]
+ },
+ {
+  "offset": 11219136,
+  "offset_hex": "0xab30c0",
+  "text": "ぴよこ人形",
+  "pointers": [
+   "0xab3964"
+  ]
+ },
+ {
+  "offset": 11219148,
+  "offset_hex": "0xab30cc",
+  "text": "リク人形",
+  "pointers": [
+   "0xab3984"
+  ]
+ },
+ {
+  "offset": 11219160,
+  "offset_hex": "0xab30d8",
+  "text": "カイ人形",
+  "pointers": [
+   "0xab39a4"
+  ]
+ },
+ {
+  "offset": 11219172,
+  "offset_hex": "0xab30e4",
+  "text": "【オールランダー】",
+  "pointers": [
+   "0xab39a8"
+  ]
+ },
+ {
+  "offset": 11219192,
+  "offset_hex": "0xab30f8",
+  "text": "クウ人形",
+  "pointers": [
+   "0xab39c4"
+  ]
+ },
+ {
+  "offset": 13842840,
+  "offset_hex": "0xd33998",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd33994"
+  ]
+ },
+ {
+  "offset": 13843824,
+  "offset_hex": "0xd33d70",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd33d6c"
+  ]
+ },
+ {
+  "offset": 13844681,
+  "offset_hex": "0xd340c9",
+  "text": "300万円かせぐ",
+  "pointers": [
+   "0xd340b0"
+  ]
+ },
+ {
+  "offset": 13847456,
+  "offset_hex": "0xd34ba0",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd34b9c"
+  ]
+ },
+ {
+  "offset": 13848432,
+  "offset_hex": "0xd34f70",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd34f6c"
+  ]
+ },
+ {
+  "offset": 13849280,
+  "offset_hex": "0xd352c0",
+  "text": "クウ",
+  "pointers": [
+   "0xd352ac"
+  ]
+ },
+ {
+  "offset": 13849285,
+  "offset_hex": "0xd352c5",
+  "text": "500万円かせぐ",
+  "pointers": [
+   "0xd352b0"
+  ]
+ },
+ {
+  "offset": 13849307,
+  "offset_hex": "0xd352db",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd352b8"
+  ]
+ },
+ {
+  "offset": 13852052,
+  "offset_hex": "0xd35d94",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd35d90"
+  ]
+ },
+ {
+  "offset": 13853044,
+  "offset_hex": "0xd36174",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd36170"
+  ]
+ },
+ {
+  "offset": 13853892,
+  "offset_hex": "0xd364c4",
+  "text": "カイ",
+  "pointers": [
+   "0xd364b0"
+  ]
+ },
+ {
+  "offset": 13853897,
+  "offset_hex": "0xd364c9",
+  "text": "500万円かせぐ",
+  "pointers": [
+   "0xd364b4"
+  ]
+ },
+ {
+  "offset": 13853919,
+  "offset_hex": "0xd364df",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd364bc"
+  ]
+ },
+ {
+  "offset": 13856672,
+  "offset_hex": "0xd36fa0",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd36f9c"
+  ]
+ },
+ {
+  "offset": 13857664,
+  "offset_hex": "0xd37380",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd3737c"
+  ]
+ },
+ {
+  "offset": 13858512,
+  "offset_hex": "0xd376d0",
+  "text": "リク",
+  "pointers": [
+   "0xd376bc"
+  ]
+ },
+ {
+  "offset": 13858517,
+  "offset_hex": "0xd376d5",
+  "text": "500万円かせぐ",
+  "pointers": [
+   "0xd376c0"
+  ]
+ },
+ {
+  "offset": 13858539,
+  "offset_hex": "0xd376eb",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd376c8"
+  ]
+ },
+ {
+  "offset": 13861268,
+  "offset_hex": "0xd38194",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd38190"
+  ]
+ },
+ {
+  "offset": 13862272,
+  "offset_hex": "0xd38580",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd3857c"
+  ]
+ },
+ {
+  "offset": 13863120,
+  "offset_hex": "0xd388d0",
+  "text": "ＰＫＯ",
+  "pointers": [
+   "0xd388bc"
+  ]
+ },
+ {
+  "offset": 13863151,
+  "offset_hex": "0xd388ef",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd388c8"
+  ]
+ },
+ {
+  "offset": 13863160,
+  "offset_hex": "0xd388f8",
+  "text": "ゲーマーズ店員の仕事レベルを合計10以上にする",
+  "pointers": [
+   "0xd388cc"
+  ]
+ },
+ {
+  "offset": 13865948,
+  "offset_hex": "0xd393dc",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd393d8"
+  ]
+ },
+ {
+  "offset": 13866984,
+  "offset_hex": "0xd397e8",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd397e4"
+  ]
+ },
+ {
+  "offset": 13867841,
+  "offset_hex": "0xd39b41",
+  "text": "300万円かせぐ",
+  "pointers": [
+   "0xd39b28"
+  ]
+ },
+ {
+  "offset": 13867863,
+  "offset_hex": "0xd39b57",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd39b30"
+  ]
+ },
+ {
+  "offset": 13867872,
+  "offset_hex": "0xd39b60",
+  "text": "相手より150万円多く稼ぐ",
+  "pointers": [
+   "0xd39b34"
+  ]
+ },
+ {
+  "offset": 13870824,
+  "offset_hex": "0xd3a6e8",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd3a6e4"
+  ]
+ },
+ {
+  "offset": 13871852,
+  "offset_hex": "0xd3aaec",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd3aae8"
+  ]
+ },
+ {
+  "offset": 13872731,
+  "offset_hex": "0xd3ae5b",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd3ae34"
+  ]
+ },
+ {
+  "offset": 13875672,
+  "offset_hex": "0xd3b9d8",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd3b9d4"
+  ]
+ },
+ {
+  "offset": 13876700,
+  "offset_hex": "0xd3bddc",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd3bdd8"
+  ]
+ },
+ {
+  "offset": 13877548,
+  "offset_hex": "0xd3c12c",
+  "text": "クリスマスケーキ",
+  "pointers": [
+   "0xd3c118"
+  ]
+ },
+ {
+  "offset": 13877565,
+  "offset_hex": "0xd3c13d",
+  "text": "客を3000人呼ぶ",
+  "pointers": [
+   "0xd3c11c"
+  ]
+ },
+ {
+  "offset": 13877580,
+  "offset_hex": "0xd3c14c",
+  "text": "3000人",
+  "pointers": [
+   "0xd3c120"
+  ]
+ },
+ {
+  "offset": 13880372,
+  "offset_hex": "0xd3cc34",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd3cc30"
+  ]
+ },
+ {
+  "offset": 13881404,
+  "offset_hex": "0xd3d03c",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd3d038"
+  ]
+ },
+ {
+  "offset": 13882296,
+  "offset_hex": "0xd3d3b8",
+  "text": "1000万円",
+  "pointers": [
+   "0xd3d380"
+  ]
+ },
+ {
+  "offset": 13882305,
+  "offset_hex": "0xd3d3c1",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd3d384"
+  ]
+ },
+ {
+  "offset": 13885068,
+  "offset_hex": "0xd3de8c",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd3de88"
+  ]
+ },
+ {
+  "offset": 13886104,
+  "offset_hex": "0xd3e298",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd3e294"
+  ]
+ },
+ {
+  "offset": 13886952,
+  "offset_hex": "0xd3e5e8",
+  "text": "ぴくぴくしたもの",
+  "pointers": [
+   "0xd3e5d4"
+  ]
+ },
+ {
+  "offset": 13886984,
+  "offset_hex": "0xd3e608",
+  "text": "1000万円",
+  "pointers": [
+   "0xd3e5dc"
+  ]
+ },
+ {
+  "offset": 13886993,
+  "offset_hex": "0xd3e611",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd3e5e0"
+  ]
+ },
+ {
+  "offset": 13889764,
+  "offset_hex": "0xd3f0e4",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd3f0e0"
+  ]
+ },
+ {
+  "offset": 13890792,
+  "offset_hex": "0xd3f4e8",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd3f4e4"
+  ]
+ },
+ {
+  "offset": 13891683,
+  "offset_hex": "0xd3f863",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd3f830"
+  ]
+ },
+ {
+  "offset": 13891692,
+  "offset_hex": "0xd3f86c",
+  "text": "相手より500万円多く稼ぐ",
+  "pointers": [
+   "0xd3f834"
+  ]
+ },
+ {
+  "offset": 13894468,
+  "offset_hex": "0xd40344",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd40340"
+  ]
+ },
+ {
+  "offset": 13895500,
+  "offset_hex": "0xd4074c",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd40748"
+  ]
+ },
+ {
+  "offset": 13896380,
+  "offset_hex": "0xd40abc",
+  "text": "1000万円",
+  "pointers": [
+   "0xd40a90"
+  ]
+ },
+ {
+  "offset": 13896389,
+  "offset_hex": "0xd40ac5",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd40a94"
+  ]
+ },
+ {
+  "offset": 13899180,
+  "offset_hex": "0xd415ac",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd415a8"
+  ]
+ },
+ {
+  "offset": 13900212,
+  "offset_hex": "0xd419b4",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd419b0"
+  ]
+ },
+ {
+  "offset": 13901099,
+  "offset_hex": "0xd41d2b",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd41cfc"
+  ]
+ },
+ {
+  "offset": 13901108,
+  "offset_hex": "0xd41d34",
+  "text": "相手より500万円多く稼ぐ",
+  "pointers": [
+   "0xd41d00"
+  ]
+ },
+ {
+  "offset": 13903876,
+  "offset_hex": "0xd42804",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd42800"
+  ]
+ },
+ {
+  "offset": 13904924,
+  "offset_hex": "0xd42c1c",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd42c18"
+  ]
+ },
+ {
+  "offset": 13908568,
+  "offset_hex": "0xd43a58",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd43a54"
+  ]
+ },
+ {
+  "offset": 13909632,
+  "offset_hex": "0xd43e80",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd43e7c"
+  ]
+ },
+ {
+  "offset": 13910512,
+  "offset_hex": "0xd441f0",
+  "text": "2000万円",
+  "pointers": [
+   "0xd441c4"
+  ]
+ },
+ {
+  "offset": 13910521,
+  "offset_hex": "0xd441f9",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd441c8"
+  ]
+ },
+ {
+  "offset": 13913836,
+  "offset_hex": "0xd44eec",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd44ee8"
+  ]
+ },
+ {
+  "offset": 13915696,
+  "offset_hex": "0xd45630",
+  "text": "2000万円",
+  "pointers": [
+   "0xd45604"
+  ]
+ },
+ {
+  "offset": 13915705,
+  "offset_hex": "0xd45639",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd45608"
+  ]
+ },
+ {
+  "offset": 13915714,
+  "offset_hex": "0xd45642",
+  "text": "10日以内にクリアする",
+  "pointers": [
+   "0xd4560c"
+  ]
+ },
+ {
+  "offset": 13918464,
+  "offset_hex": "0xd46100",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd460fc"
+  ]
+ },
+ {
+  "offset": 13919460,
+  "offset_hex": "0xd464e4",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd464e0"
+  ]
+ },
+ {
+  "offset": 13920351,
+  "offset_hex": "0xd4685f",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd4682c"
+  ]
+ },
+ {
+  "offset": 13923136,
+  "offset_hex": "0xd47340",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd4733c"
+  ]
+ },
+ {
+  "offset": 13924128,
+  "offset_hex": "0xd47720",
+  "text": "正統ゲーマーズ",
+  "pointers": [
+   "0xd4771c"
+  ]
+ },
+ {
+  "offset": 13925004,
+  "offset_hex": "0xd47a8c",
+  "text": "2000万円",
+  "pointers": [
+   "0xd47a60"
+  ]
+ },
+ {
+  "offset": 13925013,
+  "offset_hex": "0xd47a95",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd47a64"
+  ]
+ },
+ {
+  "offset": 13927968,
+  "offset_hex": "0xd48620",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd4861c"
+  ]
+ },
+ {
+  "offset": 13928960,
+  "offset_hex": "0xd48a00",
+  "text": "正統ゲーマーズ",
+  "pointers": [
+   "0xd489fc"
+  ]
+ },
+ {
+  "offset": 13929834,
+  "offset_hex": "0xd48d6a",
+  "text": "10日で",
+  "pointers": [
+   "0xd48d40"
+  ]
+ },
+ {
+  "offset": 13929841,
+  "offset_hex": "0xd48d71",
+  "text": "より多くかせげ！",
+  "pointers": [
+   "0xd48d44"
+  ]
+ },
+ {
+  "offset": 13929858,
+  "offset_hex": "0xd48d82",
+  "text": "ゲーマーズ店員の仕事レベルを合計30以上にする",
+  "pointers": [
+   "0xd48d48"
+  ]
+ },
+ {
+  "offset": 13932792,
+  "offset_hex": "0xd498f8",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd498f4"
+  ]
+ },
+ {
+  "offset": 13933784,
+  "offset_hex": "0xd49cd8",
+  "text": "正統ゲーマーズ",
+  "pointers": [
+   "0xd49cd4"
+  ]
+ },
+ {
+  "offset": 13934664,
+  "offset_hex": "0xd4a048",
+  "text": "2000万円",
+  "pointers": [
+   "0xd4a018"
+  ]
+ },
+ {
+  "offset": 13934673,
+  "offset_hex": "0xd4a051",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd4a01c"
+  ]
+ },
+ {
+  "offset": 13937464,
+  "offset_hex": "0xd4ab38",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd4ab34"
+  ]
+ },
+ {
+  "offset": 13938444,
+  "offset_hex": "0xd4af0c",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd4af08"
+  ]
+ },
+ {
+  "offset": 13939292,
+  "offset_hex": "0xd4b25c",
+  "text": "バレンタイン",
+  "pointers": [
+   "0xd4b248"
+  ]
+ },
+ {
+  "offset": 13939320,
+  "offset_hex": "0xd4b278",
+  "text": "1000万円",
+  "pointers": [
+   "0xd4b250"
+  ]
+ },
+ {
+  "offset": 13939329,
+  "offset_hex": "0xd4b281",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd4b254"
+  ]
+ },
+ {
+  "offset": 13942144,
+  "offset_hex": "0xd4bd80",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd4bd7c"
+  ]
+ },
+ {
+  "offset": 13943148,
+  "offset_hex": "0xd4c16c",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd4c168"
+  ]
+ },
+ {
+  "offset": 13944028,
+  "offset_hex": "0xd4c4dc",
+  "text": "1000万円",
+  "pointers": [
+   "0xd4c4b0"
+  ]
+ },
+ {
+  "offset": 13944037,
+  "offset_hex": "0xd4c4e5",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd4c4b4"
+  ]
+ },
+ {
+  "offset": 13946840,
+  "offset_hex": "0xd4cfd8",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd4cfd4"
+  ]
+ },
+ {
+  "offset": 13947824,
+  "offset_hex": "0xd4d3b0",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd4d3ac"
+  ]
+ },
+ {
+  "offset": 13948706,
+  "offset_hex": "0xd4d722",
+  "text": "10日で",
+  "pointers": [
+   "0xd4d6f4"
+  ]
+ },
+ {
+  "offset": 13948713,
+  "offset_hex": "0xd4d729",
+  "text": "より多くかせげ！",
+  "pointers": [
+   "0xd4d6f8"
+  ]
+ },
+ {
+  "offset": 13948730,
+  "offset_hex": "0xd4d73a",
+  "text": "ターボカードを6枚以上使う",
+  "pointers": [
+   "0xd4d6fc"
+  ]
+ },
+ {
+  "offset": 13951496,
+  "offset_hex": "0xd4e208",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd4e204"
+  ]
+ },
+ {
+  "offset": 13952480,
+  "offset_hex": "0xd4e5e0",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd4e5dc"
+  ]
+ },
+ {
+  "offset": 13953337,
+  "offset_hex": "0xd4e939",
+  "text": "100万円かせぐ",
+  "pointers": [
+   "0xd4e920"
+  ]
+ },
+ {
+  "offset": 13953359,
+  "offset_hex": "0xd4e94f",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd4e928"
+  ]
+ },
+ {
+  "offset": 13956292,
+  "offset_hex": "0xd4f4c4",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd4f4c0"
+  ]
+ },
+ {
+  "offset": 13957260,
+  "offset_hex": "0xd4f88c",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd4f888"
+  ]
+ },
+ {
+  "offset": 13958119,
+  "offset_hex": "0xd4fbe7",
+  "text": "一日で300万円かせぐ",
+  "pointers": [
+   "0xd4fbcc"
+  ]
+ },
+ {
+  "offset": 13960892,
+  "offset_hex": "0xd506bc",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd506b8"
+  ]
+ },
+ {
+  "offset": 13961852,
+  "offset_hex": "0xd50a7c",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd50a78"
+  ]
+ },
+ {
+  "offset": 13962711,
+  "offset_hex": "0xd50dd7",
+  "text": "1日でより多くかせぐ",
+  "pointers": [
+   "0xd50dbc"
+  ]
+ },
+ {
+  "offset": 13962731,
+  "offset_hex": "0xd50deb",
+  "text": "1日で",
+  "pointers": [
+   "0xd50dc0"
+  ]
+ },
+ {
+  "offset": 13962737,
+  "offset_hex": "0xd50df1",
+  "text": "より多くかせげ！",
+  "pointers": [
+   "0xd50dc4"
+  ]
+ },
+ {
+  "offset": 13962754,
+  "offset_hex": "0xd50e02",
+  "text": "相手より50万円多く稼ぐ",
+  "pointers": [
+   "0xd50dc8"
+  ]
+ },
+ {
+  "offset": 13965676,
+  "offset_hex": "0xd5196c",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd51968"
+  ]
+ },
+ {
+  "offset": 13966652,
+  "offset_hex": "0xd51d3c",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd51d38"
+  ]
+ },
+ {
+  "offset": 13967500,
+  "offset_hex": "0xd5208c",
+  "text": "大寒波",
+  "pointers": [
+   "0xd52078"
+  ]
+ },
+ {
+  "offset": 13967507,
+  "offset_hex": "0xd52093",
+  "text": "7日でより多くかせぐ",
+  "pointers": [
+   "0xd5207c"
+  ]
+ },
+ {
+  "offset": 13967527,
+  "offset_hex": "0xd520a7",
+  "text": "7日で",
+  "pointers": [
+   "0xd52080"
+  ]
+ },
+ {
+  "offset": 13967533,
+  "offset_hex": "0xd520ad",
+  "text": "より多くかせげ！",
+  "pointers": [
+   "0xd52084"
+  ]
+ },
+ {
+  "offset": 13970476,
+  "offset_hex": "0xd52c2c",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd52c28"
+  ]
+ },
+ {
+  "offset": 13971460,
+  "offset_hex": "0xd53004",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd53000"
+  ]
+ },
+ {
+  "offset": 13972308,
+  "offset_hex": "0xd53354",
+  "text": "帰り道",
+  "pointers": [
+   "0xd53340"
+  ]
+ },
+ {
+  "offset": 13972339,
+  "offset_hex": "0xd53373",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd5334c"
+  ]
+ },
+ {
+  "offset": 13972348,
+  "offset_hex": "0xd5337c",
+  "text": "相手より2000万円多く稼ぐ",
+  "pointers": [
+   "0xd53350"
+  ]
+ },
+ {
+  "offset": 13975140,
+  "offset_hex": "0xd53e64",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd53e60"
+  ]
+ },
+ {
+  "offset": 13977051,
+  "offset_hex": "0xd545db",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd545a0"
+  ]
+ },
+ {
+  "offset": 13979948,
+  "offset_hex": "0xd5512c",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd55128"
+  ]
+ },
+ {
+  "offset": 13980936,
+  "offset_hex": "0xd55508",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd55504"
+  ]
+ },
+ {
+  "offset": 13981784,
+  "offset_hex": "0xd55858",
+  "text": "ぴよこにおまかせぴょ",
+  "pointers": [
+   "0xd55844"
+  ]
+ },
+ {
+  "offset": 13981820,
+  "offset_hex": "0xd5587c",
+  "text": "1000万円",
+  "pointers": [
+   "0xd5584c"
+  ]
+ },
+ {
+  "offset": 13981829,
+  "offset_hex": "0xd55885",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd55850"
+  ]
+ },
+ {
+  "offset": 13984604,
+  "offset_hex": "0xd5635c",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd56358"
+  ]
+ },
+ {
+  "offset": 13985652,
+  "offset_hex": "0xd56774",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd56770"
+  ]
+ },
+ {
+  "offset": 13986546,
+  "offset_hex": "0xd56af2",
+  "text": "10日で",
+  "pointers": [
+   "0xd56ab8"
+  ]
+ },
+ {
+  "offset": 13986553,
+  "offset_hex": "0xd56af9",
+  "text": "より多くかせげ！",
+  "pointers": [
+   "0xd56abc"
+  ]
+ },
+ {
+  "offset": 13989308,
+  "offset_hex": "0xd575bc",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd575b8"
+  ]
+ },
+ {
+  "offset": 13990308,
+  "offset_hex": "0xd579a4",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd579a0"
+  ]
+ },
+ {
+  "offset": 13991215,
+  "offset_hex": "0xd57d2f",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd57cec"
+  ]
+ },
+ {
+  "offset": 13993988,
+  "offset_hex": "0xd58804",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd58800"
+  ]
+ },
+ {
+  "offset": 13994904,
+  "offset_hex": "0xd58b98",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd58b94"
+  ]
+ },
+ {
+  "offset": 13995802,
+  "offset_hex": "0xd58f1a",
+  "text": "10日で",
+  "pointers": [
+   "0xd58edc"
+  ]
+ },
+ {
+  "offset": 13995809,
+  "offset_hex": "0xd58f21",
+  "text": "より多くかせげ！",
+  "pointers": [
+   "0xd58ee0"
+  ]
+ },
+ {
+  "offset": 13995826,
+  "offset_hex": "0xd58f32",
+  "text": "相手より1000万円多く稼ぐ",
+  "pointers": [
+   "0xd58ee4"
+  ]
+ },
+ {
+  "offset": 13998632,
+  "offset_hex": "0xd59a28",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd59a24"
+  ]
+ },
+ {
+  "offset": 13999616,
+  "offset_hex": "0xd59e00",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd59dfc"
+  ]
+ },
+ {
+  "offset": 14000464,
+  "offset_hex": "0xd5a150",
+  "text": "激しい雨",
+  "pointers": [
+   "0xd5a13c"
+  ]
+ },
+ {
+  "offset": 14000473,
+  "offset_hex": "0xd5a159",
+  "text": "300万円かせぐ",
+  "pointers": [
+   "0xd5a140"
+  ]
+ },
+ {
+  "offset": 14000495,
+  "offset_hex": "0xd5a16f",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd5a148"
+  ]
+ },
+ {
+  "offset": 14003480,
+  "offset_hex": "0xd5ad18",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd5ad14"
+  ]
+ },
+ {
+  "offset": 14004472,
+  "offset_hex": "0xd5b0f8",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd5b0f4"
+  ]
+ },
+ {
+  "offset": 14005320,
+  "offset_hex": "0xd5b448",
+  "text": "暑い日",
+  "pointers": [
+   "0xd5b434"
+  ]
+ },
+ {
+  "offset": 14005351,
+  "offset_hex": "0xd5b467",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd5b440"
+  ]
+ },
+ {
+  "offset": 14005360,
+  "offset_hex": "0xd5b470",
+  "text": "相手より500万円多く稼ぐ",
+  "pointers": [
+   "0xd5b444"
+  ]
+ },
+ {
+  "offset": 14008308,
+  "offset_hex": "0xd5bff4",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd5bff0"
+  ]
+ },
+ {
+  "offset": 14009288,
+  "offset_hex": "0xd5c3c8",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd5c3c4"
+  ]
+ },
+ {
+  "offset": 14010136,
+  "offset_hex": "0xd5c718",
+  "text": "クリスマスケーキ",
+  "pointers": [
+   "0xd5c704"
+  ]
+ },
+ {
+  "offset": 14010153,
+  "offset_hex": "0xd5c729",
+  "text": "客を3000人呼ぶ",
+  "pointers": [
+   "0xd5c708"
+  ]
+ },
+ {
+  "offset": 14010168,
+  "offset_hex": "0xd5c738",
+  "text": "3000人",
+  "pointers": [
+   "0xd5c70c"
+  ]
+ },
+ {
+  "offset": 14010175,
+  "offset_hex": "0xd5c73f",
+  "text": "客を呼べ！",
+  "pointers": [
+   "0xd5c710"
+  ]
+ },
+ {
+  "offset": 14012980,
+  "offset_hex": "0xd5d234",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd5d230"
+  ]
+ },
+ {
+  "offset": 14013972,
+  "offset_hex": "0xd5d614",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd5d610"
+  ]
+ },
+ {
+  "offset": 14014820,
+  "offset_hex": "0xd5d964",
+  "text": "売れ残ったケーキを投げ売れ！",
+  "pointers": [
+   "0xd5d950"
+  ]
+ },
+ {
+  "offset": 14014864,
+  "offset_hex": "0xd5d990",
+  "text": "1000万円",
+  "pointers": [
+   "0xd5d958"
+  ]
+ },
+ {
+  "offset": 14014873,
+  "offset_hex": "0xd5d999",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd5d95c"
+  ]
+ },
+ {
+  "offset": 14017668,
+  "offset_hex": "0xd5e484",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd5e480"
+  ]
+ },
+ {
+  "offset": 14018664,
+  "offset_hex": "0xd5e868",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd5e864"
+  ]
+ },
+ {
+  "offset": 14019512,
+  "offset_hex": "0xd5ebb8",
+  "text": "ぴくぴくしたもの",
+  "pointers": [
+   "0xd5eba4"
+  ]
+ },
+ {
+  "offset": 14019544,
+  "offset_hex": "0xd5ebd8",
+  "text": "2000万円",
+  "pointers": [
+   "0xd5ebac"
+  ]
+ },
+ {
+  "offset": 14019553,
+  "offset_hex": "0xd5ebe1",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd5ebb0"
+  ]
+ },
+ {
+  "offset": 14019562,
+  "offset_hex": "0xd5ebea",
+  "text": "店長カードを7枚以上使う",
+  "pointers": [
+   "0xd5ebb4"
+  ]
+ },
+ {
+  "offset": 14022500,
+  "offset_hex": "0xd5f764",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd5f760"
+  ]
+ },
+ {
+  "offset": 14023472,
+  "offset_hex": "0xd5fb30",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd5fb2c"
+  ]
+ },
+ {
+  "offset": 14024320,
+  "offset_hex": "0xd5fe80",
+  "text": "ぴよこ",
+  "pointers": [
+   "0xd5fe6c"
+  ]
+ },
+ {
+  "offset": 14024351,
+  "offset_hex": "0xd5fe9f",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd5fe78"
+  ]
+ },
+ {
+  "offset": 14029696,
+  "offset_hex": "0xd61380",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd6137c"
+  ]
+ },
+ {
+  "offset": 14030684,
+  "offset_hex": "0xd6175c",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd61758"
+  ]
+ },
+ {
+  "offset": 14031532,
+  "offset_hex": "0xd61aac",
+  "text": "ミルフィーユ",
+  "pointers": [
+   "0xd61a98"
+  ]
+ },
+ {
+  "offset": 14031560,
+  "offset_hex": "0xd61ac8",
+  "text": "1000万円",
+  "pointers": [
+   "0xd61aa0"
+  ]
+ },
+ {
+  "offset": 14031569,
+  "offset_hex": "0xd61ad1",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd61aa4"
+  ]
+ },
+ {
+  "offset": 14038892,
+  "offset_hex": "0xd6376c",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd63768"
+  ]
+ },
+ {
+  "offset": 14039884,
+  "offset_hex": "0xd63b4c",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd63b48"
+  ]
+ },
+ {
+  "offset": 14040759,
+  "offset_hex": "0xd63eb7",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd63e8c"
+  ]
+ },
+ {
+  "offset": 14044816,
+  "offset_hex": "0xd64e90",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd64e8c"
+  ]
+ },
+ {
+  "offset": 14045732,
+  "offset_hex": "0xd65224",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd65220"
+  ]
+ },
+ {
+  "offset": 14046596,
+  "offset_hex": "0xd65584",
+  "text": "1000万円",
+  "pointers": [
+   "0xd65568"
+  ]
+ },
+ {
+  "offset": 14046605,
+  "offset_hex": "0xd6558d",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd6556c"
+  ]
+ },
+ {
+  "offset": 14049312,
+  "offset_hex": "0xd66020",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd6601c"
+  ]
+ },
+ {
+  "offset": 14050236,
+  "offset_hex": "0xd663bc",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd663b8"
+  ]
+ },
+ {
+  "offset": 14051100,
+  "offset_hex": "0xd6671c",
+  "text": "1000万円",
+  "pointers": [
+   "0xd66700"
+  ]
+ },
+ {
+  "offset": 14051109,
+  "offset_hex": "0xd66725",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd66704"
+  ]
+ },
+ {
+  "offset": 14053816,
+  "offset_hex": "0xd671b8",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd671b4"
+  ]
+ },
+ {
+  "offset": 14054740,
+  "offset_hex": "0xd67554",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd67550"
+  ]
+ },
+ {
+  "offset": 14055615,
+  "offset_hex": "0xd678bf",
+  "text": "より多くかせげ！",
+  "pointers": [
+   "0xd6789c"
+  ]
+ },
+ {
+  "offset": 14058332,
+  "offset_hex": "0xd6835c",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd68358"
+  ]
+ },
+ {
+  "offset": 14059256,
+  "offset_hex": "0xd686f8",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd686f4"
+  ]
+ },
+ {
+  "offset": 14060123,
+  "offset_hex": "0xd68a5b",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd68a40"
+  ]
+ },
+ {
+  "offset": 14062824,
+  "offset_hex": "0xd694e8",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd694e4"
+  ]
+ },
+ {
+  "offset": 14063740,
+  "offset_hex": "0xd6987c",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd69878"
+  ]
+ },
+ {
+  "offset": 14064604,
+  "offset_hex": "0xd69bdc",
+  "text": "5000万円",
+  "pointers": [
+   "0xd69bc0"
+  ]
+ },
+ {
+  "offset": 14064613,
+  "offset_hex": "0xd69be5",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd69bc4"
+  ]
+ },
+ {
+  "offset": 14067360,
+  "offset_hex": "0xd6a6a0",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd6a69c"
+  ]
+ },
+ {
+  "offset": 14068316,
+  "offset_hex": "0xd6aa5c",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd6aa58"
+  ]
+ },
+ {
+  "offset": 14069183,
+  "offset_hex": "0xd6adbf",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd6ada4"
+  ]
+ },
+ {
+  "offset": 14071920,
+  "offset_hex": "0xd6b870",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd6b86c"
+  ]
+ },
+ {
+  "offset": 14073695,
+  "offset_hex": "0xd6bf5f",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd6bf44"
+  ]
+ },
+ {
+  "offset": 14076412,
+  "offset_hex": "0xd6c9fc",
+  "text": "ゲーマーズ",
+  "pointers": [
+   "0xd6c9f8"
+  ]
+ },
+ {
+  "offset": 14077352,
+  "offset_hex": "0xd6cda8",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd6cda4"
+  ]
+ },
+ {
+  "offset": 14078214,
+  "offset_hex": "0xd6d106",
+  "text": "10万円",
+  "pointers": [
+   "0xd6d0ec"
+  ]
+ },
+ {
+  "offset": 14078221,
+  "offset_hex": "0xd6d10d",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd6d0f0"
+  ]
+ },
+ {
+  "offset": 14083336,
+  "offset_hex": "0xd6e508",
+  "text": "ブラックゲーマーズ",
+  "pointers": [
+   "0xd6e504"
+  ]
+ },
+ {
+  "offset": 14084203,
+  "offset_hex": "0xd6e86b",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd6e850"
+  ]
+ },
+ {
+  "offset": 14088711,
+  "offset_hex": "0xd6fa07",
+  "text": "一日で300人呼ぶ",
+  "pointers": [
+   "0xd6f9d8"
+  ]
+ },
+ {
+  "offset": 14096372,
+  "offset_hex": "0xd717f4",
+  "text": "でじこ屋",
+  "pointers": [
+   "0xd717f0"
+  ]
+ },
+ {
+  "offset": 14097284,
+  "offset_hex": "0xd71b84",
+  "text": "うさだ屋",
+  "pointers": [
+   "0xd71b80"
+  ]
+ },
+ {
+  "offset": 14098153,
+  "offset_hex": "0xd71ee9",
+  "text": "一日で300人呼ぶ",
+  "pointers": [
+   "0xd71ebc"
+  ]
+ },
+ {
+  "offset": 14098169,
+  "offset_hex": "0xd71ef9",
+  "text": "300人",
+  "pointers": [
+   "0xd71ec0"
+  ]
+ },
+ {
+  "offset": 14098175,
+  "offset_hex": "0xd71eff",
+  "text": "一日で呼べ！",
+  "pointers": [
+   "0xd71ec4"
+  ]
+ },
+ {
+  "offset": 14104808,
+  "offset_hex": "0xd738e8",
+  "text": "でじこ屋",
+  "pointers": [
+   "0xd738e4"
+  ]
+ },
+ {
+  "offset": 14105720,
+  "offset_hex": "0xd73c78",
+  "text": "うさだ屋",
+  "pointers": [
+   "0xd73c74"
+  ]
+ },
+ {
+  "offset": 14106585,
+  "offset_hex": "0xd73fd9",
+  "text": "一日で300人呼ぶ",
+  "pointers": [
+   "0xd73fb0"
+  ]
+ },
+ {
+  "offset": 14106601,
+  "offset_hex": "0xd73fe9",
+  "text": "300人",
+  "pointers": [
+   "0xd73fb4"
+  ]
+ },
+ {
+  "offset": 14106607,
+  "offset_hex": "0xd73fef",
+  "text": "一日で呼べ！",
+  "pointers": [
+   "0xd73fb8"
+  ]
+ },
+ {
+  "offset": 14112692,
+  "offset_hex": "0xd757b4",
+  "text": "でじこ屋",
+  "pointers": [
+   "0xd757b0"
+  ]
+ },
+ {
+  "offset": 14113612,
+  "offset_hex": "0xd75b4c",
+  "text": "うさだ屋",
+  "pointers": [
+   "0xd75b48"
+  ]
+ },
+ {
+  "offset": 14114479,
+  "offset_hex": "0xd75eaf",
+  "text": "一日で50万円かせぐ",
+  "pointers": [
+   "0xd75e84"
+  ]
+ },
+ {
+  "offset": 14114498,
+  "offset_hex": "0xd75ec2",
+  "text": "50万円",
+  "pointers": [
+   "0xd75e88"
+  ]
+ },
+ {
+  "offset": 14114505,
+  "offset_hex": "0xd75ec9",
+  "text": "一日でかせげ！",
+  "pointers": [
+   "0xd75e8c"
+  ]
+ },
+ {
+  "offset": 14120332,
+  "offset_hex": "0xd7758c",
+  "text": "でじこ屋",
+  "pointers": [
+   "0xd77588"
+  ]
+ },
+ {
+  "offset": 14121248,
+  "offset_hex": "0xd77920",
+  "text": "うさだ屋",
+  "pointers": [
+   "0xd7791c"
+  ]
+ },
+ {
+  "offset": 14122115,
+  "offset_hex": "0xd77c83",
+  "text": "一日で150万円かせぐ",
+  "pointers": [
+   "0xd77c58"
+  ]
+ },
+ {
+  "offset": 14122143,
+  "offset_hex": "0xd77c9f",
+  "text": "一日でかせげ！",
+  "pointers": [
+   "0xd77c60"
+  ]
+ },
+ {
+  "offset": 14127768,
+  "offset_hex": "0xd79298",
+  "text": "でじこ屋",
+  "pointers": [
+   "0xd79294"
+  ]
+ },
+ {
+  "offset": 14128684,
+  "offset_hex": "0xd7962c",
+  "text": "うさだ屋",
+  "pointers": [
+   "0xd79628"
+  ]
+ },
+ {
+  "offset": 14129553,
+  "offset_hex": "0xd79991",
+  "text": "一日で150万円かせぐ",
+  "pointers": [
+   "0xd79964"
+  ]
+ },
+ {
+  "offset": 14129573,
+  "offset_hex": "0xd799a5",
+  "text": "150万円",
+  "pointers": [
+   "0xd79968"
+  ]
+ },
+ {
+  "offset": 14129581,
+  "offset_hex": "0xd799ad",
+  "text": "一日でかせげ！",
+  "pointers": [
+   "0xd7996c"
+  ]
+ },
+ {
+  "offset": 14136108,
+  "offset_hex": "0xd7b32c",
+  "text": "でじこ屋",
+  "pointers": [
+   "0xd7b328"
+  ]
+ },
+ {
+  "offset": 14137060,
+  "offset_hex": "0xd7b6e4",
+  "text": "うさだ屋",
+  "pointers": [
+   "0xd7b6e0"
+  ]
+ },
+ {
+  "offset": 14137925,
+  "offset_hex": "0xd7ba45",
+  "text": "500万円かせぐ",
+  "pointers": [
+   "0xd7ba1c"
+  ]
+ },
+ {
+  "offset": 14137947,
+  "offset_hex": "0xd7ba5b",
+  "text": "かせげ！",
+  "pointers": [
+   "0xd7ba24"
+  ]
+ }
+]
