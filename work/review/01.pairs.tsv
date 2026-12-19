@@ -1,0 +1,544 @@
+# record 0xd169d0
+0xd169d0:0	でじこ\n人形	Dejiko Doll
+0xd169d0:18	でじこの等身大人形	A life-size Dejiko doll
+0xd169d0:82	【ジャミング】\nでじこの特殊能力\nおジャマカードのルー\nレットの失敗の目が成\n功の目になる	[Jamming]\nDejiko's special ability\nFailure slots on Nuisance Card roulettes become success slots.
+0xd169d0:180	でじこ人形	Dejiko Doll
+0xd169d0:198	[ジャミング]	[Jamming]
+# record 0xd16ab8
+0xd16ab8:0	ゲマ\n人形	Gema Doll
+0xd16ab8:16	ゲマの等身大人形	A life-size Gema doll
+0xd16ab8:78	【ロウルーレット】\nゲマの特殊能力\nルーレットの速度が\n遅くなる	[Low Roulette]\nGema's special ability\nThe roulette spins slower.
+0xd16ab8:148	ゲマ人形	Gema Doll
+# record 0xd16b88
+0xd16b88:0	カイ\n人形	Ky Doll
+0xd16b88:16	カイの等身大人形	A life-size Ky doll
+0xd16b88:78	【オールランダー】\nカイの特殊能力\nあらゆる仕事に対して\nレベルを１アップする	[All-Rounder]\nKy's special ability\nLevel +1 for every kind of job.
+0xd16b88:164	カイ人形	Ky Doll
+# record 0xd16c74
+0xd16c74:0	クウ\n人形	Coo Doll
+0xd16c74:16	クウの等身大人形	A life-size Coo doll
+0xd16c74:78	【ターボチャージ】\nクウの特殊能力\nターボカードの倍率を\n１アップする	[Turbo Charge]\nCoo's special ability\nRaises the Turbo Card multiplier by 1.
+0xd16c74:156	クウ人形	Coo Doll
+# record 0xd16d4c
+0xd16d4c:0	ぴよこ\n人形	Piyoko Doll
+0xd16d4c:18	ぴよこの等身大人形	A life-size Piyoko doll
+0xd16d4c:82	【ジャミング】\nぴよこの特殊能力\nおジャマカードのルー\nレットの失敗の目が成\n功の目になる	[Jamming]\nPiyoko's special ability\nFailure slots on Nuisance Card roulettes become success slots.
+0xd16d4c:180	ぴよこ人形	Piyoko Doll
+0xd16d4c:198	[ジャミング]	[Jamming]
+# record 0xd16e34
+0xd16e34:0	ぷちこ\n人形	Puchiko Doll
+0xd16e34:18	ぷちこの等身大人形	A life-size Puchiko doll
+0xd16e34:82	【ターボチャージ】\nぷちこの特殊能力\nターボカードの倍率を\n１アップする	[Turbo Charge]\nPuchiko's special ability\nRaises the Turbo Card multiplier by 1.
+0xd16e34:160	ぷちこ人形	Puchiko Doll
+# record 0xd16f10
+0xd16f10:0	リク\n人形	Rik Doll
+0xd16f10:16	リクの等身大人形	A life-size Rik doll
+0xd16f10:78	【グッドヘルパー】\nリクの特殊能力\nお仕事の相乗効果をア\nップする	[Good Helper]\nRik's special ability\nBoosts the synergy between jobs.
+0xd16f10:152	リク人形	Rik Doll
+# record 0xd16fec
+0xd16fec:0	うさだ\n人形	Usada Doll
+0xd16fec:18	うさだの等身大人形	A life-size Usada doll
+0xd16fec:82	【グッドヘルパー】\nうさだの特殊能力\nお仕事の相乗効果をア\nップする	[Good Helper]\nUsada's special ability\nBoosts the synergy between jobs.
+0xd16fec:156	うさだ人形	Usada Doll
+# record 0xd170cc
+0xd170cc:0	でじこ\n消しゴム	Dejiko Eraser
+0xd170cc:22	でじこの消しゴム	A Dejiko eraser
+0xd170cc:46	【効果】\n人気＋１	[Effect]\nPopularity +1
+# record 0xd17150
+0xd17150:0	ぴよこ\n消しゴム	Piyoko Eraser
+0xd17150:22	ぴよこの消しゴム	A Piyoko eraser
+0xd17150:46	【効果】\n人気＋１	[Effect]\nPopularity +1
+# record 0xd171d4
+0xd171d4:0	ぷちこ\n消しゴム	Puchiko Eraser
+0xd171d4:22	ぷちこの消しゴム	A Puchiko eraser
+0xd171d4:46	【効果】\n人気＋１	[Effect]\nPopularity +1
+# record 0xd17258
+0xd17258:0	うさだ\n消しゴム	Usada Eraser
+0xd17258:22	うさだの消しゴム	A Usada eraser
+0xd17258:46	【効果】\n人気＋１	[Effect]\nPopularity +1
+# record 0xd172dc
+0xd172dc:0	マーガレット	Marguerite
+0xd172dc:20	きれいなお花	A pretty flower
+0xd172dc:40	【効果】\n人気＋１	[Effect]\nPopularity +1
+0xd172dc:68	マーガレット	Marguerite
+# record 0xd1735c
+0xd1735c:0	チューリップ	Tulip
+0xd1735c:20	きれいなお花	A pretty flower
+0xd1735c:40	【効果】\n人気＋１	[Effect]\nPopularity +1
+0xd1735c:68	チューリップ	Tulip
+# record 0xd173dc
+0xd173dc:0	バラの花	Rose
+0xd173dc:16	きれいなお花	A pretty flower
+0xd173dc:36	【効果】\n人気＋１	[Effect]\nPopularity +1
+0xd173dc:64	バラの花	Rose
+# record 0xd17458
+0xd17458:0	パンジー	Pansy
+0xd17458:16	きれいなお花	A pretty flower
+0xd17458:36	【効果】\n人気＋１	[Effect]\nPopularity +1
+0xd17458:64	パンジー	Pansy
+# record 0xd174d8
+0xd174d8:0	アクエリアン\nエイジ	Aquarian Age
+0xd174d8:26	本場%sからとりよせた、アクエリアンエイジのカードゲーム	An Aquarian Age card game, ordered straight from %s itself.
+# record 0xd17598
+0xd17598:0	でじコミュ\nニケーション	DigiCommunication
+0xd17598:30	本場%sからとりよせた、でじこミュニケーションのゲーム	A DigiCommunication game, ordered straight from %s itself.
+# record 0xd17660
+0xd17660:0	ギャラクシー\nエンジエル	Galaxy Angel
+0xd17660:30	本場%sからとりよせた、ギャラクシーエンジェルのゲーム	A Galaxy Angel game, ordered straight from %s itself.
+# record 0xd17728
+0xd17728:0	うねうね\nしたもの	Wiggly Thing
+0xd17728:24	何かうねうねしたおもちゃ	Some kind of wiggly toy
+0xd17728:96	うねうねしたﾓﾉ	Wiggly Thing
+# record 0xd177c4
+0xd177c4:0	ぴくぴく\nしたもの	Twitchy Thing
+0xd177c4:24	何かぴくぴくしたおもちゃ	Some kind of twitchy toy
+0xd177c4:96	ぴくぴくしたﾓﾉ	Twitchy Thing
+# record 0xd17860
+0xd17860:0	ちらし	Flyer
+0xd17860:14	ちらし	Flyer
+0xd17860:28	【効果】\nとくになし	[Effect]\nNone in particular
+0xd17860:56	ちらし	Flyer
+# record 0xd178cc
+0xd178cc:0	ラッキー\nスター	Lucky Star
+0xd178cc:22	本場%sからとりよせた、ラッキースターのプラモデル	A Lucky Star plastic model kit, ordered straight from %s itself.
+0xd178cc:120	ラッキースター	Lucky Star
+# record 0xd1797c
+0xd1797c:0	でじこ\nマグカップ	Dejiko Mug
+0xd1797c:24	でじこのマグカップ	A Dejiko mug
+# record 0xd17a14
+0xd17a14:0	ぴよこ\nマグカップ	Piyoko Mug
+0xd17a14:24	ぴよこのマグカップ	A Piyoko mug
+# record 0xd17aac
+0xd17aac:0	ぷちこ\nマグカップ	Puchiko Mug
+0xd17aac:24	ぷちこのマグカップ	A Puchiko mug
+# record 0xd17b44
+0xd17b44:0	うさだ\nマグカップ	Usada Mug
+0xd17b44:24	うさだのマグカップ	A Usada mug
+# record 0xd17bd8
+0xd17bd8:0	猿の手	Monkey's Paw
+0xd17bd8:14	ぶきみな猿の手の置物\n不幸をよぶという言い\n伝えがある	A creepy monkey's paw ornament. Legend says it brings misfortune.
+0xd17bd8:74	【効果】	[Effect]
+0xd17bd8:90	相手のお仕事のコンビ\nネーションを無効化す\nる	Cancels your opponent's job combinations.
+# record 0xd17c9c
+0xd17c9c:0	でじこ\nペンケース	Dejiko Pencil Case
+0xd17c9c:24	でじこのペンケース	A Dejiko pencil case
+# record 0xd17d2c
+0xd17d2c:0	ぴよこ\nペンケース	Piyoko Pencil Case
+0xd17d2c:24	ぴよこのペンケース	A Piyoko pencil case
+# record 0xd17dbc
+0xd17dbc:0	ぷちこ\nペンケース	Puchiko Pencil Case
+0xd17dbc:24	ぷちこのペンケース	A Puchiko pencil case
+# record 0xd17e4c
+0xd17e4c:0	うさだ\nペンケース	Usada Pencil Case
+0xd17e4c:24	うさだのペンケース	A Usada pencil case
+# record 0xd17edc
+0xd17edc:0	でじこ\nポスター	Dejiko Poster
+0xd17edc:22	でじこのポスター	A Dejiko poster
+0xd17edc:46	【効果】\n人気＋１\nでじこのよびこみ＋１	[Effect]\nPopularity +1\nDejiko's Touting +1
+0xd17edc:114	呼込レベル+1	Touting Level +1
+# record 0xd17f80
+0xd17f80:0	ぴよこ\nポスター	Piyoko Poster
+0xd17f80:22	ぴよこのポスター	A Piyoko poster
+0xd17f80:46	【効果】\n人気＋１\nぴよこのよびこみ＋１	[Effect]\nPopularity +1\nPiyoko's Touting +1
+0xd17f80:114	呼込レベル+1	Touting Level +1
+# record 0xd18024
+0xd18024:0	ぷちこ\nポスター	Puchiko Poster
+0xd18024:22	ぷちこのポスター	A Puchiko poster
+0xd18024:46	【効果】\n人気＋１\nぷちこのよびこみ＋１	[Effect]\nPopularity +1\nPuchiko's Touting +1
+0xd18024:114	呼込レベル+1	Touting Level +1
+# record 0xd180c8
+0xd180c8:0	うさだ\nポスター	Usada Poster
+0xd180c8:22	うさだのポスター	A Usada poster
+0xd180c8:46	【効果】\n人気＋１\nうさだのよびこみ＋１	[Effect]\nPopularity +1\nUsada's Touting +1
+0xd180c8:114	呼込レベル+1	Touting Level +1
+# record 0xd18170
+0xd18170:0	ぷちこ焼き	Puchiko-yaki
+0xd18170:18	おいしいぷちこ焼き	A tasty Puchiko-yaki
+0xd18170:48	ぷちこ焼き	Puchiko-yaki
+# record 0xd181d4
+0xd181d4:0	でじこ\nぬいぐるみ	Dejiko Plush
+0xd181d4:24	でじこのぬいぐるみ	A Dejiko plush toy
+0xd181d4:50	【効果】\n金額＋１００\nでじこの整とん＋１	[Effect]\nFunds +100\nDejiko's Tidying +1
+# record 0xd1827c
+0xd1827c:0	ぴよこ\nぬいぐるみ	Piyoko Plush
+0xd1827c:24	ぴよこのぬいぐるみ	A Piyoko plush toy
+0xd1827c:50	【効果】\n金額＋１００\nぴよこの整とん＋１	[Effect]\nFunds +100\nPiyoko's Tidying +1
+# record 0xd18324
+0xd18324:0	ぷちこ\nぬいぐるみ	Puchiko Plush
+0xd18324:24	ぷちこのぬいぐるみ	A Puchiko plush toy
+0xd18324:50	【効果】\n金額＋１００\nぷちこの整とん＋１	[Effect]\nFunds +100\nPuchiko's Tidying +1
+# record 0xd183cc
+0xd183cc:0	うさだ\nぬいぐるみ	Usada Plush
+0xd183cc:24	うさだのぬいぐるみ	A Usada plush toy
+0xd183cc:50	【効果】\n金額＋１００\nうさだの整とん＋１	[Effect]\nFunds +100\nUsada's Tidying +1
+# record 0xd18474
+0xd18474:0	おもちゃの\nロボット	Toy Robot
+0xd18474:26	楽しいおもちゃ	A fun toy
+0xd18474:80	おもちゃのロボ	Toy Robot
+# record 0xd18504
+0xd18504:0	だるまおとし	Daruma Otoshi
+0xd18504:20	楽しいおもちゃ	A fun toy
+0xd18504:72	だるまおとし	Daruma Otoshi
+# record 0xd18590
+0xd18590:0	おもちゃの\nピアノ	Toy Piano
+0xd18590:24	楽しいおもちゃ	A fun toy
+0xd18590:76	おもちゃのﾋﾟｱﾉ	Toy Piano
+# record 0xd18620
+0xd18620:0	ゲーム機	Game Console
+0xd18620:16	楽しいおもちゃ	A fun toy
+0xd18620:68	ゲーム機	Game Console
+# record 0xd186a8
+0xd186a8:0	でじこ\nＴシャツ	Dejiko T-Shirt
+0xd186a8:22	でじこのＴシャツ	A Dejiko T-shirt
+0xd186a8:46	【効果】\n金額＋１００\nでじこの販売＋１	[Effect]\nFunds +100\nDejiko's Selling +1
+0xd186a8:114	販売レベル+1	Selling Level +1
+# record 0xd1874c
+0xd1874c:0	ぴよこ\nＴシャツ	Piyoko T-Shirt
+0xd1874c:22	ぴよこのＴシャツ	A Piyoko T-shirt
+0xd1874c:46	【効果】\n金額＋１００\nぴよこの販売＋１	[Effect]\nFunds +100\nPiyoko's Selling +1
+0xd1874c:114	販売レベル+1	Selling Level +1
+# record 0xd187f0
+0xd187f0:0	ぷちこ\nＴシャツ	Puchiko T-Shirt
+0xd187f0:22	ぷちこのＴシャツ	A Puchiko T-shirt
+0xd187f0:46	【効果】\n金額＋１００\nぷちこの販売＋１	[Effect]\nFunds +100\nPuchiko's Selling +1
+0xd187f0:114	販売レベル+1	Selling Level +1
+# record 0xd18894
+0xd18894:0	うさだ\nＴシャツ	Usada T-Shirt
+0xd18894:22	うさだのＴシャツ	A Usada T-shirt
+0xd18894:46	【効果】\n金額＋１００\nうさだの販売＋１	[Effect]\nFunds +100\nUsada's Selling +1
+0xd18894:114	販売レベル+1	Selling Level +1
+# record 0xd18938
+0xd18938:0	でじこ\n腕時計	Dejiko Watch
+0xd18938:20	でじこの腕時計	A Dejiko wristwatch
+0xd18938:42	【効果】\n人気＋１\nでじこの会員＋１	[Effect]\nPopularity +1\nDejiko's Members +1
+0xd18938:88	でじこ腕時計	Dejiko Watch
+0xd18938:108	会員レベル+1	Members Level +1
+# record 0xd189cc
+0xd189cc:0	ぴよこ\n腕時計	Piyoko Watch
+0xd189cc:20	ぴよこの腕時計	A Piyoko wristwatch
+0xd189cc:42	【効果】\n人気＋１\nぴよこの会員＋１	[Effect]\nPopularity +1\nPiyoko's Members +1
+0xd189cc:88	ぴよこ腕時計	Piyoko Watch
+0xd189cc:108	会員レベル+1	Members Level +1
+# record 0xd18a60
+0xd18a60:0	ぷちこ\n腕時計	Puchiko Watch
+0xd18a60:20	ぷちこの腕時計	A Puchiko wristwatch
+0xd18a60:42	【効果】\n人気＋１\nぷちこの会員＋１	[Effect]\nPopularity +1\nPuchiko's Members +1
+0xd18a60:88	ぷちこ腕時計	Puchiko Watch
+0xd18a60:108	会員レベル+1	Members Level +1
+# record 0xd18af4
+0xd18af4:0	うさだ\n腕時計	Usada Watch
+0xd18af4:20	うさだの腕時計	A Usada wristwatch
+0xd18af4:42	【効果】\n人気＋１\nうさだの会員＋１	[Effect]\nPopularity +1\nUsada's Members +1
+0xd18af4:88	うさだ腕時計	Usada Watch
+0xd18af4:108	会員レベル+1	Members Level +1
+# record 0xd18b9c
+0xd18b9c:0	いままでのおもいでだにょ！	All our memories so far, nyo!
+# record 0xd18c38
+0xd18c38:0	いままでの思い出ぴょ！	All our memories so far, pyo!
+# record 0xd18cd0
+0xd18cd0:0	いままでのおもいでにゅ	All our memories so far, nyu
+# record 0xd18d64
+0xd18d64:0	いままでの思い出よ！	All our memories so far!
+# record 0xd18e10
+0xd18e10:0	通信の用意ができたらＡボタンをおすにょ！	Press the A Button when you're ready to link, nyo!
+0xd18e10:56	とりやめるにょ	Cancel, nyo
+0xd18e10:84	通信待ちにょ…	Waiting for the link, nyo...
+0xd18e10:108	通信中にょ…	Linking, nyo...
+0xd18e10:128	Ａボタンでめいしを登録するにょ！	Press A to register the profile card, nyo!
+0xd18e10:172	$0店長さんのめいしを登録したにょ！	Registered Manager $0's profile card, nyo!
+0xd18e10:214	$0店長さんのめいしをすぐ見るかにょ？	Look at Manager $0's profile card now, nyo?
+0xd18e10:260	通信がうまくいかなかったにょ…	The link didn't work, nyo...
+0xd18e10:300	めいしがいっぱいにょ！\nどれか消して登録するにょ？	Your profile cards are full, nyo!\nErase one to register this one, nyo?
+0xd18e10:364	おねえちゃんどくぴょ！	Out of the way, Big Sis, pyo!
+0xd18e10:394	ここはぴよこみずからがでて、	This time, Piyoko came out in person
+0xd18e10:430	よいこのみんなとめいしこうかんしてあげたぴょ！	and did a Card Trade with all you good kids, pyo!
+0xd18e10:484	むかしのゲームももういちどやってみると、	If you play the old game once more,
+0xd18e10:532	なにかいいことがあるかもしれないぴょ～	something good might happen, pyo~
+0xd18e10:588	めいしこうかんでのスクリプト通信てすとぴょ！	Card Trade script link test, pyo!
+0xd18e10:640	うまくいったぴょ！	It worked, pyo!
+0xd18e10:666	おわるぴょ！	I'm done, pyo!
+0xd18e10:696	ぴよことめいしこうかん、ありがとうぴょ！	Thanks for the Card Trade with Piyoko, pyo!
+0xd18e10:752	おれいにプレゼントぴょ！	Here's a present as thanks, pyo!
+0xd18e10:784	ステージセレクトをみてみるぴょ～	Go check out the Stage Select, pyo~
+0xd18e10:836	めいしこうかん、ありがとうございます！	Thank you for the Card Trade!
+0xd18e10:890	ラッキーなあなたにプレゼントです！	A present for lucky you!
+0xd18e10:932	ステージセレクトをみてみてくださいね	Please take a look at the Stage Select.
+# record 0xd190b8
+0xd190b8:0	通信の用意ができたらＡボタンをおすぴょ！	Press the A Button when you're ready to link, pyo!
+0xd190b8:56	とりやめるぴょ	Cancel, pyo
+0xd190b8:84	通信待ちぴょ…	Waiting for the link, pyo...
+0xd190b8:108	通信中ぴょ…	Linking, pyo...
+0xd190b8:128	Ａボタンでめいしを登録するぴょ！	Press A to register the profile card, pyo!
+0xd190b8:172	$0店長さんのめいしを登録したぴょ！	Registered Manager $0's profile card, pyo!
+0xd190b8:214	$0店長さんのめいしをすぐ見るかぴょ？	Look at Manager $0's profile card now, pyo?
+0xd190b8:260	通信がうまくいかなかったぴょ…	The link didn't work, pyo...
+0xd190b8:300	めいしがいっぱいぴょ！\nどれか消して登録するぴょ？	Your profile cards are full, pyo!\nErase one to register this one, pyo?
+0xd190b8:364	ここはぴよこみずからがでて、	This time, Piyoko came out in person
+0xd190b8:400	よいこのみんなとめいしこうかんしてあげたぴょ！	and did a Card Trade with all you good kids, pyo!
+0xd190b8:454	むかしのゲームももういちどやってみると、	If you play the old game once more,
+0xd190b8:502	なにかいいことがあるかもしれないぴょ～	something good might happen, pyo~
+0xd190b8:560	めいしこうかんでのスクリプト通信てすとぴょ！	Card Trade script link test, pyo!
+0xd190b8:612	うまくいったぴょ！	It worked, pyo!
+0xd190b8:638	おわるぴょ！	I'm done, pyo!
+0xd190b8:668	ぴよことめいしこうかん、ありがとうぴょ！	Thanks for the Card Trade with Piyoko, pyo!
+0xd190b8:724	おれいにプレゼントぴょ！	Here's a present as thanks, pyo!
+0xd190b8:756	ステージセレクトをみてみるぴょ～	Go check out the Stage Select, pyo~
+0xd190b8:808	めいしこうかん、ありがとうございます！	Thank you for the Card Trade!
+0xd190b8:862	ラッキーなあなたにプレゼントです！	A present for lucky you!
+0xd190b8:904	ステージセレクトをみてみてくださいね	Please take a look at the Stage Select.
+# record 0xd19348
+0xd19348:0	通信の用意ができたらＡボタンをおすにゅ	Press the A Button when you're ready to link, nyu
+0xd19348:56	とりやめるにゅ	Cancel, nyu
+0xd19348:84	通信待ちにゅ…	Waiting for the link, nyu...
+0xd19348:108	通信中にゅ…	Linking, nyu...
+0xd19348:128	Ａボタンでめいしを登録するにゅ	Press A to register the profile card, nyu
+0xd19348:168	$0店長さんのめいしを登録したにゅ	Registered Manager $0's profile card, nyu
+0xd19348:208	$0店長さんのめいしをすぐ見るかにゅ？	Look at Manager $0's profile card now, nyu?
+0xd19348:252	通信がうまくいかなかったにゅ…	The link didn't work, nyu...
+0xd19348:292	めいしがいっぱいにゅ\nどれか消して登録するにゅ？	Your profile cards are full, nyu\nErase one to register this one, nyu?
+0xd19348:356	ぷちこどくぴょ！	Out of the way, Puchiko, pyo!
+0xd19348:380	ここはぴよこみずからがでて、	This time, Piyoko came out in person
+0xd19348:416	よいこのみんなとめいしこうかんしてあげたぴょ！	and did a Card Trade with all you good kids, pyo!
+0xd19348:470	むかしのゲームももういちどやってみると、	If you play the old game once more,
+0xd19348:518	なにかいいことがあるかもしれないぴょ～	something good might happen, pyo~
+0xd19348:576	めいしこうかんでのスクリプト通信てすとぴょ！	Card Trade script link test, pyo!
+0xd19348:628	うまくいったぴょ！	It worked, pyo!
+0xd19348:654	おわるぴょ！	I'm done, pyo!
+0xd19348:684	ぴよことめいしこうかん、ありがとうぴょ！	Thanks for the Card Trade with Piyoko, pyo!
+0xd19348:740	おれいにプレゼントぴょ！	Here's a present as thanks, pyo!
+0xd19348:772	ステージセレクトをみてみるぴょ～	Go check out the Stage Select, pyo~
+0xd19348:824	めいしこうかん、ありがとうございます！	Thank you for the Card Trade!
+0xd19348:878	ラッキーなあなたにプレゼントです！	A present for lucky you!
+0xd19348:920	ステージセレクトをみてみてくださいね	Please take a look at the Stage Select.
+# record 0xd195e8
+0xd195e8:0	通信の用意ができたらＡボタンをおしてね！	Press the A Button when you're ready to link!
+0xd195e8:56	とりやめるわ	I'll cancel.
+0xd195e8:80	通信待ちよ…	Waiting for the link...
+0xd195e8:100	通信中よ…	Linking...
+0xd195e8:120	Ａボタンでめいしを登録するわ	Press A to register the profile card.
+0xd195e8:160	$0店長さんのめいしを登録したわ	Registered Manager $0's profile card.
+0xd195e8:198	$0店長さんのめいしをすぐ見るの？	Do you want to look at Manager $0's profile card now?
+0xd195e8:240	通信がうまくいかなかったわ…	The link didn't work...
+0xd195e8:280	めいしがいっぱいね！\nどれか消して登録するの？	Your profile cards are full!\nDo you want to erase one to register this one?
+0xd195e8:340	うさだどくぴょ！	Out of the way, Usada, pyo!
+0xd195e8:364	ここはぴよこみずからがでて、	This time, Piyoko came out in person
+0xd195e8:400	よいこのみんなとめいしこうかんしてあげたぴょ！	and did a Card Trade with all you good kids, pyo!
+0xd195e8:454	むかしのゲームももういちどやってみると、	If you play the old game once more,
+0xd195e8:502	なにかいいことがあるかもしれないぴょ～	something good might happen, pyo~
+0xd195e8:560	めいしこうかんでのスクリプト通信てすとぴょ！	Card Trade script link test, pyo!
+0xd195e8:612	うまくいったぴょ！	It worked, pyo!
+0xd195e8:638	おわるぴょ！	I'm done, pyo!
+0xd195e8:668	ぴよことめいしこうかん、ありがとうぴょ！	Thanks for the Card Trade with Piyoko, pyo!
+0xd195e8:724	おれいにプレゼントぴょ！	Here's a present as thanks, pyo!
+0xd195e8:756	ステージセレクトをみてみるぴょ～	Go check out the Stage Select, pyo~
+0xd195e8:808	めいしこうかん、ありがとうございます！	Thank you for the Card Trade!
+0xd195e8:862	ラッキーなあなたにプレゼントです！	A present for lucky you!
+0xd195e8:904	ステージセレクトをみてみてくださいね	Please take a look at the Stage Select.
+# record 0xd19890
+0xd19890:24	見るめいしを選ぶにょ！	Pick a profile card to view, nyo!
+0xd19890:56	めいしを消して空きをつくるにょ！	Erase a profile card to make room, nyo!
+0xd19890:104	入れかえるのかにょ？  それとも、消すのかにょ？	Swapping it, nyo? Or erasing it, nyo?
+0xd19890:160	ほんとうに消していいのかにょ？	Really erase it, nyo?
+0xd19890:200	やっぱりのこしておくにょ	On second thought, I'll keep it, nyo
+0xd19890:236	消すにょ！	Erase it, nyo!
+0xd19890:260	入れかえ先をえらぶにょ！	Pick where to swap it to, nyo!
+0xd19890:292	入れかえたにょ！	Swapped, nyo!
+0xd19890:320	やっぱり入れかえないにょ	On second thought, no swap, nyo
+# record 0xd199cc
+0xd199cc:24	見るめいしを選ぶぴょ！	Pick a profile card to view, pyo!
+0xd199cc:56	めいしを消して空きをつくるぴょ！	Erase a profile card to make room, pyo!
+0xd199cc:104	入れかえるのかぴょ？  それとも、消すのかぴょ？	Swapping it, pyo? Or erasing it, pyo?
+0xd199cc:160	ほんとうに消していいのかぴょ？	Really erase it, pyo?
+0xd199cc:200	やっぱりのこしておくぴょ	On second thought, I'll keep it, pyo
+0xd199cc:236	消すぴょ！	Erase it, pyo!
+0xd199cc:260	入れかえ先をえらぶぴょ！	Pick where to swap it to, pyo!
+0xd199cc:292	入れかえたぴょ！	Swapped, pyo!
+0xd199cc:320	やっぱり入れかえないぴょ	On second thought, no swap, pyo
+# record 0xd19b08
+0xd19b08:24	見るめいしを選ぶにゅ	Pick a profile card to view, nyu
+0xd19b08:52	めいしを消して空きをつくるにゅ	Erase a profile card to make room, nyu
+0xd19b08:100	入れかえるのかにゅ？  それとも、消すのかにゅ？	Swapping it, nyu? Or erasing it, nyu?
+0xd19b08:156	ほんとうに消していいのかにゅ？	Really erase it, nyu?
+0xd19b08:196	やっぱりのこしておくにゅ	On second thought, I'll keep it, nyu
+0xd19b08:232	消すにゅ	Erase it, nyu
+0xd19b08:252	入れかえ先をえらぶにゅ	Pick where to swap it to, nyu
+0xd19b08:284	入れかえたにゅ	Swapped, nyu
+0xd19b08:312	やっぱり入れかえないにゅ	On second thought, no swap, nyu
+# record 0xd19c3c
+0xd19c3c:24	見るめいしを選んでね	Pick a profile card to view.
+0xd19c3c:52	めいしを消して空きをつくってね	Erase a profile card to make room.
+0xd19c3c:100	入れかえるの？  それとも消すのかしら？	Swapping it? Or erasing it?
+0xd19c3c:148	ほんとうに消していいのかしら？	Are you sure you want to erase it?
+0xd19c3c:188	やっぱりのこしておくわね	On second thought, I'll keep it.
+0xd19c3c:224	消すわ！	Erase it!
+0xd19c3c:244	入れかえ先をえらんでね	Pick where to swap it to.
+0xd19c3c:276	入れかえたわ	Swapped.
+0xd19c3c:300	やっぱり入れかえないわね	On second thought, no swap.
+# record 0xd19e74
+0xd19e74:20	ゲームであそぶにょ	Play the game, nyo
+0xd19e74:52	ともだちとあそぶにょ	Play with friends, nyo
+0xd19e74:84	ミニゲームやおもいでを見たりするにょ	Play minigames, look back on memories and more, nyo
+0xd19e74:136	さいしょからはじめるにょ	Start from the beginning, nyo
+0xd19e74:176	がんばるにょ！	I'll do my best, nyo!
+0xd19e74:204	まえのつづきからはじめるにょ	Continue from where you left off, nyo
+0xd19e74:248	きょうもがんばるにょ！	I'll do my best today too, nyo!
+0xd19e74:284	ともだちのお店と対戦するにょ	Battle a friend's shop, nyo
+0xd19e74:328	対戦をはじめるにょ	Start the battle, nyo
+0xd19e74:364	まけないにょ！	I won't lose, nyo!
+0xd19e74:392	山札の編集とお店を見るにょ	Edit your deck and view shops, nyo
+0xd19e74:436	ともだちとの対戦でつかう山札を編集するにょ	Edit the deck used in battles with friends, nyo
+0xd19e74:496	保存しておいたお店を見るにょ	View your saved shops, nyo
+0xd19e74:540	やったことのあるお話をやりなおすにょ	Replay stories you've already played, nyo
+0xd19e74:592	いままでやったミニゲームで遊ぶにょ！	Play the minigames you've played so far, nyo!
+0xd19e74:644	ぷちゲームで遊ぶにょ！	Play Petit Games, nyo!
+0xd19e74:684	パーティゲームで遊ぶにょ！	Play party games, nyo!
+0xd19e74:728	いままでのおもいでのばめんを見るにょ！	View memorable scenes from so far, nyo!
+0xd19e74:780	音楽を聴くにょ！	Listen to music, nyo!
+0xd19e74:808	めいしを見たり、ともだちとこうかんしたりするにょ	View profile cards or trade them with friends, nyo
+0xd19e74:868	ともだちとめいしをこうかんするにょ！	Trade profile cards with friends, nyo!
+0xd19e74:916	ともだちとめいしをこうかんするにょ！	Trade profile cards with friends, nyo!
+0xd19e74:964	でじこミとめいしをこうかんするにょ！	Trade profile cards with DigiCommunication, nyo!
+0xd19e74:1012	いままでもらったともだちのめいしを見るにょ！	View the profile cards you've received from friends, nyo!
+0xd19e74:1068	みんなのめいしのランキングを見るにょ！	View everyone's profile card rankings, nyo!
+0xd19e74:1120	いままでのおもいでにょ！	All our memories so far, nyo!
+0xd19e74:1156	ひみつにょ!	It's a secret, nyo!
+0xd19e74:1180	いろいろなせっていをするにょ	Change various settings, nyo
+0xd19e74:1220	「食べてもまずいにょ」であそぶにょ	Play "Tastes Awful Even If You Eat It, nyo", nyo
+0xd19e74:1268	「空中アクロバットよ」であそぶにょ	Play "Aerial Acrobatics!", nyo
+0xd19e74:1316	「さくら＆ケムシにゅ」であそぶにょ	Play "Cherry Blossoms & Caterpillars, nyu", nyo
+0xd19e74:1364	ぴよこシューティングにょ	Piyoko Shooting, nyo
+0xd19e74:1400	ふくわらいにょ	Fukuwarai, nyo
+0xd19e74:1428	神経衰弱にょ	Concentration, nyo
+0xd19e74:1452	ゲームをはじめるにょ	Start the game, nyo
+0xd19e74:1488	はじめるにょ！	Let's start, nyo!
+0xd19e74:1512	ゲームの説明をみるにょ	Read the game instructions, nyo
+0xd19e74:1548	ゲームの説明をみるにょ	Read the game instructions, nyo
+0xd19e74:1584	ランキングをみるにょ	View the rankings, nyo
+0xd19e74:1616	ほぞんしてある福笑いのデータをみるにょ	View saved Fukuwarai data, nyo
+0xd19e74:1668	保存してある福笑いのデータをともだちと交換するにょ	Trade saved Fukuwarai data with friends, nyo
+# record 0xd1a2ac
+0xd1a2ac:20	ゲームであそぶぴょ	Play the game, pyo
+0xd1a2ac:52	ともだちとあそぶぴょ	Play with friends, pyo
+0xd1a2ac:84	ミニゲームやおもいでを見たりするぴょ	Play minigames, look back on memories and more, pyo
+0xd1a2ac:136	さいしょからはじめるぴょ	Start from the beginning, pyo
+0xd1a2ac:176	がんばるぴょ！	I'll do my best, pyo!
+0xd1a2ac:204	まえのつづきからはじめるぴょ	Continue from where you left off, pyo
+0xd1a2ac:248	きょうもがんばるぴょ！	I'll do my best today too, pyo!
+0xd1a2ac:284	ともだちのお店と対戦するぴょ	Battle a friend's shop, pyo
+0xd1a2ac:328	対戦をはじめるぴょ	Start the battle, pyo
+0xd1a2ac:364	まけないぴょ！	I won't lose, pyo!
+0xd1a2ac:392	山札の編集とお店を見るぴょ	Edit your deck and view shops, pyo
+0xd1a2ac:436	ともだちとの対戦でつかう山札を編集するぴょ	Edit the deck used in battles with friends, pyo
+0xd1a2ac:496	保存しておいたお店を見るぴょ	View your saved shops, pyo
+0xd1a2ac:540	やったことのあるお話をやりなおすぴょ	Replay stories you've already played, pyo
+0xd1a2ac:592	いままでやったミニゲームで遊ぶぴょ！	Play the minigames you've played so far, pyo!
+0xd1a2ac:644	ぷちゲームで遊ぶぴょ！	Play Petit Games, pyo!
+0xd1a2ac:684	パーティゲームで遊ぶぴょ！	Play party games, pyo!
+0xd1a2ac:728	いままでのおもいでのばめんを見るぴょ！	View memorable scenes from so far, pyo!
+0xd1a2ac:780	音楽を聴くぴょ！	Listen to music, pyo!
+0xd1a2ac:808	めいしを見たり、ともだちとこうかんしたりするぴょ	View profile cards or trade them with friends, pyo
+0xd1a2ac:868	ともだちとめいしをこうかんするぴょ！	Trade profile cards with friends, pyo!
+0xd1a2ac:916	ともだちとめいしをこうかんするぴょ！	Trade profile cards with friends, pyo!
+0xd1a2ac:964	でじこミとめいしをこうかんするぴょ！	Trade profile cards with DigiCommunication, pyo!
+0xd1a2ac:1012	いままでもらったともだちのめいしを見るぴょ！	View the profile cards you've received from friends, pyo!
+0xd1a2ac:1068	みんなのめいしのランキングを見るぴょ！	View everyone's profile card rankings, pyo!
+0xd1a2ac:1120	いままでのおもいでぴょ！	All our memories so far, pyo!
+0xd1a2ac:1156	ひみつぴょ!	It's a secret, pyo!
+0xd1a2ac:1180	いろいろなせっていをするぴょ	Change various settings, pyo
+0xd1a2ac:1220	「食べてもまずいにょ」であそぶぴょ	Play "Tastes Awful Even If You Eat It, nyo", pyo
+0xd1a2ac:1268	「空中アクロバットよ」であそぶぴょ	Play "Aerial Acrobatics!", pyo
+0xd1a2ac:1316	「さくら＆ケムシにゅ」であそぶぴょ	Play "Cherry Blossoms & Caterpillars, nyu", pyo
+0xd1a2ac:1364	ぴよこシューティングぴょ	Piyoko Shooting, pyo
+0xd1a2ac:1400	ふくわらいぴょ	Fukuwarai, pyo
+0xd1a2ac:1428	神経衰弱ぴょ	Concentration, pyo
+0xd1a2ac:1452	ゲームをはじめるぴょ	Start the game, pyo
+0xd1a2ac:1488	はじめるぴょ！	Let's start, pyo!
+0xd1a2ac:1512	ゲームの説明をみるぴょ	Read the game instructions, pyo
+0xd1a2ac:1548	ゲームの説明をみるぴょ	Read the game instructions, pyo
+0xd1a2ac:1584	ランキングをみるぴょ	View the rankings, pyo
+0xd1a2ac:1616	ほぞんしてある福笑いのデータをみるぴょ	View saved Fukuwarai data, pyo
+0xd1a2ac:1668	保存してある福笑いのデータをともだちと交換するぴょ	Trade saved Fukuwarai data with friends, pyo
+# record 0xd1a6e8
+0xd1a6e8:20	ゲームであそぶにゅ	Play the game, nyu
+0xd1a6e8:52	ともだちとあそぶにゅ	Play with friends, nyu
+0xd1a6e8:84	ミニゲームやおもいでを見たりするにゅ	Play minigames, look back on memories and more, nyu
+0xd1a6e8:136	さいしょからはじめるにゅ	Start from the beginning, nyu
+0xd1a6e8:176	がんばるにゅ	I'll do my best, nyu
+0xd1a6e8:204	まえのつづきからはじめるにゅ	Continue from where you left off, nyu
+0xd1a6e8:248	きょうもがんばるにゅ	I'll do my best today too, nyu
+0xd1a6e8:284	ともだちのお店と対戦するにゅ	Battle a friend's shop, nyu
+0xd1a6e8:328	対戦をはじめるにゅ	Start the battle, nyu
+0xd1a6e8:364	まけないにゅ	I won't lose, nyu
+0xd1a6e8:392	山札の編集とお店を見るにゅ	Edit your deck and view shops, nyu
+0xd1a6e8:436	ともだちとの対戦でつかう山札を編集するにゅ	Edit the deck used in battles with friends, nyu
+0xd1a6e8:496	保存しておいたお店を見るにゅ	View your saved shops, nyu
+0xd1a6e8:540	やったことのあるお話をやりなおすにゅ	Replay stories you've already played, nyu
+0xd1a6e8:592	いままでやったミニゲームで遊ぶにゅ	Play the minigames you've played so far, nyu
+0xd1a6e8:644	ぷちゲームで遊ぶにゅ	Play Petit Games, nyu
+0xd1a6e8:680	パーティゲームで遊ぶにゅ	Play party games, nyu
+0xd1a6e8:720	いままでのおもいでのばめんを見るにゅ	View memorable scenes from so far, nyu
+0xd1a6e8:768	音楽を聴くにゅ	Listen to music, nyu
+0xd1a6e8:796	めいしを見たり、ともだちとこうかんしたりするにゅ	View profile cards or trade them with friends, nyu
+0xd1a6e8:856	ともだちとめいしをこうかんするにゅ	Trade profile cards with friends, nyu
+0xd1a6e8:904	ともだちとめいしをこうかんするにゅ	Trade profile cards with friends, nyu
+0xd1a6e8:952	でじこミとめいしをこうかんするにゅ	Trade profile cards with DigiCommunication, nyu
+0xd1a6e8:1000	いままでもらったともだちのめいしを見るにゅ	View the profile cards you've received from friends, nyu
+0xd1a6e8:1056	みんなのめいしのランキングを見るにゅ	View everyone's profile card rankings, nyu
+0xd1a6e8:1104	いままでのおもいでにゅ	All our memories so far, nyu
+0xd1a6e8:1140	ひみつにゅ	It's a secret, nyu
+0xd1a6e8:1164	いろいろなせっていをするにゅ	Change various settings, nyu
+0xd1a6e8:1204	「食べてもまずいにょ」であそぶにゅ	Play "Tastes Awful Even If You Eat It, nyo", nyu
+0xd1a6e8:1252	「空中アクロバットよ」であそぶにゅ	Play "Aerial Acrobatics!", nyu
+0xd1a6e8:1300	「さくら＆ケムシにゅ」であそぶにゅ	Play "Cherry Blossoms & Caterpillars, nyu", nyu
+0xd1a6e8:1348	ぴよこシューティングにゅ	Piyoko Shooting, nyu
+0xd1a6e8:1384	ふくわらいにゅ	Fukuwarai, nyu
+0xd1a6e8:1412	神経衰弱にゅ	Concentration, nyu
+0xd1a6e8:1436	ゲームをはじめるにゅ	Start the game, nyu
+0xd1a6e8:1472	はじめるにゅ	Let's start, nyu
+0xd1a6e8:1496	ゲームの説明をみるにゅ	Read the game instructions, nyu
+0xd1a6e8:1532	ゲームの説明をみるにゅ	Read the game instructions, nyu
+0xd1a6e8:1568	ランキングをみるにゅ	View the rankings, nyu
+0xd1a6e8:1600	ほぞんしてある福笑いのデータをみるにゅ	View saved Fukuwarai data, nyu
+0xd1a6e8:1652	保存してある福笑いのデータをともだちと交換するにゅ	Trade saved Fukuwarai data with friends, nyu
+# record 0xd1ab10
+0xd1ab10:20	ゲームであそぶわ	Play the game.
+0xd1ab10:48	ともだちとあそぶわ	Play with friends.
+0xd1ab10:80	ミニゲームやおもいでを見たりするわ	Play minigames, look back on memories and more.
+0xd1ab10:132	さいしょからはじめるわ	Start from the beginning.
+0xd1ab10:172	がんばりましょう！	Let's do our best!
+0xd1ab10:204	まえのつづきからはじめるわ	Continue from where you left off.
+0xd1ab10:248	きょうもがんばりましょう！	Let's do our best today too!
+0xd1ab10:288	ともだちのお店と対戦するわ	Battle a friend's shop.
+0xd1ab10:332	対戦をはじめるわ	Start the battle.
+0xd1ab10:364	まけないわよ！	I won't lose!
+0xd1ab10:392	山札の編集とお店を見るわ	Edit your deck and view shops.
+0xd1ab10:432	ともだちとの対戦でつかう山札を編集するわ	Edit the deck used in battles with friends.
+0xd1ab10:488	保存しておいたお店を見るわ	View your saved shops.
+0xd1ab10:532	やったことのあるお話をやりなおすわ	Replay stories you've already played.
+0xd1ab10:584	いままでやったミニゲームで遊ぶわ	Play the minigames you've played so far.
+0xd1ab10:632	ぷちゲームで遊ぶわ	Play Petit Games.
+0xd1ab10:668	パーティゲームで遊ぶわ	Play party games.
+0xd1ab10:708	いままでのおもいでのばめんを見るわ	View memorable scenes from so far.
+0xd1ab10:756	音楽を聴くわ	Listen to music.
+0xd1ab10:780	めいしを見たり、ともだちとこうかんしたりするわ	View profile cards or trade them with friends.
+0xd1ab10:840	ともだちとめいしをこうかんするわ	Trade profile cards with friends.
+0xd1ab10:884	ともだちとめいしをこうかんするわ	Trade profile cards with friends.
+0xd1ab10:928	でじこミとめいしをこうかんするわ	Trade profile cards with DigiCommunication.
+0xd1ab10:972	いままでもらったともだちのめいしを見るわ	View the profile cards you've received from friends.
+0xd1ab10:1024	みんなのめいしのランキングを見るわ	View everyone's profile card rankings.
+0xd1ab10:1072	いままでのおもいでよ	All our memories so far.
+0xd1ab10:1104	ひみつよ!	It's a secret!
+0xd1ab10:1124	いろいろなせっていをするわ	Change various settings.
+0xd1ab10:1164	「食べてもまずいにょ」であそぶわ	Play "Tastes Awful Even If You Eat It, nyo".
+0xd1ab10:1208	「空中アクロバットよ」であそぶわ	Play "Aerial Acrobatics!".
+0xd1ab10:1252	「さくら＆ケムシにゅ」であそぶわ	Play "Cherry Blossoms & Caterpillars, nyu".
+0xd1ab10:1296	ぴよこシューティングよ	Piyoko Shooting.
+0xd1ab10:1332	ふくわらいよ	Fukuwarai.
+0xd1ab10:1356	神経衰弱よ	Concentration.
+0xd1ab10:1380	ゲームをはじめるわ	Start the game.
+0xd1ab10:1416	はじめましょう！	Let's begin!
+0xd1ab10:1444	ゲームの説明をみるわ	Read the game instructions.
+0xd1ab10:1476	ゲームの説明をみるわ	Read the game instructions.
+0xd1ab10:1508	ランキングをみるわ	View the rankings.
+0xd1ab10:1540	ほぞんしてある福笑いのデータをみるわ	View saved Fukuwarai data.
+0xd1ab10:1588	保存してある福笑いのデータをともだちと交換するわ	Trade saved Fukuwarai data with friends.

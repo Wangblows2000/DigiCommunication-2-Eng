@@ -1,0 +1,492 @@
+# record 0xd2fb38
+0xd2fb38:8	使うカードはこれでいいゲマ？	Use these cards, gema?
+0xd2fb38:52	『店長カード』を使うゲマ？	Use the "Manager Card", gema?
+0xd2fb38:96	ここに上書きしていいゲマ？	Overwrite this, gema?
+0xd2fb38:140	セーブしないでいいゲマ？	Continue without saving, gema?
+0xd2fb38:180	このお店をめいしにのせていいゲマ？	Put this shop on your profile card, gema?
+# record 0xd2fbfc
+0xd2fbfc:8	ここはグッズ購入画面ゲマ！	This is the goods shopping screen, gema!
+0xd2fbfc:42	あいてとの勝負でもらったゲマコインでグッズを買って、お客さんをたくさん呼ぶゲマ！	Buy goods with the Gema Coins you won from your opponents and bring in lots of customers, gema!
+0xd2fbfc:130	高いグッズだととくべつな効果があったりするので、よく考えて買うといいゲマ！	Expensive goods can have special effects, so think carefully before you buy, gema!
+0xd2fbfc:220	そうそう、同じグッズを沢山そろえて目立つようにすると、効果がふえることがあるゲマ！	Oh yes, lining up lots of the same goods so they stand out can boost their effect, gema!
+0xd2fbfc:318	じゃあすごいお店をつくってゲマ！	Now go make an amazing shop, gema!
+0xd2fbfc:372	ここは山札編集画面ゲマ！	This is the deck editing screen, gema!
+0xd2fbfc:404	勝ってもらったカードのうちから、勝負に使う４０枚をえらぶところゲマ！	Here you pick the 40 cards to use in matches from the cards you've won, gema!
+0xd2fbfc:480	新しくもらったカードにはしるしがついているから、えらぶ時に気をつけるゲマ！	Newly won cards are marked, so pay attention when you choose, gema!
+0xd2fbfc:570	そうそう、いろいろなカードをもらうには、ただ勝つだけではだめらしいゲマ！	Oh yes, it seems just winning isn't enough to get all kinds of cards, gema!
+0xd2fbfc:658	じゃあがんばって強い山札をつくってゲマ！	Now do your best and build a strong deck, gema!
+# record 0xd2fe20
+0xd2fe20:8	グッズを買うゲマ！	Buy these goods, gema!
+0xd2fe20:52	ゲマコインが足りないゲマ！	Not enough Gema Coins, gema!
+0xd2fe20:100	今まであったグッズを売ると$0ゲマコインになるゲマ！今までのを売って新しいのをおくゲマ？	Selling your current goods will get you $0 Gema Coins, gema! Sell the old ones and put out the new ones, gema?
+0xd2fe20:208	このグッズを売ると$0ゲマコインになるゲマ！\n売っていいゲマ？	Selling these goods will get you $0 Gema Coins, gema!\nOK to sell, gema?
+# record 0xd2ff10
+0xd2ff10:38	ミニゲーム\nゲットにょ！	Got a minigame, nyo!
+0xd2ff10:108	ミニゲーム\nゲットにゅ	Got a minigame, nyu
+0xd2ff10:182	ミニゲーム\nゲットよ！	Got a minigame!
+# record 0xd2ffd0
+0xd2ffd0:20	なんと$0カードをげっとしたにょ	Wow, you got a $0 card, nyo
+0xd2ffd0:60	なんとなんと$0カードをげっとしたにょ	Wow, wow, you got a $0 card, nyo
+0xd2ffd0:108	ゲマコインを$0枚げっとしたにょ	You got $0 Gema Coins, nyo
+0xd2ffd0:148	ゲマコインが１枚しかゲットできなかったにょ…	You only got 1 Gema Coin, nyo...
+# record 0xd30084
+0xd30084:8	店長さん、対戦がんばって\nるゲマね！	Manager, you're working hard at your matches, gema!
+0xd30084:58	そんな店長さんにゲマから\nちょっとしたプレゼントゲ\nマ！	So Gema has a little present for you, gema!
+0xd30084:128	メニューに戻ったら『ゲー\nムであそぶ』から『ステー\nジセレクト』を選んでみる\nゲマ	When you're back at the menu, try choosing "Stage Select" under "Play Game", gema
+0xd30084:214	一番下に、今まで見たこと\nの無いステージが増えてい\nるはずゲマ	At the very bottom, there should be a stage you've never seen before, gema
+0xd30084:290	ちなみに『ステージセレク\nト』は一度ゲームをクリア\nしないと見られないから、\nまだの人はまずクリアゲマ！	By the way, "Stage Select" only appears after you've cleared the game once, so if you haven't yet, clear it first, gema!
+0xd30084:406	そのステージをクリアする\nと、ちょっとお得なカード\nが手に入るかも……ゲマ！	Clear that stage and you might get a rather handy card... gema!
+0xd30084:488	秘密のカードをゲットして\n対戦を有利に進めるゲマ！	Get the secret card and gain the upper hand in your matches, gema!
+# record 0xd30280
+0xd30280:20	店長さんの名前を教えるゲマ！	Tell me your name, Manager, gema!
+0xd30280:72	店長さんの名前は「$0」ゲマね	So your name is "$0", gema
+0xd30280:116	$0店長さん、今後ともよろしくゲマ～～	Manager $0, I look forward to working with you, gema~~
+0xd30280:178	ゲマっ！？	Gema!?
+0xd30280:196	もしかすると、あなたはあの「伝説の店長」、	Could it be that you're the "Legendary Manager",
+0xd30280:246	「でじこミュニケーション」で有名な$0店長さんゲマ！？	the Manager $0 famous from "DigiCommunication", gema!?
+0xd30280:314	「伝説の店長」がいれば、ブラックゲーマーズなんか敵じゃないゲマ！	With the "Legendary Manager" here, Black Gamers doesn't stand a chance, gema!
+0xd30280:386	$0店長さん、よろしくお願いするゲマ！	Manager $0, I'm counting on you, gema!
+# record 0xd303fc
+0xd303fc:22	あ～る日\nでっじっこが～♪\nあるいて\nいっるっと～♪	One da~y, De-ji-ko~♪\nwas wal-king a-long~♪
+0xd303fc:86	新しい店長しゃん\nがやって来た～♪	And a new Manager came along~♪
+0xd303fc:166	こ、ここは\nどこだにょ～！？	Wh-where am I, nyo~!?
+0xd303fc:208	＜ゲーマーズ＞の\n新しい店長しゃん\nを迎えに来たのに、	I came to meet the new Manager of Gamers,
+0xd303fc:268	でじこの方が迷子\nになってどうする\nにょ～！	so why am I the one who's lost, nyo~!
+0xd303fc:332	にょっ？	Nyo?
+0xd303fc:362	にょにょっ！\n今、そこでボタン\nを押した人っ！	Nyo nyo!\nYou there, who just pressed a button!
+0xd303fc:414	ひょっとして、\n今のでじこのつぶ\nやきを聞いていた\nのかにょ？	Were you listening to Dejiko muttering just now, nyo?
+0xd303fc:502	やったにょ、これ\nで助かったにょっ！	Hooray, I'm saved, nyo!
+0xd303fc:560	ウソつきは、どろ\nぼうのはじまり\nだにょっ！	Lying is the first step to stealing, nyo!
+0xd303fc:610	でじこの話が聞こ\nえないのに、返事\nできるわけない\nにょ～～っ！	If you can't hear Dejiko, you can't answer her, nyo~~!
+0xd303fc:694	そ～ゆ～わけで、\n＜ゲーマーズ＞へ\nの帰り道を今すぐ\n教えるんだにょ～\n～～～～～～～っ！	So tell me the way back to Gamers right this second, nyo~~~~~~~~~!
+0xd303fc:814	ほっ…	Phew...
+0xd303fc:836	＜ゲーマーズ＞に\n無事に帰って来ら\nれたにょ～！	I made it back to Gamers safe and sound, nyo~!
+0xd303fc:898	ありがとうにょ、\n親切な人…	Thank you, nyo, kind person...
+0xd303fc:932	でじこはあなたの\nおかげで助かった\nにょ！	Dejiko was saved thanks to you, nyo!
+0xd303fc:1000	親切な人、あなた\nの名前は何と言う\nにょ？	Kind person, what is your name, nyo?
+0xd303fc:1056	よかったら、\nでじこに教えて\nほしいにょ！	If you don't mind, please tell Dejiko, nyo!
+0xd303fc:1150	ありがとうにょ、\n「$0」しゃんの名前は絶対に忘れないにょ！	Thank you, nyo. I'll never forget the name "$0", nyo!
+0xd303fc:1222	また縁があったら\n会いましょうにょ\n～～～～～～～～	If fate allows, let's meet again, nyo~~~~~~~~
+0xd303fc:1304	「$0」しゃん…どこかで聞いた名前だにょ…	"$0"... I've heard that name somewhere, nyo...
+0xd303fc:1370	も、もしかすると、\nあなたは『でじこ\nミュニケーション』\nで有名な、伝説の\n「$0」店長しゃんにょ？	C-could it be... you're the legendary Manager "$0", famous from "DigiCommunication", nyo?
+0xd303fc:1480	ひょっとすると、\nでじこはすごい人\nに助けてもらった\nみたいなんだにょ…	Could it be that Dejiko was just helped by someone amazing, nyo...
+0xd303fc:1564	ありがとうにょ、\n伝説の店長しゃん、\n「$0」しゃんのお名前はけっして忘れないにょ！	Thank you, nyo, Legendary Manager. I will never, ever forget the name "$0", nyo!
+0xd303fc:1660	また縁があったら\n会いましょうにょ\n～～～～～～～～	If fate allows, let's meet again, nyo~~~~~~~~
+# record 0xd30804
+0xd30804:8	コストに使うカードが足りないゲマ！	Not enough cards to pay the Cost, gema!
+0xd30804:60	そのカードは店長カードじゃないゲマ！	That card isn't a Manager Card, gema!
+0xd30804:112	その店長カードは特別なタイミングでないと使えないゲマ！	That Manager Card can only be used at a special time, gema!
+0xd30804:184	山札はちょうど40枚にするゲマ！	Make your deck exactly 40 cards, gema!
+0xd30804:232	コストに使うカードを選ぶゲマ！	Choose cards to pay the Cost, gema!
+0xd30804:280	誰のものまねをするゲマか？	Who will you copy, gema?
+0xd30804:324	その店長カードを誰に使うか選ぶゲマ！	Choose who to use that Manager Card on, gema!
+0xd30804:376	どちらのお店に店長カードを使うか選ぶゲマ！	Choose which shop to use the Manager Card on, gema!
+0xd30804:436	まず吸い取りたいカードを持っている相手を選ぶゲマ。次に、吸い取ったカードを誰につけたいのか選ぶゲマ！	First choose the opponent who has the card you want to drain, gema. Next, choose who gets the drained card, gema!
+0xd30804:552	今回作ったお店のデータを保存する場所を選ぶゲマ！	Choose where to save the data for the shop you made, gema!
+0xd30804:616	お店のデータを保存したゲマ！	Shop data saved, gema!
+# record 0xd309a0
+0xd309a0:18	いらっしゃいませゲマ～！	Welcome, gema~!
+0xd309a0:58	＜ゲーマーズ＞へようこそゲマ～！	Welcome to Gamers, gema~!
+0xd309a0:98	お客さん、今日は何をお求めゲマ？	What are you looking for today, gema?
+0xd309a0:146	…なんだ、お客さんじゃなくて、店長さんだったゲマか	...Oh, you're not a customer, you're the Manager, gema
+0xd309a0:204	店長さんはお店を\nやるのは初めてゲ\nマね？	Manager, is this your first time running a shop, gema?
+0xd309a0:260	まずはゲマがお店\nのやり方を説明す\nるゲマ	First, Gema will explain how to run the shop, gema
+0xd309a0:316	……あれ？\n何か向こうが騒\nがしいゲマね	......Huh?\nSomething's noisy over there, gema
+0xd309a0:388	うさだはオニにょ！\nアクマにょ！	Usada, you're an ogre, nyo! A demon, nyo!
+0xd309a0:440	ちょっと、\nそこまで言う！？	Hey, you didn't have to go that far!?
+0xd309a0:494	うさだとでじこが\nまたケンカをして\nいるゲマ	Usada and Dejiko are fighting again, gema
+0xd309a0:544	店長さん、すまな\nいゲマ、ちょっと\n様子を見に行って\nみるゲマ……	Sorry, Manager, gema. I'll go see what's going on, gema......
+0xd309a0:646	いらっしゃいませゲマ～！	Welcome, gema~!
+0xd309a0:686	＜ゲーマーズ＞へようこそゲマ～！	Welcome to Gamers, gema~!
+0xd309a0:726	お客さん、今日は何をお求めゲマ？	What are you looking for today, gema?
+0xd309a0:774	…なんだ、お客さんじゃなくて、店長さんだったゲマか	...Oh, you're not a customer, you're the Manager, gema
+0xd309a0:832	ええと、店長さんの名前は、$0店長さんでよかったゲマか？	Um, your name was Manager $0, right, gema?
+0xd309a0:912	ところで$0店長さん、最初にお店のやり方を説明するゲマ？	By the way, Manager $0, shall I explain how to run the shop first, gema?
+0xd309a0:996	わかったゲマ	Got it, gema
+0xd309a0:1016	まずはゲマがお店\nのやり方を説明す\nるゲマ	First, Gema will explain how to run the shop, gema
+0xd309a0:1072	……あれ？\n何か向こうが騒\nがしいゲマね	......Huh?\nSomething's noisy over there, gema
+0xd309a0:1144	うさだはオニにょ！\nアクマにょ！	Usada, you're an ogre, nyo! A demon, nyo!
+0xd309a0:1196	ちょっと、\nそこまで言う！？	Hey, you didn't have to go that far!?
+0xd309a0:1250	うさだとでじこが\nまたケンカをして\nいるゲマ	Usada and Dejiko are fighting again, gema
+0xd309a0:1300	店長さん、すまな\nいゲマ、ちょっと\n様子を見に行って\n見るゲマ……	Sorry, Manager, gema. I'll go see what's going on, gema......
+0xd309a0:1382	わかったゲマ\nそれじゃあすぐに\nでもお仕事をはじ\nめるゲマ	Got it, gema.\nThen let's get to work right away, gema
+0xd309a0:1452	ほらほら急ぐゲマ、$0店長さん！	Come on, hurry, gema, Manager $0!
+0xd309a0:1490	店の奥で、でじこたちが店長さんを待ってるゲマ！	Dejiko and the others are waiting for you in the back of the shop, gema!
+# record 0xd30cc0
+0xd30cc0:18	店長さん、\nおつかれさま\nゲマっ！	Good work, Manager, gema!
+0xd30cc0:66	成績発表の時間が\nやってきた\nゲマ～！	It's time to announce your results, gema~!
+0xd30cc0:118	さあ、これまでに\n店長さんが稼いだ\nお店ポイントは\nいくらゲマ～！	Now, how many shop points have you earned so far, Manager, gema~!
+0xd30cc0:214	さすが店長さん、\nお見事な成績ゲマ！	That's our Manager, splendid results, gema!
+0xd30cc0:264	この調子でいけば\nゲーマーズの未来\nは明るいゲマ！	At this rate, Gamers has a bright future, gema!
+0xd30cc0:328	というわけで、\n店長さん、今後も\nよろしくお願い\nするゲマ！	And so, Manager, I'm counting on you from here on, gema!
+0xd30cc0:418	う～ん、店長さん、\nこんな成績では\n困るゲマ…	Hmm, Manager, results like these are a problem, gema...
+0xd30cc0:478	ゲーマーズの未来\nは店長さんにかかっ\nてるゲマよ！	The future of Gamers is in your hands, Manager, gema!
+0xd30cc0:542	というわけで、\n店長さん、今後は\nもっとがんばって\nほしいゲマ！	And so, Manager, I want you to try harder from now on, gema!
+0xd30cc0:638	店長さん、長い間、\n本当におつかれ\nさまゲマ！	Manager, thank you so much for all your hard work, gema!
+0xd30cc0:698	それでは、注目の\n最終結果の発表だ\nゲマ～～っ！	And now, the long-awaited final results, gema~~!
+0xd30cc0:778	さすが店長さん、すばらしい成績ゲマ！！	That's our Manager, wonderful results, gema!!
+0xd30cc0:904	おめでとうにょ！	Congratulations, nyo!
+0xd30cc0:936	おめでとうにゅ！	Congratulations, nyu!
+0xd30cc0:968	おめでとう！	Congratulations!
+0xd30cc0:996	おめでとうぴょ！	Congratulations, pyo!
+0xd30cc0:1044	というわけで、店長さん、さらなる高みをめざして、つぎもよろしくゲマ！	And so, Manager, aim even higher, and I'm counting on you next time too, gema!
+0xd30cc0:1146	さすが店長さん、見事な成績ゲマ！	That's our Manager, fine results, gema!
+0xd30cc0:1186	でももっとがんばればいいことがあるかもしれないゲマ！	But if you try even harder, something good might happen, gema!
+0xd30cc0:1246	というわけで、店長さん、つぎもよろしくゲマ！	And so, Manager, I'm counting on you next time too, gema!
+0xd30cc0:1326	う～ん、成績はもうひとつだったゲマ…	Hmm, your results weren't quite there, gema...
+0xd30cc0:1370	店長さん、もっとしっかりがんばるゲマ！	Manager, you need to try harder, gema!
+0xd30cc0:1416	というわけで、店長さん、つぎはもっとがんばってほしいゲマ！	And so, Manager, I want you to try harder next time, gema!
+# record 0xd30fd4
+0xd30fd4:8	相手がコストに使うカードを選ぶゲマ！	Your opponent is choosing cards to pay the Cost, gema!
+0xd30fd4:64	相手がものまねする相手を選ぶゲマ！	Your opponent is choosing who to copy, gema!
+0xd30fd4:116	相手が店長カードを使う相手を選ぶゲマ！	Your opponent is choosing who to use a Manager Card on, gema!
+0xd30fd4:172	相手が店長カードを使うお店を選ぶゲマ！	Your opponent is choosing which shop to use a Manager Card on, gema!
+0xd30fd4:228	相手が、カードを吸い取る相手を選ぶゲマ！	Your opponent is choosing who to drain a card from, gema!
+# record 0xd310bc
+0xd310bc:48	『でじこグッズ』の効果が\nアップするゲマ！	The effect of "Dejiko goods" goes up, gema!
+0xd310bc:104	さらにさらにでじこのおし\nごとレベルが常に＋１アッ\nプするゲマ！	On top of that, Dejiko's job level is always +1, gema!
+0xd310bc:182	でじこのお店にしてくれて\nうれしいにょ！	I'm happy you made it Dejiko's shop, nyo!
+0xd310bc:228	おしごと、がんばるにょ！	I'll work hard, nyo!
+0xd310bc:264	『ぷちこグッズ』の効果が\nアップするゲマ！	The effect of "Puchiko goods" goes up, gema!
+0xd310bc:320	さらにさらにぷちこのおし\nごとレベルが常に＋１アッ\nプするゲマ！	On top of that, Puchiko's job level is always +1, gema!
+0xd310bc:398	にゅ……	Nyu......
+0xd310bc:414	てきとーにがんばるにゅ	I'll work hard, more or less, nyu
+0xd310bc:448	『うさだグッズ』の効果が\nアップするゲマ！	The effect of "Usada goods" goes up, gema!
+0xd310bc:504	さらにさらにうさだのおし\nごとレベルが常に＋１アッ\nプするゲマ！	On top of that, Usada's job level is always +1, gema!
+0xd310bc:582	店長さん、ありがとう！	Thank you, Manager!
+0xd310bc:620	ご期待にそえるよう、せい\nいっぱいがんばるわ！	I'll do my very best to live up to your expectations!
+0xd310bc:676	『ぴよこグッズ』の効果が\nアップするゲマ！	The effect of "Piyoko goods" goes up, gema!
+0xd310bc:732	さらにさらにぴよこのおし\nごとレベルが常に＋１アッ\nプするゲマ！	On top of that, Piyoko's job level is always +1, gema!
+0xd310bc:810	ぴょっぴょっぴょっ\n店長さんは物のどうりとい\nうのがわかってるぴょ	Pyo pyo pyo!\nThe Manager understands how things ought to be, pyo
+0xd310bc:882	ぴよこ、おしごとがんばる\nぴょ	Piyoko will work hard, pyo
+0xd310bc:920	『ゲーマーズグッズ』の効\n果がアップするゲマ！	The effect of "Gamers goods" goes up, gema!
+0xd310bc:980	ゲーマーズの中のゲーマー\nズ、真のゲーマーズの誕生\nゲマ！	The Gamers of all Gamers, the birth of the true Gamers, gema!
+0xd310bc:1048	『お花』の効果がアップす\nるゲマ！	The effect of "Flowers" goes up, gema!
+0xd310bc:1096	いつもいい香りでいっぱい\nのお花屋さんゲマ！	A flower shop always full of lovely scents, gema!
+0xd310bc:1148	『おもちゃ』の効果がアッ\nプするゲマ！	The effect of "Toys" goes up, gema!
+0xd310bc:1200	たのしいおもちゃでいつで\nも遊びほうだいゲマ！	Fun toys to play with as much as you like, any time, gema!
+0xd310bc:1256	『ゲーム』の効果がアップ\nするゲマ！	The effect of "Games" goes up, gema!
+0xd310bc:1306	ゲームは楽しいゲマ～～～	Games are fun, gema~~~
+0xd310bc:1346	でも健康のためゲームは一\n日３時間までにするゲマ	But for your health, keep games to 3 hours a day, gema
+0xd310bc:1400	ゲマと店長さんの約束ゲマ！	That's a promise between Gema and you, Manager, gema!
+0xd310bc:1436	『ケーキ』の効果がアップ\nするゲマ！	The effect of "Cakes" goes up, gema!
+0xd310bc:1486	甘くておいしいケーキ屋さん\nゲマ～～～～！	A sweet, delicious cake shop, gema~~~~!
+0xd310bc:1536	『文房具』の効果がアップ\nするゲマ！	The effect of "Stationery" goes up, gema!
+0xd310bc:1586	定規、コンパス、消しゴム\n持っているだけでなんだか\nどきどきしてくるゲマ！	Rulers, compasses, erasers... just having them somehow makes my heart race, gema!
+0xd310bc:1668	『野菜』の効果がアップ\nするゲマ！	The effect of "Vegetables" goes up, gema!
+0xd310bc:1716	ところで、ここはいったい\n何屋さんゲマ……？	By the way, what kind of shop is this supposed to be, gema......?
+# record 0xd3144c
+0xd3144c:8	コストに使うカードを選ぶゲマ！	Choose cards to pay the Cost, gema!
+0xd3144c:56	ものまねする相手を選ぶゲマ！	Choose who to copy, gema!
+0xd3144c:104	店長カードを使う相手を選ぶゲマ！	Choose who to use the Manager Card on, gema!
+0xd3144c:156	店長カードを使うお店を選ぶゲマ！	Choose which shop to use the Manager Card on, gema!
+0xd3144c:208	まず、カードを吸い取る相手を選んでから、吸い取ったカードをつける人を選ぶゲマ！	First choose who to drain a card from, then choose who gets the drained card, gema!
+# record 0xd3152c
+0xd3152c:8	$0が成功して、$1ゲマ！	$0 succeeded, and $1, gema!
+0xd3152c:48	$0が失敗して、何も起きなかったゲマ！	$0 failed, and nothing happened, gema!
+0xd3152c:104	$0が暴発して、$1ゲマ！	$0 backfired, and $1, gema!
+0xd3152c:144	$0が成功したけど、何も起きなかったゲマ！	$0 succeeded, but nothing happened, gema!
+0xd3152c:204	$0が暴発したけど、何も起きなかったゲマ！	$0 backfired, but nothing happened, gema!
+# record 0xd315dc
+0xd315dc:18	まずは\nゲームクリア、\nおめでとうゲマ！	First of all, congratulations on clearing the game, gema!
+0xd315dc:72	さて、一度クリア\nしたぐらいでは、\nこのゲームはまだ\nまだ終わらない\nゲマよ！	Now, clearing it once doesn't mean this game is over yet, gema!
+0xd315dc:154	なぜかというと、\n次からは、いろい\nろと新しい要素が\n増えるからゲマ！	Why? Because from now on, lots of new features get added, gema!
+0xd315dc:228	では、これから、\n新しい要素を説明\nするゲマ！	So now I'll explain the new features, gema!
+0xd315dc:288	まず初めに、\n新しいステージが\n増えたゲマ！	First, new stages have been added, gema!
+0xd315dc:346	＜ＰＫＯ編＞の\n第５話で勝つと、\n新しい章に突入\nするゲマ！	Win Episode 5 of the "PKO" arc and you'll enter a new chapter, gema!
+0xd315dc:418	その２ゲマ！\n新しいグッズが\n増えたゲマ！	Number 2, gema!\nNew goods have been added, gema!
+0xd315dc:474	新しいグッズの\n効果は、自分の目\nで確かめてほしい\nゲマ！	I'd like you to see the new goods' effects with your own eyes, gema!
+0xd315dc:544	その３ゲマ！\n『ステージセレク\nト』ゲマ！	Number 3, gema!\n"Stage Select", gema!
+0xd315dc:600	好きなステージを\nひとつずつ選んで\n遊べるようになっ\nたゲマ	Now you can pick any stage you like and play it on its own, gema
+0xd315dc:664	もちろん、今まで\n遊んだステージ\nだけゲマよ！	Only stages you've already played, of course, gema!
+0xd315dc:716	うまくいかなかっ\nたステージをもう\n一回プレイして、\nカードをゲットす\nるゲマ！	Replay stages that didn't go well and get cards, gema!
+0xd315dc:808	その４ゲマ！\n『アルバム』が\n見られるように\nなったゲマ！	Number 4, gema!\nYou can now view the "Album", gema!
+0xd315dc:878	ゲームで使われた\nＣＧイラストを\n見ることができる\nゲマ	You can view the CG illustrations used in the game, gema
+0xd315dc:946	店長さん、この\nゲームはまだまだ\n始まったばかり\nゲマ！	Manager, this game has only just begun, gema!
+0xd315dc:1014	新しいステージを\nクリアしていけば、\nさらに新しい要素\nが増えるゲマよ！	Keep clearing new stages and even more new features will be added, gema!
+0xd315dc:1098	それでは店長さん、\nゲーム中で、また\nお会いしましょう\nゲマ～！	Well then, Manager, see you again in the game, gema~!
+0xd315dc:1204	でじこも、\n次なる高みを\n目指して、	Dejiko is also aiming for new heights,
+0xd315dc:1246	もう一度挑戦\nするにょ！	and will take on the challenge once more, nyo!
+0xd315dc:1302	店長さん、\nゲームクリア、\nおめでとうゲマ！	Manager, congratulations on clearing the game, gema!
+0xd315dc:1360	ではまた、新しく\n増えた要素につい\nて説明するゲマ！	Now, once again, I'll explain the newly added features, gema!
+0xd315dc:1426	まず初めに、\n新しいステージが\n増えたゲマ！	First, new stages have been added, gema!
+0xd315dc:1476	＜ＰＫＯ編＞の\n第５話で勝って、\nそれからさらに\n＜ブラゲマ編＞の\n第５話でも勝つと、	Win Episode 5 of the "PKO" arc, then also win Episode 5 of the "Black Gema Gema" arc,
+0xd315dc:1566	新しい章へ行ける\nゲマ！	and you can go to a new chapter, gema!
+0xd315dc:1604	その２ゲマ！\n新しいグッズが\n増えたゲマ！	Number 2, gema!\nNew goods have been added, gema!
+0xd315dc:1660	増えたグッズには\nもっとすごい効果\nが秘められている\nゲマ！	The added goods hold even more amazing effects, gema!
+0xd315dc:1724	くわしくは、自分\nの目で確かめて\nほしいゲマ！	For the details, see with your own eyes, gema!
+0xd315dc:1784	その３ゲマ！\n『おんがく』が\n聞けるゲマ！	Number 3, gema!\nYou can listen to "Music", gema!
+0xd315dc:1840	店長さんは、\nゲームで使われて\nいる音楽をもっと\n自由に聴きたいな、\nと思ったことは\nないゲマか？	Manager, haven't you ever wished you could listen to the game's music more freely, gema?
+0xd315dc:1940	そんなとき、\n『おんがく』を選\nべばゲームをプレ\nイしなくても、\n音楽が聴けるゲマ	At times like that, choose "Music" and you can listen to the music without playing the game, gema
+0xd315dc:2034	今回増えた要素の\n説明はこれでおし\nまいゲマ！	That's all for the explanation of this round's new features, gema!
+0xd315dc:2094	だけど、店長さん、\nまだこれで終わり\nじゃないゲマ	But, Manager, this isn't the end yet, gema
+0xd315dc:2150	新しいステージを\nクリアしていけば、\nまたまた、さらに\n新しい要素が増え\nるゲマよ！	Keep clearing new stages and even more new features will be added again, gema!
+0xd315dc:2246	それでは店長さん、\nゲーム中で、また\nお会いしましょう\nゲマ～！	Well then, Manager, see you again in the game, gema~!
+0xd315dc:2352	店長さん、	Manager,
+0xd315dc:2370	ぴよことも、\nまた会おう\nぴょ～！	let's meet again with Piyoko too, pyo~!
+0xd315dc:2452	やったにょ！\nでじこも	Hooray, nyo! With this, Dejiko
+0xd315dc:2480	これで立派な\nプリンセス\nだにょ！	is a proper princess too, nyo!
+0xd315dc:2544	王妃さまに勝つな\nんて、店長さんは\n本当にすごいゲマ！	Beating Her Majesty the Queen... Manager, you're truly amazing, gema!
+0xd315dc:2612	もう、ゲマからは\n何もいうことは\nないゲマ…	Gema has nothing more to teach you, gema...
+0xd315dc:2670	ここまで来たら、\n腕試しに他の店長\nさんと戦って欲し\nいゲマ！	Having come this far, I want you to test your skills against other Managers, gema!
+0xd315dc:2736	だいじょうぶ、こ\nこまで来たなら、\n店長さんの腕前は\nプロ級ゲマ！	Don't worry, if you've made it this far, your skills are pro-level, Manager, gema!
+0xd315dc:2806	どんどんお友達と\n対戦して、店長さ\nんのゲーマーズを\n世界一にしてほし\nいゲマ！	Battle your friends again and again, and make your Gamers the best in the world, gema!
+0xd315dc:2898	それでは店長さん、\nゲーム中で、また\nお会いしましょう\nゲマ～！	Well then, Manager, see you again in the game, gema~!
+0xd315dc:2982	おっと、ひとつ\n忘れていたゲマ！	Oops, I forgot one thing, gema!
+0xd315dc:3028	実は、また新しい\nステージが少しだ\nけ増えたゲマよ	Actually, a few more new stages have been added, gema
+0xd315dc:3084	で、その新しい章\nへの行き方だけど\nゲマ…	So, about how to get to that new chapter, gema...
+0xd315dc:3140	まず、\n＜ＰＫＯ編＞の\n第５話で負ける！	First, lose Episode 5 of the "PKO" arc!
+0xd315dc:3186	そして、さらに、\n＜商店街編＞の\n第５話でも負ける\nゲマ！	And then, also lose Episode 5 of the "Shopping Street" arc, gema!
+0xd315dc:3256	あとは、店長さん\nの目で確かめてほ\nいゲマ	The rest, Manager, see with your own eyes, gema
+0xd315dc:3312	さて、ゲームをク\nリアして、新しい\n要素が増えるのは、\nこれで終わりゲマ	Well, that's the last of the new features added by clearing the game, gema
+0xd315dc:3396	だけど店長さん、\nこれで遊ぶのは\n終わりなんてのは\nなしゲマよ！	But, Manager, don't think this means you're done playing, gema!
+0xd315dc:3472	何度も何度も、\nくり返し遊んで\nほしいゲマ！	Please play it again and again, over and over, gema!
+0xd315dc:3530	それでは店長さん、\nゲーム中で、また、\nきっと、絶対に、\nお会いしましょう\nゲマ～！	Well then, Manager, let's meet again in the game, surely, definitely, gema~!
+# record 0xd31d54
+0xd31d54:8	わたしはデ・ジ・キャラッ\nト星の王女デ・ジ・キャラ\nットにょ。	I am Di Gi Charat, princess of Planet Di Gi Charat, nyo.
+0xd31d54:84	いま、でじこたちのお店、\n《ゲーマーズ》は、悪のブ\nラックゲマゲマ団によって\nほろぼされようとしている\nにょ…。	Right now, our shop, Gamers, is about to be destroyed by the evil Black Gema Gema Gang, nyo....
+0xd31d54:208	ブラックゲマゲマ団は、わ\nたしたちのお店のすぐ前に\n《ブラックゲーマーズ》を\n作って、わたしたちのお店\nのジャマをしているの！	The Black Gema Gema Gang built Black Gamers right in front of our shop, and they're getting in our way!
+0xd31d54:346	このままじゃ、ゲーマーズ\nがつぶれてしまうわ…。	At this rate, Gamers will go under...
+0xd31d54:408	それは困るにゅ…。	That would be bad, nyu....
+0xd31d54:442	お願いゲマ！　どうか、ゲ\nーマーズをたすけてほしい\nゲマ！	Please, gema! Please save Gamers, gema!
+0xd31d54:518	ぴょっぴょっぴょっ！　い\nまさらなにをやってもムダ\nムダぴょ！	Pyo pyo pyo! It's too late, whatever you do is useless, useless, pyo!
+0xd31d54:594	まあ、どうしてもというな\nら、相手をしてやってもい\nいぴょ～。	Well, if you insist, I suppose I could play with you, pyo~.
+0xd31d54:676	それでは、これからゲーム\nのルールを説明するゲマ！	Now, I'll explain the rules of the game, gema!
+0xd31d54:732	まず、今日からきみはゲー\nマーズの店長さんゲマ。	First, starting today, you're the Manager of Gamers, gema.
+0xd31d54:786	店長さんのもくひょうは、\nブラックゲーマーズに勝つ\nことゲマ！	Your goal, Manager, is to beat Black Gamers, gema!
+0xd31d54:854	そのためには、ブラックゲ\nーマーズよりもたくさん売\nり上げなくちゃいけないゲ\nマ。	To do that, you have to sell more than Black Gamers, gema.
+0xd31d54:940	しかし、なにごとも基本が\n大切ゲマ！　まずは、でじ\nこたちに仕事させることか\nらおぼえるゲマ！	But the basics come first in everything, gema! First, learn how to put Dejiko and the others to work, gema!
+0xd31d54:1048	いま画面に出ているのが\n仕事カードゲマ。	The card on the screen now is a Job Card, gema.
+0xd31d54:1188	この仕事カードをでじこた\nちにつけると、仕事するよ\nうになるゲマ。	Attach this Job Card to Dejiko or the others and they'll start working, gema.
+0xd31d54:1354	レバーの←→でカードをえ\nらんで、Ａボタンをおして\nみるゲマ！	Choose a card with the lever's left/right and press the A Button, gema!
+0xd31d54:1422	なお、このときにセレクト\nボタンを押すと、カードの\nくわしいせつめいが見られ\nるゲマ。	Also, press the Select Button here to see a detailed description of the card, gema.
+0xd31d54:1628	そうそう、それゲマ！\nそれじゃ、それをでじこに\nつけるゲマ！	Yes, that one, gema!\nNow attach it to Dejiko, gema!
+0xd31d54:1694	レバーの↑↓でカードを動\nかして、でじこに合わせて\nＡボタンをおすゲマ！	Move the card with the lever's up/down, line it up with Dejiko and press the A Button, gema!
+0xd31d54:1784	こら、ちゃんとでじこをえ\nらぶにょ～っ！	Hey, choose Dejiko properly, nyo~!
+0xd31d54:2054	会員の人は、毎日お店にや\nってきてくれるにょ！　だ\nから、会員の人をふやすこ\nとは、とても大切にょ！	Members come to the shop every day, nyo! So increasing Members is very important, nyo!
+0xd31d54:2166	そうそう、同じ仕事カード\nを、同じ人に何枚でもつけ\nられるゲマ。	Oh yes, you can attach as many of the same Job Card to the same person as you like, gema.
+0xd31d54:2532	それじゃ、つづけてでじこ\nたちに仕事カードをつけて\nみるゲマ。	Now keep attaching Job Cards to Dejiko and the others, gema.
+0xd31d54:2600	レバーの←→でカードをえ\nらんでＡボタン、レバーの\n↑↓でだれかに合わせてＡ\nボタンをおすゲマ！	Choose a card with the lever's left/right and press A, then line it up with someone using up/down and press the A Button, gema!
+0xd31d54:2788	いいわすれたけど、カード\nは１ターンに３枚までつけ\nることができるゲマ。	I forgot to mention, you can attach up to 3 cards per turn, gema.
+0xd31d54:2866	３枚つけたら、いまみたい\nにおいらが聞くから、ＯＫ\nだったら「はい」を、やり\nなおしたかったら「いいえ\n」をえらぶゲマ！	After you attach 3, I'll ask you like just now, so choose "Yes" if it's OK, or "No" if you want to redo it, gema!
+0xd31d54:2990	おっと、こっちがカードを\nつけてるあいだに、ぴよこ\nもカードをつけてたゲマ。\nどっちもつけおわったみた\nいゲマ。	Oops, while we were attaching cards, Piyoko was attaching cards too, gema.\nLooks like both sides are done, gema.
+0xd31d54:3106	これでじゅんびＯＫゲマ。\nそれでは、お店の仕事をは\nじめるゲマ！\nバトルスタートゲマー！	Now we're all set, gema. Let's start the shop's work, gema!\nBattle start, gema!
+0xd31d54:3206	ブラックゲーマーズには負\nけないにょ！	We won't lose to Black Gamers, nyo!
+0xd31d54:3258	リク、カイ、クウ！　しっ\nかり、はたらくぴょ！	Rik, Ky, Coo! Work properly, pyo!
+0xd31d54:3320	ここがお店ゲマ！\nでじこたちのはたらいてる\n様子や、お客さんが買い物\nしているところを見てみる\nゲマ。	This is the shop, gema!\nLet's watch Dejiko and the others working and the customers shopping, gema.
+0xd31d54:3426	左側がこっちのお店、右側\nがぴよこのお店ゲマ。	The left is our shop, and the right is Piyoko's shop, gema.
+0xd31d54:3478	ぴよこのお店ものぞけるか\nら、レバーを動かしてみる\nゲマ！	You can peek into Piyoko's shop too, so try moving the lever, gema!
+0xd31d54:3552	これで、１ターンが終わり\nゲマ！	That's the end of one turn, gema!
+0xd31d54:3590	ターンが終わると、カード\nがほじゅうされるゲマ。カ\nードの数は全部で７枚。つ\nかったぶんだけ、ほじゅう\nされるゲマ。	When a turn ends, your cards are refilled, gema. You hold 7 cards in all. Only as many as you used are refilled, gema.
+0xd31d54:3710	だから、もったいぶらずに\nドンドン使ったほうがいい\nゲマ！	So don't hold back, use them freely, gema!
+0xd31d54:3938	お客さんがたくさん買い物\nすれば売上がアップするゲ\nマ！\nあたりまえのことゲマ。	The more customers shop, the more sales go up, gema!\nThat's only natural, gema.
+0xd31d54:4022	ところで、お客さんがたく\nさん来たとしても、ぴよこ\nの店にお客さんをとられて\nしまったらイミがないゲマ！	But even if lots of customers come, it's pointless if Piyoko's shop steals them, gema!
+0xd31d54:4178	お客さんが、ぴよこの店で\nなくて、こちらの店に来て\nくれるようになるゲマ。	Customers will come to our shop instead of Piyoko's, gema.
+0xd31d54:4258	つまり、お客さんのとりあ\nいということゲマ。	In other words, it's a tug-of-war over customers, gema.
+0xd31d54:4442	では、さっきとおなじよう\nに仕事カードをつけるゲマ\n！	Now attach Job Cards just like before, gema!
+0xd31d54:4502	レバーの←→でカードをえ\nらんでＡボタン、レバーの\n↑↓でだれかに合わせてＡ\nボタンをおすゲマ！	Choose a card with the lever's left/right and press A, then line it up with someone using up/down and press the A Button, gema!
+0xd31d54:4612	カードをつけるのも、さま\nになってきたゲマ。\nかなり店長さんっぽくなっ\nてきたゲマ！	You're getting the hang of attaching cards, gema.\nYou're starting to look quite like a Manager, gema!
+0xd31d54:4700	それはどうでもいいゲマ、\nカードをつけると、画面の\n左上の方がチカチカ光って\nなかったかゲマ？	Never mind that, gema. When you attached a card, wasn't the top left of the screen flashing, gema?
+0xd31d54:5488	とにかく、話だけじゃわか\nらないと思うから、カード\nをつけた後にＲボタンを押\nしてみるゲマ！	Anyway, it's hard to understand just from talk, so try pressing the R Button after attaching cards, gema!
+0xd31d54:5584	ステータスウィンドウとい\nうのが出てきて、いま話し\nたことを簡単に見ることが\nできるゲマ！	A status window will appear, and you can easily see what I just explained, gema!
+0xd31d54:5678	Ｒボタンを押すゲマ！	Press the R Button, gema!
+0xd31d54:5962	ぴよこのお店に行くつもり\nだったお客さんまで、こっ\nちに来ちゃうゲマ！	Even customers who meant to go to Piyoko's shop will come over here, gema!
+0xd31d54:6038	あか色のお客さんがこっち\nに来てるときは大チャンス\nゲマ！	When red customers are coming over here, it's a big chance, gema!
+0xd31d54:6102	そのかわり、みどり色のお\n客さんがぴよこのお店に行\nっちゃうときは大ピンチゲ\nマ…。	But when green customers are going to Piyoko's shop, it's big trouble, gema....
+0xd31d54:6200	新しい仕事カード\n『クレーム』が出たゲマ！	A new Job Card, "Complaint", has appeared, gema!
+0xd31d54:6248	この『クレーム』のように\nカードの上のところに「お\nジャマ」と書いているカー\nドのことを『おジャマカー\nド』というゲマ。	Cards like this "Complaint" with "Nuisance" written at the top are called "Nuisance Cards", gema.
+0xd31d54:6372	ジャマをして、ぴよこのお\n店をもうからなくなるよう\nにできるゲマ！	You can interfere with Piyoko's shop so it stops making money, gema!
+0xd31d54:6444	『おジャマカード』はほか\nに３種類あって、それぞれ\n１枚しか出てこないゲマ。	There are 3 other kinds of "Nuisance Cards", and only 1 of each appears, gema.
+0xd31d54:6526	だから何枚もつけてレベル\nを上げることはできないゲ\nマ。	So you can't attach several to raise their level, gema.
+0xd31d54:6588	それじゃ、でじこに『おジ\nャマカード』をつけてみる\nゲマ。\nクレームを選んででじこに\nつげるゲマ。	Now try attaching a "Nuisance Card" to Dejiko, gema.\nChoose Complaint and attach it to Dejiko, gema.
+0xd31d54:6700	そのカードじゃないゲマ。\n『クレーム』と書いてある\nカードを選ぶゲマ！	Not that card, gema.\nChoose the card that says "Complaint", gema!
+0xd31d54:6788	それゲマ、そのカードをで\nじこにつけるゲマ。	That's it, gema. Attach that card to Dejiko, gema.
+0xd31d54:6848	それはでじこじゃないにょ！\nでじこはこっちにょ！	That's not Dejiko, nyo!\nDejiko's over here, nyo!
+0xd31d54:6912	これで、でじこの仕事は\n『クレーム』になったゲマ。	Now Dejiko's job is "Complaint", gema.
+0xd31d54:6968	今まで、でじこにつけてた\nカードは消えちゃうけど、\n『クレーム』もすごいカー\nドだから気にしないゲマ！	The cards attached to Dejiko until now will disappear, but "Complaint" is a great card too, so don't worry about it, gema!
+0xd31d54:7074	それじゃ、いつも通り仕事\nカードをあと２枚つけるゲ\nマ！	Now attach 2 more Job Cards as usual, gema!
+0xd31d54:7148	今回はでじこに『クレーム\n』をやらせてみるゲマ！	This time, let's have Dejiko do "Complaint", gema!
+0xd31d54:7212	おジャマカードは、失敗す\nることもあるゲマ。\n『クレーム』が成功するか\nどうかは、このルーレット\nで決まるゲマ！	Nuisance Cards can fail, gema.\nWhether "Complaint" succeeds is decided by this roulette, gema!
+0xd31d54:7328	針がグルグル回るから、\n針が「☆」のところに来た\nらＡボタンを押すゲマ！	The needle spins round and round, so press the A Button when the needle reaches the "☆", gema!
+0xd31d54:7406	店長さんが「☆」のところ\nで止められれば成功ゲマ！\n「×」で止まると失敗ゲマ\n…。	If you stop it on the "☆", it's a success, gema!\nIf it stops on the "×", it fails, gema....
+0xd31d54:7492	店長さん、がんばるゲマ！\nそれじゃルーレットスター\nトゲマ！	Do your best, Manager, gema!\nRoulette start, gema!
+0xd31d54:7568	きたゲマーーっ！\nはじめての店長カード\n『大セール』が出たゲマ！	Here it comes, gemaaa!\nYour first Manager Card, "Big Sale", has appeared, gema!
+0xd31d54:7638	店長カードは、店長さんだ\nけが使えるとてもスペシャ\nルなカードゲマ。	Manager Cards are very special cards that only the Manager can use, gema.
+0xd31d54:7712	店長カードは、仕事カード\nとはちがって、一度に何枚\nでも使えるけど、そのかわ\nりに、一度使うと消えてし\nまうゲマ！	Unlike Job Cards, you can use as many Manager Cards at once as you like, but once used, they disappear, gema!
+0xd31d54:7830	しかも、店長カードはでじ\nこたちにはつけられないゲ\nマ。	Also, Manager Cards can't be attached to Dejiko and the others, gema.
+0xd31d54:7892	だから、店長カードを使う\nかは、でじこたちに仕事カ\nードをつけ終わったあとで\n決めるゲマ。	So decide whether to use a Manager Card after you've finished attaching Job Cards to Dejiko and the others, gema.
+0xd31d54:7986	そうそう、店長カードには\nいろいろととくべつなこと\nがあるから、セレクトボタ\nンを押して説明を見ておく\nといいゲマ。	Oh yes, Manager Cards have all sorts of special rules, so it's a good idea to press the Select Button and read the description, gema.
+0xd31d54:8106	それじゃ、まずはでじこた\nちに仕事カードをつけるゲ\nマ。	Now, first attach Job Cards to Dejiko and the others, gema.
+0xd31d54:8180	ゲマ～っ！　とりあえず、\n今回は店長カードをつかっ\nてみるゲマ！	Gema~! For now, let's try using a Manager Card this time, gema!
+0xd31d54:8260	店長カードを使う前に、ひ\nとつだけでいいから仕事カ\nードをセットしておくゲマ	Before using a Manager Card, set at least one Job Card, gema
+0xd31d54:8352	仕事カードをつけおわった\nから、次は店長カードをつ\nかうゲマ！	You've finished attaching Job Cards, so next use the Manager Card, gema!
+0xd31d54:8420	どの店長カードをつかうか\n決めるゲマ。\n今は１枚しかないからそれ\nを選ぶゲマ。	Decide which Manager Card to use, gema.\nRight now you only have 1, so choose that one, gema.
+0xd31d54:8552	今回は、店長カードをつか\nってみるゲマ！	This time, let's try using a Manager Card, gema!
+0xd31d54:8608	店長カード『大セール』を\n使うゲマ！\nこれを使うと売上が２倍に\nなるゲマ！　おおもうけの\nチャンスゲマ！	Use the Manager Card "Big Sale", gema!\nIt doubles your sales, gema! It's a chance to make a fortune, gema!
+0xd31d54:8716	だけど、店長カードを使う\nには、でじこたちにつけて\nいる仕事カードのうち、何\n枚か外さないといけない場\n合があるゲマ。	But to use a Manager Card, sometimes you have to remove some of the Job Cards attached to Dejiko and the others, gema.
+0xd31d54:9002	それじゃ、『大セール』を\n使うかわりに、つけている\n仕事カードをどれか１枚外\nすゲマ。	So, in exchange for using "Big Sale", remove 1 of your attached Job Cards, gema.
+0xd31d54:9104	コストにするカードを選ん\nだゲマ！\nこれでじゅんびＯＫゲマ！	You've chosen the card to pay the Cost, gema!\nNow we're all set, gema!
+0xd31d54:9170	次は、ルーレットを回して\n成功か失敗か決めるゲマ！	Next, spin the roulette to decide success or failure, gema!
+0xd31d54:9226	「☆」を出せば成功ゲマ！\n売上が２倍になって、いっ\nきにおおもうけゲマ！！	Get the "☆" and it's a success, gema!\nSales double and you make a fortune in one go, gema!!
+0xd31d54:9306	「×」だと失敗ゲマ…。\n何もおこらないで店長カー\nドは消えるゲマ。\nそして…。	The "×" means failure, gema....\nNothing happens and the Manager Card disappears, gema.\nAnd then....
+0xd31d54:9388	もしも「ドクロ」が出ると\nとんでもないことがおこる\nゲマ！！\nこっちのお店が大ダメージ\nをうけてしまうゲマ！	If the "skull" comes up, something terrible happens, gema!!\nOur shop takes huge damage, gema!
+0xd31d54:9500	『大セール』の場合、ドク\nロが出ちゃうと売上が逆に\n半分になってしまうゲマ。\nおそろしいゲマ…！	With "Big Sale", if the skull comes up, your sales are cut in half instead, gema.\nHow scary, gema...!
+0xd31d54:9694	店長カードは、成功すれば\nすごくべんりなカードだけ\nど、暴発すると大ピンチに\nなってしまうドキドキな\nカードなんだゲマ。	Manager Cards are very useful when they succeed, but if they backfire you're in big trouble. They're nerve-racking cards, gema.
+0xd31d54:9818	それじゃ「☆」に止めるゲ\nマ！　ルーレット、スター\nトゲマ！	Now stop it on the "☆", gema! Roulette start, gema!
+0xd31d54:9896	また新しいカードゲマ！\n『ターボカード』ゲマ！	Another new card, gema!\nA "Turbo Card", gema!
+0xd31d54:9948	『ターボカード』は、一時\n的に仕事レベルをパワー\nアップさせるカードゲマ。	"Turbo Cards" temporarily power up a job level, gema.
+0xd31d54:10028	仕事カードをつけたあと、\n『ターボｘ３』をつけたら\n仕事レベルが３倍にパワー\nアップするゲマ！	After attaching a Job Card, attach "Turbo x3" and the job level powers up 3 times, gema!
+0xd31d54:10126	そのかわり、コストがかか\nるゲマ。	But it has a Cost, gema.
+0xd31d54:10166	つけていた仕事カードが何\n枚か外れて、仕事レベルが\n下がるゲマ。\n使い方がむずかしいゲマ。	Some attached Job Cards come off, and the job level goes down, gema.\nIt's tricky to use, gema.
+0xd31d54:10424	そのかわり、そのターンが\n終わると、ターボカードが\n消えて、仕事レベルも一つ\n下がってレベル２になるゲ\nマ。	In exchange, when that turn ends, the Turbo Card disappears and the job level drops by one to level 2, gema.
+0xd31d54:10640	おジャマカードにはつけら\nれないゲマ。\n店長カードと一緒に使うこ\nとも出来ないから、よくお\nぼえておくゲマ。	It can't be attached to Nuisance Cards, gema.\nIt can't be used together with Manager Cards either, so remember that well, gema.
+0xd31d54:10764	でじこの勝ちにょ！	Dejiko wins, nyo!
+0xd31d54:10798	ふん、勝負は始まったばか\nりぴょ。次からは、本気で\nいくぴょっ！	Hmph, the match has only just begun, pyo. From now on, I'm going all out, pyo!
+0xd31d54:10876	負けるものですか！	As if I'd lose!
+0xd31d54:10910	次も勝つにゅ。	We'll win next time too, nyu.
+0xd31d54:10944	おつかれさまゲマ～っ！\nこれで練習は終わりゲマ！	Good work, gema~!\nThat's the end of practice, gema!
+0xd31d54:10998	いきなりぴよこに勝つとは\nすごくセンスがいいゲマ！	Beating Piyoko right away, you've got great instincts, gema!
+0xd31d54:11054	さて、ここからが本当のバ\nトルだゲマ。\nおいらが教えたことを思い\n出しながら、ぴよこのお店\nに勝つゲマ！	Now, here comes the real battle, gema.\nRemember what I taught you and beat Piyoko's shop, gema!
+0xd31d54:11228	それじゃ始めるゲマ！\nガンバレゲマ～～～～っ！	Let's begin, gema!\nGood luck, gema~~~~!
+0xd31d54:11292	ぴょっぴょっぴょ！\nやっぱり、やるだけムダ\nだったぴょ～！	Pyo pyo pyo!\nJust as I thought, it was a waste of effort, pyo~!
+0xd31d54:11364	にょにょ～っ、店長しゃん\nも失敗ぐらいするにょ。\nも、もう一度勝負するにょ！	Nyo nyo~, even the Manager fails sometimes, nyo.\nL-let's have another match, nyo!
+0xd31d54:11454	しかたがないぴょ。まあ、\nおなさけでお相手してやる\nとするぴょ。	It can't be helped, pyo. Well, I'll play with you out of pity, pyo.
+0xd31d54:11536	おつかれさまゲマ～っ！\nこれで練習は終わりゲマ！	Good work, gema~!\nThat's the end of practice, gema!
+0xd31d54:11590	負けちゃったけど、はじめ\nてだったわりには、なかな\nか上手だったゲマ！	You lost, but for your first time, you were pretty good, gema!
+0xd31d54:11666	さて、ここからが本当のバ\nトルだゲマ。\nおいらが教えたことを思い\n出しながら、ぴよこのお店\nに勝つゲマ！	Now, here comes the real battle, gema.\nRemember what I taught you and beat Piyoko's shop, gema!
+0xd31d54:11840	それじゃ始めるゲマ！\nガンバレゲマ、今度こそぴ\nよこに勝つゲマ～～～～！	Let's begin, gema!\nGood luck, gema! This time, beat Piyoko, gema~~~~!
+0xd31d54:11928	おなじ仕事をしている人が\nいると、仕事の効果が\nパワーアップするゲマ。	When people are doing the same job, the job's effect powers up, gema.
+0xd31d54:12004	１人より２人、２人より３\n人にするほどもっとパワー\nアップするゲマ！	Two is better than one, three better than two: the more people, the bigger the power up, gema!
+0xd31d54:12088	一度つけたカードをつけな\nおしたいときには、Ｂボタ\nンをおすゲマ。	When you want to redo a card you attached, press the B Button, gema.
+0xd31d54:12160	つけたカードがもとにもど\nるゲマ。	The attached card goes back, gema.
+0xd31d54:12212	いらないカードをすてたい\nときには、すてたいカード\nを選んでレバーを←にいれ\nるゲマ。	When you want to throw away a card you don't need, choose it and push the lever left, gema.
+0xd31d54:12302	カードが捨て札に動いて、\nすてることができるゲマ！	The card moves to the discard pile and you can throw it away, gema!
+0xd31d54:12368	そこにはいらないカードを\nすてることができるゲマ。\nＡボタンを押せばすてるこ\nとができるゲマ。	You can throw away unneeded cards there, gema.\nPress the A Button to throw it away, gema.
+0xd31d54:12476	新しい仕事をつけると、そ\nれまでの仕事はわすれてし\nまうゲマ。	When you attach a new job, the previous job is forgotten, gema.
+0xd31d54:12544	今までつけてきたカードが\n全部消えちゃうから、仕事\nをつけかえるときにはよ～\nく気をつけるゲマ！	All the cards attached so far will disappear, so be ve~ry careful when switching jobs, gema!
+0xd31d54:12656	仕事カードをつけていない\n人は、仕事をしないであそ\nんでいるゲマ。	People without a Job Card don't work and just goof off, gema.
+0xd31d54:12728	できるだけ仕事をさせて、\nみんなをはたらかせたほう\nがいいゲマ！	It's best to give everyone work and keep them all busy, gema!
+# record 0xd337bc
+0xd337bc:8	差が広まる一方ゲマっ！\n追い上げないと負けてしまうゲマ～っ！	The gap keeps growing, gema!\nIf we don't catch up, we'll lose, gema~!
+0xd337bc:84	差が縮まったゲマ！\nがんばって追いつくゲマ！	The gap is closing, gema!\nKeep going and catch up, gema!
+0xd337bc:144	いい調子ゲマ！\nこのままぶっちぎるゲマ！	Looking good, gema!\nLeave them in the dust, gema!
+0xd337bc:200	むむっ、油断しちゃだめゲマ！\n相手が追い上げてきたゲマ～っ！	Whoa, don't let your guard down, gema!\nThey're catching up, gema~!
+0xd337bc:276	ついにブラックゲーマーズを追い抜いたゲマ！\nこの調子でがんばるゲマっ！	We finally overtook Black Gamers, gema!\nKeep it up, gema!
+0xd337bc:364	たいへんゲマっ！\nブラックゲーマーズに逆転されたゲマーっ！\nはやく追いつくゲマっ！	Oh no, gema!\nBlack Gamers turned it around, gema!\nCatch up quick, gema!
+# record 0xd3a41c
+0xd3a41c:8	雨がひどいからお客さんが\nぜんぜん来ないゲマ	The rain is so bad that no customers are coming at all, gema
+0xd3a41c:66	会員さんは雨でも来てくれ\nるから、会員をどれだけ集\nめられるかが鍵ゲマよ	Members come even in the rain, so the key is how many Members you can gather, gema
+# record 0xd3b730
+0xd3b730:8	ひどい日照りで、グッズが\n焼けてしまうゲマ！	There's such a drought that the goods will get scorched, gema!
+0xd3b730:58	今回はグッズ無しでの勝負\nにするゲマ！	This time the match is without goods, gema!
+# record 0xd44ae0
+0xd44ae0:14	ぴよこ～～～っ！	Piyokooo~!
+0xd44ae0:46	これはこれはでじこお姉ちゃ\nん、ハワイは楽しかったで\nすかぴょ？	Well, well, Big Sis Dejiko, did you enjoy Hawaii, pyo?
+0xd44ae0:124	よくも…\nよくもでじこをだましてく\nれたにょーっ！？	How dare...\nHow dare you trick Dejiko, nyo!?
+0xd44ae0:182	この、ひきょうものーっ！	You cowards!
+0xd44ae0:222	最高の誉め言葉ですね	The highest praise there is.
+0xd44ae0:258	なにしろ俺達は……	After all, we are......
+0xd44ae0:298	悪！\nですからな！	Villains!\nThat's what we are!
+0xd44ae0:330	ぴょっぴょっぴょっ\nだまされる方が悪いんだぴょ	Pyo pyo pyo!\nIt's your own fault for getting tricked, pyo
+0xd44ae0:390	うさだ、ぷちこ！\nにっくきブラゲマを全力で\nやっつけるにょ！	Usada, Puchiko!\nLet's crush those hateful Black Gema Gema with all we've got, nyo!
+0xd44ae0:464	みんなを置いてひとりでハ\nワイに行こうとした人に言\nわれてもねえ……	That's rich, coming from someone who tried to go to Hawaii alone and leave us all behind......
+0xd44ae0:546	にゅ……	Nyu......
+0xd44ae0:576	自業自得ですかにょ～！？	You mean I brought it on myself, nyo~!?
+# record 0xd48398
+0xd48398:8	でじこ大仏の効果でむこう\nのお店は常に人気が＋２０\nされているゲマ！	Thanks to the Dejiko Daibutsu, the other shop always has +20 Popularity, gema!
+# record 0xd49670
+0xd49670:8	でじこ大仏の効果でむこう\nのお店は常に人気が＋２０\nされているゲマ！	Thanks to the Dejiko Daibutsu, the other shop always has +20 Popularity, gema!
+# record 0xd4f234
+0xd4f234:8	海の家だから売り上げがあ\nんまりのびないゲマ	It's a beach hut, so sales won't grow much, gema
+0xd4f234:58	がんばって売るゲマよ！	Sell your best, gema!
+# record 0xd516f0
+0xd516f0:8	なつやすみ最後の日だから\nお客さんがたくさん来るゲ\nマ！	It's the last day of summer vacation, so lots of customers are coming, gema!
+# record 0xd529bc
+0xd529bc:8	雪のせいでお客さんがぜん\nぜん来ないゲマ！	The snow means no customers are coming at all, gema!
+# record 0xd54e94
+0xd54e94:8	今回は、いつもよりお\n客さんがいっぱい来る\nゲマ	This time, more customers than usual are coming, gema
+0xd54e94:62	がんばってお金を稼ぐ\nゲマ！	Work hard and earn money, gema!
+# record 0xd5aa4c
+0xd5aa4c:8	雨がひどいからお客さんが\nぜんぜん来ないゲマ	The rain is so bad that no customers are coming at all, gema
+0xd5aa4c:66	会員さんは雨でも来てくれ\nるから、会員をどれだけ集\nめられるかが鍵ゲマよ	Members come even in the rain, so the key is how many Members you can gather, gema
+# record 0xd5bd4c
+0xd5bd4c:8	ひどい日照りで、グッズが\n焼けてしまうゲマ！	There's such a drought that the goods will get scorched, gema!
+0xd5bd4c:58	今回はグッズ無しでの勝負\nにするゲマ！	This time the match is without goods, gema!
+# record 0xd60830
+0xd60830:8	いらっしゃいませゲマ～！	Welcome, gema~!
+0xd60830:48	＜ゲーマーズ＞へようこそ\nゲマ～！	Welcome to Gamers, gema~!
+0xd60830:96	…え、お客さんじゃないゲ\nマか？	...Huh, you're not a customer, gema?
+0xd60830:148	なんと新しい店長さんだっ\nたゲマか！	You're the new Manager, gema!
+0xd60830:204	それならそうと、はやく言っ\nてくれたらよかったゲマ	If that's the case, you should've said so sooner, gema
+0xd60830:260	おほん…	Ahem...
+0xd60830:284	え～、あなたは今日から、\nこのゲーマーズの店長さん\nになったんだゲマ！	Ahh, from today on, you are the Manager of this Gamers, gema!
+0xd60830:360	ゲーマーズをよいお店にす\nるのが…	Making Gamers a good shop is...
+0xd60830:414	ちょっと待つぴょ！	Hold it right there, pyo!
+0xd60830:454	ゲバーっ！	Geba!
+0xd60830:486	ゲバゲバゲバゲバーっ！	Geba geba geba geba!
+0xd60830:528	ゲマっ！？\n「ブラックゲマゲマ団」が\n何の用ゲマ～っ！	Gema!?\nWhat does the "Black Gema Gema Gang" want, gema~!
+0xd60830:602	ふふふ…この店はたった今\nから我々ブラックゲマゲマ\n団がのっとった！	Heh heh heh... As of this moment, we, the Black Gema Gema Gang, have taken over this shop!
+0xd60830:690	今日からこの店の名前は、\n「ゲーマーズ」ではなく、\n「ブラックゲーマーズ」だ！	From today, this shop is no longer called "Gamers", but "Black Gamers"!
+0xd60830:788	お前らわかったなら、ひか\nえおろーひかえおろーっ	If you understand, then bow down, bow dooown!
+0xd60830:856	……ってぴよこ、こんな感\nじでいいか？	......So, Piyoko, was that good?
+0xd60830:908	上出来ぴょ！	Well done, pyo!
+0xd60830:936	そんなわけでお姉ちゃん、\n今からこのゲームの主役\nはこのぴよこ様になった\nぴょ！	And so, Big Sis, from now on, the star of this game is the great Piyoko, pyo!
+0xd60830:1028	で、でじこ…\nどーするゲマ！？	D-Dejiko...\nWhat do we do, gema!?
+0xd60830:1072	しょうがないにょ～…\nやつらの好きにさせるにょ～	It can't be helped, nyo~...\nLet them do what they want, nyo~
+0xd60830:1134	さんせいにゅ…	Agreed, nyu...
+0xd60830:1164	まぁ、でじことぷちこがそ\nう言うんだったら、いいん\nじゃないかしら？	Well, if Dejiko and Puchiko say so, I guess it's fine?
+0xd60830:1246	がーん！	*Shock!*
+0xd60830:1262	みんな、本当にそれでいい\nゲマかーっ！	Everyone, are you really OK with this, gema!?
+0xd60830:1314	ぴょぴょ、結論が出たよー\nだぴょ	Pyo pyo, it's been decided, pyo
+0xd60830:1360	それじゃ、あとのことはす\nべて、このぴよこ様におま\nかせだぴょ！	Then leave everything else to the great Piyoko, pyo!
+0xd60830:1444	ブラックゲマゲマ団、ばん\nざーい！	Long live the Black Gema Gema Gang!
+0xd60830:1498	ブラックゲマゲマ団首領、\nピョコラ＝アナローグⅢ世\n様ばんざーい！	Long live the leader of the Black Gema Gema Gang, the great Pyocola Analogue III!
+0xd60830:1582	じゃ、新しい店長さん、あ\nとはよろしく頼むにょ	Well, new Manager, we'll leave the rest to you, nyo
+0xd60830:1642	何か困ったことがあったら、\n気軽に相談しに来てね	If you have any trouble, feel free to come talk to us
+0xd60830:1704	ちょ、ちょっと、どこ行く\nぴょ？	W-wait, where are you going, pyo?
+0xd60830:1750	どこって、\nほかのゲーマーズのお手伝\nいに行くんだにょ？	Where?\nTo go help out at another Gamers, nyo?
+0xd60830:1820	ゲーマーズはひとつじゃな\nいにゅ	There's more than one Gamers, nyu
+0xd60830:1866	ちょうどいそがしいところ\nだったから、助かっちゃっ\nたわね	They were just getting busy, so this works out nicely
+0xd60830:1938	じゃ、さらばだにょ～	Well, farewell, nyo~
+0xd60830:2008	失礼するにゅ	Excuse us, nyu
+0xd60830:2040	ど、どーする、やつら、行っ\nちゃったぜ！？	Wh-what now? They're gone!?
+0xd60830:2096	ピョ、ピョコラ様…	L-Lady Pyocola...
+0xd60830:2130	なんだか、逆にしてやられ\nてしまったような…	Somehow, it feels like we got outplayed instead...
+0xd60830:2192	さてさて、それじゃあ仕事\nをはじめますかにょ	Well then, shall we get to work, nyo
+0xd60830:2250	ぴょっ！？\nでじこお姉ちゃんがどうし\nてそこにいるぴょ！？	Pyo!?\nWhy is Big Sis Dejiko here, pyo!?
+0xd60830:2322	にょっにょっにょっ	Nyo nyo nyo
+0xd60830:2348	「ブラックゲーマーズ」も\n「ゲーマーズ」の内、今日\nからこのお店はでじこ達の\nものにょ	"Black Gamers" is one of the "Gamers" too. From today, this shop belongs to Dejiko and friends, nyo
+0xd60830:2446	ゲーマーズをのっとったつ\nもりがブラックゲーマーズ\nを、のっとられてしまった\nぴょ！	We meant to take over Gamers, but Black Gamers got taken over instead, pyo!
+0xd60830:2542	む～っ…	Hmmph...
+0xd60830:2558	こーなったら、ブラックゲ\nマゲマ団のすごさを見せて\nやるぴょっ！！	In that case, I'll show you how amazing the Black Gema Gema Gang is, pyo!!
+0xd60830:2638	お姉ちゃんよりもよい成績\nをあげるんだぴょ～！	I'll get better results than Big Sis, pyo~!
+0xd60830:2698	とりあえず、店長さんにも、\n協力してほしいぴょ！\nよろしくぴょ！	For starters, Manager, I'd like your help too, pyo!\nI'm counting on you, pyo!
+0xd60830:2780	ぴょぴょぴょっ！\nゲーマーズ改め\nブラックゲーマーズの\n勝利ぴょ！	Pyo pyo pyo!\nVictory for Gamers, now Black Gamers, pyo!
+0xd60830:2858	ふっ…大勝利！	Heh... A great victory!
+0xd60830:2888	ピョコラ様、おみごとです！	Splendid, Lady Pyocola!
+0xd60830:2930	やったな、ぴよこ！	You did it, Piyoko!
+0xd60830:2964	これで、ゲーマーズが強い\nのは、でじこお姉ちゃんじゃ\nなくて店長さんが強いから\nだと証明されたぴょ！	This proves Gamers is strong not because of Big Sis Dejiko, but because the Manager is strong, pyo!
+0xd60830:3082	なんですとにょーっ！？	What did you say, nyo!?
+0xd60830:3120	と言いつつ反論できない\nのが悲しいにょ～～！	And the sad part is I can't argue with it, nyo~~!
+0xd60830:3180	店長さん、\nありがとうございますぴょ	Manager, thank you very much, pyo
+0xd60830:3222	ぴよこ、\n本当に感謝してるぴょ	Piyoko is truly grateful, pyo
+0xd60830:3258	お礼の気持ちに、このカー\nドを受け取ってほしいぴょ	As thanks, please accept this card, pyo
+0xd60830:3322	店長さんのピンチにはいつ\nでもぴよこがかけつけるぴょ	Whenever you're in a pinch, Manager, Piyoko will come running, pyo
+0xd60830:3388	あんまり役に立たないかも\n知れないけどぴょ……	Though I might not be much help, pyo......
+0xd60830:3452	店長さん、\nありがとうございますぴょ	Manager, thank you very much, pyo
+0xd60830:3494	ぴよこ、\n本当に感謝してるぴょ	Piyoko is truly grateful, pyo
+0xd60830:3540	店長しゃん、ゲーマーズに\n帰って来てにょ～～～っ！	Manager, come back to Gamers, nyo~~~!
+0xd60830:3604	今さらよねえ………	Bit late for that, isn't it.........
+0xd60830:3638	にゅ……	Nyu......
+0xd60830:3664	ま、負けてしまったぴょ～～	W-we lost, pyo~~
+0xd60830:3706	バ、バカな！	I-impossible!
+0xd60830:3734	何がまちがっていたのでしょ\nう？	Where did we go wrong?
+0xd60830:3780	ちくしょーっ！\n覚えてやがれ！	Dammit!\nYou'll pay for this!
+0xd60830:3828	にょっにょっにょっ	Nyo nyo nyo
+0xd60830:3854	ブラックゲマゲマ団のすご\nさを見せてやる？	"Show you how amazing the Black Gema Gema Gang is"?
+0xd60830:3902	お姉ちゃんよりもよい成績\nをあげる？	"Get better results than Big Sis"?
+0xd60830:3944	ぴよこさん、大口を叩いた\n割には口ほどにも無いです\nにょ～～～～	Miss Piyoko, for all your big talk, you weren't much at all, were you, nyo~~~~
+0xd60830:4022	でじこってこういう時はほ\nんと元気よね	Dejiko really is full of energy at times like this
+0xd60830:4074	にゅ	Nyu
+0xd60830:4136	そこまで言われたら\nだまってられないぴょ！	If you're going to say that much, I can't stay quiet, pyo!
+0xd60830:4184	店長さん！\nもう１回チャレンジする\nぴょ～～～～～～！	Manager!\nLet's challenge them once more, pyo~~~~~~!
