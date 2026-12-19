@@ -24,6 +24,23 @@ def load_en(nn):
     return out, order
 
 
+def load_named(name):
+    save = glob.glob
+    files = sorted(save(f'work/tl/out/{name}*.tsv'))
+    out, order = {}, []
+    for f in files:
+        for ln in open(f, encoding='utf-8').read().split('\n'):
+            if not ln.strip():
+                continue
+            if '\t' not in ln:
+                order.append(('BAD', ln))
+                continue
+            k, v = ln.split('\t', 1)
+            order.append((k, v))
+            out[k] = v.replace('\\n', '\n')
+    return out, order
+
+
 def ends_tic(ja):
     s = ja.rstrip(TAIL)
     for j, e in TICS:
@@ -32,9 +49,20 @@ def ends_tic(ja):
     return None
 
 
+def load_src(nn):
+    if nn.isdigit():
+        return json.load(open(f'work/tl/batch{nn}.json', encoding='utf-8'))
+    lines = []
+    for ln in open(f'work/tl/{nn}.ja.tsv', encoding='utf-8').read().split('\n'):
+        if ln and not ln.startswith('#'):
+            p = ln.split('\t')
+            lines.append({'id': p[0], 'ja': p[-1].replace('\\n', '\n')})
+    return [{'lines': lines}]
+
+
 def check(nn):
-    src = json.load(open(f'work/tl/batch{nn}.json', encoding='utf-8'))
-    en, order = load_en(nn)
+    src = load_src(nn)
+    en, order = load_en(nn) if nn.isdigit() else load_named(nn)
     errs = []
     ids = []
     for r in src:
@@ -45,6 +73,8 @@ def check(nn):
                 errs.append(f'{i}: missing')
                 continue
             t = en[i]
+            if t == 'KEEP':
+                continue
             if not t.strip():
                 errs.append(f'{i}: empty')
             if sorted(TOK.findall(ja)) != sorted(TOK.findall(t)):
@@ -74,7 +104,7 @@ def check(nn):
 
 
 if __name__ == '__main__':
-    nns = [os.path.basename(f)[5:7] for f in sorted(glob.glob('work/tl/batch??.json'))] if '--all' in sys.argv else [sys.argv[1].zfill(2)]
+    nns = [os.path.basename(f)[5:7] for f in sorted(glob.glob('work/tl/batch??.json'))] if '--all' in sys.argv else [sys.argv[1].zfill(2) if sys.argv[1].isdigit() else sys.argv[1]]
     rc = 0
     for nn in nns:
         errs, n, have = check(nn)
