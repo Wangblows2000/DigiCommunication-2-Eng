@@ -12,7 +12,10 @@ Ops (rects are [x0,y0,x1,y1] inclusive):
   pixels {i, pts:[[x,y]..]}
   text {text, font, rect, i (fill), o (outline idx), o8 (bool), s (shadow idx), sdx, sdy,
         align: c|l|r, valign: c|t|b, sp (letter spacing), lines (list) / lh (line height),
-        grad: [[row, idx]..], bold: 1}
+        grad: [[row, idx]..] (rows from text top), grady: [[y, idx]..] (absolute), bold: 1,
+        rings: [[idx, radius]..] (outer first), s/sdx/sdy shadow}
+  ellipse {c:[cx,cy], r:[a,b], i}
+  aatext {text|lines, font: ttf:.., rect, ramp:[faint..ink], sx, cut}
      font: game font name (k12, k10, h6x12, h5x10, h4x8) or "ttf:FILE:SIZE" (fonts/ dir).
 """
 import json
@@ -47,7 +50,9 @@ _ttf = {}
 
 def ttf_glyph(spec, ch):
     from PIL import Image, ImageDraw, ImageFont
-    _, f, size = spec.split(':')
+    parts = spec.split(':')  # ttf:FILE:SIZE[:SX:SY] (scale factors, smooth resize then threshold)
+    f, size = parts[1], parts[2]
+    sx, sy = (float(parts[3]), float(parts[4])) if len(parts) > 4 else (1.0, 1.0)
     key = (f, int(size))
     if key not in _ttf:
         _ttf[key] = ImageFont.truetype(os.path.join(FONTDIR, f), int(size))
@@ -55,12 +60,16 @@ def ttf_glyph(spec, ch):
     asc, desc = font.getmetrics()
     H = asc + desc
     if ch == ' ':
-        sp = max(2, int(size) // 4)
-        return [[0] * sp for _ in range(H)], sp
+        sp = max(2, int(int(size) * sx) // 4)
+        return [[0] * sp for _ in range(int(H * sy))], sp
     im = Image.new('L', (int(size) * 2, H), 0)
     dr = ImageDraw.Draw(im)
-    dr.fontmode = '1'
+    if sx == 1.0 and sy == 1.0:
+        dr.fontmode = '1'
     dr.text((int(size) // 2, 0), ch, font=font, fill=255)
+    if sx != 1.0 or sy != 1.0:
+        im = im.resize((max(1, round(im.width * sx)), max(1, round(H * sy))), Image.LANCZOS)
+        H = im.height
     rows = [[1 if im.getpixel((x, y)) > 127 else 0 for x in range(im.width)] for y in range(H)]
     cols = [x for x in range(im.width) if any(r[x] for r in rows)]
     if not cols:
@@ -150,6 +159,16 @@ def op_text(px, o):
         for x, y in sh:
             if 0 <= x < Wd and 0 <= y < H:
                 px[y][x] = o['s']
+    if o.get('extrude'):  # [dx, dy, idx, grow]: solid 3D extrusion of the text grown by `grow`
+        edx, edy, eidx, eg = o['extrude']
+        n = max(abs(edx), abs(edy))
+        grown = {(x + ex, y + ey) for x, y in pts for ex in range(-eg, eg + 1) for ey in range(-eg, eg + 1)
+                 if ex * ex + ey * ey <= eg * eg + eg}
+        for k in range(1, n + 1):
+            ox, oy = round(edx * k / n), round(edy * k / n)
+            for x, y in grown:
+                if 0 <= x + ox < Wd and 0 <= y + oy < H:
+                    px[y + oy][x + ox] = eidx
     for idx, rad in sorted(o.get('rings', []), key=lambda t: -t[1]):
         offs = [(ex, ey) for ex in range(-rad, rad + 1) for ey in range(-rad, rad + 1)
                 if ex * ex + ey * ey <= rad * rad + (rad if o.get('square') else 0)]
@@ -166,12 +185,17 @@ def op_text(px, o):
                     if 0 <= x + ex < Wd and 0 <= y + ey < H:
                         px[y + ey][x + ex] = o['o']
     grad = o.get('grad')
+    grady = o.get('grady')  # absolute rows: [[y, idx], ..] ascending
     for x, y, r in ink:
         if 0 <= x < Wd and 0 <= y < H:
             c = o['i']
             if grad:
                 for row, idx in grad:
                     if r >= row:
+                        c = idx
+            if grady:
+                for row, idx in grady:
+                    if y >= row:
                         c = idx
             px[y][x] = c
     bx = [x for x, _ in pts] or [0]
@@ -284,10 +308,27 @@ def apply(spec):
             for y in range(y0, y1 + 1):
                 for x in range(x0, x1 + 1):
                     px[y][x] = orig[sy + (y - sy) % ph][sx + (x - sx) % pw]
+        elif k == 'ellipse':
+            # filled axis-aligned ellipse: c [cx, cy], r [a, b], i
+            (cx, cy), (ea, eb) = o['c'], o['r']
+            for y in range(len(px)):
+                for x in range(len(px[0])):
+                    if ((x - cx) / ea) ** 2 + ((y - cy) / eb) ** 2 <= 1:
+                        px[y][x] = o['i']
         elif k == 'pixels':
             for x, y in o['pts']:
                 px[y][x] = o['i']
         elif k == 'text':
+            if o.get('gradsrc'):  # grady from the original: commonest non-excluded index per row
+                import collections
+                g = o['gradsrc']
+                ex = set(g['excl'])
+                gy = []
+                for y in range(len(orig)):
+                    c = collections.Counter(v for v in orig[y][g.get('x0', 0):g.get('x1', len(orig[0]))] if v not in ex)
+                    if c:
+                        gy.append([y + g.get('shift', 0), c.most_common(1)[0][0]])
+                o = dict(o, grady=gy)
             op_text(px, o)
         elif k == 'aatext':
             op_aatext(px, o)

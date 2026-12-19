@@ -1,0 +1,795 @@
+[
+ {
+  "name": "0b01928_240x160",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     0,
+     0,
+     239,
+     30
+    ],
+    "i": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     152
+    ],
+    "i": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     145,
+     62,
+     232,
+     152
+    ],
+    "i": 0
+   },
+   {
+    "op": "text",
+    "text": "Not Even Good to Eat, nyo",
+    "font": "ttf:Inter-ExtraBold.otf:16",
+    "sp": 1,
+    "rect": [
+     6,
+     2,
+     233,
+     28
+    ],
+    "align": "l",
+    "i": 37,
+    "grad": [
+     [
+      0,
+      37
+     ],
+     [
+      3,
+      36
+     ],
+     [
+      6,
+      45
+     ],
+     [
+      9,
+      32
+     ]
+    ],
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "↑↓: Change Lanes",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     38,
+     146,
+     49
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 39,
+    "s": 18,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "A Button: Dash",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     51,
+     146,
+     62
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 39,
+    "s": 18,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "Run if you don't want to die, gema!",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     67,
+     232,
+     78
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 30,
+    "s": 21,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "If the chomping monster chasing you eats",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     83,
+     232,
+     94
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 44,
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "you, it's game over, gema. Keep running",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     96,
+     232,
+     107
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 44,
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "to the ends of the earth, gemaaa!",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     109,
+     232,
+     120
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 44,
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   }
+  ]
+ },
+ {
+  "name": "0b03b0c_240x160",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     0,
+     0,
+     239,
+     30
+    ],
+    "i": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     152
+    ],
+    "i": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     145,
+     62,
+     232,
+     152
+    ],
+    "i": 0
+   },
+   {
+    "op": "text",
+    "text": "Aerial Acrobatics!",
+    "font": "ttf:Inter-ExtraBold.otf:16",
+    "sp": 1,
+    "rect": [
+     6,
+     2,
+     233,
+     28
+    ],
+    "align": "l",
+    "i": 37,
+    "grad": [
+     [
+      0,
+      37
+     ],
+     [
+      3,
+      36
+     ],
+     [
+      6,
+      45
+     ],
+     [
+      9,
+      32
+     ]
+    ],
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "←→: Move Left/Right",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     38,
+     146,
+     49
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 39,
+    "s": 18,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "A Button: Hover",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     51,
+     146,
+     62
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 39,
+    "s": 18,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "Grab lots of the sweets floating in the",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     67,
+     232,
+     78
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 30,
+    "s": 21,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "sky, gema!",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     80,
+     232,
+     91
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 30,
+    "s": 21,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "If time runs out before you land, it's",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     96,
+     232,
+     107
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 44,
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "game over, gema. The trick is to grab",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     109,
+     232,
+     120
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 44,
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "the sweets in a rush, without hurrying,",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     122,
+     232,
+     133
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 44,
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "gema.",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     135,
+     232,
+     146
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 44,
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   }
+  ]
+ },
+ {
+  "name": "0b05f54_240x160",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     0,
+     0,
+     239,
+     30
+    ],
+    "i": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     152
+    ],
+    "i": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     145,
+     62,
+     232,
+     152
+    ],
+    "i": 0
+   },
+   {
+    "op": "text",
+    "text": "Cherry Blossoms & Caterpillars, nyu",
+    "font": "ttf:Inter-ExtraBold.otf:16:0.80:1.0",
+    "sp": 1,
+    "rect": [
+     6,
+     2,
+     233,
+     28
+    ],
+    "align": "l",
+    "i": 37,
+    "grad": [
+     [
+      0,
+      37
+     ],
+     [
+      3,
+      36
+     ],
+     [
+      6,
+      45
+     ],
+     [
+      9,
+      32
+     ]
+    ],
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "←→: Move Left/Right",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     38,
+     146,
+     49
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 39,
+    "s": 18,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "Catch petals, dodge",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     54,
+     146,
+     65
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 30,
+    "s": 21,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "caterpillars, gema!",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     67,
+     232,
+     78
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 30,
+    "s": 21,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "3 caterpillar hits and it's game over,",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     83,
+     232,
+     94
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 44,
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "gema. Catch petals in a row to rack up",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     96,
+     232,
+     107
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 44,
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "points, gema!",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     109,
+     232,
+     120
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 44,
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   }
+  ]
+ },
+ {
+  "name": "0b07f28_240x160",
+  "ops": [
+   {
+    "op": "fill",
+    "rect": [
+     0,
+     0,
+     239,
+     30
+    ],
+    "i": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     7,
+     35,
+     144,
+     152
+    ],
+    "i": 0
+   },
+   {
+    "op": "fill",
+    "rect": [
+     145,
+     62,
+     232,
+     152
+    ],
+    "i": 0
+   },
+   {
+    "op": "text",
+    "text": "Fukuwarai",
+    "font": "ttf:Inter-ExtraBold.otf:16",
+    "sp": 1,
+    "rect": [
+     6,
+     2,
+     233,
+     28
+    ],
+    "align": "c",
+    "i": 37,
+    "grad": [
+     [
+      0,
+      37
+     ],
+     [
+      3,
+      36
+     ],
+     [
+      6,
+      45
+     ],
+     [
+      9,
+      32
+     ]
+    ],
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "A Button: Stop the slot",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     38,
+     146,
+     49
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 39,
+    "s": 18,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "          and set the part",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     51,
+     146,
+     62
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 39,
+    "s": 18,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "Pick parts with the slot and make a",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     67,
+     232,
+     78
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 30,
+    "s": 21,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "funny face, gema!",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     80,
+     232,
+     91
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 30,
+    "s": 21,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "You can save the weird faces you make,",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     96,
+     232,
+     107
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 44,
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "gema. Normal faces can be saved too, so",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     109,
+     232,
+     120
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 44,
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   },
+   {
+    "op": "text",
+    "text": "don't worry, gema!",
+    "font": "k10",
+    "sp": 1,
+    "rect": [
+     10,
+     122,
+     232,
+     133
+    ],
+    "align": "l",
+    "valign": "t",
+    "trim": false,
+    "i": 44,
+    "s": 20,
+    "sdx": 1,
+    "sdy": 1
+   }
+  ]
+ }
+]

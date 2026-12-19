@@ -1,0 +1,18 @@
+[
+ {"name": "0ad1614_240x160", "ops": [
+  {"op": "copy", "rect": [56, 0, 111, 15], "to": [0, 0]},
+  {"op": "text", "text": "Stage Select", "font": "h5x10", "sp": 0, "rect": [0, 2, 60, 15], "align": "l", "i": 63, "o": 2}
+ ]},
+ {"name": "0ad2ecc_240x160", "ops": [
+  {"op": "copy", "rect": [56, 0, 111, 15], "to": [0, 0]},
+  {"op": "text", "text": "Stage Select", "font": "h5x10", "sp": 0, "rect": [0, 2, 60, 15], "align": "l", "i": 63, "o": 3}
+ ]},
+ {"name": "0ad477c_240x160", "ops": [
+  {"op": "copy", "rect": [56, 0, 111, 15], "to": [0, 0]},
+  {"op": "text", "text": "Stage Select", "font": "h5x10", "sp": 0, "rect": [0, 2, 60, 15], "align": "l", "i": 63, "o": 6}
+ ]},
+ {"name": "0ad6124_240x160", "ops": [
+  {"op": "copy", "rect": [56, 0, 111, 15], "to": [0, 0]},
+  {"op": "text", "text": "Stage Select", "font": "h5x10", "sp": 0, "rect": [0, 2, 60, 15], "align": "l", "i": 63, "o": 8}
+ ]}
+]
