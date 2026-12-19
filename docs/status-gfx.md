@@ -69,8 +69,9 @@ Proof (JA ROM): work/gfx/proof/unlock_routes_ja.png.
   243 large) -> work/gfx/sheets/sweep/ + list.txt. build.py rc 0 (sha1 fdd9a89e..).
 
 ## Next (in order)
-1. Sweep: read every work/gfx/sheets/sweep/sweep_*.png (list.txt names the images); add each
-   Japanese-bearing image to docs/re/graphics.md as done or kept-with-reason. Not started.
+1. Sweep: small sheets s_00..09 read (findings in docs/re/graphics.md §Sweep: banner flag x3,
+   0x0EA280 mark, 5 CG text thumbnails). Read sweep_m_00..02 and sweep_l_00..15 next, then redraw
+   every Japanese-bearing image or list it as kept-with-reason.
 2. Big banner glyph sheet 0xD7CBC4: wait for docs/re/graphics-banner.md (engine agent), else last.
 3. Proof shots still missing: friend battle 0xACA74C, how-to, Victory/Defeat, result, caption,
    collection, minigame menu (unlock.py friends/mini/puchi/party/coll); titles list and W/L strip

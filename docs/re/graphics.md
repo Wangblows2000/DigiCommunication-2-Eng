@@ -64,7 +64,17 @@
 | Fukuwarai part labels (ひだりめ ..) | 6 | = the phrase cells above (done) |
 | Fukuwarai save-slot list (01 ———点 / ———店長) | ? | runtime after "Save?" (unlock.py party + taps): 点 / 店長 look like font text (ui 182 "店長"): engine handoff, not checked as art |
 | Broccoli logo 0x1197A8, 0xADBA94 | 2 | company logo: kept |
-Not yet done: a full visual sweep of the other ~800 MBMs (contact sheets in work/gfx/sheets/all/).
+## Sweep (tools/gfx/sweep.py -> work/gfx/sheets/sweep/, list.txt maps sheet -> images)
+798 MBMs without an EN redraw: small (<=64 px) 439 on sweep_s_00..09, mid 116 on sweep_m_00..02,
+large 243 on sweep_l_00..15.
+- sweep_s_00..09 read 2026-12-19. No Japanese: props, Fukuwarai face parts, clouds, stars, items,
+  GAME OVER / SCORE / TIME UP! / Perfect! / BONUS / COMBO / MAX / PUSH ST / TIME EXTEND (English
+  already), CG thumbnails (art only).
+- Japanese found (todo): 0x0EA280 (16x16 red "Zん"-like mark: zoom to read); 0xAB89E0 0xAB8BE0
+  0xAB8DE4 (shop banner flag, vertical red katakana); CG gallery 64x64 thumbnails that show text
+  cards: 0xAE1464, 0xAE21C4, 0xAE4F98, 0xAE5410, 0xAE55CC (tiny Japanese, likely mirror large
+  text screens: redraw after the large ones).
+- sweep_m_00..02 and sweep_l_00..15: not read yet.
 
 ## Japanese drawn by text fonts on the board (engine handoff, not graphics)
 Poison tests (tools/gfx/qa/poison.py) show these come from strings, not art: shop HUD "0人"
