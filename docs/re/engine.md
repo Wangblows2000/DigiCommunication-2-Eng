@@ -1,0 +1,99 @@
+# Engine notes: records, scripts, text, free space
+
+All offsets are ROM file offsets (add 0x08000000 for the bus address).
+
+## Containers
+**MCM** (generic resource, `tools/codec.py`):
+
+| off | field |
+|---|---|
+| +0 | `MCM\0` |
+| +4 | u32 total decoded size |
+| +8 | u32 chunk size (0x1000) |
+| +12 | u32 section count |
+| +16 | u8 outer codec: 0 none, 1 RLE, 2 LZ77, 3 Huffman |
+| +17 | u8 inner codec under Huffman: 0 none, 1 RLE, 2 LZ77 |
+| +20 | u32 section pointers; the first points right after the table |
+
+Each 0x1000-byte chunk of the payload is a separate BIOS block (LZ77 0x10, Huffman 0x24/0x28 with
+the GBA tree layout, RLE 0x30), 4-byte aligned, back to back. The game reads a byte range of an MCM
+through a generic loader (0x08069Dxx: decompress + DMA). 2,144 MCM records in the ROM.
+Codecs pass `tests/test_identity.py --all`: 3,655/3,655 sections round-trip; 352 re-encode byte-identical
+(our LZ77 is greedy, not Nintendo's exact matcher; a byte-identical ROM is not needed because the build
+only rewrites records whose text changed).
+
+**DSC** (script directory), directly before every script MCM:
+`DSC\0`, u32 0, u32 ptr to the MCM, u32 N, u32 offsets[N+1]. Script *i* is payload[offsets[i]:offsets[i+1]].
+286 DSCs. Nothing else points at a script MCM or its sections (checked: every pointer to these MCMs
+is the DSC's; tables at 0xAB07xx..0xAB34xx point at the DSCs). So a grown script MCM is moved whole
+(header + sections) to free space and only the DSC pointer changes.
+
+## Script bytecode (interpreter 0x080478D8)
+The selected script is copied to a heap block of exactly its size; [obj+0x44] = base, u16 [obj+0x5A] =
+word index. Instructions are u16 opcode + u16 args (`tools/script.py`, ARGC table):
+
+| op | args | meaning |
+|---|---|---|
+| 0 | 0 | end of script (load the next queued one) |
+| 1 | 3 | speaker / face / bubble (virtual call) |
+| 2, 6, 7 | 1 | scene calls |
+| 3 | len + bytes | TEXT: len counts the bytes incl. NUL, payload padded to even |
+| 4 | 0 | wait for button (end of a page/message) |
+| 5 | 2 | |
+| 8 | 6 | |
+| 10 | n, t1..tn | switch on result register [obj+0x94]: jump to word index t[min(r, n-1)] |
+| 12 | 1 | set result register |
+| 23, 24, 28, 29, 35, 37 | 1 | |
+| 33 | 1 | (arg skipped) |
+| 36 | 2 | |
+| 30, 38 | 0 | |
+| other | | fatal (the interpreter halts) |
+
+Choices: op 37 (show choice) then op 10 with the targets. Jump targets are word indices **relative to
+the script start**, so changing a TEXT length shifts targets. The Korean patch kept every message at
+its original byte length for this reason; we instead re-assemble each script and remap every op-10
+target (`script.assemble`). All 284 text records parse with no unknown opcode, every switch target
+lands on an instruction, and re-assembly with no edits is byte-identical. The first choice
+(0xD303FC, はい/いいえ) was tested in the emulator: both scripts continue correctly
+(work/qa/engine/02-03).
+One DSC record (0xD2F428, profile card / erase data) uses another interpreter (op 9 inline choice
+lists); it is not in messages.json and the build only supports same-length replacement there.
+
+## Text inside TEXT ops
+CP932. 0x0A = line break. Inline single-byte controls: 0x01..0x07 start a colour, 0x1A ends it
+(tutorial 0xD31D54, card texts). 0x8540 = heart glyph (own one-glyph font 0xDD7CF8), 0x8756 another
+(0xDD7D28). **Half-width ASCII 0x20..0x7E draws from the 6x12 font (6 px per char)** in dialogue; the
+Korean note "half-width = tofu" is wrong for this font path (tested, work/qa/engine/01).
+Substitutions (`$0`..`$4`, `%s`, `%d`): see substitutions below.
+
+The engine wraps by width (bubble: 16 half-width cells = 96 px) **in the middle of words**, and starts
+a new page after 6 lines. The build therefore word-wraps every message itself (`tools/fit.py`).
+
+## Substitutions
+| token | value | budget in fit.py |
+|---|---|---|
+| `$0` | player name (name entry: up to 8 full-width kana = 16 cells) | 10 |
+| `$1`, `$2` | store / staff names (from UI strings) | 12 |
+| `$3` | job name | 10 |
+| `$4` | mission condition text | 16 |
+| `%s` | place name in goods text | 10 |
+| `%d` | number | 4 |
+The budgets are worst-case-ish guesses for the wrap; the engine still wraps a long name mid-line.
+
+## Free space
+0xFC0000..0xFFFFFF is zero-filled and unused (checked: no pointers into it). Text relocations use it
+first, then 0x1000000..0x17FFFFF (ROM grows to 32 MiB only if needed). Graphics owns
+0x1800000..0x1FFFFFF. Current build: everything fits below 16 MiB.
+
+## Fixed-slot / choice records (Korean invariants)
+`ref/build_invariants.json` marked 0xD19E74, 0xD1A2AC, 0xD303FC "fixed slot" and the shop/minigame
+transition scripts 0xD60830.. 0xD7C3D4 "must stay in place". Both rules came from shifting op-10 targets
+(fixed here by re-assembly) and from moving sections without the MCM header. With whole-MCM moves and
+remapped targets the build rebuilds them freely; 0xD303FC and the shop scripts were played through.
+
+## Raw UI strings
+`tools/ptrscan.py` -> `text/ja/ui.json` (id, offset, bytes, in-place limit, pointer list, font).
+393 strings: 319 have aligned 0x08xxxxxx pointers outside compressed data (code literal pools and
+tables), 74 have none. `tools/ui.py` writes English in place when it fits, else relocates and repoints.
+Strings with no pointer that are too long are listed by the build (`UI OVERFLOW`). The font per string is
+not mapped yet ("unknown"); the map header (6x12) and staff names were checked.

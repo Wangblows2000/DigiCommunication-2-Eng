@@ -1,0 +1,38 @@
+# Cold-boot engine proof tour (gbarun script). Run from work/qa/engine:
+#   ../../../tools/gbarun/gbarun ../../../build/nyo_en.gba < ../../../tools/qa/engine_tour.txt
+wait 300
+shot 01_first_dialogue.png
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+shot 02_choice.png
+tap A 60
+shot 03_choice_yes_branch.png
+mash A 18 40
+shot 04_before_name.png
+mash A 3 50
+wait 60
+mash A 3 30
+shot 05_name_entry.png
+tap START 40
+tap A 60
+mash A 4 50
+shot 06_name_in_dialogue.png
+mash A 40 40
+shot 07_title_menu.png
+mash A 40 40
+shot 08_shop_dialogue.png
+mash A 30 40
+shot 09_shop_board.png
+mash A 30 40
+shot 10_shop_board2.png

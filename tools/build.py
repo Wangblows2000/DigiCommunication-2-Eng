@@ -201,7 +201,10 @@ def build_records(rom: bytearray, orig: bytes, arena: Arena, en: dict, rec_en: d
                         if mid in known or any(0x81 <= c for c in tx):
                             untranslated.append(mid)
                         continue
-                    txt, warn = fit.fit(mid, s, boxes)
+                    if s.startswith("RAW:"):  # test override: no wrapping (measure the engine)
+                        txt, warn = s[4:], []
+                    else:
+                        txt, warn = fit.fit(mid, s, boxes)
                     for w in warn:
                         report.setdefault("warnings", []).append(f"{mid}: {w}")
                     try:
@@ -274,6 +277,7 @@ def main():
     ap.add_argument("--only", help="comma list of record offsets to rebuild")
     ap.add_argument("--no-gfx", action="store_true")
     ap.add_argument("--no-ui", action="store_true")
+    ap.add_argument("--extra", action="append", help="TSV of id<TAB>text overrides (tests)")
     a = ap.parse_args()
 
     orig = ROM_PATH.read_bytes()
@@ -286,6 +290,11 @@ def main():
 
     patch_fonts(rom)
     known, en, rec_en = load_sources()
+    for extra in a.extra or []:  # test overrides: id<TAB>text
+        for ln in Path(extra).read_text("utf-8").splitlines():
+            if "\t" in ln:
+                k, v = ln.split("\t", 1)
+                en[k] = v.replace("\\n", "\n")
     only = {int(x, 16) for x in a.only.split(",")} if a.only else None
     st = build_records(rom, orig, arena, en, rec_en, known, a.marker, only, boxes, report)
     print(f"script records rebuilt {st['records']} (in place {st['inplace']}, relocated "

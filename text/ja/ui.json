@@ -1,0 +1,4564 @@
+[
+ {
+  "id": "ui:0x953fc",
+  "offset": 611324,
+  "ja": "黒まめにつけ",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0x79fc"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9540c",
+  "offset": 611340,
+  "ja": "バタークッキー",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0x7a00"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9541c",
+  "offset": 611356,
+  "ja": "パンダ",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x7a04"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95424",
+  "offset": 611364,
+  "ja": "しばたかついえ",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0x7a08"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95520",
+  "offset": 611616,
+  "ja": "自分のめいし",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0x88f0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x958b8",
+  "offset": 612536,
+  "ja": "勝利点",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x959a8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x958c0",
+  "offset": 612544,
+  "ja": "優勢点",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x959b0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x958d0",
+  "offset": 612560,
+  "ja": "圧勝",
+  "bytes": 4,
+  "limit": 7,
+  "pointers": [
+   "0x959c0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x958d8",
+  "offset": 612568,
+  "ja": "敗北",
+  "bytes": 4,
+  "limit": 7,
+  "pointers": [
+   "0x959c8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x958e0",
+  "offset": 612576,
+  "ja": "パーフェクト",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0x959d0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x958f0",
+  "offset": 612592,
+  "ja": "１日目勝利",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x959d8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x958fc",
+  "offset": 612604,
+  "ja": "２日目勝利",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x959e0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95908",
+  "offset": 612616,
+  "ja": "３日目勝利",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x959e8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95914",
+  "offset": 612628,
+  "ja": "ダブルスコア",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0x959f0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95924",
+  "offset": 612644,
+  "ja": "トリプル",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x959f8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95930",
+  "offset": 612656,
+  "ja": "エクセレント",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0x95a00"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95940",
+  "offset": 612672,
+  "ja": "アメイジング",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0x95a08"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95950",
+  "offset": 612688,
+  "ja": "フィーバー",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x95a10"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9595c",
+  "offset": 612700,
+  "ja": "大フィーバー",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0x95a18"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95974",
+  "offset": 612724,
+  "ja": "大逆転",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x95a28"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9597c",
+  "offset": 612732,
+  "ja": "接戦",
+  "bytes": 4,
+  "limit": 7,
+  "pointers": [
+   "0x95a30"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95984",
+  "offset": 612740,
+  "ja": "大接戦",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x95a38"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9598c",
+  "offset": 612748,
+  "ja": "破産勝利",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x95a40"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95998",
+  "offset": 612760,
+  "ja": "破産敗北",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x95a48"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95c14",
+  "offset": 613396,
+  "ja": "ここに保存する",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0x95c24"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95c50",
+  "offset": 613456,
+  "ja": "コピー",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x95c58"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95ce4",
+  "offset": 613604,
+  "ja": "かんざき",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xc948"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95ed8",
+  "offset": 614104,
+  "ja": "プロローグ",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x95f80"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95ee4",
+  "offset": 614116,
+  "ja": "ＰＫＯの挑戦編",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0x95f88"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95ef4",
+  "offset": 614132,
+  "ja": "ブラゲマ団の陰謀編",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x95f90"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95f08",
+  "offset": 614152,
+  "ja": "まねき猫商店街編",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0x95f98"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95f1c",
+  "offset": 614172,
+  "ja": "でじこ対ニセでじこ編",
+  "bytes": 20,
+  "limit": 23,
+  "pointers": [
+   "0x95fa0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95f34",
+  "offset": 614196,
+  "ja": "ぴよこにおまかせ！編",
+  "bytes": 20,
+  "limit": 23,
+  "pointers": [
+   "0x95fa8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95f4c",
+  "offset": 614220,
+  "ja": "でじこ・イン・ワンダーランド編",
+  "bytes": 30,
+  "limit": 31,
+  "pointers": [
+   "0x95fb0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x95f6c",
+  "offset": 614252,
+  "ja": "最終話",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x95fb8",
+   "0x95fc0",
+   "0x95fc8",
+   "0x95fd0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x960a8",
+  "offset": 614568,
+  "ja": "　『でじこミュニケーション２』",
+  "bytes": 30,
+  "limit": 31,
+  "pointers": [
+   "0x96b08",
+   "0x971bc",
+   "0x9785c",
+   "0x97eb0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x960c8",
+  "offset": 614600,
+  "ja": "企画・制作",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x96b38",
+   "0x971ec",
+   "0x9788c",
+   "0x97ee0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x960d4",
+  "offset": 614612,
+  "ja": "　　　　株式会社ブロッコリー",
+  "bytes": 28,
+  "limit": 31,
+  "pointers": [
+   "0x96b40",
+   "0x9712c",
+   "0x971f4",
+   "0x97810",
+   "0x97894",
+   "0x97e8c",
+   "0x97ee8",
+   "0x98510"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x960f4",
+  "offset": 614644,
+  "ja": "キャラクターデザイン・原画",
+  "bytes": 26,
+  "limit": 27,
+  "pointers": [
+   "0x96b70",
+   "0x97224",
+   "0x978c4",
+   "0x97f18"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96110",
+  "offset": 614672,
+  "ja": "　　　　コゲどんぼ",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96b78",
+   "0x9722c",
+   "0x978cc",
+   "0x97f20"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96124",
+  "offset": 614692,
+  "ja": "原画・作画監修",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0x96b88",
+   "0x9723c",
+   "0x978dc",
+   "0x97f30"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96134",
+  "offset": 614708,
+  "ja": "　　　　渡辺　明夫",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96b90",
+   "0x96d1c",
+   "0x97244",
+   "0x973d0",
+   "0x978e4",
+   "0x97a70",
+   "0x97f38",
+   "0x980c4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96148",
+  "offset": 614728,
+  "ja": "監修",
+  "bytes": 4,
+  "limit": 7,
+  "pointers": [
+   "0x96ba0",
+   "0x97254",
+   "0x978f4",
+   "0x97f48"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96150",
+  "offset": 614736,
+  "ja": "　　　　甑　ひとみ",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96ba8",
+   "0x9725c",
+   "0x978fc",
+   "0x97f50"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96164",
+  "offset": 614756,
+  "ja": "企画",
+  "bytes": 4,
+  "limit": 7,
+  "pointers": [
+   "0x96bbc",
+   "0x97270",
+   "0x97910",
+   "0x97f64"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9616c",
+  "offset": 614764,
+  "ja": "　システム原案",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0x96bc8",
+   "0x9727c",
+   "0x9791c",
+   "0x97f70"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9617c",
+  "offset": 614780,
+  "ja": "　　　　椎名　誠",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0x96bd0",
+   "0x96be4",
+   "0x96cd4",
+   "0x96d50",
+   "0x97284",
+   "0x97298",
+   "0x97388",
+   "0x97404",
+   "0x97924",
+   "0x97938",
+   "0x97a28",
+   "0x97aa4",
+   "0x97f78",
+   "0x97f8c",
+   "0x9807c",
+   "0x980f8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96190",
+  "offset": 614800,
+  "ja": "　仕様設計",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x96bdc",
+   "0x97290",
+   "0x97930",
+   "0x97f84"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9619c",
+  "offset": 614812,
+  "ja": "　　　　岡田　潤",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0x96bec",
+   "0x96c2c",
+   "0x96c94",
+   "0x96da4",
+   "0x96dcc",
+   "0x972a0",
+   "0x972e0",
+   "0x97348",
+   "0x97458",
+   "0x97480",
+   "0x97940",
+   "0x97980",
+   "0x979e8",
+   "0x97af8",
+   "0x97b20",
+   "0x97f94",
+   "0x97fd4",
+   "0x9803c",
+   "0x9814c",
+   "0x98174"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x961b0",
+  "offset": 614832,
+  "ja": "　　　　橋本　享明",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96bf4",
+   "0x972a8",
+   "0x97948",
+   "0x97f9c"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x961c4",
+  "offset": 614852,
+  "ja": "　　　　河内　武博",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96bfc",
+   "0x972b0",
+   "0x97950",
+   "0x97fa4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x961d8",
+  "offset": 614872,
+  "ja": "　　　　堀井　直樹",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96c04",
+   "0x96ffc",
+   "0x970b0",
+   "0x972b8",
+   "0x976e0",
+   "0x97794",
+   "0x97958",
+   "0x97d5c",
+   "0x97e10",
+   "0x97fac",
+   "0x983e0",
+   "0x98494"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x961ec",
+  "offset": 614892,
+  "ja": "プログラム",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x96c18",
+   "0x972cc",
+   "0x9796c",
+   "0x97fc0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x961f8",
+  "offset": 614904,
+  "ja": "　メインプログラム",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96c24",
+   "0x972d8",
+   "0x97978",
+   "0x97fcc"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9620c",
+  "offset": 614924,
+  "ja": "　　　　阿部　哲也",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96c34",
+   "0x972e8",
+   "0x97988",
+   "0x97fdc"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96220",
+  "offset": 614944,
+  "ja": "　　　　今村　正己",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96c3c",
+   "0x972f0",
+   "0x97990",
+   "0x97fe4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96234",
+  "offset": 614964,
+  "ja": "        高木  健吾",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96c44",
+   "0x972f8",
+   "0x97998",
+   "0x97fec"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96248",
+  "offset": 614984,
+  "ja": "　ミニゲームプログラム",
+  "bytes": 22,
+  "limit": 23,
+  "pointers": [
+   "0x96c50",
+   "0x97304",
+   "0x979a4",
+   "0x97ff8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96260",
+  "offset": 615008,
+  "ja": "　　　　豊島　隆志",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96c58",
+   "0x9730c",
+   "0x979ac",
+   "0x98000"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96274",
+  "offset": 615028,
+  "ja": "　音楽モードプログラム",
+  "bytes": 22,
+  "limit": 23,
+  "pointers": [
+   "0x96c64",
+   "0x97318",
+   "0x979b8",
+   "0x9800c"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9628c",
+  "offset": 615052,
+  "ja": "　　　　原篠　誠",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0x96c6c",
+   "0x97320",
+   "0x979c0",
+   "0x98014"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x962a0",
+  "offset": 615072,
+  "ja": "　サウンドドライバプログラム",
+  "bytes": 28,
+  "limit": 31,
+  "pointers": [
+   "0x96c78",
+   "0x9732c",
+   "0x979cc",
+   "0x98020"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x962c0",
+  "offset": 615104,
+  "ja": "　　　　斎藤　彰良",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96c80",
+   "0x97334",
+   "0x979d4",
+   "0x98028"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x962d4",
+  "offset": 615124,
+  "ja": "  ツールプログラム",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96c8c",
+   "0x97340",
+   "0x979e0",
+   "0x98034"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x962e8",
+  "offset": 615144,
+  "ja": "　　　　後藤　昌己",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96c9c",
+   "0x97350",
+   "0x979f0",
+   "0x98044"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x962fc",
+  "offset": 615164,
+  "ja": "　ハードウエアサポート",
+  "bytes": 22,
+  "limit": 23,
+  "pointers": [
+   "0x96ca8",
+   "0x9735c",
+   "0x979fc",
+   "0x98050"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96314",
+  "offset": 615188,
+  "ja": "　　　　高橋　智巳",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96cb0",
+   "0x97364",
+   "0x97a04",
+   "0x98058"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96328",
+  "offset": 615208,
+  "ja": "デザイン",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x96cc0",
+   "0x97374",
+   "0x97a14",
+   "0x98068"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96334",
+  "offset": 615220,
+  "ja": "　システムグラフィック",
+  "bytes": 22,
+  "limit": 23,
+  "pointers": [
+   "0x96ccc",
+   "0x97380",
+   "0x97a20",
+   "0x98074"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96370",
+  "offset": 615280,
+  "ja": "　　　　渡辺　拓也",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96ce8",
+   "0x96d6c",
+   "0x96d80",
+   "0x9739c",
+   "0x97420",
+   "0x97434",
+   "0x97a3c",
+   "0x97ac0",
+   "0x97ad4",
+   "0x98090",
+   "0x98114",
+   "0x98128"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96384",
+  "offset": 615300,
+  "ja": "　　　　古賀　恵介",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96cf0",
+   "0x973a4",
+   "0x97a44",
+   "0x98098"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96398",
+  "offset": 615320,
+  "ja": "　　　　藤田　延長",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96cf8",
+   "0x973ac",
+   "0x97a4c",
+   "0x980a0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x963ac",
+  "offset": 615340,
+  "ja": "　バストアップ・",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0x96d04",
+   "0x973b8",
+   "0x97a58",
+   "0x980ac"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x963c0",
+  "offset": 615360,
+  "ja": "　　　　イベントグラフィック",
+  "bytes": 28,
+  "limit": 31,
+  "pointers": [
+   "0x96d08",
+   "0x973bc",
+   "0x97a5c",
+   "0x980b0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x963e0",
+  "offset": 615392,
+  "ja": "　　原画",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x96d14",
+   "0x973c8",
+   "0x97a68",
+   "0x980bc"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96408",
+  "offset": 615432,
+  "ja": "　　彩色",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x96d30",
+   "0x973e4",
+   "0x97a84",
+   "0x980d8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9642c",
+  "offset": 615468,
+  "ja": "　　　　影山　文憲",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96d40",
+   "0x973f4",
+   "0x97a94",
+   "0x980e8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96440",
+  "offset": 615488,
+  "ja": "　　ＣＧ加工",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0x96d48",
+   "0x973fc",
+   "0x97a9c",
+   "0x980f0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96450",
+  "offset": 615504,
+  "ja": "　３Ｄモデリング",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0x96d5c",
+   "0x97410",
+   "0x97ab0",
+   "0x98104"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96464",
+  "offset": 615524,
+  "ja": "　　　　椎名　夏子",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96d64",
+   "0x97418",
+   "0x97ab8",
+   "0x9810c"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96478",
+  "offset": 615544,
+  "ja": "　３Ｄモーション",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0x96d78",
+   "0x9742c",
+   "0x97acc",
+   "0x98120"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96498",
+  "offset": 615576,
+  "ja": "　プロローグ・ＥＸステージシナリオ",
+  "bytes": 34,
+  "limit": 35,
+  "pointers": [
+   "0x96d9c",
+   "0x97450",
+   "0x97af0",
+   "0x98144"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x964bc",
+  "offset": 615612,
+  "ja": "　メインシナリオ",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0x96db0",
+   "0x97464",
+   "0x97b04",
+   "0x98158"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x964d0",
+  "offset": 615632,
+  "ja": "　　　　菊地　研一郎",
+  "bytes": 20,
+  "limit": 23,
+  "pointers": [
+   "0x96db8",
+   "0x9746c",
+   "0x97b0c",
+   "0x98160"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x964e8",
+  "offset": 615656,
+  "ja": "　シナリオ演出",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0x96dc4",
+   "0x97478",
+   "0x97b18",
+   "0x9816c"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x964f8",
+  "offset": 615672,
+  "ja": "サウンド",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x96ddc",
+   "0x97490",
+   "0x97b30",
+   "0x98184"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96504",
+  "offset": 615684,
+  "ja": "　作曲",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x96de8",
+   "0x9749c",
+   "0x97b3c",
+   "0x98190"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9650c",
+  "offset": 615692,
+  "ja": "　　　　小谷野  謙一",
+  "bytes": 20,
+  "limit": 23,
+  "pointers": [
+   "0x96df0",
+   "0x974a4",
+   "0x97b44",
+   "0x98198"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96564",
+  "offset": 615780,
+  "ja": "　既存曲編曲",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0x96e0c",
+   "0x974c0",
+   "0x97b60",
+   "0x981b4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96574",
+  "offset": 615796,
+  "ja": "　　　　斉藤　彰良",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96e14",
+   "0x974c8",
+   "0x97b68",
+   "0x981bc"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96588",
+  "offset": 615816,
+  "ja": "　効果音",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x96e20",
+   "0x974d4",
+   "0x97b74",
+   "0x981c8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96594",
+  "offset": 615828,
+  "ja": "　サウンドデザイン",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96e34",
+   "0x974e8",
+   "0x97b88",
+   "0x981dc"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x965c4",
+  "offset": 615876,
+  "ja": "　協力",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x96e48",
+   "0x974fc",
+   "0x97b9c",
+   "0x981f0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x965cc",
+  "offset": 615884,
+  "ja": "　　　　坂本　裕介",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96e50",
+   "0x97504",
+   "0x97ba4",
+   "0x981f8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x965e0",
+  "offset": 615904,
+  "ja": "　録音監督",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x96e5c",
+   "0x97510",
+   "0x97bb0",
+   "0x98204"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x965ec",
+  "offset": 615916,
+  "ja": "　　　　稲葉　順一",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96e64",
+   "0x97518",
+   "0x97bb8",
+   "0x9820c"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96600",
+  "offset": 615936,
+  "ja": "　録音",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x96e70",
+   "0x97524",
+   "0x97bc4",
+   "0x98218"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96608",
+  "offset": 615944,
+  "ja": "　　　　市川　修",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0x96e78",
+   "0x9752c",
+   "0x97bcc",
+   "0x98220"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9661c",
+  "offset": 615964,
+  "ja": "　録音助手",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x96e84",
+   "0x97538",
+   "0x97bd8",
+   "0x9822c"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96628",
+  "offset": 615976,
+  "ja": "　　　　伊東　光晴",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96e8c",
+   "0x97540",
+   "0x97be0",
+   "0x98234"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9663c",
+  "offset": 615996,
+  "ja": "　録音スタジオ",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0x96e98",
+   "0x9754c",
+   "0x97bec",
+   "0x98240"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9664c",
+  "offset": 616012,
+  "ja": "　　　　タバック",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0x96ea0",
+   "0x97554",
+   "0x97bf4",
+   "0x98248"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96660",
+  "offset": 616032,
+  "ja": "　音響制作",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x96eac",
+   "0x97560",
+   "0x97c00",
+   "0x98254"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9666c",
+  "offset": 616044,
+  "ja": "　　　　ダックスプロダクション",
+  "bytes": 30,
+  "limit": 31,
+  "pointers": [
+   "0x96eb4",
+   "0x97568",
+   "0x97c08",
+   "0x9825c"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9668c",
+  "offset": 616076,
+  "ja": "挿入歌",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x96ec4",
+   "0x97578",
+   "0x97c18",
+   "0x9826c"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96704",
+  "offset": 616196,
+  "ja": "　　　　　　　かとうひろこ",
+  "bytes": 26,
+  "limit": 27,
+  "pointers": [
+   "0x96ee8",
+   "0x9759c",
+   "0x97c3c",
+   "0x98290"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9672c",
+  "offset": 616236,
+  "ja": "　デ・ジ・キャラット",
+  "bytes": 20,
+  "limit": 23,
+  "pointers": [
+   "0x96efc",
+   "0x975e0",
+   "0x97c50",
+   "0x982d4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96744",
+  "offset": 616260,
+  "ja": "　　　　真田　アサミ",
+  "bytes": 20,
+  "limit": 23,
+  "pointers": [
+   "0x96f00",
+   "0x975e4",
+   "0x97c54",
+   "0x982d8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9675c",
+  "offset": 616284,
+  "ja": "　ラ・ビ・アン・ローズ",
+  "bytes": 22,
+  "limit": 23,
+  "pointers": [
+   "0x96f08",
+   "0x975ec",
+   "0x97c5c",
+   "0x982e0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96774",
+  "offset": 616308,
+  "ja": "　　　　氷上　恭子",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96f0c",
+   "0x975f0",
+   "0x97c60",
+   "0x982e4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96788",
+  "offset": 616328,
+  "ja": "　プチ・キャラット",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96f14",
+   "0x975f8",
+   "0x97c68",
+   "0x982ec"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9679c",
+  "offset": 616348,
+  "ja": "　　　　沢城　みゆき",
+  "bytes": 20,
+  "limit": 23,
+  "pointers": [
+   "0x96f18",
+   "0x975fc",
+   "0x97c6c",
+   "0x982f0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9679c",
+  "offset": 616348,
+  "ja": "沢城　みゆき",
+  "bytes": 20,
+  "limit": 23,
+  "pointers": [
+   "0x96f18",
+   "0x975fc",
+   "0x97c6c",
+   "0x982f0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x967bc",
+  "offset": 616380,
+  "ja": "　　　　亀井　芳子",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96f24",
+   "0x97608",
+   "0x97c78",
+   "0x982fc"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x967ec",
+  "offset": 616428,
+  "ja": "　　　　林原　めぐみ",
+  "bytes": 20,
+  "limit": 23,
+  "pointers": [
+   "0x96f30",
+   "0x97614",
+   "0x97c84",
+   "0x98308"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x967ec",
+  "offset": 616428,
+  "ja": "林原　めぐみ",
+  "bytes": 20,
+  "limit": 23,
+  "pointers": [
+   "0x96f30",
+   "0x97614",
+   "0x97c84",
+   "0x98308"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9681c",
+  "offset": 616476,
+  "ja": "　　　　鳥海　浩輔",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96f3c",
+   "0x97620",
+   "0x97c90",
+   "0x98314"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9684c",
+  "offset": 616524,
+  "ja": "　　　　鈴木　千尋",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96f48",
+   "0x9762c",
+   "0x97c9c",
+   "0x98320"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96874",
+  "offset": 616564,
+  "ja": "　　　　サエキトモ",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96f54",
+   "0x97638",
+   "0x97ca8",
+   "0x9832c"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96888",
+  "offset": 616584,
+  "ja": "　うさだ　あかり",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0x96f5c",
+   "0x97640",
+   "0x97cb0",
+   "0x98334"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9689c",
+  "offset": 616604,
+  "ja": "　　　　井口　裕香",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96f60",
+   "0x97644",
+   "0x97cb4",
+   "0x98338"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x968b0",
+  "offset": 616624,
+  "ja": "マニュアル　　　　　　　　",
+  "bytes": 26,
+  "limit": 27,
+  "pointers": [
+   "0x96f70",
+   "0x97654",
+   "0x97cd0",
+   "0x98354"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x968cc",
+  "offset": 616652,
+  "ja": "　　　　田中　裕也",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96f78",
+   "0x9765c",
+   "0x97cd8",
+   "0x9835c"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x968e0",
+  "offset": 616672,
+  "ja": "マニュアルデザイン　　　",
+  "bytes": 24,
+  "limit": 27,
+  "pointers": [
+   "0x96f84",
+   "0x97668",
+   "0x97ce4",
+   "0x98368"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x968fc",
+  "offset": 616700,
+  "ja": "　　　　竹林　勇人",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96f8c",
+   "0x97670",
+   "0x97cec",
+   "0x98370"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96910",
+  "offset": 616720,
+  "ja": "スペシャルサンクス",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96f9c",
+   "0x97680",
+   "0x97cfc",
+   "0x98380"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96924",
+  "offset": 616740,
+  "ja": "　　　　大高　寛之",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96fa4",
+   "0x97688",
+   "0x97d04",
+   "0x98388"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96938",
+  "offset": 616760,
+  "ja": "　　　　中野　葉子",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96fac",
+   "0x97690",
+   "0x97d0c",
+   "0x98390"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9694c",
+  "offset": 616780,
+  "ja": "　　　　松田　卓郎",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96fb4",
+   "0x97698",
+   "0x97d14",
+   "0x98398"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96960",
+  "offset": 616800,
+  "ja": "　　　　鈴木　寿樹",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96fbc",
+   "0x976a0",
+   "0x97d1c",
+   "0x983a0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96974",
+  "offset": 616820,
+  "ja": "　　　　窪田　稔",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0x96fc4",
+   "0x976a8",
+   "0x97d24",
+   "0x983a8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96988",
+  "offset": 616840,
+  "ja": "　　　　山中　祐司",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x96fcc",
+   "0x976b0",
+   "0x97d2c",
+   "0x983b0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9699c",
+  "offset": 616860,
+  "ja": "　　　　三浦　健",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0x96fd4",
+   "0x976b8",
+   "0x97d34",
+   "0x983b8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x969c4",
+  "offset": 616900,
+  "ja": "        三上  響",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0x96fe4",
+   "0x976c8",
+   "0x97d44",
+   "0x983c8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x969d8",
+  "offset": 616920,
+  "ja": "プロダクトマネジメント",
+  "bytes": 22,
+  "limit": 23,
+  "pointers": [
+   "0x96ff4",
+   "0x976d8",
+   "0x97d54",
+   "0x983d8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x969f0",
+  "offset": 616944,
+  "ja": "ゲーム製作",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x97014",
+   "0x976f8",
+   "0x97d74",
+   "0x983f8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x969fc",
+  "offset": 616956,
+  "ja": "　　　　有限会社エムツー",
+  "bytes": 24,
+  "limit": 27,
+  "pointers": [
+   "0x9701c",
+   "0x97700",
+   "0x97d7c",
+   "0x98400"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96a94",
+  "offset": 617108,
+  "ja": "ディレクター",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0x97074",
+   "0x97758",
+   "0x97dd4",
+   "0x98458"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96aa4",
+  "offset": 617124,
+  "ja": "　　　　山本　匠",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0x9707c",
+   "0x97760",
+   "0x97ddc",
+   "0x98460"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96ab8",
+  "offset": 617144,
+  "ja": "プロデューサー",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0x970a8",
+   "0x9778c",
+   "0x97e08",
+   "0x9848c"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96ac8",
+  "offset": 617160,
+  "ja": "エグゼクティブプロデューサー",
+  "bytes": 28,
+  "limit": 31,
+  "pointers": [
+   "0x970dc",
+   "0x977c0",
+   "0x97e3c",
+   "0x984c0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96ae8",
+  "offset": 617192,
+  "ja": "　　　　木谷　高明",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x970e4",
+   "0x977c8",
+   "0x97e44",
+   "0x984c8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x96afc",
+  "offset": 617212,
+  "ja": "製作",
+  "bytes": 4,
+  "limit": 7,
+  "pointers": [
+   "0x97128",
+   "0x9780c",
+   "0x97e88",
+   "0x9850c"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x97180",
+  "offset": 618880,
+  "ja": "　　　　　　　沢城　みゆき",
+  "bytes": 26,
+  "limit": 27,
+  "pointers": [
+   "0x975c4",
+   "0x982b8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x9719c",
+  "offset": 618908,
+  "ja": "　　　　　　　氷上　恭子",
+  "bytes": 24,
+  "limit": 27,
+  "pointers": [
+   "0x975c8",
+   "0x982bc"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x97830",
+  "offset": 620592,
+  "ja": "　ミルフィーユ桜葉",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x97cbc",
+   "0x98340"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x97844",
+  "offset": 620612,
+  "ja": "　　　　新谷　良子",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0x97cc0",
+   "0x98344"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x11a774",
+  "offset": 1156980,
+  "ja": "この山札にする　",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x11a8a8",
+  "offset": 1157288,
+  "ja": "このお店にする",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0x11a8b8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x11a90c",
+  "offset": 1157388,
+  "ja": "お店を棚６つに拡張する",
+  "bytes": 22,
+  "limit": 23,
+  "pointers": [
+   "0x11a978"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x11a934",
+  "offset": 1157428,
+  "ja": "お店を棚８つに拡張する",
+  "bytes": 22,
+  "limit": 23,
+  "pointers": [
+   "0x11a984"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x11a966",
+  "offset": 1157478,
+  "ja": "個に拡張する",
+  "bytes": 12,
+  "limit": 13,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x1433b8",
+  "offset": 1323960,
+  "ja": "ジャミング　　",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0x14343c"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x143418",
+  "offset": 1324056,
+  "ja": "マジシャン　　",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0x14346c"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x143428",
+  "offset": 1324072,
+  "ja": "ビッグスター　",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0x143474"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x1456e8",
+  "offset": 1332968,
+  "ja": "【ステータス】\n",
+  "bytes": 15,
+  "limit": 15,
+  "pointers": [
+   "0x3ca64"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x145704",
+  "offset": 1332996,
+  "ja": "整とん　",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x145730"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x145710",
+  "offset": 1333008,
+  "ja": "販売　　",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x145734"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x14571c",
+  "offset": 1333020,
+  "ja": "会員　　",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x145738"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x14584e",
+  "offset": 1333326,
+  "ja": "日間でより多く稼げ！",
+  "bytes": 20,
+  "limit": 20,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x14586a",
+  "offset": 1333354,
+  "ja": "人のお客さんを入れろ！",
+  "bytes": 22,
+  "limit": 23,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15bde0",
+  "offset": 1424864,
+  "ja": "せっくす",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x15be94"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15bdec",
+  "offset": 1424876,
+  "ja": "ちんちん",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x15be98"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15bdf8",
+  "offset": 1424888,
+  "ja": "ちんこ",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x15be9c"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15be00",
+  "offset": 1424896,
+  "ja": "ちんぽ",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x15bea0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15be08",
+  "offset": 1424904,
+  "ja": "まんこ",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x15bea4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15be10",
+  "offset": 1424912,
+  "ja": "あなる",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x15bea8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15be18",
+  "offset": 1424920,
+  "ja": "あぬす",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x15beac"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15be20",
+  "offset": 1424928,
+  "ja": "ふぇらちお",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x15beb0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15be2c",
+  "offset": 1424940,
+  "ja": "ざーめん",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x15beb4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15be38",
+  "offset": 1424952,
+  "ja": "くりとりす",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x15beb8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15be44",
+  "offset": 1424964,
+  "ja": "ぺにす",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x15bebc"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15be4c",
+  "offset": 1424972,
+  "ja": "おなに",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x15bec0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15be54",
+  "offset": 1424980,
+  "ja": "おしっこ",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x15bec4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15be60",
+  "offset": 1424992,
+  "ja": "しょんべん",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x15bec8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15be6c",
+  "offset": 1425004,
+  "ja": "しょうべん",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x15becc"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15be78",
+  "offset": 1425016,
+  "ja": "ヴぁぎな",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x15bed0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15be84",
+  "offset": 1425028,
+  "ja": "うんこ",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x15bed4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x15be8c",
+  "offset": 1425036,
+  "ja": "うんち",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x15bed8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0x162832",
+  "offset": 1452082,
+  "ja": "リフラワー",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x57ed1c"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xaaff0c",
+  "offset": 11206412,
+  "ja": "ミラクル店長",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xaaffc4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xaaff1c",
+  "offset": 11206428,
+  "ja": "パーフェクト店長",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xaaffc8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xaaff30",
+  "offset": 11206448,
+  "ja": "ハイパー店長",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xaaffcc"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xaaff40",
+  "offset": 11206464,
+  "ja": "ゴージャス店長",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xaaffd0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xaaff50",
+  "offset": 11206480,
+  "ja": "カリスマ店長",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xaaffd4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xaaff60",
+  "offset": 11206496,
+  "ja": "エース店長",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0xaaffd8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xaaff6c",
+  "offset": 11206508,
+  "ja": "すごい店長",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0xaaffdc"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xaaff78",
+  "offset": 11206520,
+  "ja": "ただの店長",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0xaaffe0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xaaff84",
+  "offset": 11206532,
+  "ja": "いまいち店長",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xaaffe4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xaaff94",
+  "offset": 11206548,
+  "ja": "ダメダメ店長",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xaaffe8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xaaffa4",
+  "offset": 11206564,
+  "ja": "ビンボー神店長",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xaaffec"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xaaffb4",
+  "offset": 11206580,
+  "ja": "新米店長",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xaafff0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1148",
+  "offset": 11211080,
+  "ja": "さいしょの山場",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab1590"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1164",
+  "offset": 11211108,
+  "ja": "でじこ、寝込む",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab15a0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1174",
+  "offset": 11211124,
+  "ja": "ありがとう、あかり姉さま",
+  "bytes": 24,
+  "limit": 27,
+  "pointers": [
+   "0xab15a8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab11a0",
+  "offset": 11211168,
+  "ja": "うさだ、一回休み",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab15b8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab11b4",
+  "offset": 11211188,
+  "ja": "じっちゃとばっちゃ",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0xab15c0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab11c8",
+  "offset": 11211208,
+  "ja": "ぷちこ焼き、大人気",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0xab15c8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab11dc",
+  "offset": 11211228,
+  "ja": "羽合海岸、再び",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab15d0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab11ec",
+  "offset": 11211244,
+  "ja": "とにかく暑い日",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab15d8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab11fc",
+  "offset": 11211260,
+  "ja": "大寒波",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0xab15e0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1204",
+  "offset": 11211268,
+  "ja": "雨宿り",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0xab15e8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab120c",
+  "offset": 11211276,
+  "ja": "今日はクリスマス",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab15f0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1230",
+  "offset": 11211312,
+  "ja": "残された人びと",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab1600"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1240",
+  "offset": 11211328,
+  "ja": "母、来る",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xab1608"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab124c",
+  "offset": 11211340,
+  "ja": "本気で勝負！",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab1610"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab125c",
+  "offset": 11211356,
+  "ja": "仲直り",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0xab1618"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1264",
+  "offset": 11211364,
+  "ja": "立ち上がるにょ！",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab1620"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1284",
+  "offset": 11211396,
+  "ja": "はたらくでじこ",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab1630"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1294",
+  "offset": 11211412,
+  "ja": "とどけるわ",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0xab1638"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab12a0",
+  "offset": 11211424,
+  "ja": "ぷちこ焼き大入荷",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab1640"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab12b4",
+  "offset": 11211444,
+  "ja": "はたらくぴよこ",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab1648"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab12c4",
+  "offset": 11211460,
+  "ja": "町一番の店長さん",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab1650"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab12d8",
+  "offset": 11211480,
+  "ja": "店長さんは神！",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab1658"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab12e8",
+  "offset": 11211496,
+  "ja": "タイトル",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xab1660"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab12f4",
+  "offset": 11211508,
+  "ja": "ミニゲーム、ゲットにょ！",
+  "bytes": 24,
+  "limit": 27,
+  "pointers": [
+   "0xab1668"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1310",
+  "offset": 11211536,
+  "ja": "ミニゲーム、ゲットよ！",
+  "bytes": 22,
+  "limit": 23,
+  "pointers": [
+   "0xab1670"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1328",
+  "offset": 11211560,
+  "ja": "ミニゲーム、ゲットにゅ！",
+  "bytes": 24,
+  "limit": 27,
+  "pointers": [
+   "0xab1678"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1344",
+  "offset": 11211588,
+  "ja": "ミニゲーム、ゲットぴょ！",
+  "bytes": 24,
+  "limit": 27,
+  "pointers": [
+   "0xab1680"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1360",
+  "offset": 11211616,
+  "ja": "日本一の店長さん",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab1688",
+   "0xab1698"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1374",
+  "offset": 11211636,
+  "ja": "ゲーマーズの勝ち",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab1690"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1388",
+  "offset": 11211656,
+  "ja": "ゲーマーズ、破産",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab16a0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab139c",
+  "offset": 11211676,
+  "ja": "ブラゲマ、破産",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab16a8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab13ac",
+  "offset": 11211692,
+  "ja": "幕開け",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0xab16b0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab13b4",
+  "offset": 11211700,
+  "ja": "ＰＫＯ編",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xab16b8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab13c0",
+  "offset": 11211712,
+  "ja": "ブラゲマ編",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0xab16c0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab13cc",
+  "offset": 11211724,
+  "ja": "商店街編",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xab16c8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab13d8",
+  "offset": 11211736,
+  "ja": "ニセでじこ編",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab16d0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab13e8",
+  "offset": 11211752,
+  "ja": "ぴよこ編",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xab16d8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab13f4",
+  "offset": 11211764,
+  "ja": "でじこ編",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xab16e0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1400",
+  "offset": 11211776,
+  "ja": "超・でじこ",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0xab16e8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab141c",
+  "offset": 11211804,
+  "ja": "プチ・キャラットにゅ",
+  "bytes": 20,
+  "limit": 23,
+  "pointers": [
+   "0xab16f8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1434",
+  "offset": 11211828,
+  "ja": "略して巨ロボ",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab1700"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1444",
+  "offset": 11211844,
+  "ja": "下校中",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0xab1708"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab144c",
+  "offset": 11211852,
+  "ja": "泣いちゃうぴょ…",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab1718"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1460",
+  "offset": 11211872,
+  "ja": "ゲーマーズ前",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab1730"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1470",
+  "offset": 11211888,
+  "ja": "ブラックゲーマーズ前",
+  "bytes": 20,
+  "limit": 23,
+  "pointers": [
+   "0xab1738"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab14a8",
+  "offset": 11211944,
+  "ja": "刈巣魔",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0xab1750"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab14b0",
+  "offset": 11211952,
+  "ja": "まねき猫商店街",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab1758"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab14c0",
+  "offset": 11211968,
+  "ja": "ブラゲマのＵＦＯ",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab1760"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab14dc",
+  "offset": 11211996,
+  "ja": "店長さん、世界一！",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0xab1770"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab14f0",
+  "offset": 11212016,
+  "ja": "ひと休み",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xab1778"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab14fc",
+  "offset": 11212028,
+  "ja": "引き分け",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xab1780"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1528",
+  "offset": 11212072,
+  "ja": "秋葉原",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0xab1910",
+   "0xab1918"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1530",
+  "offset": 11212080,
+  "ja": "雪の秋葉原",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0xab1920"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab153c",
+  "offset": 11212092,
+  "ja": "旅館",
+  "bytes": 4,
+  "limit": 7,
+  "pointers": [
+   "0xab1928"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1544",
+  "offset": 11212100,
+  "ja": "花畑",
+  "bytes": 4,
+  "limit": 7,
+  "pointers": [
+   "0xab1930"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1554",
+  "offset": 11212116,
+  "ja": "でじこの部屋",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab1948"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab1564",
+  "offset": 11212132,
+  "ja": "縁日",
+  "bytes": 4,
+  "limit": 7,
+  "pointers": [
+   "0xab1950"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab156c",
+  "offset": 11212140,
+  "ja": "ひな祭り",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xab1958"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab157c",
+  "offset": 11212156,
+  "ja": "運動場",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0xab1970"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab23c4",
+  "offset": 11215812,
+  "ja": "でじこの店",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0xab27c0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab23d0",
+  "offset": 11215824,
+  "ja": "でじこの店・",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab27c4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab23e0",
+  "offset": 11215840,
+  "ja": "本家でじこ屋",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab27d0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab23f0",
+  "offset": 11215856,
+  "ja": "本家でじこ屋・",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab27d4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2404",
+  "offset": 11215876,
+  "ja": "でじこランド",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab27e0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2414",
+  "offset": 11215892,
+  "ja": "でじこランド・",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab27e4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2428",
+  "offset": 11215912,
+  "ja": "ぷちこの店",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0xab2800"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2434",
+  "offset": 11215924,
+  "ja": "ぷちこの店・",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab2804"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2444",
+  "offset": 11215940,
+  "ja": "元祖ぷちこ屋",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab2810"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2454",
+  "offset": 11215956,
+  "ja": "元祖ぷちこ屋・",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab2814"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2468",
+  "offset": 11215976,
+  "ja": "ぷちこランド",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab2820"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2478",
+  "offset": 11215992,
+  "ja": "ぷちこランド・",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab2824"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab248c",
+  "offset": 11216012,
+  "ja": "うさだの店",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0xab2840"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2498",
+  "offset": 11216024,
+  "ja": "うさだの店・",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab2844"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab24a8",
+  "offset": 11216040,
+  "ja": "うさだ屋本舗",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab2850"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab24b8",
+  "offset": 11216056,
+  "ja": "うさだ屋本舗・",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab2854"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab24cc",
+  "offset": 11216076,
+  "ja": "うさだランド",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab2860"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab24dc",
+  "offset": 11216092,
+  "ja": "うさだランド・",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab2864"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab24f0",
+  "offset": 11216112,
+  "ja": "ぴよこの店",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0xab2880"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab24fc",
+  "offset": 11216124,
+  "ja": "ぴよこの店・",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab2884"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab250c",
+  "offset": 11216140,
+  "ja": "悪のぴよこ屋",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab2890"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab251c",
+  "offset": 11216156,
+  "ja": "悪のぴよこ屋・",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab2894"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2530",
+  "offset": 11216176,
+  "ja": "ぴよこランド",
+  "bytes": 13,
+  "limit": 15,
+  "pointers": [
+   "0xab28a0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2540",
+  "offset": 11216192,
+  "ja": "ぴよこランド・",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab28a4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2554",
+  "offset": 11216212,
+  "ja": "ザ・ゲーマーズ",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab28c0",
+   "0xab28d0",
+   "0xab28e0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2578",
+  "offset": 11216248,
+  "ja": "フラワーショップ",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab2900"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab25a0",
+  "offset": 11216288,
+  "ja": "花のマーケット",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab2910"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab25c4",
+  "offset": 11216324,
+  "ja": "フラワーガーデン",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab2920"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab25ec",
+  "offset": 11216364,
+  "ja": "おもちゃ屋さん",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab2940"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab260c",
+  "offset": 11216396,
+  "ja": "トイパーク",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0xab2950"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2628",
+  "offset": 11216424,
+  "ja": "おもちゃデパート",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab2960"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2650",
+  "offset": 11216464,
+  "ja": "ゲーム店",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xab2980"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2668",
+  "offset": 11216488,
+  "ja": "ワンダーランド",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab2990"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab268c",
+  "offset": 11216524,
+  "ja": "ゲームパレス",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab29a0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab26c8",
+  "offset": 11216584,
+  "ja": "お菓子工房",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0xab29d0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab26e4",
+  "offset": 11216612,
+  "ja": "パティスリー",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab29e0"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2704",
+  "offset": 11216644,
+  "ja": "文具店",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0xab2a00"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2718",
+  "offset": 11216664,
+  "ja": "ステーショナリー",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [
+   "0xab2a10"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab275c",
+  "offset": 11216732,
+  "ja": "青果店",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0xab2a60"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2a70",
+  "offset": 11217520,
+  "ja": "マーガレット",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab3124"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2a80",
+  "offset": 11217536,
+  "ja": "チューリップ",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab3144"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2a9c",
+  "offset": 11217564,
+  "ja": "パンジー",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xab3184"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2aa8",
+  "offset": 11217576,
+  "ja": "ショートケーキ",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [
+   "0xab31a4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2ab8",
+  "offset": 11217592,
+  "ja": "チーズケーキ",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab31c4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2ac8",
+  "offset": 11217608,
+  "ja": "モンブラン",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0xab31e4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2ad4",
+  "offset": 11217620,
+  "ja": "チョコレートケーキ",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0xab3204"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2b20",
+  "offset": 11217696,
+  "ja": "ゲーム機",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xab3284"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2b4c",
+  "offset": 11217740,
+  "ja": "おいしいブロッリー",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0xab32e4"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2b60",
+  "offset": 11217760,
+  "ja": "身代り地蔵１",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab3304"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2b70",
+  "offset": 11217776,
+  "ja": "身代り地蔵２",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab3324"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2b80",
+  "offset": 11217792,
+  "ja": "にせ地蔵",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xab3344"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2b8c",
+  "offset": 11217804,
+  "ja": "はたらき者",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0xab3364"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2b98",
+  "offset": 11217816,
+  "ja": "貯金箱",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0xab3384"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2d64",
+  "offset": 11218276,
+  "ja": "でじこのよびこみ仕事レベルに",
+  "bytes": 30,
+  "limit": 31,
+  "pointers": [
+   "0xab36e8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2d94",
+  "offset": 11218324,
+  "ja": "ぷちこのよびこみ仕事レベルに",
+  "bytes": 30,
+  "limit": 31,
+  "pointers": [
+   "0xab3708"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2dc4",
+  "offset": 11218372,
+  "ja": "うさだのよびこみ仕事レベルに",
+  "bytes": 30,
+  "limit": 31,
+  "pointers": [
+   "0xab3728"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2df4",
+  "offset": 11218420,
+  "ja": "ぴよこのよびこみ仕事レベルに",
+  "bytes": 30,
+  "limit": 31,
+  "pointers": [
+   "0xab3748"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2e28",
+  "offset": 11218472,
+  "ja": "でじこの整とん仕事レベルに",
+  "bytes": 28,
+  "limit": 31,
+  "pointers": [
+   "0xab3768"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2e5c",
+  "offset": 11218524,
+  "ja": "ぷちこの整とん仕事レベルに",
+  "bytes": 28,
+  "limit": 31,
+  "pointers": [
+   "0xab3788"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2e90",
+  "offset": 11218576,
+  "ja": "うさだの整とん仕事レベルに",
+  "bytes": 28,
+  "limit": 31,
+  "pointers": [
+   "0xab37a8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2ec4",
+  "offset": 11218628,
+  "ja": "ぴよこの整とん仕事レベルに",
+  "bytes": 28,
+  "limit": 31,
+  "pointers": [
+   "0xab37c8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2ef4",
+  "offset": 11218676,
+  "ja": "でじこの販売仕事レベルに",
+  "bytes": 26,
+  "limit": 27,
+  "pointers": [
+   "0xab37e8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2f20",
+  "offset": 11218720,
+  "ja": "ぷちこの販売仕事レベルに",
+  "bytes": 26,
+  "limit": 27,
+  "pointers": [
+   "0xab3808"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2f4c",
+  "offset": 11218764,
+  "ja": "うさだの販売仕事レベルに",
+  "bytes": 26,
+  "limit": 27,
+  "pointers": [
+   "0xab3828"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2f78",
+  "offset": 11218808,
+  "ja": "ぴよこの販売仕事レベルに",
+  "bytes": 26,
+  "limit": 27,
+  "pointers": [
+   "0xab3848"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2fa4",
+  "offset": 11218852,
+  "ja": "でじこの会員仕事レベルに",
+  "bytes": 26,
+  "limit": 27,
+  "pointers": [
+   "0xab3868"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2fd0",
+  "offset": 11218896,
+  "ja": "ぷちこの会員仕事レベルに",
+  "bytes": 26,
+  "limit": 27,
+  "pointers": [
+   "0xab3888"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab2ffc",
+  "offset": 11218940,
+  "ja": "うさだの会員仕事レベルに",
+  "bytes": 26,
+  "limit": 27,
+  "pointers": [
+   "0xab38a8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xab3028",
+  "offset": 11218984,
+  "ja": "ぴよこの会員仕事レベルに",
+  "bytes": 26,
+  "limit": 27,
+  "pointers": [
+   "0xab38c8"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd2f4eb",
+  "offset": 13825259,
+  "ja": "に思い出\nをぜ",
+  "bytes": 13,
+  "limit": 13,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd340c0",
+  "offset": 13844672,
+  "ja": "ＢＧ団員",
+  "bytes": 8,
+  "limit": 8,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd340df",
+  "offset": 13844703,
+  "ja": "かせげ！",
+  "bytes": 8,
+  "limit": 8,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd340e8",
+  "offset": 13844712,
+  "ja": "ゲーマーズ店員の仕事レベルを合計",
+  "bytes": 43,
+  "limit": 43,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd352ef",
+  "offset": 13849327,
+  "ja": "万円多く稼ぐ",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd364e8",
+  "offset": 13853928,
+  "ja": "１日の間、相手のお店にお客さんを入れない",
+  "bytes": 40,
+  "limit": 43,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd376f5",
+  "offset": 13858549,
+  "ja": "日以内にクリアする",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd39b38",
+  "offset": 13867832,
+  "ja": "激しい雨",
+  "bytes": 8,
+  "limit": 8,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd3ae3c",
+  "offset": 13872700,
+  "ja": "暑い日",
+  "bytes": 6,
+  "limit": 6,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd3c153",
+  "offset": 13877587,
+  "ja": "客を呼べ！",
+  "bytes": 10,
+  "limit": 10,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd3c15e",
+  "offset": 13877598,
+  "ja": "店長カードを使い、暴発させる",
+  "bytes": 28,
+  "limit": 31,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd3d38c",
+  "offset": 13882252,
+  "ja": "売れ残ったケーキを投げ売れ！",
+  "bytes": 28,
+  "limit": 28,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd3d3ca",
+  "offset": 13882314,
+  "ja": "相手を破産させる",
+  "bytes": 16,
+  "limit": 19,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd3e61a",
+  "offset": 13887002,
+  "ja": "よびこみをつけたゲーマーズ店員の仕事レベルを",
+  "bytes": 55,
+  "limit": 55,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd3f838",
+  "offset": 13891640,
+  "ja": "でじこ、へこたれる",
+  "bytes": 18,
+  "limit": 18,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd40a9c",
+  "offset": 13896348,
+  "ja": "ぷちこ焼きを売れ",
+  "bytes": 16,
+  "limit": 16,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd40acf",
+  "offset": 13896399,
+  "ja": "人のゲーマーズ店員が同じ仕事をしている状態にする",
+  "bytes": 48,
+  "limit": 51,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd41d04",
+  "offset": 13901060,
+  "ja": "うさだときよし",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd42f6c",
+  "offset": 13905772,
+  "ja": "お店に置く物",
+  "bytes": 12,
+  "limit": 12,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd42f7a",
+  "offset": 13905786,
+  "ja": "日でより多くかせぐ",
+  "bytes": 18,
+  "limit": 18,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd42f93",
+  "offset": 13905811,
+  "ja": "より多くかせげ！",
+  "bytes": 16,
+  "limit": 16,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd42fa4",
+  "offset": 13905828,
+  "ja": "ターボカードを一度も使わずにクリアする",
+  "bytes": 38,
+  "limit": 39,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd441d0",
+  "offset": 13910480,
+  "ja": "負けられない戦い",
+  "bytes": 16,
+  "limit": 16,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd4420f",
+  "offset": 13910543,
+  "ja": "回連続で成功させる",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd452c4",
+  "offset": 13914820,
+  "ja": "正統ゲーマーズ",
+  "bytes": 14,
+  "limit": 15,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd45610",
+  "offset": 13915664,
+  "ja": "ニセでじこ登場！",
+  "bytes": 16,
+  "limit": 16,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd46834",
+  "offset": 13920308,
+  "ja": "ニセモノはお前だ！",
+  "bytes": 18,
+  "limit": 18,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd46872",
+  "offset": 13920370,
+  "ja": "万円の売り上げを稼ぐ",
+  "bytes": 20,
+  "limit": 23,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd47a6c",
+  "offset": 13924972,
+  "ja": "出現！でじこ大仏",
+  "bytes": 16,
+  "limit": 16,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd47a9e",
+  "offset": 13925022,
+  "ja": "会員をつけたゲーマーズ店員の仕事レベルを",
+  "bytes": 51,
+  "limit": 51,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd48d4c",
+  "offset": 13929804,
+  "ja": "戦うロボ",
+  "bytes": 8,
+  "limit": 8,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd4a024",
+  "offset": 13934628,
+  "ja": "ニセモノをやっつけろ",
+  "bytes": 20,
+  "limit": 20,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd4a05b",
+  "offset": 13934683,
+  "ja": "回ルーレットを回し、連続で暴発させる",
+  "bytes": 36,
+  "limit": 39,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd4b28a",
+  "offset": 13939338,
+  "ja": "整とんをつけたゲーマーズ店員の仕事レベルを",
+  "bytes": 53,
+  "limit": 55,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd4c4bc",
+  "offset": 13943996,
+  "ja": "チョコの逆うらみ",
+  "bytes": 16,
+  "limit": 16,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd4c4ee",
+  "offset": 13944046,
+  "ja": "両方のお店についた仕事カードの合計枚数が",
+  "bytes": 52,
+  "limit": 55,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd4d700",
+  "offset": 13948672,
+  "ja": "残された人々",
+  "bytes": 12,
+  "limit": 12,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd4e930",
+  "offset": 13953328,
+  "ja": "新しい家",
+  "bytes": 8,
+  "limit": 8,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd4e958",
+  "offset": 13953368,
+  "ja": "仕事カードを一度も使わずにクリアする",
+  "bytes": 36,
+  "limit": 39,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd4fbdc",
+  "offset": 13958108,
+  "ja": "夏の日差し",
+  "bytes": 10,
+  "limit": 10,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd4fc03",
+  "offset": 13958147,
+  "ja": "一日でかせげ！",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd4fc12",
+  "offset": 13958162,
+  "ja": "１日に店長カードを",
+  "bytes": 29,
+  "limit": 31,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd50dcc",
+  "offset": 13962700,
+  "ja": "夏の終わり",
+  "bytes": 10,
+  "limit": 10,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd520cb",
+  "offset": 13967563,
+  "ja": "回以上回し、全て成功させる",
+  "bytes": 26,
+  "limit": 27,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd54258",
+  "offset": 13976152,
+  "ja": "真・正統ゲーマーズ",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd545a8",
+  "offset": 13977000,
+  "ja": "母よ、やっぱりあなたは強かった！",
+  "bytes": 32,
+  "limit": 32,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd55895",
+  "offset": 13981845,
+  "ja": "倍以上の差をつける",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd56ac4",
+  "offset": 13986500,
+  "ja": "おわり　そして　はじまり",
+  "bytes": 24,
+  "limit": 24,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd56b0a",
+  "offset": 13986570,
+  "ja": "相手の店員が一人も仕事をしなくする",
+  "bytes": 34,
+  "limit": 35,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd57cf4",
+  "offset": 13991156,
+  "ja": "でじこの本当の戦いはこれからにょ！",
+  "bytes": 34,
+  "limit": 34,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd57d38",
+  "offset": 13991224,
+  "ja": "呪いが暴発した状態で、店長カードを",
+  "bytes": 45,
+  "limit": 47,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd58ee8",
+  "offset": 13995752,
+  "ja": "でじこ・イン・ワンダーランド",
+  "bytes": 28,
+  "limit": 28,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd5a178",
+  "offset": 14000504,
+  "ja": "さぼりカードを",
+  "bytes": 25,
+  "limit": 27,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd5c74a",
+  "offset": 14010186,
+  "ja": "相手より人気が無い状態でクリアする",
+  "bytes": 34,
+  "limit": 35,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd5d9a2",
+  "offset": 14014882,
+  "ja": "販売をつけたゲーマーズ店員の仕事レベルを",
+  "bytes": 51,
+  "limit": 51,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd5fea8",
+  "offset": 14024360,
+  "ja": "店長カードを使うのは３枚以内",
+  "bytes": 28,
+  "limit": 31,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd61ada",
+  "offset": 14031578,
+  "ja": "客いれかえ、返品、ぶんどり、１００万円、",
+  "bytes": 64,
+  "limit": 67,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd61b04",
+  "offset": 14031620,
+  "ja": "コスト、呪いを使わない",
+  "bytes": 22,
+  "limit": 23,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd63e94",
+  "offset": 14040724,
+  "ja": "ターボ５倍",
+  "bytes": 10,
+  "limit": 10,
+  "pointers": [
+   "0xd63e80"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd63ec0",
+  "offset": 14040768,
+  "ja": "ターボカードを７枚以上使う",
+  "bytes": 26,
+  "limit": 27,
+  "pointers": [
+   "0xd63e90"
+  ],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd6bc00",
+  "offset": 14072832,
+  "ja": "ほげーまーず",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd6e154",
+  "offset": 14082388,
+  "ja": "ゲマ屋",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd6f310",
+  "offset": 14086928,
+  "ja": "でじこ屋",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd6f6a0",
+  "offset": 14087840,
+  "ja": "うさだ屋",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd6f9e8",
+  "offset": 14088680,
+  "ja": "よびこみカードで来い来いにょ！",
+  "bytes": 30,
+  "limit": 30,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd6fa1d",
+  "offset": 14088733,
+  "ja": "一日で呼べ！",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd71ecc",
+  "offset": 14098124,
+  "ja": "にせよびこみでおジャマにょ！",
+  "bytes": 28,
+  "limit": 28,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd73fc0",
+  "offset": 14106560,
+  "ja": "会員カードで人気者にょ！",
+  "bytes": 24,
+  "limit": 24,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd75e94",
+  "offset": 14114452,
+  "ja": "販売カードでウハウハにょ！",
+  "bytes": 26,
+  "limit": 26,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd77c68",
+  "offset": 14122088,
+  "ja": "ターボ２倍でゴーゴーにょ！",
+  "bytes": 26,
+  "limit": 26,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd79974",
+  "offset": 14129524,
+  "ja": "イベントカードで大忙しにょ！",
+  "bytes": 28,
+  "limit": 28,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xd7ba2c",
+  "offset": 14137900,
+  "ja": "いざ、しんけん勝負にょ！",
+  "bytes": 24,
+  "limit": 24,
+  "pointers": [],
+  "font": "unknown"
+ },
+ {
+  "id": "ui:0xfabf6c",
+  "offset": 16433004,
+  "ja": "　。「」、・ヲァィゥェォャュョッーアイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワン゛゜",
+  "bytes": 128,
+  "limit": 131,
+  "pointers": [
+   "0x699c8"
+  ],
+  "font": "unknown"
+ }
+]
