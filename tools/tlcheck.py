@@ -2,7 +2,7 @@
 Reads work/tl/batchNN.json and work/tl/out/batchNN*.tsv; exit 1 on any error."""
 import json, re, sys, glob, os
 
-TOK = re.compile(r'\$\d|%d|%s')
+TOK = re.compile(r'\$\d|%-?\d*[ds]')
 TICS = [('にょ', 'nyo'), ('にゅ', 'nyu'), ('ぴょ', 'pyo'), ('ゲマ', 'gema'), ('によ', 'nyoh'), ('ゲバ', 'geba'), ('ぴよ', 'piyo')]
 # ids whose Japanese ending only looks like a tic (reviewed): work/tl/tic_exempt.tsv, id<TAB>reason
 EXEMPT = {l.split('\t')[0] for l in open('work/tl/tic_exempt.tsv', encoding='utf-8').read().split('\n')
@@ -51,7 +51,8 @@ def load_src(nn):
     if nn.isdigit():
         return json.load(open(f'work/tl/batch{nn}.json', encoding='utf-8'))
     lines = []
-    for ln in open(f'work/tl/{nn}.ja.tsv', encoding='utf-8').read().split('\n'):
+    srcs = [f'work/tl/{nn}.ja.tsv'] + (['work/tl/uix.ja.tsv'] if nn == 'ui' and os.path.exists('work/tl/uix.ja.tsv') else [])
+    for ln in '\n'.join(open(s, encoding='utf-8').read() for s in srcs).split('\n'):
         if ln and not ln.startswith('#'):
             p = ln.split('\t')
             lines.append({'id': p[0], 'ja': p[-1].replace('\\n', '\n')})
