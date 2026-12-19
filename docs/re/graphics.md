@@ -52,13 +52,17 @@
 | Card labels (banner/name/cost) + すすむ | 39+1 | raw OBJ 32x32, bank 15 (done, tools/gfx/cards.py) |
 | Name-entry / choice buttons | 6 | raw OBJ 32x16 0xE385A4.. stride 0x104 + 0xE393DC, bank 14 (done) |
 | Stage select やめる / viewer 削除 並べ方 buttons | 3 | raw OBJ 32x16 0xF5FB80 0xF5FE8C 0xF5FF90, bank 11, work/gfx/pal/stage.pal: Quit / Delete / Sort (done, specs/viewerbuttons.json) |
-| Stage select stage tiles (PKO n, ブラゲマ n, 商店街 n, .. EX n) | 43 x 4 frames | raw OBJ 32x32 0xF6FCB0.., stride 0x204 (u32 8 + 0x200), 172 frames, bank 10; frame 4k = stage k (k 0 blank, 1-5 PKO, 6-10, 11-15 商店街, .. 39-42 EX). Lettering rows 2..15. todo: read each name, redraw all 4 frames |
+| Stage select stage tiles | 43 x 4 frames | raw OBJ 32x32, frame i data at 0xF6FCB0 + i*0x204 (u32 8 header just before), 172 frames, bank 10. Frames 4k-3..4k = stage k (3 clear-state variants + full tile). Stages: 1-5 PKO, 6-10 ブラゲマ, 11-15 商店街, 16-20 海の家, 21-23 ぴよこ, 24-28 でじこ, 29 海の家F, 30 ぴよこF, 31 ブラゲマF, 32-33 でじこF1/F2, 34-38 ブラゲマ (2nd set), 39-42 EX. Done (tools/gfx/stagetiles.py -> specs/stagetiles.json, 132 frames): BGG n, SHOP/ST. n, BEACH/HUT n (original digit kept), PIYOKO/n, DEJIKO/n (full width, tiny number line). PKO, EX kept (English). Proof work/gfx/proof/stage_tiles_en.png |
+| Fukuwarai phrase cells (セーブする？ もう一回やる？ キャラをえらぶにょ さっさとえらぶにょ, part labels みぎめ ひだりめ みぎまゆ ひだりまゆ はな くち) | 51 + cursor | 16x16 MBMs 0xFD198..0xFEA44, one per kana, shown as consecutive 16 px sprites: phrase drawn across the strip and cut (tools/gfx/phrases.py): Save? / Play Again? / Pick a Character, nyo / Hurry Up and Pick, nyo / Right Eye, Left Eye, Right Brow, Left Brow, Nose, Mouth. 0xFD114 = cursor, 0xFD034/0xFD0C4 = plain boxes. Proof work/gfx/proof/fukuwarai_en.png |
+| Titles list 96x320 | 13 | MBM 0xB452A4 8bpp tilemapped: done (tools/gfx/titles.py), script names (ui:0xaaff00..): God .. Poverty God Manager; イケてる店長 = Cool Manager (no script string) |
+| あなたとの勝敗 strips | 12 pairs | 64x32+32x32 8bpp at 0xAE9BE4..0xAEF480 = name card region x16..111 y120..151 (a 6th row for a friend's card): done (tools/gfx/anata.py) "W/L vs. You" in the card label style, background from the EN card. Not seen at runtime (needs a traded friend card) |
 | Board day counter 日目 | 1 | raw OBJ 32x16 0xE3D168 bank 10 (digit sprite 8x16 0xE3CF04 at +8): boxed "DAY" right of the digit (done, specs/hud.json; "1 DAY": the digit sprite sits left, no room for "DAY 1") |
 | Board 終了 stamp | 1 | raw OBJ 16x16 0xE73718 bank 9: "END" (done, specs/hud.json) |
 | Status words above characters (よびこみ 販売 整とん 会員 にせ.. ガード) | 12 words | 4bpp MFM 0xD81758 (8x16, 48 glyphs, codes 0x30..0x5F, 4 glyphs = one 32x16 word; tools/gfx/font4.py, gfx/en/font4/D81758.png): Touting, Selling, Tidying, Members, FAKE + word, Guard (done, specs/hudwords.json). Only the HUD draws this font (poison test: k8/k10/k12 do not draw these labels) |
 | Big banner glyphs あと N 万円 / 人 / 日 / 破産まで / サドンデス / 勝敗 | 28 glyphs | MBM 0xD7CBC4 448x32 (16x32 cells: 0-9, あ と 円 人 日 万 億 破 産 ま で サ ド ン デ ス 勝 敗). todo: English needs the composing code (glossary writes 300万円 as 3,000,000 yen: a glyph swap cannot add the zeros) |
 | Small UI (キャラ単位で選ぶ, 選曲と再生, 効果音/セリフ/終了, セーブ中) | 4 | done: Choose by Character, Choose & Play Songs, SFX / Voices / Exit (BGM kept), Saving (specs/smallui.json) |
-| Fukuwarai part labels (ひだりめ ..) | ? | runtime: unlock.py party (todo) |
+| Fukuwarai part labels (ひだりめ ..) | 6 | = the phrase cells above (done) |
+| Fukuwarai save-slot list (01 ———点 / ———店長) | ? | runtime after "Save?" (unlock.py party + taps): 点 / 店長 look like font text (ui 182 "店長"): engine handoff, not checked as art |
 | Broccoli logo 0x1197A8, 0xADBA94 | 2 | company logo: kept |
 Not yet done: a full visual sweep of the other ~800 MBMs (contact sheets in work/gfx/sheets/all/).
 

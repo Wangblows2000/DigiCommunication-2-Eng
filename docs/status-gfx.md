@@ -57,18 +57,25 @@ Proof (JA ROM): work/gfx/proof/unlock_routes_ja.png.
 - Engine handoff (strings, not art; docs/re/graphics.md): shop HUD "人" 0x1458CC, "%d人の",
   "ゲーマーズ<name>店", stage condition text, "よび+%d".. 0x143370.
 
+## Session 5 (2026-12-19)
+- Stage tiles 132 frames (tools/gfx/stagetiles.py; frame offset was off by 8 in the old note):
+  BGG n, SHOP/ST. n, BEACH/HUT n, PIYOKO/n, DEJIKO/n, F stages; proof stage_tiles_en.png.
+- Fukuwarai phrase cells 51 (tools/gfx/phrases.py): Save?, Play Again?, Pick a Character, nyo,
+  Hurry Up and Pick, nyo, part labels; proof fukuwarai_en.png (cold boot, unlock.py party + taps).
+- Titles list 0xB452A4 (tools/gfx/titles.py), あなたとの勝敗 strips 12 pairs (tools/gfx/anata.py,
+  "W/L vs. You", strip = name card x16..111 y120..151). Neither seen at runtime yet.
+- Logo 打 check: ribbon clean; floating ョー fragments inside the "2" removed (specs/logo.json).
+- tools/gfx/sweep.py: contact sheets of every MBM without an EN redraw (798: 439 small, 116 mid,
+  243 large) -> work/gfx/sheets/sweep/ + list.txt. build.py rc 0 (sha1 fdd9a89e..).
+
 ## Next (in order)
-1. Big banner glyph sheet 0xD7CBC4 (あと300万円 / あと300人 / 破産まで / サドンデス): needs the
-   composing code found (gbadbg bp on the glyph blit) so "3,000,000 yen to go" can be drawn;
-   a glyph swap cannot write out 万.
-2. Stage tiles 0xF6FCB0 (43 stages x 4 frames, docs/re/graphics.md): read each name zoomed
-   (ブラゲマ n, 商店街 n = Shopping Street n, ..), redraw all frames (tiny caps fits 26 px).
-3. Fukuwarai labels (unlock.py party; find with qa/oam.py + qa/objsrc.py).
-4. Titles list 0xB452A4 (96x320), あなたとの/勝敗 fragments 0xAE9BE4..0xAEF480 (24), 16x16 phrase
-   cells 0xFD114..0xFEA44 (52).
-5. Proof shots still missing: friend battle 0xACA74C, how-to, Victory/Defeat, result, caption,
-   collection, minigame menu (unlock.py friends/mini/puchi/party/coll).
-6. Static sweep of remaining MBMs (work/gfx/sheets/all); logo 打 fragment zoom check.
+1. Sweep: read every work/gfx/sheets/sweep/sweep_*.png (list.txt names the images); add each
+   Japanese-bearing image to docs/re/graphics.md as done or kept-with-reason. Not started.
+2. Big banner glyph sheet 0xD7CBC4: wait for docs/re/graphics-banner.md (engine agent), else last.
+3. Proof shots still missing: friend battle 0xACA74C, how-to, Victory/Defeat, result, caption,
+   collection, minigame menu (unlock.py friends/mini/puchi/party/coll); titles list and W/L strip
+   at runtime (find the screens).
+4. Fukuwarai save-slot list 点/店長: check art vs font (qa/oam.py at that screen).
 Tile budget: tilemapped images may not grow their tile count; run tools/gfx/tilebudget.py NAME
 after every edit (insert.py fails loudly otherwise). Copy whole 8x8 cells for background repair so
 tiles dedupe (see specs/stagesel.json).
