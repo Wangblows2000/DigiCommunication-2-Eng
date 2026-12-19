@@ -1,0 +1,21 @@
+[
+ {"name": "D81758", "dir": "font4", "ops": [
+  {"op": "fill", "rect": [0, 0, 383, 15], "i": 0},
+  {"op": "text", "text": "Touting", "font": "h5x10", "sp": 0, "rect": [0, 0, 31, 15], "i": 15, "o": 5, "o8": true},
+  {"op": "text", "text": "Selling", "font": "h5x10", "sp": 0, "rect": [32, 0, 63, 15], "i": 15, "o": 5, "o8": true},
+  {"op": "text", "text": "Tidying", "font": "h5x10", "sp": 0, "rect": [64, 0, 95, 15], "i": 15, "o": 5, "o8": true},
+  {"op": "text", "text": "Members", "font": "h5x10", "sp": 0, "rect": [96, 0, 127, 15], "i": 15, "o": 5, "o8": true},
+  {"op": "text", "text": "FAKE", "font": "tiny", "rect": [128, 0, 159, 6], "i": 15, "o": 5, "o8": true},
+  {"op": "text", "text": "Touting", "font": "h4x8", "rect": [128, 6, 159, 15], "i": 15, "o": 5, "o8": true},
+  {"op": "text", "text": "FAKE", "font": "tiny", "rect": [160, 0, 191, 6], "i": 15, "o": 5, "o8": true},
+  {"op": "text", "text": "Selling", "font": "h4x8", "rect": [160, 6, 191, 15], "i": 15, "o": 5, "o8": true},
+  {"op": "text", "text": "FAKE", "font": "tiny", "rect": [192, 0, 223, 6], "i": 15, "o": 5, "o8": true},
+  {"op": "text", "text": "Members", "font": "h4x8", "rect": [192, 6, 223, 15], "i": 15, "o": 5, "o8": true},
+  {"op": "text", "text": "Guard", "font": "h5x10", "sp": 0, "rect": [224, 0, 255, 15], "i": 15, "o": 5, "o8": true},
+  {"op": "text", "text": "FAKE", "font": "tiny", "rect": [288, 0, 319, 6], "i": 15, "o": 5, "o8": true},
+  {"op": "text", "text": "Touting", "font": "h4x8", "rect": [288, 6, 319, 15], "i": 15, "o": 5, "o8": true},
+  {"op": "text", "text": "FAKE", "font": "tiny", "rect": [320, 0, 351, 6], "i": 15, "o": 5, "o8": true},
+  {"op": "text", "text": "Selling", "font": "h4x8", "rect": [320, 6, 351, 15], "i": 15, "o": 5, "o8": true},
+  {"op": "text", "text": "FAKE", "font": "tiny", "rect": [352, 0, 383, 6], "i": 15, "o": 5, "o8": true},
+  {"op": "text", "text": "Members", "font": "h4x8", "rect": [352, 6, 383, 15], "i": 15, "o": 5, "o8": true}]}
+]

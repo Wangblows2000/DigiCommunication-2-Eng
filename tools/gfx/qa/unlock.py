@@ -2,7 +2,7 @@
 """Debug unlock: reach later screens from a cold boot (no save needed) with RAM flag writes.
 
   python3 tools/gfx/qa/unlock.py DEST [--rom ROM] [--out DIR] [--then FILE] [--print]
-DEST: title menu game stage coll card mini puchi party friends shop
+DEST: title menu game stage coll card mini puchi party friends shop board
 Runs tools/gbarun/gbarun on ROM (default build/nyo_en.gba) from a cold boot with an empty save
 in DIR (default work/gfx/unlock/run), writes DIR/DEST.st and DIR/DEST.png. --then appends a gbarun
 script (taps, shots) after the route. --print only prints the script.
@@ -55,14 +55,29 @@ ROUTES = {
     "mini": MENU + D + D + "tap A 150\n" + D + D + "tap A 150\n",
     "puchi": MENU + D + D + "tap A 150\n" + D + D + "tap A 150\ntap A 150\n",
     "party": MENU + D + D + "tap A 150\n" + D + D + "tap A 150\n" + D + "tap A 150\n",
-    # New Game -> opening -> first shop day (choices: LEFT = はい); ends in the shop with the HUD
-    "shop": MENU + "tap A 120\n" + "hold UP 8\nwait 40\ntap A 200\nmash A 60 40\nhold LEFT 8\nwait 30\n"
-            "tap A 60\nmash A 40 40\n",
+    # New Game -> opening -> first shop day. A taps (40 frames apart) through the opening; the
+    # count differs per build because English lines take more pages (TAPS below).
+    "shop": MENU + "tap A 120\n" + "hold UP 8\nwait 40\ntap A 200\n",
+    "board": MENU + "tap A 120\n" + "hold UP 8\nwait 40\ntap A 200\n",
 }
+# Opening A taps: (Japanese ROM, English build). shop = shop floor with name/money HUD;
+# board = day-1 card board (1日目 HUD, status labels, card bar). Re-measure if the opening text
+# changes (2026-12-19: the "blank shop" on the EN build was this count landing on a fade).
+TAPS = {"shop": (101, 108), "board": (112, 120)}
 
 
-def script(dest, then=""):
-    return BOOT + UNLOCK + ROUTES[dest] + then
+def is_ja(rom):
+    """Japanese script = opening text unchanged: compare the ROM's script area (0xD00000..) with
+    the original's, so poisoned/test copies of either build get the right tap count."""
+    ja = next((ROOT / "rom").glob("*.gba")).read_bytes()[0xD00000:0xD80000]
+    return Path(rom).read_bytes()[0xD00000:0xD80000] == ja
+
+
+def script(dest, then="", rom=""):
+    s = BOOT + UNLOCK + ROUTES[dest]
+    if dest in TAPS:
+        s += f"mash A {TAPS[dest][0 if is_ja(rom) else 1]} 40\nwait 60\n"
+    return s + then
 
 
 def main():
@@ -74,7 +89,7 @@ def main():
     ap.add_argument("--print", action="store_true")
     a = ap.parse_args()
     then = Path(a.then).read_text() if a.then else ""
-    s = script(a.dest, then)
+    s = script(a.dest, then, a.rom)
     out = Path(a.out)
     s += f"shot {a.dest}.png\nsave {a.dest}.st\n"
     if a.print:

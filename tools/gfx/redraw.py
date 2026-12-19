@@ -388,8 +388,9 @@ def save(name, px, pal, d=None):
 
 def dirs(spec):
     """Spec "dir": "obj" -> raw OBJ sprites (work/gfx/ja/obj -> gfx/en/obj); default MBM."""
-    if spec.get('dir') == 'obj':
-        return os.path.join(ROOT, 'work', 'gfx', 'ja', 'obj'), os.path.join(ROOT, 'gfx', 'en', 'obj')
+    if spec.get('dir') in ('obj', 'font4'):  # font4: 4bpp MFM glyph strips (tools/gfx/font4.py)
+        d = spec['dir']
+        return os.path.join(ROOT, 'work', 'gfx', 'ja', d), os.path.join(ROOT, 'gfx', 'en', d)
     return JA, EN
 
 

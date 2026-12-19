@@ -43,16 +43,32 @@ Proof (JA ROM): work/gfx/proof/unlock_routes_ja.png.
   name_entry_en.png, board_cards_en.png, menus_en.png (menu, Collection>Profile cards, stage
   select, board).
 
+## Session 4 (2026-12-19)
+- `shop` blank frame: NOT a build bug. Route timing: English opening has more pages, the JA tap
+  count landed on a fade. unlock.py now has per-build tap counts (`shop`, new `board` = day-1 card
+  board with HUD); EN and JA compared shot by shot, same scenes in the same order.
+- Done (cold-boot proof work/gfx/proof/board_hud_en.png, hud_status_label_en.png,
+  stage_select_en.png, saving_en.png; build.py rc 0): board day counter "1 DAY" + 終了 "END"
+  (specs/hud.json), status words above characters (4bpp HUD font 0xD81758, tools/gfx/font4.py,
+  specs/hudwords.json: Touting/Selling/Tidying/Members/FAKE x/Guard), Bやめる/削除/並べ方 =
+  Quit/Delete/Sort (specs/viewerbuttons.json), small UI 4/4 incl. セーブ中 "Saving"
+  (specs/smallui.json). No text-font (MFM) slot touched.
+- New tools: qa/oam.py, qa/objsrc.py, qa/poison.py, font4.py; redraw.py "dir": "font4".
+- Engine handoff (strings, not art; docs/re/graphics.md): shop HUD "人" 0x1458CC, "%d人の",
+  "ゲーマーズ<name>店", stage condition text, "よび+%d".. 0x143370.
+
 ## Next (in order)
-1. Stage select tiles still Japanese: "商店街1..5" stage buttons, "Bやめる" button (unlock.py stage).
-   HUD "1日目" (k12 MFM 0xDA8DD4 日/目 slots, k10 0xD83730; ref/KOR_STATUS.md 2026-08-30), status
-   labels よび/整と/販売/会員 (k8 MFM 0xDD6808), 万円/人 (0xD7CBC4 minigame glyph sheet). Fukuwarai
-   labels (ひだりめ.., unlock.py party). Viewer buttons 0xF5FB80/0xF5FE8C/0xF5FF90 (32x16).
-2. Shots via unlock.py still missing: friend battle 0xACA74C (friends), how-to screens + Victory/
-   Defeat + result (mini/puchi/party), caption, HUD.
-3. Titles list 0xB452A4 (96x320), small UI 0xA27F0 0xA29C8 0xA2C18 0xAB9718, あなたとの/勝敗
-   fragments 0xAE9BE4..0xAEF480 (24), 16x16 phrase cells 0xFD114..0xFEA44 (52).
-5. Static sweep of remaining MBMs (work/gfx/sheets/all) for Japanese not in the 111 list.
+1. Big banner glyph sheet 0xD7CBC4 (あと300万円 / あと300人 / 破産まで / サドンデス): needs the
+   composing code found (gbadbg bp on the glyph blit) so "3,000,000 yen to go" can be drawn;
+   a glyph swap cannot write out 万.
+2. Stage tiles 0xF6FCB0 (43 stages x 4 frames, docs/re/graphics.md): read each name zoomed
+   (ブラゲマ n, 商店街 n = Shopping Street n, ..), redraw all frames (tiny caps fits 26 px).
+3. Fukuwarai labels (unlock.py party; find with qa/oam.py + qa/objsrc.py).
+4. Titles list 0xB452A4 (96x320), あなたとの/勝敗 fragments 0xAE9BE4..0xAEF480 (24), 16x16 phrase
+   cells 0xFD114..0xFEA44 (52).
+5. Proof shots still missing: friend battle 0xACA74C, how-to, Victory/Defeat, result, caption,
+   collection, minigame menu (unlock.py friends/mini/puchi/party/coll).
+6. Static sweep of remaining MBMs (work/gfx/sheets/all); logo 打 fragment zoom check.
 Tile budget: tilemapped images may not grow their tile count; run tools/gfx/tilebudget.py NAME
 after every edit (insert.py fails loudly otherwise). Copy whole 8x8 cells for background repair so
 tiles dedupe (see specs/stagesel.json).

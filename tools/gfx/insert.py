@@ -149,7 +149,9 @@ def apply(rom):
         insert_mbm(rom, p, alloc, log, shared)
     for p in sorted(glob.glob(os.path.join(ROOT, 'gfx', 'en', 'obj', '*.png'))):
         insert_obj(rom, p, log)
-    moved = sum(1 for l in log if 'moved' in l)
+    import font4
+    log += font4.apply(rom)
+    moved =sum(1 for l in log if 'moved' in l)
     log.append('gfx: %d items, %d relocated, region used to 0x%X' % (len(log), moved, alloc.p))
     return log
 

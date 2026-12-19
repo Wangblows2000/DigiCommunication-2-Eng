@@ -51,10 +51,31 @@
 | Title START bell (スタート) | 1 | raw OBJ 64x64 0xFA686C, bank 15 (done) |
 | Card labels (banner/name/cost) + すすむ | 39+1 | raw OBJ 32x32, bank 15 (done, tools/gfx/cards.py) |
 | Name-entry / choice buttons | 6 | raw OBJ 32x16 0xE385A4.. stride 0x104 + 0xE393DC, bank 14 (done) |
-| Stage select stage buttons (商店街n), Bやめる | ? | runtime: unlock.py stage (todo) |
+| Stage select やめる / viewer 削除 並べ方 buttons | 3 | raw OBJ 32x16 0xF5FB80 0xF5FE8C 0xF5FF90, bank 11, work/gfx/pal/stage.pal: Quit / Delete / Sort (done, specs/viewerbuttons.json) |
+| Stage select stage tiles (PKO n, ブラゲマ n, 商店街 n, .. EX n) | 43 x 4 frames | raw OBJ 32x32 0xF6FCB0.., stride 0x204 (u32 8 + 0x200), 172 frames, bank 10; frame 4k = stage k (k 0 blank, 1-5 PKO, 6-10, 11-15 商店街, .. 39-42 EX). Lettering rows 2..15. todo: read each name, redraw all 4 frames |
+| Board day counter 日目 | 1 | raw OBJ 32x16 0xE3D168 bank 10 (digit sprite 8x16 0xE3CF04 at +8): boxed "DAY" right of the digit (done, specs/hud.json; "1 DAY": the digit sprite sits left, no room for "DAY 1") |
+| Board 終了 stamp | 1 | raw OBJ 16x16 0xE73718 bank 9: "END" (done, specs/hud.json) |
+| Status words above characters (よびこみ 販売 整とん 会員 にせ.. ガード) | 12 words | 4bpp MFM 0xD81758 (8x16, 48 glyphs, codes 0x30..0x5F, 4 glyphs = one 32x16 word; tools/gfx/font4.py, gfx/en/font4/D81758.png): Touting, Selling, Tidying, Members, FAKE + word, Guard (done, specs/hudwords.json). Only the HUD draws this font (poison test: k8/k10/k12 do not draw these labels) |
+| Big banner glyphs あと N 万円 / 人 / 日 / 破産まで / サドンデス / 勝敗 | 28 glyphs | MBM 0xD7CBC4 448x32 (16x32 cells: 0-9, あ と 円 人 日 万 億 破 産 ま で サ ド ン デ ス 勝 敗). todo: English needs the composing code (glossary writes 300万円 as 3,000,000 yen: a glyph swap cannot add the zeros) |
+| Small UI (キャラ単位で選ぶ, 選曲と再生, 効果音/セリフ/終了, セーブ中) | 4 | done: Choose by Character, Choose & Play Songs, SFX / Voices / Exit (BGM kept), Saving (specs/smallui.json) |
 | Fukuwarai part labels (ひだりめ ..) | ? | runtime: unlock.py party (todo) |
 | Broccoli logo 0x1197A8, 0xADBA94 | 2 | company logo: kept |
 Not yet done: a full visual sweep of the other ~800 MBMs (contact sheets in work/gfx/sheets/all/).
+
+## Japanese drawn by text fonts on the board (engine handoff, not graphics)
+Poison tests (tools/gfx/qa/poison.py) show these come from strings, not art: shop HUD "0人"
+(string "人" at 0x1458CC, k10/k12), "%d人の" 0x145868, shop name "ゲーマーズ<name>店",
+stage-select condition text ("勝利条件：300万円かせぐ"). Strings "よび+%d" "整と+%d" "販売+%d"
+"会員+%d" at 0x143370.. (8-byte slots) are not in text/ja/ui.json either. No MFM glyph slot was
+changed by graphics: the only font patched is the HUD-only 4bpp 0xD81758.
+
+## Board / shop QA tools
+- unlock.py `shop` / `board`: opening A-tap count per build (TAPS; Japanese script detected by
+  comparing 0xD00000..0xD80000 with rom/). The EN "blank shop" frame (2026-12-19) was not a build
+  bug: the JA route's 101 taps land on the opening's star-background fade in EN (English lines
+  take more pages); EN needs 108. Same scenes, same order (compared shot by shot).
+- tools/gfx/qa/oam.py STATE ROM --box: sprites in a screen area, raw ROM source, --png.
+- tools/gfx/qa/objsrc.py STATE ROM N: a sprite's tiles in raw ROM or inside any MCM.
 
 ## Save mirror / unlock
 EEPROM 8 KiB (8-byte blocks byte-reversed in .sav). EWRAM mirror: object [0x030011A4]=0x02002180,
