@@ -1,0 +1,1730 @@
+[
+ {
+  "name": "0b0fa58_240x160",
+  "ops": [
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     16,
+     119,
+     39
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Name",
+    "font": "k12",
+    "rect": [
+     16,
+     21,
+     150,
+     35
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 5,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     40,
+     119,
+     63
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Shop",
+    "font": "k12",
+    "rect": [
+     16,
+     42,
+     150,
+     56
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 5,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     56,
+     119,
+     87
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Best Shop Points",
+    "font": "k12",
+    "rect": [
+     16,
+     64,
+     150,
+     78
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 5,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     80,
+     119,
+     103
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Title",
+    "font": "k12",
+    "rect": [
+     16,
+     85,
+     150,
+     99
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 5,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     104,
+     119,
+     127
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Total W/L",
+    "font": "k12",
+    "rect": [
+     16,
+     107,
+     150,
+     121
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 5,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   }
+  ],
+  "_colors": [
+   63,
+   5
+  ]
+ },
+ {
+  "name": "0b12550_240x160",
+  "ops": [
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     16,
+     119,
+     39
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Name",
+    "font": "k12",
+    "rect": [
+     16,
+     21,
+     150,
+     35
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 9,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     40,
+     119,
+     63
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Shop",
+    "font": "k12",
+    "rect": [
+     16,
+     42,
+     150,
+     56
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 9,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     56,
+     119,
+     87
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Best Shop Points",
+    "font": "k12",
+    "rect": [
+     16,
+     64,
+     150,
+     78
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 9,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     80,
+     119,
+     103
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Title",
+    "font": "k12",
+    "rect": [
+     16,
+     85,
+     150,
+     99
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 9,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     104,
+     119,
+     127
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Total W/L",
+    "font": "k12",
+    "rect": [
+     16,
+     107,
+     150,
+     121
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 9,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   }
+  ],
+  "_colors": [
+   63,
+   9
+  ]
+ },
+ {
+  "name": "0b14bc4_240x160",
+  "ops": [
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     16,
+     119,
+     39
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Name",
+    "font": "k12",
+    "rect": [
+     16,
+     21,
+     150,
+     35
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 6,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     40,
+     119,
+     63
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Shop",
+    "font": "k12",
+    "rect": [
+     16,
+     42,
+     150,
+     56
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 6,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     56,
+     119,
+     87
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Best Shop Points",
+    "font": "k12",
+    "rect": [
+     16,
+     64,
+     150,
+     78
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 6,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     80,
+     119,
+     103
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Title",
+    "font": "k12",
+    "rect": [
+     16,
+     85,
+     150,
+     99
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 6,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     104,
+     119,
+     127
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Total W/L",
+    "font": "k12",
+    "rect": [
+     16,
+     107,
+     150,
+     121
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 6,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   }
+  ],
+  "_colors": [
+   63,
+   6
+  ]
+ },
+ {
+  "name": "0b1815c_240x160",
+  "ops": [
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     16,
+     119,
+     39
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Name",
+    "font": "k12",
+    "rect": [
+     16,
+     21,
+     150,
+     35
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 1,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     40,
+     119,
+     63
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Shop",
+    "font": "k12",
+    "rect": [
+     16,
+     42,
+     150,
+     56
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 1,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     56,
+     119,
+     87
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Best Shop Points",
+    "font": "k12",
+    "rect": [
+     16,
+     64,
+     150,
+     78
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 1,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     80,
+     119,
+     103
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Title",
+    "font": "k12",
+    "rect": [
+     16,
+     85,
+     150,
+     99
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 1,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     104,
+     119,
+     127
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Total W/L",
+    "font": "k12",
+    "rect": [
+     16,
+     107,
+     150,
+     121
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 1,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   }
+  ],
+  "_colors": [
+   63,
+   1
+  ]
+ },
+ {
+  "name": "0b1ae5c_240x160",
+  "ops": [
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     16,
+     119,
+     39
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Name",
+    "font": "k12",
+    "rect": [
+     16,
+     21,
+     150,
+     35
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 5,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     40,
+     119,
+     63
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Shop",
+    "font": "k12",
+    "rect": [
+     16,
+     42,
+     150,
+     56
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 5,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     56,
+     119,
+     87
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Best Shop Points",
+    "font": "k12",
+    "rect": [
+     16,
+     64,
+     150,
+     78
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 5,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     80,
+     119,
+     103
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Title",
+    "font": "k12",
+    "rect": [
+     16,
+     85,
+     150,
+     99
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 5,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     104,
+     119,
+     127
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Total W/L",
+    "font": "k12",
+    "rect": [
+     16,
+     107,
+     150,
+     121
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 5,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   }
+  ],
+  "_colors": [
+   63,
+   5
+  ]
+ },
+ {
+  "name": "0b1e6f8_240x160",
+  "ops": [
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     16,
+     119,
+     39
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Name",
+    "font": "k12",
+    "rect": [
+     16,
+     21,
+     150,
+     35
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 9,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     40,
+     119,
+     63
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Shop",
+    "font": "k12",
+    "rect": [
+     16,
+     42,
+     150,
+     56
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 9,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     56,
+     119,
+     87
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Best Shop Points",
+    "font": "k12",
+    "rect": [
+     16,
+     64,
+     150,
+     78
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 9,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     80,
+     119,
+     103
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Title",
+    "font": "k12",
+    "rect": [
+     16,
+     85,
+     150,
+     99
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 9,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     104,
+     119,
+     127
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Total W/L",
+    "font": "k12",
+    "rect": [
+     16,
+     107,
+     150,
+     121
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 9,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   }
+  ],
+  "_colors": [
+   63,
+   9
+  ]
+ },
+ {
+  "name": "0b215d4_240x160",
+  "ops": [
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     16,
+     119,
+     39
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Name",
+    "font": "k12",
+    "rect": [
+     16,
+     21,
+     150,
+     35
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 11,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     40,
+     119,
+     63
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Shop",
+    "font": "k12",
+    "rect": [
+     16,
+     42,
+     150,
+     56
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 11,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     56,
+     119,
+     87
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Best Shop Points",
+    "font": "k12",
+    "rect": [
+     16,
+     64,
+     150,
+     78
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 11,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     80,
+     119,
+     103
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Title",
+    "font": "k12",
+    "rect": [
+     16,
+     85,
+     150,
+     99
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 11,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     104,
+     119,
+     127
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Total W/L",
+    "font": "k12",
+    "rect": [
+     16,
+     107,
+     150,
+     121
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 11,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   }
+  ],
+  "_colors": [
+   63,
+   11
+  ]
+ },
+ {
+  "name": "0b25338_240x160",
+  "ops": [
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     16,
+     119,
+     39
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Name",
+    "font": "k12",
+    "rect": [
+     16,
+     21,
+     150,
+     35
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 14,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     40,
+     119,
+     63
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Shop",
+    "font": "k12",
+    "rect": [
+     16,
+     42,
+     150,
+     56
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 14,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     56,
+     119,
+     87
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Best Shop Points",
+    "font": "k12",
+    "rect": [
+     16,
+     64,
+     150,
+     78
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 14,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     80,
+     119,
+     103
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Title",
+    "font": "k12",
+    "rect": [
+     16,
+     85,
+     150,
+     99
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 14,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     104,
+     119,
+     127
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Total W/L",
+    "font": "k12",
+    "rect": [
+     16,
+     107,
+     150,
+     121
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 14,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   }
+  ],
+  "_colors": [
+   63,
+   14
+  ]
+ },
+ {
+  "name": "0b274d8_240x160",
+  "ops": [
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     16,
+     119,
+     39
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Name",
+    "font": "k12",
+    "rect": [
+     16,
+     21,
+     150,
+     35
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 13,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     40,
+     119,
+     63
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Shop",
+    "font": "k12",
+    "rect": [
+     16,
+     42,
+     150,
+     56
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 13,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     56,
+     119,
+     87
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Best Shop Points",
+    "font": "k12",
+    "rect": [
+     16,
+     64,
+     150,
+     78
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 13,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     80,
+     119,
+     103
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Title",
+    "font": "k12",
+    "rect": [
+     16,
+     85,
+     150,
+     99
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 13,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     104,
+     119,
+     127
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Total W/L",
+    "font": "k12",
+    "rect": [
+     16,
+     107,
+     150,
+     121
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 13,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   }
+  ],
+  "_colors": [
+   63,
+   13
+  ]
+ },
+ {
+  "name": "0b2be2c_240x160",
+  "ops": [
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     16,
+     119,
+     39
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Name",
+    "font": "k12",
+    "rect": [
+     16,
+     21,
+     150,
+     35
+    ],
+    "align": "l",
+    "i": 57,
+    "o": 11,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     40,
+     119,
+     63
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Shop",
+    "font": "k12",
+    "rect": [
+     16,
+     42,
+     150,
+     56
+    ],
+    "align": "l",
+    "i": 57,
+    "o": 11,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     56,
+     119,
+     87
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Best Shop Points",
+    "font": "k12",
+    "rect": [
+     16,
+     64,
+     150,
+     78
+    ],
+    "align": "l",
+    "i": 57,
+    "o": 11,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     80,
+     119,
+     103
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Title",
+    "font": "k12",
+    "rect": [
+     16,
+     85,
+     150,
+     99
+    ],
+    "align": "l",
+    "i": 57,
+    "o": 11,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     104,
+     119,
+     127
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Total W/L",
+    "font": "k12",
+    "rect": [
+     16,
+     107,
+     150,
+     121
+    ],
+    "align": "l",
+    "i": 57,
+    "o": 11,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   }
+  ],
+  "_colors": [
+   57,
+   11
+  ]
+ },
+ {
+  "name": "0b2fbb8_240x160",
+  "ops": [
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     16,
+     119,
+     39
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Name",
+    "font": "k12",
+    "rect": [
+     16,
+     21,
+     150,
+     35
+    ],
+    "align": "l",
+    "i": 57,
+    "o": 14,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     40,
+     119,
+     63
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Shop",
+    "font": "k12",
+    "rect": [
+     16,
+     42,
+     150,
+     56
+    ],
+    "align": "l",
+    "i": 57,
+    "o": 14,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     56,
+     119,
+     87
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Best Shop Points",
+    "font": "k12",
+    "rect": [
+     16,
+     64,
+     150,
+     78
+    ],
+    "align": "l",
+    "i": 57,
+    "o": 14,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     80,
+     119,
+     103
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Title",
+    "font": "k12",
+    "rect": [
+     16,
+     85,
+     150,
+     99
+    ],
+    "align": "l",
+    "i": 57,
+    "o": 14,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     104,
+     119,
+     127
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Total W/L",
+    "font": "k12",
+    "rect": [
+     16,
+     107,
+     150,
+     121
+    ],
+    "align": "l",
+    "i": 57,
+    "o": 14,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   }
+  ],
+  "_colors": [
+   57,
+   14
+  ]
+ },
+ {
+  "name": "0b32c64_240x160",
+  "ops": [
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     16,
+     119,
+     39
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Name",
+    "font": "k12",
+    "rect": [
+     16,
+     21,
+     150,
+     35
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 10,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     40,
+     119,
+     63
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Shop",
+    "font": "k12",
+    "rect": [
+     16,
+     42,
+     150,
+     56
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 10,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     56,
+     119,
+     87
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Best Shop Points",
+    "font": "k12",
+    "rect": [
+     16,
+     64,
+     150,
+     78
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 10,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     80,
+     119,
+     103
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Title",
+    "font": "k12",
+    "rect": [
+     16,
+     85,
+     150,
+     99
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 10,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   },
+   {
+    "op": "pfill",
+    "rect": [
+     16,
+     104,
+     119,
+     127
+    ],
+    "period": 48
+   },
+   {
+    "op": "text",
+    "text": "Total W/L",
+    "font": "k12",
+    "rect": [
+     16,
+     107,
+     150,
+     121
+    ],
+    "align": "l",
+    "i": 63,
+    "o": 10,
+    "o8": true,
+    "sp": 1,
+    "bold": 1
+   }
+  ],
+  "_colors": [
+   63,
+   10
+  ]
+ }
+]

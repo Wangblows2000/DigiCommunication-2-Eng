@@ -266,6 +266,16 @@ def apply(spec):
                     if hit:
                         px[y][x] = hit[0]
                         break
+        elif k == 'pfill':
+            # each pixel <- original pixel of the same row, k periods to the right, outside the rect
+            x0, y0, x1, y1 = R(o['rect'], px)
+            P = o['period']
+            for y in range(y0, y1 + 1):
+                for x in range(x0, x1 + 1):
+                    xs = x
+                    while xs <= x1:
+                        xs += P
+                    px[y][x] = orig[y][xs]
         elif k == 'tilefill':
             # periodic background: rect filled from the original by period [pw,ph] anchored at sample [sx,sy]
             x0, y0, x1, y1 = R(o['rect'], px)
