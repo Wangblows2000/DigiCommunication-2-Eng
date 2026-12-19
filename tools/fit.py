@@ -36,10 +36,18 @@ CELL = 6  # px per box-width unit (boxes.json widths are in 6 px cells)
 VWF = True  # half-width ASCII uses the variable-width font (tools/vwf.py)
 
 
+FONT = "h6x12"  # font of the box being fitted; fit() sets it from the context's "font"
+
+
 def char_w(ch: str) -> int:
     """Pixel advance of one character."""
     if ch == "\n":
         return 0
+    if FONT == "h5x10":  # detail window: 5x10 (VWF) / 10x10 fonts, no letter spacing
+        if ord(ch) < 0x80:
+            import vwf
+            return vwf.widths5().get(ord(ch), 5) if VWF else 5
+        return 10
     if ord(ch) < 0x80:
         if VWF:
             import vwf
@@ -153,16 +161,38 @@ class Boxes:
 
 def fit(mid: str, en: str, boxes: Boxes) -> tuple[str, list[str]]:
     """Return (wrapped text, warnings)."""
+    global FONT
     g = boxes.geometry(mid)
-    px = g["width"] * CELL  # engine wraps when x + glyph > box px (0x08070FC8)
-    lines = wrap(normalize(en), px)
-    if g.get("hard") and len(lines) > g["lines"] and re.match(r"\[[^\]\n]*\]\n", normalize(en)):
-        # a window that cannot page: run the "[Jamming]" header into the text to save a line
-        lines = wrap(re.sub(r"\]\n", "] ", normalize(en), count=1), px)
-    warn = []
-    for ln in lines:
-        if not TOKEN_RE.search(ln) and text_w(ln) > px:
-            warn.append(f"line over {px}px: {ln!r}")
+    px = g.get("px", g["width"] * CELL)  # engine wraps when x + glyph > box px (0x08070FC8)
+    FONT = g.get("font", "h6x12")
+    try:
+        lines = wrap(normalize(en), px)
+        if g.get("hard") and not g.get("pages") and len(lines) > g["lines"] and re.match(r"\[[^\]\n]*\]\n", normalize(en)):
+            # a window that cannot page: run the "[Jamming]" header into the text to save a line
+            lines = wrap(re.sub(r"\]\n", "] ", normalize(en), count=1), px)
+        warn = []
+        for ln in lines:
+            if not TOKEN_RE.search(ln) and text_w(ln) > px:
+                warn.append(f"line over {px}px: {ln!r}")
+    finally:
+        FONT = "h6x12"
+    if g.get("pages"):
+        # window that cannot scroll but pages on 0x0C (tools/pager.py). The last line of a page
+        # shares the row with the "<-1/2->" indicator (drawn whenever the window has 2+ pages,
+        # also for a card's own second page), so it is kept to last_px.
+        # One page if it fits that way; else balanced pages of at most n-1 full lines.
+        n, last_px = g["lines"], g.get("last_px", px)
+        FONT = g.get("font", "h6x12")
+        try:
+            fits = len(lines) < n or (len(lines) == n and text_w(lines[-1]) <= last_px)
+        finally:
+            FONT = "h6x12"
+        if fits:
+            return "\n".join(lines), warn
+        npg = -(-len(lines) // (n - 1))
+        k = -(-len(lines) // npg)
+        pages = [lines[i:i + k] for i in range(0, len(lines), k)]
+        return "\f".join("\n".join(p) for p in pages), warn
     return "\n".join(lines), warn
 
 
@@ -202,22 +232,13 @@ def main():
     for mid, s in sorted(en.items()):
         txt, warn = fit(mid, s, boxes)
         g = boxes.geometry(mid)
-        n = txt.count("\n") + 1
+        n = max(p.count("\n") + 1 for p in txt.split("\f"))  # lines on the fullest page
         if n > g.get("lines", 99) and g.get("hard"):
             bad += 1  # window cannot page: extra lines corrupt the screen
             if a.report:
                 print(f"HARD {mid} [{boxes.context(mid)}] {n} lines > {g['lines']} (no paging)")
         elif n > g.get("lines", 99):
             pages += 1
-        if g.get("max_bytes"):
-            try:
-                nb = len(encode(txt))
-            except FitError:
-                nb = 0
-            if nb > g["max_bytes"]:
-                bad += 1  # the window copies the text into a fixed buffer: overflow corrupts VRAM
-                if a.report:
-                    print(f"BYTES {mid} [{boxes.context(mid)}] {nb} bytes > {g['max_bytes']}")
             if a.report:
                 print(f"PAGES {mid} [{boxes.context(mid)}] {n} lines > {g['lines']}/page")
         for w in warn:

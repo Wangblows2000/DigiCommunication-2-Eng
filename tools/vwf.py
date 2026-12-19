@@ -99,34 +99,85 @@ def thumb(*hw: int) -> bytes:
     return struct.pack(f"<{len(hw)}H", *hw)
 
 
-def hook_code(table_addr: int) -> bytes:
+def hook_code(table_addr: int, table5_addr: int) -> bytes:
     # r0 = out (u16 w, u16 h), r1 = font object ([r1+8] = MFM header), r2 = code
+    # h6x12 -> table, h5x10 -> table5 (advance = ink width + 1 px gap; the detail window's
+    # draw loop 0x08051914 adds the text object's spacing [obj+0x18], which is 0 there)
     c = thumb(
-        0xB510,  # push {r4, lr}
-        0x688B,  # ldr r3, [r1, #8]
-        0x799C,  # ldrb r4, [r3, #6]
-        0x8044,  # strh r4, [r0, #2]
-        0x795C,  # ldrb r4, [r3, #5]
-        0x4906,  # ldr r1, [pc, #24]   -> =H6X12 header
-        0x428B,  # cmp r3, r1
-        0xD105,  # bne store
-        0x1C11,  # adds r1, r2, #0
-        0x3920,  # subs r1, #0x20
-        0x295E,  # cmp r1, #0x5e
-        0xD801,  # bhi store
-        0x4B03,  # ldr r3, [pc, #12]   -> =table
-        0x5C5C,  # ldrb r4, [r3, r1]
-        # store:
-        0x8004,  # strh r4, [r0]
-        0xBC10,  # pop {r4}
-        0xBC02,  # pop {r1}
-        0x4708,  # bx r1
+        0xB510,  # 0  push {r4, lr}
+        0x688B,  # 2  ldr r3, [r1, #8]
+        0x799C,  # 4  ldrb r4, [r3, #6]
+        0x8044,  # 6  strh r4, [r0, #2]
+        0x795C,  # 8  ldrb r4, [r3, #5]
+        0x1C11,  # 10 adds r1, r2, #0
+        0x3920,  # 12 subs r1, #0x20
+        0x295E,  # 14 cmp r1, #0x5e
+        0xD809,  # 16 bhi store
+        0x4A07,  # 18 ldr r2, =H6X12
+        0x4293,  # 20 cmp r3, r2
+        0xD101,  # 22 bne try2
+        0x4B06,  # 24 ldr r3, =table
+        0xE003,  # 26 b load
+        0x4A06,  # 28 try2: ldr r2, =H5X10
+        0x4293,  # 30 cmp r3, r2
+        0xD101,  # 32 bne store
+        0x4B06,  # 34 ldr r3, =table5
+        0x5C5C,  # 36 load: ldrb r4, [r3, r1]
+        0x8004,  # 38 store: strh r4, [r0]
+        0xBC10,  # 40 pop {r4}
+        0xBC02,  # 42 pop {r1}
+        0x4708,  # 44 bx r1
+        0x0000,  # 46 pad
     )
-    assert len(c) == 36
-    return c + struct.pack("<II", ROM_BASE + H6X12, table_addr)
+    assert len(c) == 48
+    return c + struct.pack("<IIII", ROM_BASE + H6X12, table_addr, ROM_BASE + H5X10, table5_addr)
 
 
 H5X10 = 0xDD514C
+SPACE5_W = 3  # h5x10 space advance
+
+
+def ink_widths5(rom: bytes) -> dict[int, int]:
+    """h5x10 advance per code = ink width + GAP (digits keep 5, space SPACE5_W)."""
+    out = {}
+    for code, p, h, bpr in _glyphs_of(rom, H5X10):
+        lo, hi = _cols(rom, p, h, bpr, w=5)
+        if code == 0x20 or lo is None:
+            out[code] = SPACE5_W
+        elif code in FIXED:
+            out[code] = 5
+        else:
+            out[code] = hi - lo + 1 + GAP
+    return out
+
+
+def align_h5x10(rom: bytearray):
+    """Shift proportional h5x10 ASCII glyphs so their ink starts at column LEFT (the detail
+    window's blitter drops column 0 too, seen in game: work/qa/engine4/c0z.png). Run after
+    nameentry.apply (it copies h5x10 glyphs into its 8x8 grid font with their own bearing)."""
+    for code, p, h, bpr in _glyphs_of(rom, H5X10):
+        if code in FIXED or code == 0x20:
+            continue
+        lo, _ = _cols(rom, p, h, bpr, w=5)
+        if lo is None or lo == LEFT:
+            continue
+        for y in range(h):
+            v = rom[p + y]
+            rom[p + y] = (v << (lo - LEFT)) & 0xFF if lo > LEFT else v >> (LEFT - lo)
+
+
+_W5 = None
+
+
+def widths5() -> dict[int, int]:
+    """Advance per ASCII code in h5x10 windows."""
+    global _W5
+    if _W5 is None:
+        import build
+        rom = bytearray(build.ROM_PATH.read_bytes())
+        build.patch_fonts(rom)
+        _W5 = ink_widths5(rom)
+    return _W5
 Y_OFF = 1  # 10-row glyphs sit one row down in the 12-row cell (baseline match, measured in game)
 
 
@@ -162,15 +213,20 @@ def apply(rom: bytearray) -> str:
     use_small_glyphs(rom)
     left_align(rom)
     w = ink_widths(rom)
+    w5 = ink_widths5(rom)
     table = bytes(w.get(0x20 + i, 6) for i in range(0x5F))
-    code = hook_code(ROM_BASE + HOOK + 0x40)
+    table5 = bytes(w5.get(0x20 + i, 5) for i in range(0x5F))
+    code = hook_code(ROM_BASE + HOOK + 0x40, ROM_BASE + HOOK + 0xA0)
     if any(rom[HOOK:HOOK_END]):
         raise SystemExit("VWF hook area not free")
+    assert len(code) <= 0x40
     rom[HOOK:HOOK + len(code)] = code
     rom[HOOK + 0x40:HOOK + 0x40 + len(table)] = table
+    rom[HOOK + 0xA0:HOOK + 0xA0 + len(table5)] = table5
     # measure() -> ldr r3,[pc,#0]; bx r3; .word HOOK|1
     rom[MEASURE:MEASURE + 8] = thumb(0x4B00, 0x4718) + struct.pack("<I", ROM_BASE + HOOK + 1)
-    return f"VWF: h6x12 widths {min(w.values())}..{max(w.values())} px, hook {HOOK:#x}"
+    return (f"VWF: h6x12 widths {min(w.values())}..{max(w.values())} px, "
+            f"h5x10 {min(w5.values())}..{max(w5.values())} px, hook {HOOK:#x}")
 
 
 if __name__ == "__main__":

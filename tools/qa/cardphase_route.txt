@@ -1,0 +1,96 @@
+# Cold boot -> opening -> name entry (default) -> shop day 1 -> card phase (mash route from
+# work/qa/engine3/long/long.txt up to its s1025.state). Ends in the card phase; then e.g.
+# 'tap SEL 40' + 'tap A 10' opens the character detail window (docs/re/boxes.md detail20).
+wait 300
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+tap A 60
+mash A 18 40
+mash A 3 50
+wait 60
+mash A 3 30
+tap START 40
+tap A 60
+mash A 4 50
+mash A 40 40
+mash A 40 40
+mash A 30 40
+mash A 30 40
+mash A 15 40
+mash A 15 40
+mash A 15 40
+mash A 15 40
+mash A 15 40
+mash A 15 40
+mash A 15 40
+mash A 15 40
+mash A 15 40
+mash A 15 40
+mash A 15 40
+mash A 15 40
+mash A 15 40
+mash A 15 40
+tap LEFT 20
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6
+mash A 20 30
+tap LEFT 6

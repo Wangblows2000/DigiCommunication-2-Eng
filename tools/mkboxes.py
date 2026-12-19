@@ -23,11 +23,17 @@ CONTEXTS = {
     "card18": {"width": 18, "lines": 6, "note": "card effect text (job/manager cards)"},
     "talk20": {"width": 20, "lines": 6, "note": "mission talk / goods description"},
     "wide24": {"width": 24, "lines": 6, "note": "tutorial and minigame window"},
-    "detail20": {"width": 20, "lines": 5, "hard": True, "max_bytes": 74,
-                 "note": "character/card detail window (SELECT, A in the card phase): measured "
-                         "20 digits = 120 px per line, 5 lines; a 6th draws past the frame, 7+ or "
-                         "a 3-line name label corrupt the screen (docs/re/boxes.md)"},
+    "detail20": {"width": 20, "px": 100, "last_px": 60, "lines": 5, "hard": True, "pages": True,
+                 "font": "h5x10",
+                 "note": "character/card detail window (SELECT, A in the card phase): h5x10/k10 "
+                         "fonts, no spacing, text surface 100x58 px (20 digits), 5 lines of 12 px; "
+                         "a 6th draws past the surface and corrupts the screen, so longer text is "
+                         "split into pages on 0x0C (tools/pager.py; A/RIGHT next page) "
+                         "(docs/re/boxes.md)"},
 }
+CONTEXTS["label60"] = {"width": 10, "px": 60, "lines": 2, "hard": True, "font": "h5x10",
+                       "note": "detail window name label: h5x10, text surface 60x22 px = 2 lines "
+                               "(measured with gbadbg, docs/re/boxes.md)"}
 BY_W = {12: "name12", 16: "bubble16", 18: "card18", 20: "talk20", 24: "wide24"}
 # measured in the emulator (record -> context); wins over the guess
 MEASURED = {
@@ -59,6 +65,15 @@ def snap(w):
 def main():
     ja = json.loads((ROOT / "text/ja/messages.json").read_text("utf-8"))
     records, ids = {}, {}
+    all_ids: dict[str, list[int]] = {}
+    for r in ja:
+        for l in r["lines"]:
+            all_ids.setdefault(r["record"], []).append(int(l["id"].split(":")[1]))
+    eng = ROOT / "work/tl/engine.ja.tsv"
+    if eng.exists():
+        for ln in eng.read_text("utf-8").splitlines():
+            rec, _, rest = ln.partition(":")
+            all_ids.setdefault(rec, []).append(int(rest.split("\t")[0]))
     for r in ja:
         rec = r["record"]
         off = int(rec, 16)
@@ -86,6 +101,14 @@ def main():
                 ids[l["id"]] = BY_W[snap(max(bw))] if max(bw) > 12 else "card18"
                 if ids[l["id"]] == "talk20":
                     ids[l["id"]] = "detail20"  # measured: 0xd14fbc:40/:120
+                    # the TEXT before the first description is the window's name label
+                    # (script 0: short name, label, description, [ability])
+                    # (engine-owned half-width labels live in work/tl/engine.ja.tsv)
+                    first = next(k for k, m in enumerate(r["lines"]) if ids.get(m["id"]) == "detail20")
+                    d = int(l["id"].split(":")[1])
+                    prev = [m for m in all_ids.get(rec, []) if 0 < m < d]
+                    if first == i and prev and off < 0xD18000:
+                        ids[f"{rec}:{max(prev)}"] = "label60"
     out = {"default": "bubble16", "contexts": CONTEXTS, "records": records, "ids": ids}
     (ROOT / "text/boxes.json").write_text(json.dumps(out, indent=1) + "\n", "utf-8")
     print(Counter(records.values()), Counter(ids.values()))
