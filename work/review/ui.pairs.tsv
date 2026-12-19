@@ -1,0 +1,393 @@
+ui:0x953fc	黒まめにつけ	Black Bean Stew
+ui:0x9540c	バタークッキー	Butter Cookies
+ui:0x9541c	パンダ	Panda
+ui:0x95424	しばたかついえ	Shibata Katsuie
+ui:0x95520	自分のめいし	My Profile Card
+ui:0x958b8	勝利点	Win Pts
+ui:0x958c0	優勢点	Lead Points
+ui:0x958d0	圧勝	Rout
+ui:0x958d8	敗北	Defeat
+ui:0x958e0	パーフェクト	Perfect
+ui:0x958f0	１日目勝利	Day 1 Win
+ui:0x958fc	２日目勝利	Day 2 Win
+ui:0x95908	３日目勝利	Day 3 Win
+ui:0x95914	ダブルスコア	Double Score
+ui:0x95924	トリプル	Triple
+ui:0x95930	エクセレント	Excellent
+ui:0x95940	アメイジング	Amazing
+ui:0x95950	フィーバー	Fever
+ui:0x9595c	大フィーバー	Big Fever
+ui:0x95974	大逆転	Comeback
+ui:0x9597c	接戦	Close
+ui:0x95984	大接戦	Nail-Biter
+ui:0x9598c	破産勝利	Win by Ruin
+ui:0x95998	破産敗北	Bankrupt Loss
+ui:0x95c14	ここに保存する	Save Here
+ui:0x95c50	コピー	Copy
+ui:0x95ce4	かんざき	Kanzaki
+ui:0x95ed8	プロローグ	Prologue
+ui:0x95ee4	ＰＫＯの挑戦編	PKO's Challenge
+ui:0x95ef4	ブラゲマ団の陰謀編	The BGG Gang Plot
+ui:0x95f08	まねき猫商店街編	Maneki Neko Street
+ui:0x95f1c	でじこ対ニセでじこ編	Dejiko vs. Fake Dejiko
+ui:0x95f34	ぴよこにおまかせ！編	Leave It to Piyoko!
+ui:0x95f4c	でじこ・イン・ワンダーランド編	Dejiko in Wonderland
+ui:0x95f6c	最終話	Final Episode
+ui:0x960a8	　『でじこミュニケーション２』	  "DigiCommunication 2"
+ui:0x960c8	企画・制作	Planning/Production
+ui:0x960d4	　　　　株式会社ブロッコリー	        Broccoli Co., Ltd.
+ui:0x960f4	キャラクターデザイン・原画	Character Design/Key Art
+ui:0x96110	　　　　コゲどんぼ	        Koge-Donbo
+ui:0x96124	原画・作画監修	Key Art/Art Supervision
+ui:0x96134	　　　　渡辺　明夫	        Akio Watanabe
+ui:0x96148	監修	Supervisor
+ui:0x96150	　　　　甑　ひとみ	        Hitomi Koshiki
+ui:0x96164	企画	Planning
+ui:0x9616c	　システム原案	  System Concept
+ui:0x9617c	　　　　椎名　誠	        Makoto Shiina
+ui:0x96190	　仕様設計	  Spec Design
+ui:0x9619c	　　　　岡田　潤	        Jun Okada
+ui:0x961b0	　　　　橋本　享明	        Takaaki Hashimoto
+ui:0x961c4	　　　　河内　武博	        Takehiro Kawachi
+ui:0x961d8	　　　　堀井　直樹	        Naoki Horii
+ui:0x961ec	プログラム	Programming
+ui:0x961f8	　メインプログラム	  Main Programming
+ui:0x9620c	　　　　阿部　哲也	        Tetsuya Abe
+ui:0x96220	　　　　今村　正己	        Masami Imamura
+ui:0x96234	        高木  健吾	        Kengo Takagi
+ui:0x96248	　ミニゲームプログラム	  Minigame Programming
+ui:0x96260	　　　　豊島　隆志	        Takashi Toyoshima
+ui:0x96274	　音楽モードプログラム	  Music Mode Program
+ui:0x9628c	　　　　原篠　誠	        Makoto Harashino
+ui:0x962a0	　サウンドドライバプログラム	  Sound Driver Programming
+ui:0x962c0	　　　　斎藤　彰良	        Akiyoshi Saito
+ui:0x962d4	  ツールプログラム	  Tool Programming
+ui:0x962e8	　　　　後藤　昌己	        Masaki Goto
+ui:0x962fc	　ハードウエアサポート	  Hardware Support
+ui:0x96314	　　　　高橋　智巳	        Tomomi Takahashi
+ui:0x96328	デザイン	Design
+ui:0x96334	　システムグラフィック	  System Graphics
+ui:0x96370	　　　　渡辺　拓也	        Takuya Watanabe
+ui:0x96384	　　　　古賀　恵介	        Keisuke Koga
+ui:0x96398	　　　　藤田　延長	        Nobunaga Fujita
+ui:0x963ac	　バストアップ・	  Bust-Up/
+ui:0x963c0	　　　　イベントグラフィック	        Event Graphics
+ui:0x963e0	　　原画	    Key Art
+ui:0x96408	　　彩色	    Coloring
+ui:0x9642c	　　　　影山　文憲	        Fuminori Kageyama
+ui:0x96440	　　ＣＧ加工	    CG Editing
+ui:0x96450	　３Ｄモデリング	  3D Modeling
+ui:0x96464	　　　　椎名　夏子	        Natsuko Shiina
+ui:0x96478	　３Ｄモーション	  3D Motion
+ui:0x96498	　プロローグ・ＥＸステージシナリオ	  Prologue/EX Stage Scenario
+ui:0x964bc	　メインシナリオ	  Main Scenario
+ui:0x964d0	　　　　菊地　研一郎	        Kenichiro Kikuchi
+ui:0x964e8	　シナリオ演出	  Scenario Direction
+ui:0x964f8	サウンド	Sound
+ui:0x96504	　作曲	  Music
+ui:0x9650c	　　　　小谷野  謙一	        Kenichi Koyano
+ui:0x96564	　既存曲編曲	  Existing Song Arrangement
+ui:0x96574	　　　　斉藤　彰良	        Akiyoshi Saito
+ui:0x96588	　効果音	  SFX
+ui:0x96594	　サウンドデザイン	  Sound Design
+ui:0x965c4	　協力	  Assistance
+ui:0x965cc	　　　　坂本　裕介	        Yusuke Sakamoto
+ui:0x965e0	　録音監督	  Sound Director
+ui:0x965ec	　　　　稲葉　順一	        Junichi Inaba
+ui:0x96600	　録音	  Recording
+ui:0x96608	　　　　市川　修	        Osamu Ichikawa
+ui:0x9661c	　録音助手	  Recording Asst.
+ui:0x96628	　　　　伊東　光晴	        Mitsuharu Ito
+ui:0x9663c	　録音スタジオ	  Rec. Studio
+ui:0x9664c	　　　　タバック	        Tavac
+ui:0x96660	　音響制作	  Sound Production
+ui:0x9666c	　　　　ダックスプロダクション	        Dax Production
+ui:0x9668c	挿入歌	Insert Song
+ui:0x96704	　　　　　　　かとうひろこ	              Hiroko Kato
+ui:0x9672c	　デ・ジ・キャラット	  Di Gi Charat
+ui:0x96744	　　　　真田　アサミ	        Asami Sanada
+ui:0x9675c	　ラ・ビ・アン・ローズ	  Rabi~en~Rose
+ui:0x96774	　　　　氷上　恭子	        Kyoko Hikami
+ui:0x96788	　プチ・キャラット	  Petit Charat
+ui:0x9679c	　　　　沢城　みゆき	Miyuki Sawashiro
+ui:0x9679c	沢城　みゆき	Miyuki Sawashiro
+ui:0x967bc	　　　　亀井　芳子	        Yoshiko Kamei
+ui:0x967ec	　　　　林原　めぐみ	Megumi Hayashibara
+ui:0x967ec	林原　めぐみ	Megumi Hayashibara
+ui:0x9681c	　　　　鳥海　浩輔	        Kosuke Toriumi
+ui:0x9684c	　　　　鈴木　千尋	        Chihiro Suzuki
+ui:0x96874	　　　　サエキトモ	        Tomo Saeki
+ui:0x96888	　うさだ　あかり	  Akari Usada
+ui:0x9689c	　　　　井口　裕香	        Yuka Iguchi
+ui:0x968b0	マニュアル　　　　　　　　	Manual
+ui:0x968cc	　　　　田中　裕也	        Yuya Tanaka
+ui:0x968e0	マニュアルデザイン　　　	Manual Design
+ui:0x968fc	　　　　竹林　勇人	        Hayato Takebayashi
+ui:0x96910	スペシャルサンクス	Special Thanks
+ui:0x96924	　　　　大高　寛之	        Hiroyuki Otaka
+ui:0x96938	　　　　中野　葉子	        Yoko Nakano
+ui:0x9694c	　　　　松田　卓郎	        Takuro Matsuda
+ui:0x96960	　　　　鈴木　寿樹	        Toshiki Suzuki
+ui:0x96974	　　　　窪田　稔	        Minoru Kubota
+ui:0x96988	　　　　山中　祐司	        Yuji Yamanaka
+ui:0x9699c	　　　　三浦　健	        Ken Miura
+ui:0x969c4	        三上  響	        Hibiki Mikami
+ui:0x969d8	プロダクトマネジメント	Product Management
+ui:0x969f0	ゲーム製作	Game Production
+ui:0x969fc	　　　　有限会社エムツー	        M2 Co., Ltd.
+ui:0x96a94	ディレクター	Director
+ui:0x96aa4	　　　　山本　匠	        Takumi Yamamoto
+ui:0x96ab8	プロデューサー	Producer
+ui:0x96ac8	エグゼクティブプロデューサー	Executive Producer
+ui:0x96ae8	　　　　木谷　高明	        Takaaki Kiya
+ui:0x96afc	製作	Production
+ui:0x97180	　　　　　　　沢城　みゆき	              Miyuki Sawashiro
+ui:0x9719c	　　　　　　　氷上　恭子	              Kyoko Hikami
+ui:0x97830	　ミルフィーユ桜葉	  Milfeulle Sakuraba
+ui:0x97844	　　　　新谷　良子	        Ryoko Shintani
+ui:0x11a774	この山札にする　	Use This Deck
+ui:0x11a8a8	このお店にする	Choose This Shop
+ui:0x11a90c	お店を棚６つに拡張する	Expand Shop to 6 Shelves
+ui:0x11a934	お店を棚８つに拡張する	Expand Shop to 8 Shelves
+ui:0x11a966	個に拡張する	 shelves (expand)
+ui:0x1433b8	ジャミング　　	Jamming
+ui:0x143418	マジシャン　　	Magician
+ui:0x143428	ビッグスター　	Big Star
+ui:0x1456e8	【ステータス】\n	[Status]\n
+ui:0x145704	整とん　	Tidying
+ui:0x145710	販売　　	Selling
+ui:0x14571c	会員　　	Members
+ui:0x14584e	日間でより多く稼げ！	 days: earn more!
+ui:0x14586a	人のお客さんを入れろ！	 customers: bring them in!
+ui:0x15bde0	せっくす	KEEP
+ui:0x15bdec	ちんちん	KEEP
+ui:0x15bdf8	ちんこ	KEEP
+ui:0x15be00	ちんぽ	KEEP
+ui:0x15be08	まんこ	KEEP
+ui:0x15be10	あなる	KEEP
+ui:0x15be18	あぬす	KEEP
+ui:0x15be20	ふぇらちお	KEEP
+ui:0x15be2c	ざーめん	KEEP
+ui:0x15be38	くりとりす	KEEP
+ui:0x15be44	ぺにす	KEEP
+ui:0x15be4c	おなに	KEEP
+ui:0x15be54	おしっこ	KEEP
+ui:0x15be60	しょんべん	KEEP
+ui:0x15be6c	しょうべん	KEEP
+ui:0x15be78	ヴぁぎな	KEEP
+ui:0x15be84	うんこ	KEEP
+ui:0x15be8c	うんち	KEEP
+ui:0x162832	リフラワー	Reflower
+ui:0xaaff0c	ミラクル店長	Miracle Manager
+ui:0xaaff1c	パーフェクト店長	Perfect Manager
+ui:0xaaff30	ハイパー店長	Hyper Manager
+ui:0xaaff40	ゴージャス店長	Gorgeous Manager
+ui:0xaaff50	カリスマ店長	Charisma Manager
+ui:0xaaff60	エース店長	Ace Manager
+ui:0xaaff6c	すごい店長	Great Manager
+ui:0xaaff78	ただの店長	Plain Manager
+ui:0xaaff84	いまいち店長	So-So Manager
+ui:0xaaff94	ダメダメ店長	Useless Manager
+ui:0xaaffa4	ビンボー神店長	Poverty God Manager
+ui:0xaaffb4	新米店長	Rookie Manager
+ui:0xab1148	さいしょの山場	The First Climax
+ui:0xab1164	でじこ、寝込む	Dejiko Is Sick
+ui:0xab1174	ありがとう、あかり姉さま	Thank You, Sister Akari
+ui:0xab11a0	うさだ、一回休み	Usada Skips a Turn
+ui:0xab11b4	じっちゃとばっちゃ	Gramps and Granny
+ui:0xab11c8	ぷちこ焼き、大人気	Puchiko-yaki Craze
+ui:0xab11dc	羽合海岸、再び	Hawai Beach Again
+ui:0xab11ec	とにかく暑い日	So Hot Today
+ui:0xab11fc	大寒波	Big Freeze
+ui:0xab1204	雨宿り	Rain Shelter
+ui:0xab120c	今日はクリスマス	Today Is Christmas
+ui:0xab1230	残された人びと	The Left Behind
+ui:0xab1240	母、来る	Enter Mama
+ui:0xab124c	本気で勝負！	Serious Battle!
+ui:0xab125c	仲直り	Truce
+ui:0xab1264	立ち上がるにょ！	Stand Up, nyo!
+ui:0xab1284	はたらくでじこ	Dejiko at Work
+ui:0xab1294	とどけるわ	I'll Deliver
+ui:0xab12a0	ぷちこ焼き大入荷	Puchiko-yaki Galore
+ui:0xab12b4	はたらくぴよこ	Piyoko at Work
+ui:0xab12c4	町一番の店長さん	Town's Best Manager
+ui:0xab12d8	店長さんは神！	Manager Is God!
+ui:0xab12e8	タイトル	Title
+ui:0xab12f4	ミニゲーム、ゲットにょ！	Got a Minigame, nyo!
+ui:0xab1310	ミニゲーム、ゲットよ！	Got a Minigame!
+ui:0xab1328	ミニゲーム、ゲットにゅ！	Got a Minigame, nyu!
+ui:0xab1344	ミニゲーム、ゲットぴょ！	Got a Minigame, pyo!
+ui:0xab1360	日本一の店長さん	Japan's Top Manager
+ui:0xab1374	ゲーマーズの勝ち	Gamers Wins
+ui:0xab1388	ゲーマーズ、破産	Gamers Bankrupt
+ui:0xab139c	ブラゲマ、破産	BGG Gang Bankrupt
+ui:0xab13ac	幕開け	Opening
+ui:0xab13b4	ＰＫＯ編	PKO Arc
+ui:0xab13c0	ブラゲマ編	BGG Gang Arc
+ui:0xab13cc	商店街編	Street Arc
+ui:0xab13d8	ニセでじこ編	Fake Dejiko Arc
+ui:0xab13e8	ぴよこ編	Piyoko Arc
+ui:0xab13f4	でじこ編	Dejiko Arc
+ui:0xab1400	超・でじこ	Super Dejiko
+ui:0xab141c	プチ・キャラットにゅ	Petit Charat, nyu
+ui:0xab1434	略して巨ロボ	Big Robo for Short
+ui:0xab1444	下校中	After School
+ui:0xab144c	泣いちゃうぴょ…	I'll Cry, pyo...
+ui:0xab1460	ゲーマーズ前	Outside Gamers
+ui:0xab1470	ブラックゲーマーズ前	Outside Black Gamers
+ui:0xab14a8	刈巣魔	Charisma
+ui:0xab14b0	まねき猫商店街	Maneki Neko St.
+ui:0xab14c0	ブラゲマのＵＦＯ	BGG Gang's UFO
+ui:0xab14dc	店長さん、世界一！	World's Best Manager!
+ui:0xab14f0	ひと休み	Break Time
+ui:0xab14fc	引き分け	Draw
+ui:0xab1528	秋葉原	Akiba
+ui:0xab1530	雪の秋葉原	Snowy Akiba
+ui:0xab153c	旅館	Inn
+ui:0xab1544	花畑	Flower Field
+ui:0xab1554	でじこの部屋	Dejiko's Room
+ui:0xab1564	縁日	Fair
+ui:0xab156c	ひな祭り	Hinamatsuri
+ui:0xab157c	運動場	Sports Field
+ui:0xab23c4	でじこの店	Dejiko's
+ui:0xab23d0	でじこの店・	Dejiko's -
+ui:0xab23e0	本家でじこ屋	True Dejiko's
+ui:0xab23f0	本家でじこ屋・	True Dejiko's -
+ui:0xab2404	でじこランド	Dejiko Land
+ui:0xab2414	でじこランド・	Dejiko Land -
+ui:0xab2428	ぷちこの店	Puchiko's
+ui:0xab2434	ぷちこの店・	Puchiko's -
+ui:0xab2444	元祖ぷちこ屋	First Puchiko's
+ui:0xab2454	元祖ぷちこ屋・	First Puchiko's -
+ui:0xab2468	ぷちこランド	Puchiko Land
+ui:0xab2478	ぷちこランド・	Puchiko Land -
+ui:0xab248c	うさだの店	Usada's
+ui:0xab2498	うさだの店・	Usada's -
+ui:0xab24a8	うさだ屋本舗	Usada Main Shop
+ui:0xab24b8	うさだ屋本舗・	Usada Main Shop -
+ui:0xab24cc	うさだランド	Usada Land
+ui:0xab24dc	うさだランド・	Usada Land -
+ui:0xab24f0	ぴよこの店	Piyoko's
+ui:0xab24fc	ぴよこの店・	Piyoko's -
+ui:0xab250c	悪のぴよこ屋	Evil Piyoko's
+ui:0xab251c	悪のぴよこ屋・	Evil Piyoko's -
+ui:0xab2530	ぴよこランド	Piyoko Land
+ui:0xab2540	ぴよこランド・	Piyoko Land -
+ui:0xab2554	ザ・ゲーマーズ	The Gamers
+ui:0xab2578	フラワーショップ	Flower Shop
+ui:0xab25a0	花のマーケット	Flower Market
+ui:0xab25c4	フラワーガーデン	Flower Garden
+ui:0xab25ec	おもちゃ屋さん	Toy Shop
+ui:0xab260c	トイパーク	Toy Park
+ui:0xab2628	おもちゃデパート	Toy Department Store
+ui:0xab2650	ゲーム店	Game Shop
+ui:0xab2668	ワンダーランド	Wonderland
+ui:0xab268c	ゲームパレス	Game Palace
+ui:0xab26c8	お菓子工房	Sweets Workshop
+ui:0xab26e4	パティスリー	Patisserie
+ui:0xab2704	文具店	Stationer's
+ui:0xab2718	ステーショナリー	Stationery
+ui:0xab275c	青果店	Greengrocer
+ui:0xab2a70	マーガレット	Marguerite
+ui:0xab2a80	チューリップ	Tulip
+ui:0xab2a9c	パンジー	Pansy
+ui:0xab2aa8	ショートケーキ	Shortcake
+ui:0xab2ab8	チーズケーキ	Cheesecake
+ui:0xab2ac8	モンブラン	Mont Blanc
+ui:0xab2ad4	チョコレートケーキ	Chocolate Cake
+ui:0xab2b20	ゲーム機	Game Console
+ui:0xab2b4c	おいしいブロッリー	Tasty Broccoli
+ui:0xab2b60	身代り地蔵１	Stand-in Jizo 1
+ui:0xab2b70	身代り地蔵２	Stand-in Jizo 2
+ui:0xab2b80	にせ地蔵	Fake Jizo
+ui:0xab2b8c	はたらき者	Hard Worker
+ui:0xab2b98	貯金箱	Piggy Bank
+ui:0xab2d64	でじこのよびこみ仕事レベルに	Dejiko's Touting job level:
+ui:0xab2d94	ぷちこのよびこみ仕事レベルに	Puchiko's Touting job level:
+ui:0xab2dc4	うさだのよびこみ仕事レベルに	Usada's Touting job level:
+ui:0xab2df4	ぴよこのよびこみ仕事レベルに	Piyoko's Touting job level:
+ui:0xab2e28	でじこの整とん仕事レベルに	Dejiko's Tidying job level:
+ui:0xab2e5c	ぷちこの整とん仕事レベルに	Puchiko's Tidying job level:
+ui:0xab2e90	うさだの整とん仕事レベルに	Usada's Tidying job level:
+ui:0xab2ec4	ぴよこの整とん仕事レベルに	Piyoko's Tidying job level:
+ui:0xab2ef4	でじこの販売仕事レベルに	Dejiko's Selling job level:
+ui:0xab2f20	ぷちこの販売仕事レベルに	Puchiko's Selling job level:
+ui:0xab2f4c	うさだの販売仕事レベルに	Usada's Selling job level:
+ui:0xab2f78	ぴよこの販売仕事レベルに	Piyoko's Selling job level:
+ui:0xab2fa4	でじこの会員仕事レベルに	Dejiko's Members job level:
+ui:0xab2fd0	ぷちこの会員仕事レベルに	Puchiko's Members job level:
+ui:0xab2ffc	うさだの会員仕事レベルに	Usada's Members job level:
+ui:0xab3028	ぴよこの会員仕事レベルに	Piyoko's Members job level:
+ui:0xd2f4eb	に思い出\nをぜ	memories\nbe sure
+ui:0xd340c0	ＢＧ団員	BGG Gang Member
+ui:0xd340df	かせげ！	Earn!
+ui:0xd340e8	ゲーマーズ店員の仕事レベルを合計	Gamers staff's total job level:
+ui:0xd352ef	万円多く稼ぐ	0,000 yen more
+ui:0xd364e8	１日の間、相手のお店にお客さんを入れない	Keep customers out of the rival shop for 1 day
+ui:0xd376f5	日以内にクリアする	 days or less to clear
+ui:0xd39b38	激しい雨	Heavy Rain
+ui:0xd3ae3c	暑い日	Hot Day
+ui:0xd3c153	客を呼べ！	Draw Customers!
+ui:0xd3c15e	店長カードを使い、暴発させる	Make a Manager Card backfire
+ui:0xd3d38c	売れ残ったケーキを投げ売れ！	Fire-sale the leftover cakes!
+ui:0xd3d3ca	相手を破産させる	Bankrupt the rival
+ui:0xd3e61a	よびこみをつけたゲーマーズ店員の仕事レベルを	Job levels of Gamers staff on Touting
+ui:0xd3f838	でじこ、へこたれる	Dejiko Loses Heart
+ui:0xd40a9c	ぷちこ焼きを売れ	Sell Puchiko-yaki
+ui:0xd40acf	人のゲーマーズ店員が同じ仕事をしている状態にする	 Gamers staff on the same job at once
+ui:0xd41d04	うさだときよし	Usada and Kiyoshi
+ui:0xd42f6c	お店に置く物	Shop Items
+ui:0xd42f7a	日でより多くかせぐ	 days: earn more
+ui:0xd42f93	より多くかせげ！	Earn more!
+ui:0xd42fa4	ターボカードを一度も使わずにクリアする	Clear without using any Turbo Cards
+ui:0xd441d0	負けられない戦い	A Must-Win Battle
+ui:0xd4420f	回連続で成功させる	 successes in a row
+ui:0xd452c4	正統ゲーマーズ	Legitimate Gamers
+ui:0xd45610	ニセでじこ登場！	Fake Dejiko Appears!
+ui:0xd46834	ニセモノはお前だ！	You're the Fake!
+ui:0xd46872	万円の売り上げを稼ぐ	0,000 yen in sales
+ui:0xd47a6c	出現！でじこ大仏	Enter Dejiko Buddha!
+ui:0xd47a9e	会員をつけたゲーマーズ店員の仕事レベルを	Job levels of Gamers staff on Members
+ui:0xd48d4c	戦うロボ	Fighting Robo
+ui:0xd4a024	ニセモノをやっつけろ	Beat the Fake!
+ui:0xd4a05b	回ルーレットを回し、連続で暴発させる	 roulette spins, all backfiring in a row
+ui:0xd4b28a	整とんをつけたゲーマーズ店員の仕事レベルを	Job levels of Gamers staff on Tidying
+ui:0xd4c4bc	チョコの逆うらみ	A Chocolate Grudge
+ui:0xd4c4ee	両方のお店についた仕事カードの合計枚数が	Total Job Cards placed in both shops:
+ui:0xd4d700	残された人々	The Left Behind
+ui:0xd4e930	新しい家	A New Home
+ui:0xd4e958	仕事カードを一度も使わずにクリアする	Clear without using any Job Cards
+ui:0xd4fbdc	夏の日差し	Summer Sunshine
+ui:0xd4fc03	一日でかせげ！	Earn in a day!
+ui:0xd4fc12	１日に店長カードを	In 1 day, Manager Cards
+ui:0xd50dcc	夏の終わり	End of Summer
+ui:0xd520cb	回以上回し、全て成功させる	 or more spins, all successful
+ui:0xd54258	真・正統ゲーマーズ	True Legitimate Gamers
+ui:0xd545a8	母よ、やっぱりあなたは強かった！	Mama, You Were Strong After All!
+ui:0xd55895	倍以上の差をつける	-fold lead or better
+ui:0xd56ac4	おわり　そして　はじまり	An End, and Then a Beginning
+ui:0xd56b0a	相手の店員が一人も仕事をしなくする	Stop all the rival's staff from working
+ui:0xd57cf4	でじこの本当の戦いはこれからにょ！	Dejiko's real fight starts now, nyo!
+ui:0xd57d38	呪いが暴発した状態で、店長カードを	With a backfired Curse, Manager Cards
+ui:0xd58ee8	でじこ・イン・ワンダーランド	Dejiko in Wonderland
+ui:0xd5a178	さぼりカードを	Slacking Cards
+ui:0xd5c74a	相手より人気が無い状態でクリアする	Clear with less Popularity than the rival
+ui:0xd5d9a2	販売をつけたゲーマーズ店員の仕事レベルを	Job levels of Gamers staff on Selling
+ui:0xd5fea8	店長カードを使うのは３枚以内	Use 3 or fewer Manager Cards
+ui:0xd61ada	客いれかえ、返品、ぶんどり、１００万円、	Customer Swap, Returns, Plunder, 1,000,000 yen,
+ui:0xd61b04	コスト、呪いを使わない	Cost, Curse: don't use
+ui:0xd63e94	ターボ５倍	Turbo x5
+ui:0xd63ec0	ターボカードを７枚以上使う	Use 7 or more Turbo Cards
+ui:0xd6bc00	ほげーまーず	Hogamers
+ui:0xd6e154	ゲマ屋	Gema Shop
+ui:0xd6f310	でじこ屋	Dejiko Shop
+ui:0xd6f6a0	うさだ屋	Usada Shop
+ui:0xd6f9e8	よびこみカードで来い来いにょ！	Come on in with Touting Cards, nyo!
+ui:0xd6fa1d	一日で呼べ！	Draw them in a day!
+ui:0xd71ecc	にせよびこみでおジャマにょ！	Nuisance with Fake Touting, nyo!
+ui:0xd73fc0	会員カードで人気者にょ！	Popular via Members Cards, nyo!
+ui:0xd75e94	販売カードでウハウハにょ！	Selling Cards rake it in, nyo!
+ui:0xd77c68	ターボ２倍でゴーゴーにょ！	Go go with Turbo x2, nyo!
+ui:0xd79974	イベントカードで大忙しにょ！	Busy busy with Event Cards, nyo!
+ui:0xd7ba2c	いざ、しんけん勝負にょ！	Now for a real showdown, nyo!
+ui:0xfabf6c	　。「」、・ヲァィゥェォャュョッーアイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワン゛゜	KEEP

@@ -1,0 +1,391 @@
+ui:0x953fc	Black Bean Stew
+ui:0x9540c	Butter Cookies
+ui:0x9541c	Panda
+ui:0x95424	Shibata Katsuie
+ui:0x95520	My Profile Card
+ui:0x958b8	Win Pts
+ui:0x958c0	Lead Points
+ui:0x958d0	Rout
+ui:0x958d8	Defeat
+ui:0x958e0	Perfect
+ui:0x958f0	Day 1 Win
+ui:0x958fc	Day 2 Win
+ui:0x95908	Day 3 Win
+ui:0x95914	Double Score
+ui:0x95924	Triple
+ui:0x95930	Excellent
+ui:0x95940	Amazing
+ui:0x95950	Fever
+ui:0x9595c	Big Fever
+ui:0x95974	Comeback
+ui:0x9597c	Close
+ui:0x95984	Nail-Biter
+ui:0x9598c	Win by Ruin
+ui:0x95998	Bankrupt Loss
+ui:0x95c14	Save Here
+ui:0x95c50	Copy
+ui:0x95ce4	Kanzaki
+ui:0x95ed8	Prologue
+ui:0x95ee4	PKO's Challenge
+ui:0x95ef4	The BGG Gang Plot
+ui:0x95f08	Maneki Neko Street
+ui:0x95f1c	Dejiko vs. Fake Dejiko
+ui:0x95f34	Leave It to Piyoko!
+ui:0x95f4c	Dejiko in Wonderland
+ui:0x95f6c	Final Episode
+ui:0x960a8	  "DigiCommunication 2"
+ui:0x960c8	Planning/Production
+ui:0x960d4	        Broccoli Co., Ltd.
+ui:0x960f4	Character Design/Key Art
+ui:0x96110	        Koge-Donbo
+ui:0x96124	Key Art/Art Supervision
+ui:0x96134	        Akio Watanabe
+ui:0x96148	Supervisor
+ui:0x96150	        Hitomi Koshiki
+ui:0x96164	Planning
+ui:0x9616c	  System Concept
+ui:0x9617c	        Makoto Shiina
+ui:0x96190	  Spec Design
+ui:0x9619c	        Jun Okada
+ui:0x961b0	        Takaaki Hashimoto
+ui:0x961c4	        Takehiro Kawachi
+ui:0x961d8	        Naoki Horii
+ui:0x961ec	Programming
+ui:0x961f8	  Main Programming
+ui:0x9620c	        Tetsuya Abe
+ui:0x96220	        Masami Imamura
+ui:0x96234	        Kengo Takagi
+ui:0x96248	  Minigame Programming
+ui:0x96260	        Takashi Toyoshima
+ui:0x96274	  Music Mode Program
+ui:0x9628c	        Makoto Harashino
+ui:0x962a0	  Sound Driver Programming
+ui:0x962c0	        Akiyoshi Saito
+ui:0x962d4	  Tool Programming
+ui:0x962e8	        Masaki Goto
+ui:0x962fc	  Hardware Support
+ui:0x96314	        Tomomi Takahashi
+ui:0x96328	Design
+ui:0x96334	  System Graphics
+ui:0x96370	        Takuya Watanabe
+ui:0x96384	        Keisuke Koga
+ui:0x96398	        Nobunaga Fujita
+ui:0x963ac	  Bust-Up/
+ui:0x963c0	        Event Graphics
+ui:0x963e0	    Key Art
+ui:0x96408	    Coloring
+ui:0x9642c	        Fuminori Kageyama
+ui:0x96440	    CG Editing
+ui:0x96450	  3D Modeling
+ui:0x96464	        Natsuko Shiina
+ui:0x96478	  3D Motion
+ui:0x96498	  Prologue/EX Stage Scenario
+ui:0x964bc	  Main Scenario
+ui:0x964d0	        Kenichiro Kikuchi
+ui:0x964e8	  Scenario Direction
+ui:0x964f8	Sound
+ui:0x96504	  Music
+ui:0x9650c	        Kenichi Koyano
+ui:0x96564	  Existing Song Arrangement
+ui:0x96574	        Akiyoshi Saito
+ui:0x96588	  SFX
+ui:0x96594	  Sound Design
+ui:0x965c4	  Assistance
+ui:0x965cc	        Yusuke Sakamoto
+ui:0x965e0	  Sound Director
+ui:0x965ec	        Junichi Inaba
+ui:0x96600	  Recording
+ui:0x96608	        Osamu Ichikawa
+ui:0x9661c	  Recording Asst.
+ui:0x96628	        Mitsuharu Ito
+ui:0x9663c	  Rec. Studio
+ui:0x9664c	        Tavac
+ui:0x96660	  Sound Production
+ui:0x9666c	        Dax Production
+ui:0x9668c	Insert Song
+ui:0x96704	              Hiroko Kato
+ui:0x9672c	  Di Gi Charat
+ui:0x96744	        Asami Sanada
+ui:0x9675c	  Rabi~en~Rose
+ui:0x96774	        Kyoko Hikami
+ui:0x96788	  Petit Charat
+ui:0x9679c	Miyuki Sawashiro
+ui:0x967bc	        Yoshiko Kamei
+ui:0x967ec	Megumi Hayashibara
+ui:0x9681c	        Kosuke Toriumi
+ui:0x9684c	        Chihiro Suzuki
+ui:0x96874	        Tomo Saeki
+ui:0x96888	  Akari Usada
+ui:0x9689c	        Yuka Iguchi
+ui:0x968b0	Manual
+ui:0x968cc	        Yuya Tanaka
+ui:0x968e0	Manual Design
+ui:0x968fc	        Hayato Takebayashi
+ui:0x96910	Special Thanks
+ui:0x96924	        Hiroyuki Otaka
+ui:0x96938	        Yoko Nakano
+ui:0x9694c	        Takuro Matsuda
+ui:0x96960	        Toshiki Suzuki
+ui:0x96974	        Minoru Kubota
+ui:0x96988	        Yuji Yamanaka
+ui:0x9699c	        Ken Miura
+ui:0x969c4	        Hibiki Mikami
+ui:0x969d8	Product Management
+ui:0x969f0	Game Production
+ui:0x969fc	        M2 Co., Ltd.
+ui:0x96a94	Director
+ui:0x96aa4	        Takumi Yamamoto
+ui:0x96ab8	Producer
+ui:0x96ac8	Executive Producer
+ui:0x96ae8	        Takaaki Kiya
+ui:0x96afc	Production
+ui:0x97180	              Miyuki Sawashiro
+ui:0x9719c	              Kyoko Hikami
+ui:0x97830	  Milfeulle Sakuraba
+ui:0x97844	        Ryoko Shintani
+ui:0x11a774	Use This Deck
+ui:0x11a8a8	Choose This Shop
+ui:0x11a90c	Expand Shop to 6 Shelves
+ui:0x11a934	Expand Shop to 8 Shelves
+ui:0x11a966	 shelves (expand)
+ui:0x1433b8	Jamming
+ui:0x143418	Magician
+ui:0x143428	Big Star
+ui:0x1456e8	[Status]\n
+ui:0x145704	Tidying
+ui:0x145710	Selling
+ui:0x14571c	Members
+ui:0x14584e	 days: earn more!
+ui:0x14586a	 customers: bring them in!
+ui:0x15bde0	KEEP
+ui:0x15bdec	KEEP
+ui:0x15bdf8	KEEP
+ui:0x15be00	KEEP
+ui:0x15be08	KEEP
+ui:0x15be10	KEEP
+ui:0x15be18	KEEP
+ui:0x15be20	KEEP
+ui:0x15be2c	KEEP
+ui:0x15be38	KEEP
+ui:0x15be44	KEEP
+ui:0x15be4c	KEEP
+ui:0x15be54	KEEP
+ui:0x15be60	KEEP
+ui:0x15be6c	KEEP
+ui:0x15be78	KEEP
+ui:0x15be84	KEEP
+ui:0x15be8c	KEEP
+ui:0x162832	Reflower
+ui:0xaaff0c	Miracle Manager
+ui:0xaaff1c	Perfect Manager
+ui:0xaaff30	Hyper Manager
+ui:0xaaff40	Gorgeous Manager
+ui:0xaaff50	Charisma Manager
+ui:0xaaff60	Ace Manager
+ui:0xaaff6c	Great Manager
+ui:0xaaff78	Plain Manager
+ui:0xaaff84	So-So Manager
+ui:0xaaff94	Useless Manager
+ui:0xaaffa4	Poverty God Manager
+ui:0xaaffb4	Rookie Manager
+ui:0xab1148	The First Climax
+ui:0xab1164	Dejiko Is Sick
+ui:0xab1174	Thank You, Sister Akari
+ui:0xab11a0	Usada Skips a Turn
+ui:0xab11b4	Gramps and Granny
+ui:0xab11c8	Puchiko-yaki Craze
+ui:0xab11dc	Hawai Beach Again
+ui:0xab11ec	So Hot Today
+ui:0xab11fc	Big Freeze
+ui:0xab1204	Rain Shelter
+ui:0xab120c	Today Is Christmas
+ui:0xab1230	The Left Behind
+ui:0xab1240	Enter Mama
+ui:0xab124c	Serious Battle!
+ui:0xab125c	Truce
+ui:0xab1264	Stand Up, nyo!
+ui:0xab1284	Dejiko at Work
+ui:0xab1294	I'll Deliver
+ui:0xab12a0	Puchiko-yaki Galore
+ui:0xab12b4	Piyoko at Work
+ui:0xab12c4	Town's Best Manager
+ui:0xab12d8	Manager Is God!
+ui:0xab12e8	Title
+ui:0xab12f4	Got a Minigame, nyo!
+ui:0xab1310	Got a Minigame!
+ui:0xab1328	Got a Minigame, nyu!
+ui:0xab1344	Got a Minigame, pyo!
+ui:0xab1360	Japan's Top Manager
+ui:0xab1374	Gamers Wins
+ui:0xab1388	Gamers Bankrupt
+ui:0xab139c	BGG Gang Bankrupt
+ui:0xab13ac	Opening
+ui:0xab13b4	PKO Arc
+ui:0xab13c0	BGG Gang Arc
+ui:0xab13cc	Street Arc
+ui:0xab13d8	Fake Dejiko Arc
+ui:0xab13e8	Piyoko Arc
+ui:0xab13f4	Dejiko Arc
+ui:0xab1400	Super Dejiko
+ui:0xab141c	Petit Charat, nyu
+ui:0xab1434	Big Robo for Short
+ui:0xab1444	After School
+ui:0xab144c	I'll Cry, pyo...
+ui:0xab1460	Outside Gamers
+ui:0xab1470	Outside Black Gamers
+ui:0xab14a8	Charisma
+ui:0xab14b0	Maneki Neko St.
+ui:0xab14c0	BGG Gang's UFO
+ui:0xab14dc	World's Best Manager!
+ui:0xab14f0	Break Time
+ui:0xab14fc	Draw
+ui:0xab1528	Akiba
+ui:0xab1530	Snowy Akiba
+ui:0xab153c	Inn
+ui:0xab1544	Flower Field
+ui:0xab1554	Dejiko's Room
+ui:0xab1564	Fair
+ui:0xab156c	Hinamatsuri
+ui:0xab157c	Sports Field
+ui:0xab23c4	Dejiko's
+ui:0xab23d0	Dejiko's -
+ui:0xab23e0	True Dejiko's
+ui:0xab23f0	True Dejiko's -
+ui:0xab2404	Dejiko Land
+ui:0xab2414	Dejiko Land -
+ui:0xab2428	Puchiko's
+ui:0xab2434	Puchiko's -
+ui:0xab2444	First Puchiko's
+ui:0xab2454	First Puchiko's -
+ui:0xab2468	Puchiko Land
+ui:0xab2478	Puchiko Land -
+ui:0xab248c	Usada's
+ui:0xab2498	Usada's -
+ui:0xab24a8	Usada Main Shop
+ui:0xab24b8	Usada Main Shop -
+ui:0xab24cc	Usada Land
+ui:0xab24dc	Usada Land -
+ui:0xab24f0	Piyoko's
+ui:0xab24fc	Piyoko's -
+ui:0xab250c	Evil Piyoko's
+ui:0xab251c	Evil Piyoko's -
+ui:0xab2530	Piyoko Land
+ui:0xab2540	Piyoko Land -
+ui:0xab2554	The Gamers
+ui:0xab2578	Flower Shop
+ui:0xab25a0	Flower Market
+ui:0xab25c4	Flower Garden
+ui:0xab25ec	Toy Shop
+ui:0xab260c	Toy Park
+ui:0xab2628	Toy Department Store
+ui:0xab2650	Game Shop
+ui:0xab2668	Wonderland
+ui:0xab268c	Game Palace
+ui:0xab26c8	Sweets Workshop
+ui:0xab26e4	Patisserie
+ui:0xab2704	Stationer's
+ui:0xab2718	Stationery
+ui:0xab275c	Greengrocer
+ui:0xab2a70	Marguerite
+ui:0xab2a80	Tulip
+ui:0xab2a9c	Pansy
+ui:0xab2aa8	Shortcake
+ui:0xab2ab8	Cheesecake
+ui:0xab2ac8	Mont Blanc
+ui:0xab2ad4	Chocolate Cake
+ui:0xab2b20	Game Console
+ui:0xab2b4c	Tasty Broccoli
+ui:0xab2b60	Stand-in Jizo 1
+ui:0xab2b70	Stand-in Jizo 2
+ui:0xab2b80	Fake Jizo
+ui:0xab2b8c	Hard Worker
+ui:0xab2b98	Piggy Bank
+ui:0xab2d64	Dejiko's Touting job level:
+ui:0xab2d94	Puchiko's Touting job level:
+ui:0xab2dc4	Usada's Touting job level:
+ui:0xab2df4	Piyoko's Touting job level:
+ui:0xab2e28	Dejiko's Tidying job level:
+ui:0xab2e5c	Puchiko's Tidying job level:
+ui:0xab2e90	Usada's Tidying job level:
+ui:0xab2ec4	Piyoko's Tidying job level:
+ui:0xab2ef4	Dejiko's Selling job level:
+ui:0xab2f20	Puchiko's Selling job level:
+ui:0xab2f4c	Usada's Selling job level:
+ui:0xab2f78	Piyoko's Selling job level:
+ui:0xab2fa4	Dejiko's Members job level:
+ui:0xab2fd0	Puchiko's Members job level:
+ui:0xab2ffc	Usada's Members job level:
+ui:0xab3028	Piyoko's Members job level:
+ui:0xd2f4eb	memories\nbe sure
+ui:0xd340c0	BGG Gang Member
+ui:0xd340df	Earn!
+ui:0xd340e8	Gamers staff's total job level:
+ui:0xd352ef	0,000 yen more
+ui:0xd364e8	Keep customers out of the rival shop for 1 day
+ui:0xd376f5	 days or less to clear
+ui:0xd39b38	Heavy Rain
+ui:0xd3ae3c	Hot Day
+ui:0xd3c153	Draw Customers!
+ui:0xd3c15e	Make a Manager Card backfire
+ui:0xd3d38c	Fire-sale the leftover cakes!
+ui:0xd3d3ca	Bankrupt the rival
+ui:0xd3e61a	Job levels of Gamers staff on Touting
+ui:0xd3f838	Dejiko Loses Heart
+ui:0xd40a9c	Sell Puchiko-yaki
+ui:0xd40acf	 Gamers staff on the same job at once
+ui:0xd41d04	Usada and Kiyoshi
+ui:0xd42f6c	Shop Items
+ui:0xd42f7a	 days: earn more
+ui:0xd42f93	Earn more!
+ui:0xd42fa4	Clear without using any Turbo Cards
+ui:0xd441d0	A Must-Win Battle
+ui:0xd4420f	 successes in a row
+ui:0xd452c4	Legitimate Gamers
+ui:0xd45610	Fake Dejiko Appears!
+ui:0xd46834	You're the Fake!
+ui:0xd46872	0,000 yen in sales
+ui:0xd47a6c	Enter Dejiko Buddha!
+ui:0xd47a9e	Job levels of Gamers staff on Members
+ui:0xd48d4c	Fighting Robo
+ui:0xd4a024	Beat the Fake!
+ui:0xd4a05b	 roulette spins, all backfiring in a row
+ui:0xd4b28a	Job levels of Gamers staff on Tidying
+ui:0xd4c4bc	A Chocolate Grudge
+ui:0xd4c4ee	Total Job Cards placed in both shops:
+ui:0xd4d700	The Left Behind
+ui:0xd4e930	A New Home
+ui:0xd4e958	Clear without using any Job Cards
+ui:0xd4fbdc	Summer Sunshine
+ui:0xd4fc03	Earn in a day!
+ui:0xd4fc12	In 1 day, Manager Cards
+ui:0xd50dcc	End of Summer
+ui:0xd520cb	 or more spins, all successful
+ui:0xd54258	True Legitimate Gamers
+ui:0xd545a8	Mama, You Were Strong After All!
+ui:0xd55895	-fold lead or better
+ui:0xd56ac4	An End, and Then a Beginning
+ui:0xd56b0a	Stop all the rival's staff from working
+ui:0xd57cf4	Dejiko's real fight starts now, nyo!
+ui:0xd57d38	With a backfired Curse, Manager Cards
+ui:0xd58ee8	Dejiko in Wonderland
+ui:0xd5a178	Slacking Cards
+ui:0xd5c74a	Clear with less Popularity than the rival
+ui:0xd5d9a2	Job levels of Gamers staff on Selling
+ui:0xd5fea8	Use 3 or fewer Manager Cards
+ui:0xd61ada	Customer Swap, Returns, Plunder, 1,000,000 yen,
+ui:0xd61b04	Cost, Curse: don't use
+ui:0xd63e94	Turbo x5
+ui:0xd63ec0	Use 7 or more Turbo Cards
+ui:0xd6bc00	Hogamers
+ui:0xd6e154	Gema Shop
+ui:0xd6f310	Dejiko Shop
+ui:0xd6f6a0	Usada Shop
+ui:0xd6f9e8	Come on in with Touting Cards, nyo!
+ui:0xd6fa1d	Draw them in a day!
+ui:0xd71ecc	Nuisance with Fake Touting, nyo!
+ui:0xd73fc0	Popular via Members Cards, nyo!
+ui:0xd75e94	Selling Cards rake it in, nyo!
+ui:0xd77c68	Go go with Turbo x2, nyo!
+ui:0xd79974	Busy busy with Event Cards, nyo!
+ui:0xd7ba2c	Now for a real showdown, nyo!
+ui:0xfabf6c	KEEP
