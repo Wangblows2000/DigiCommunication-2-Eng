@@ -1,0 +1,61 @@
+# Glossary — DigiCommunication Nyo: Datou! Black Gemagema Dan
+
+Use these spellings exactly, in script, UI and graphics. The Japanese ROM is the
+only translation source. The Korean patch is a technical reference, never a text source.
+
+## Characters
+| Japanese | English | Notes |
+|---|---|---|
+| でじこ / デ・ジ・キャラット | Dejiko / Di Gi Charat | tic にょ = "nyo" |
+| ぷちこ / プチ・キャラット | Puchiko / Petit Charat | tic にゅ = "nyu" |
+| うさだ / うさだヒカル / ラ・ビ・アン・ローズ | Usada / Hikaru Usada / Rabi~en~Rose | |
+| うさだあかり | Akari Usada | Hikaru's cousin, idol/actress |
+| ぴよこ / ピョコラ＝アナローグIII世 | Piyoko / Pyocola Analogue III | tic ぴょ = "pyo"; ピョコラさま = "Lady Pyocola" |
+| ゲマ | Gema | tic ゲマ = "gema" (also a name: check context) |
+| リク | Rik | Rik Heisenberg |
+| カイ | Ky | Ky Schweitzer |
+| クウ | Coo | Coo Erhard |
+| でじこママ | Dejiko's Mama | |
+| ミルフィーユ | Milfeulle | Galaxy Angel |
+| ブラック・ゲマゲマ団 / ブラゲマ団 / ブラゲマ | Black Gema Gema Gang / BGG Gang only if space forces it | |
+| ブラゲマ団員 | Black Gema Gema Gang member | |
+| ゲーマーズ | Gamers | the store |
+| ブラックゲーマーズ | Black Gamers | rival store |
+| 店長 | Manager | the player |
+| 店長さん / 店長しゃん | Manager | しゃん is Dejiko's babyish さん; no honorific in English |
+| 店員 | staff / clerk | |
+| お客さん | customers | |
+| 偽でじこ tic によ | "nyoh" | fake Dejiko |
+| ゲバ | "geba" | as written |
+
+## Game terms
+| Japanese | English |
+|---|---|
+| 店長カード | Manager Card |
+| 仕事カード | Job Card |
+| おジャマカード / おジャマ | Nuisance Card / Nuisance |
+| 【成功】 / 【暴発】 | [Success] / [Backfire] |
+| ルーレット | roulette |
+| ターボ | Turbo |
+| ゲマコイン | Gema Coin |
+| よびこみ | Touting |
+| 販売 | Selling |
+| 整とん | Tidying |
+| 会員 | Members |
+| 人気 | Popularity |
+| 金額 | Funds |
+| コスト | Cost |
+| グッズ | goods |
+| 売上 / うりあげ | sales |
+| 『お手伝い』 | "Helper" |
+| 『さぼり』 | "Slacking" |
+| 神経衰弱 | Concentration |
+| ふくわらい / 福笑い | Fukuwarai |
+| めいし | profile card |
+| めいしこうかん | Card Trade |
+| ラッキースター | Lucky Star |
+| ギャラクシーエンジェル | Galaxy Angel |
+| アクエリアンエイジ | Aquarian Age |
+| でじこミュニケーション | DigiCommunication |
+| 万円 | ×10,000 yen (write the number out: 50万円 = 500,000 yen) |
+| はい / いいえ | Yes / No |

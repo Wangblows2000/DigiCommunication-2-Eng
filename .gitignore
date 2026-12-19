@@ -1,0 +1,10 @@
+rom/
+*.gba
+*.sav
+*.ss*
+*.state
+build/
+work/qa/
+work/scratch/
+__pycache__/
+tools/gbarun/gbarun
