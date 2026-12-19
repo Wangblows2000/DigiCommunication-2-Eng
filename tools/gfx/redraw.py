@@ -138,16 +138,26 @@ def op_text(px, o):
     ty = y0 + pad if va == 't' else (y1 - pad - total + 1 if va == 'b' else y0 + ((y1 - y0 + 1) - total) // 2)
     ty += o.get('dy', 0)
     ink = set()
+    pcol = {}  # per-glyph colours ('colors': cycled list) and vertical wave ('wave': cycled dy list)
+    import bisect
     for li, (m, a, b) in enumerate(boxes):
         W = len(m[0])
         al = o.get('align', 'c')
         tx = x0 + pad if al == 'l' else (x1 - pad - W + 1 if al == 'r' else x0 + ((x1 - x0 + 1) - W + (o.get('cbias', 0))) // 2)
         tx += o.get('dx', 0)
         yy = ty + li * lh
+        starts, sx = [], 0
+        for ch in lines[li]:
+            starts.append(sx)
+            sx += glyph(font, ch)[1] + o.get('bold', 0) + o.get('sp', 1)
         for y in range(a, b + 1):
             for x in range(W):
                 if m[y][x]:
-                    ink.add((tx + x, yy + y - a, y - a))
+                    k = bisect.bisect_right(starts, x) - 1
+                    wy = o['wave'][k % len(o['wave'])] if o.get('wave') else 0
+                    ink.add((tx + x, yy + y - a + wy, y - a))
+                    if o.get('colors'):
+                        pcol[(tx + x, yy + y - a + wy)] = o['colors'][k % len(o['colors'])]
     H, Wd = len(px), len(px[0])
     pts = {(x, y) for x, y, _ in ink}
     if o.get('s') is not None:
@@ -188,7 +198,7 @@ def op_text(px, o):
     grady = o.get('grady')  # absolute rows: [[y, idx], ..] ascending
     for x, y, r in ink:
         if 0 <= x < Wd and 0 <= y < H:
-            c = o['i']
+            c = pcol.get((x, y), o['i'])
             if grad:
                 for row, idx in grad:
                     if r >= row:
@@ -315,6 +325,23 @@ def apply(spec):
                 for x in range(len(px[0])):
                     if ((x - cx) / ea) ** 2 + ((y - cy) / eb) ** 2 <= 1:
                         px[y][x] = o['i']
+        elif k == 'fillto':
+            # per row: fill from x0 rightwards with i until an original pixel in `stop` (or x1)
+            x0, y0, x1, y1 = R(o['rect'], px)
+            st = set(o['stop'])
+            for y in range(y0, y1 + 1):
+                for x in range(x0, x1 + 1):
+                    if orig[y][x] in st:
+                        break
+                    px[y][x] = o['i']
+        elif k == 'diamond':
+            # rotated square |dx|/rx + |dy|/ry <= 1: c [cx, cy], r [rx, ry], i; optional edge idx, width 1
+            (cx, cy), (rx, ry) = o['c'], o['r']
+            for y in range(max(0, int(cy - ry)), min(len(px), int(cy + ry) + 2)):
+                for x in range(max(0, int(cx - rx)), min(len(px[0]), int(cx + rx) + 2)):
+                    d = abs(x - cx) / rx + abs(y - cy) / ry
+                    if d <= 1:
+                        px[y][x] = o['edge'] if o.get('edge') is not None and d > 1 - 1.5 / min(rx, ry) else o['i']
         elif k == 'pixels':
             for x, y in o['pts']:
                 px[y][x] = o['i']

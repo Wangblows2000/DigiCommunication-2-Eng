@@ -25,6 +25,11 @@
 - Card labels: 32x32, table 0xE6D04C..0xE72B00 stride 0x204 (46 slots).
 - Extract: tools/gfx/objlabels.py -> work/gfx/ja/obj/. Insert: gfx/en/obj/<OFF>_<w>x<h>.png.
 
+- Menu label oval: all 37 labels share one oval shape (rim, inner rim + dot pattern, fill); only
+  the palette-index assignment differs per label (tools/gfx/menulabels.py).
+- Tilemapped MBM tile budgets are tight (stage select: 13 free tiles; title logo 165 slots, map
+  uses all 165). tools/gfx/tilebudget.py reports new tiles needed vs free for an EN edit.
+
 ## Survey (rows; status in docs/status-gfx.md)
 | Group | Items | Source |
 |---|---|---|
