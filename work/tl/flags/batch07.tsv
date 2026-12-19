@@ -1,0 +1,11 @@
+0xd303fc:22	Parody of the children's song "Mori no Kuma-san" (Aru hi, mori no naka...); rendered as a sing-song lyric, kept one verse break.
+0xd303fc:560	Proverb "usotsuki wa dorobou no hajimari" (a liar becomes a thief); kept literal-ish.
+0xd3152c:8	$1 is presumably a runtime effect clause; "succeeded, and $1" assumes $1 reads as a clause (same for :104). Check the filled strings.
+0xd310bc:1716	"Vegetables" goods: Gema wonders what kind of shop this is; joke kept as is.
+0xd315dc:2544	王妃さま rendered "Her Majesty the Queen" (likely Dejiko's Mama as final boss); confirm against glossary/context.
+0xd315dc:346	<PKO編>/<ブラゲマ編>/<商店街編> rendered as the "PKO" / "Black Gema Gema" / "Shopping Street" arc; angle brackets dropped (also <ゲーマーズ>/《ゲーマーズ》 -> plain Gamers).
+0xd44ae0:298	"悪！ですからな！" (we are evil) rendered "Villains!\nThat's what we are!" (Rik/Ky/Coo line split).
+0xd48398:8	でじこ大仏 rendered "Dejiko Daibutsu" (giant Buddha statue); maybe "Great Dejiko Buddha" if a goods name exists elsewhere.
+0xd60830:1246	がーん rendered "*Shock!*" as a sound effect.
+0xd60830:2780	ゲーマーズ改めブラックゲーマーズ rendered "Gamers, now Black Gamers" (renamed shop).
+0xd31d54:4700	Line follows a gap in the tutorial ("それはどうでもいい" refers to an unseen previous line); rendered "Never mind that".

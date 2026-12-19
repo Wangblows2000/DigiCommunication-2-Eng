@@ -3,32 +3,24 @@ Reads work/tl/batchNN.json and work/tl/out/batchNN*.tsv; exit 1 on any error."""
 import json, re, sys, glob, os
 
 TOK = re.compile(r'\$\d|%d|%s')
-TICS = [('にょ', 'nyo'), ('にゅ', 'nyu'), ('ぴょ', 'pyo'), ('ゲマ', 'gema'), ('によ', 'nyoh'), ('ゲバ', 'geba')]
+TICS = [('にょ', 'nyo'), ('にゅ', 'nyu'), ('ぴょ', 'pyo'), ('ゲマ', 'gema'), ('によ', 'nyoh'), ('ゲバ', 'geba'), ('ぴよ', 'piyo')]
+# ids whose Japanese ending only looks like a tic (reviewed): work/tl/tic_exempt.tsv, id<TAB>reason
+EXEMPT = {l.split('\t')[0] for l in open('work/tl/tic_exempt.tsv', encoding='utf-8').read().split('\n')
+          if l.strip()} if os.path.exists('work/tl/tic_exempt.tsv') else set()
 EXTRA = set('♪♥☆×←→↑↓')
 TAIL = '！？!?…・～ー。、♪☆♥）)」』 　\n'
 
 
 def load_en(nn):
-    out = {}
-    order = []
-    for f in sorted(glob.glob(f'work/tl/out/batch{nn}*.tsv')):
-        for ln in open(f, encoding='utf-8').read().split('\n'):
-            if not ln.strip():
-                continue
-            if '\t' not in ln:
-                order.append(('BAD', ln))
-                continue
-            k, v = ln.split('\t', 1)
-            order.append((k, v))
-            out[k] = v.replace('\\n', '\n')
-    return out, order
+    return load_named(f'batch{nn}')
 
 
 def load_named(name):
-    save = glob.glob
-    files = sorted(save(f'work/tl/out/{name}*.tsv'))
+    """Part files in name order; *.zfix.tsv (review fixes) override earlier lines."""
+    files = sorted(glob.glob(f'work/tl/out/{name}*.tsv'))
     out, order = {}, []
     for f in files:
+        fix = f.endswith('.zfix.tsv')
         for ln in open(f, encoding='utf-8').read().split('\n'):
             if not ln.strip():
                 continue
@@ -36,13 +28,19 @@ def load_named(name):
                 order.append(('BAD', ln))
                 continue
             k, v = ln.split('\t', 1)
-            order.append((k, v))
+            if not fix:
+                order.append((k, v))
             out[k] = v.replace('\\n', '\n')
     return out, order
+
+
+NOT_TIC = ('なによ', 'ごにょごにょ', 'ごにょ', 'クセによ')
 
 
 def ends_tic(ja):
     s = ja.rstrip(TAIL)
+    if s.endswith(NOT_TIC):
+        return None
     for j, e in TICS:
         if s.endswith(j):
             return e
@@ -89,6 +87,8 @@ def check(nn):
                 if e:
                     need[e] = need.get(e, 0) + 1
             low = t.lower()
+            if i in EXEMPT:
+                need = {}
             for e, n in need.items():
                 have = len(re.findall(r'\b' + e + r'\b', low))
                 if have < n:

@@ -1,0 +1,10 @@
+0xd74a4c:656	Pun: 勝負/尚武 (both "shoubu"; Puchiko defines 尚武 = esteeming martial spirit). Replaced with "match" (contest) vs "match" (stick for lighting fires); 594/626 adjusted to "match".
+0xd76924:3066	せっかくだからこの赤いカードを選ぶ parodies Death Crimson's "せっかくだから俺はこの赤の扉を選ぶぜ" meme; kept literal ("Since I have the chance, I'll choose this red card").
+0xd786f4:2448	ターボ２倍 rendered "Turbo x2" (not in glossary); check against card name graphics/UI. Also new card names: イベント "Event", もの忘れ "Forgetfulness", 客ばなれ "Customer Exodus", 不発 "Dud", 総売上 "Total Sales", にせよびこみ "Fake Touting".
+0xd7a434:526	けんたいき = 倦怠期 (relationship rut/burnout phase); usually of couples; rendered "She's in a rut".
+0xd7c3d4:1424	Speaker with ゲバ tic (special guest) unnamed in text; kept "geba".
+0xd74a4c:3994	Sentence split across two messages (3994/4082); English continues across them.
+0xd76924:1204	tlcheck false positive: クセによ|くいう is くせに + よくいう split by a box break, not the fake-Dejiko によ tic. No "nyoh" added.
+0xd786f4:4438	tlcheck false positive: なによ (Usada, "What?") is not the によ tic. No "nyoh" added.
+0xd7a434:2330	tlcheck false positive: ごにょごにょ is whispering onomatopoeia, not the にょ tic; rendered "(mumble mumble)".
+0xd7a434:2386	tlcheck false positive: same ごにょごにょ as 2330.

@@ -1,0 +1,10 @@
+0xd174d8:26	本場%sからとりよせた: %s value unknown; "ordered straight from %s itself" renders 本場 (authentic home). Same in 0xd17598:30, 0xd17660:30, 0xd178cc:22.
+0xd16ab8:78	ロウルーレット rendered "Low Roulette" (low-speed roulette); could be "Slow Roulette".
+0xd18170:0	ぷちこ焼き kept as "Puchiko-yaki" (taiyaki-style snack); no English equivalent.
+0xd18504:0	だるまおとし kept as "Daruma Otoshi" (Japanese stacking toy); alt "Daruma Drop".
+0xd18e10:394	Piyoko's past-tense したぴょ read as "came out in person and did a Card Trade"; the two lines form one sentence across boxes. Same in other records.
+0xd18e10:588	Debug/test line (スクリプト通信てすと); translated literally.
+0xd19e74:644	ぷちゲーム rendered "Petit Games" (pun on Puchiko/petit); check against mode name elsewhere.
+0xd19e74:964	でじこミ read as the first game DigiCommunication (profile card exchange with previous title).
+0xd19e74:1220	Minigame titles 食べてもまずいにょ / 空中アクロバットよ / さくら＆ケムシにゅ translated "Tastes Awful Even If You Eat It, nyo" / "Aerial Acrobatics!" / "Cherry Blossoms & Caterpillars, nyu"; meaning of first title uncertain (who/what is eaten). Must match title screens in other batches.
+0xd19e74:728	おもいでのばめん = memory scene gallery; "memorable scenes from so far".

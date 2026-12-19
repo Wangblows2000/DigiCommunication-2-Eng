@@ -1,0 +1,11 @@
+0xd2b948:88	JP "BG団" (abbrev.); expanded to glossary "Black Gema Gema Gang".
+0xd2d294:216	Idiom 敵に塩を送る ("send salt to the enemy") rendered "helping out the enemy".
+0xd2d4cc:104	"A delicious cake is baked" as a roulette reaction; context unclear (non sequitur/consolation?).
+0xd2d7f4:296	ダメぽ is net slang; rendered "I'm so done for", no tic in JP.
+0xd2eb24:296	Proverb 弘法も筆の誤り rendered "Even masters slip".
+0xd2ef10:136	み・の・が・し・あ・げ・る syllable-stressing rendered "l-e-t".
+0xd2c1a8:104	成功してしまいました: whose success (own vs opponent) ambiguous; kept neutral "it went and succeeded".
+0xd2f60c:656	Menu labels 『めいし』『でじこミとめいしこうかん』 guessed as "Profile Card" / "Card Trade with DigiComi"; check against actual menu translation.
+0xd2f60c:1514	神様店長 rendered "God Manager"; でじこお姉ちゃん -> "Big Sis Dejiko". Check vs ranking-title translation.
+0xd2f60c:1650	Cheat name くろまめ romanized "Kuromame"; actual input depends on DC1 name-entry (kana vs ASCII in DC1 English patch).
+0xd2f60c:1596	はじめから = "New Game" per DC1 English glossary.

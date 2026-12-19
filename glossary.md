@@ -25,8 +25,13 @@ only translation source. The Korean patch is a technical reference, never a text
 | 店長さん / 店長しゃん | Manager | しゃん is Dejiko's babyish さん; no honorific in English |
 | 店員 | staff / clerk | |
 | お客さん | customers | |
+| ほっけみりん | Hokke Mirin | minigame character name (not a placeholder) |
+| まじんがっぱ | Majin Gappa | minigame character name (not a placeholder) |
 | 偽でじこ tic によ | "nyoh" | fake Dejiko |
 | ゲバ | "geba" | as written |
+| ぴよ (reborn Piyoko's tic) | "piyo" | distinct from ぴょ "pyo" |
+| ぷちこ焼き | Puchiko-yaki | |
+| 真ゲマゲマ団 | True Gema Gema Gang | |
 
 ## Game terms
 | Japanese | English |
@@ -39,6 +44,9 @@ only translation source. The Korean patch is a technical reference, never a text
 | ターボ | Turbo |
 | ゲマコイン | Gema Coin |
 | よびこみ | Touting |
+| にせよびこみ | Fake Touting |
+| イベントカード | Event Card |
+| あかり姉様 | Big Sister Akari |
 | 販売 | Selling |
 | 整とん | Tidying |
 | 会員 | Members |

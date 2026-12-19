@@ -1,0 +1,184 @@
+0xd169d0:0	Dejiko Doll
+0xd169d0:18	A life-size Dejiko doll
+0xd169d0:82	[Jamming]\nDejiko's special ability\nFailure slots on Nuisance Card roulettes become success slots.
+0xd169d0:180	Dejiko Doll
+0xd169d0:198	[Jamming]
+0xd16ab8:0	Gema Doll
+0xd16ab8:16	A life-size Gema doll
+0xd16ab8:78	[Low Roulette]\nGema's special ability\nThe roulette spins slower.
+0xd16ab8:148	Gema Doll
+0xd16b88:0	Ky Doll
+0xd16b88:16	A life-size Ky doll
+0xd16b88:78	[All-Rounder]\nKy's special ability\nLevel +1 for every kind of job.
+0xd16b88:164	Ky Doll
+0xd16c74:0	Coo Doll
+0xd16c74:16	A life-size Coo doll
+0xd16c74:78	[Turbo Charge]\nCoo's special ability\nRaises the Turbo Card multiplier by 1.
+0xd16c74:156	Coo Doll
+0xd16d4c:0	Piyoko Doll
+0xd16d4c:18	A life-size Piyoko doll
+0xd16d4c:82	[Jamming]\nPiyoko's special ability\nFailure slots on Nuisance Card roulettes become success slots.
+0xd16d4c:180	Piyoko Doll
+0xd16d4c:198	[Jamming]
+0xd16e34:0	Puchiko Doll
+0xd16e34:18	A life-size Puchiko doll
+0xd16e34:82	[Turbo Charge]\nPuchiko's special ability\nRaises the Turbo Card multiplier by 1.
+0xd16e34:160	Puchiko Doll
+0xd16f10:0	Rik Doll
+0xd16f10:16	A life-size Rik doll
+0xd16f10:78	[Good Helper]\nRik's special ability\nBoosts the synergy between jobs.
+0xd16f10:152	Rik Doll
+0xd16fec:0	Usada Doll
+0xd16fec:18	A life-size Usada doll
+0xd16fec:82	[Good Helper]\nUsada's special ability\nBoosts the synergy between jobs.
+0xd16fec:156	Usada Doll
+0xd170cc:0	Dejiko Eraser
+0xd170cc:22	A Dejiko eraser
+0xd170cc:46	[Effect]\nPopularity +1
+0xd17150:0	Piyoko Eraser
+0xd17150:22	A Piyoko eraser
+0xd17150:46	[Effect]\nPopularity +1
+0xd171d4:0	Puchiko Eraser
+0xd171d4:22	A Puchiko eraser
+0xd171d4:46	[Effect]\nPopularity +1
+0xd17258:0	Usada Eraser
+0xd17258:22	A Usada eraser
+0xd17258:46	[Effect]\nPopularity +1
+0xd172dc:0	Marguerite
+0xd172dc:20	A pretty flower
+0xd172dc:40	[Effect]\nPopularity +1
+0xd172dc:68	Marguerite
+0xd1735c:0	Tulip
+0xd1735c:20	A pretty flower
+0xd1735c:40	[Effect]\nPopularity +1
+0xd1735c:68	Tulip
+0xd173dc:0	Rose
+0xd173dc:16	A pretty flower
+0xd173dc:36	[Effect]\nPopularity +1
+0xd173dc:64	Rose
+0xd17458:0	Pansy
+0xd17458:16	A pretty flower
+0xd17458:36	[Effect]\nPopularity +1
+0xd17458:64	Pansy
+0xd174d8:0	Aquarian Age
+0xd174d8:26	An Aquarian Age card game, ordered straight from %s itself.
+0xd17598:0	DigiCommunication
+0xd17598:30	A DigiCommunication game, ordered straight from %s itself.
+0xd17660:0	Galaxy Angel
+0xd17660:30	A Galaxy Angel game, ordered straight from %s itself.
+0xd17728:0	Wiggly Thing
+0xd17728:24	Some kind of wiggly toy
+0xd17728:96	Wiggly Thing
+0xd177c4:0	Twitchy Thing
+0xd177c4:24	Some kind of twitchy toy
+0xd177c4:96	Twitchy Thing
+0xd17860:0	Flyer
+0xd17860:14	Flyer
+0xd17860:28	[Effect]\nNone in particular
+0xd17860:56	Flyer
+0xd178cc:0	Lucky Star
+0xd178cc:22	A Lucky Star plastic model kit, ordered straight from %s itself.
+0xd178cc:120	Lucky Star
+0xd1797c:0	Dejiko Mug
+0xd1797c:24	A Dejiko mug
+0xd17a14:0	Piyoko Mug
+0xd17a14:24	A Piyoko mug
+0xd17aac:0	Puchiko Mug
+0xd17aac:24	A Puchiko mug
+0xd17b44:0	Usada Mug
+0xd17b44:24	A Usada mug
+0xd17bd8:0	Monkey's Paw
+0xd17bd8:14	A creepy monkey's paw ornament. Legend says it brings misfortune.
+0xd17bd8:74	[Effect]
+0xd17bd8:90	Cancels your opponent's job combinations.
+0xd17c9c:0	Dejiko Pencil Case
+0xd17c9c:24	A Dejiko pencil case
+0xd17d2c:0	Piyoko Pencil Case
+0xd17d2c:24	A Piyoko pencil case
+0xd17dbc:0	Puchiko Pencil Case
+0xd17dbc:24	A Puchiko pencil case
+0xd17e4c:0	Usada Pencil Case
+0xd17e4c:24	A Usada pencil case
+0xd17edc:0	Dejiko Poster
+0xd17edc:22	A Dejiko poster
+0xd17edc:46	[Effect]\nPopularity +1\nDejiko's Touting +1
+0xd17edc:114	Touting Level +1
+0xd17f80:0	Piyoko Poster
+0xd17f80:22	A Piyoko poster
+0xd17f80:46	[Effect]\nPopularity +1\nPiyoko's Touting +1
+0xd17f80:114	Touting Level +1
+0xd18024:0	Puchiko Poster
+0xd18024:22	A Puchiko poster
+0xd18024:46	[Effect]\nPopularity +1\nPuchiko's Touting +1
+0xd18024:114	Touting Level +1
+0xd180c8:0	Usada Poster
+0xd180c8:22	A Usada poster
+0xd180c8:46	[Effect]\nPopularity +1\nUsada's Touting +1
+0xd180c8:114	Touting Level +1
+0xd18170:0	Puchiko-yaki
+0xd18170:18	A tasty Puchiko-yaki
+0xd18170:48	Puchiko-yaki
+0xd181d4:0	Dejiko Plush
+0xd181d4:24	A Dejiko plush toy
+0xd181d4:50	[Effect]\nFunds +100\nDejiko's Tidying +1
+0xd1827c:0	Piyoko Plush
+0xd1827c:24	A Piyoko plush toy
+0xd1827c:50	[Effect]\nFunds +100\nPiyoko's Tidying +1
+0xd18324:0	Puchiko Plush
+0xd18324:24	A Puchiko plush toy
+0xd18324:50	[Effect]\nFunds +100\nPuchiko's Tidying +1
+0xd183cc:0	Usada Plush
+0xd183cc:24	A Usada plush toy
+0xd183cc:50	[Effect]\nFunds +100\nUsada's Tidying +1
+0xd18474:0	Toy Robot
+0xd18474:26	A fun toy
+0xd18474:80	Toy Robot
+0xd18504:0	Daruma Otoshi
+0xd18504:20	A fun toy
+0xd18504:72	Daruma Otoshi
+0xd18590:0	Toy Piano
+0xd18590:24	A fun toy
+0xd18590:76	Toy Piano
+0xd18620:0	Game Console
+0xd18620:16	A fun toy
+0xd18620:68	Game Console
+0xd186a8:0	Dejiko T-Shirt
+0xd186a8:22	A Dejiko T-shirt
+0xd186a8:46	[Effect]\nFunds +100\nDejiko's Selling +1
+0xd186a8:114	Selling Level +1
+0xd1874c:0	Piyoko T-Shirt
+0xd1874c:22	A Piyoko T-shirt
+0xd1874c:46	[Effect]\nFunds +100\nPiyoko's Selling +1
+0xd1874c:114	Selling Level +1
+0xd187f0:0	Puchiko T-Shirt
+0xd187f0:22	A Puchiko T-shirt
+0xd187f0:46	[Effect]\nFunds +100\nPuchiko's Selling +1
+0xd187f0:114	Selling Level +1
+0xd18894:0	Usada T-Shirt
+0xd18894:22	A Usada T-shirt
+0xd18894:46	[Effect]\nFunds +100\nUsada's Selling +1
+0xd18894:114	Selling Level +1
+0xd18938:0	Dejiko Watch
+0xd18938:20	A Dejiko wristwatch
+0xd18938:42	[Effect]\nPopularity +1\nDejiko's Members +1
+0xd18938:88	Dejiko Watch
+0xd18938:108	Members Level +1
+0xd189cc:0	Piyoko Watch
+0xd189cc:20	A Piyoko wristwatch
+0xd189cc:42	[Effect]\nPopularity +1\nPiyoko's Members +1
+0xd189cc:88	Piyoko Watch
+0xd189cc:108	Members Level +1
+0xd18a60:0	Puchiko Watch
+0xd18a60:20	A Puchiko wristwatch
+0xd18a60:42	[Effect]\nPopularity +1\nPuchiko's Members +1
+0xd18a60:88	Puchiko Watch
+0xd18a60:108	Members Level +1
+0xd18af4:0	Usada Watch
+0xd18af4:20	A Usada wristwatch
+0xd18af4:42	[Effect]\nPopularity +1\nUsada's Members +1
+0xd18af4:88	Usada Watch
+0xd18af4:108	Members Level +1
+0xd18b9c:0	All our memories so far, nyo!
+0xd18c38:0	All our memories so far, pyo!
+0xd18cd0:0	All our memories so far, nyu
+0xd18d64:0	All our memories so far!

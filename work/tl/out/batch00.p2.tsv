@@ -1,0 +1,226 @@
+0xd140fc:0	Turbo x2
+0xd140fc:18	[Effect]\nDoubles the level of the Job Card this card is attached to, for one day only. At the end of the day, that Job Card is paid as Cost.
+0xd140fc:152	Turbo Card that doubles a job's level.
+0xd141dc:0	Turbo x3
+0xd141dc:18	[Effect]\nTriples the level of the Job Card this card is attached to, for one day only. At the end of the day, that Job Card is paid as Cost.
+0xd141dc:152	Turbo Card that triples a job's level.
+0xd142bc:0	Turbo x4
+0xd142bc:18	[Effect]\nQuadruples the level of the Job Card this card is attached to, for one day only. At the end of the day, that Job Card is paid as Cost.
+0xd142bc:152	Turbo Card that quadruples a job's level.
+0xd1439c:0	Turbo x5
+0xd1439c:18	[Effect]\nMultiplies the level of the Job Card this card is attached to by 5, for one day only. At the end of the day, that Job Card is paid as Cost.
+0xd1439c:152	Turbo Card that multiplies a job's level by 5.
+0xd1447c:0	Tidying
+0xd1447c:14	[Effect]\nA job neatly arranging the store's goods to draw customers in and get them to buy a lot. As the level rises, the store's Popularity and Funds slowly increase.
+0xd1447c:156	Job Card that tidies the store to slowly raise Popularity and Funds.
+0xd14588:0	Touting
+0xd14588:16	[Effect]\nA job handing out flyers outside the store to draw customers. The higher the level, the more the store's Popularity increases.
+0xd14588:120	Job Card that calls customers into the store.
+0xd1465c:0	Guard
+0xd1465c:14	[Effect]\nProtects the store. Blocks "Fake Touting", "Fake Selling" and "Fake Members" sent to disrupt your store.
+0xd1465c:124	Nuisance Card that guards against the rival's nuisance jobs.
+0xd14734:0	Fake Touting
+0xd14734:20	[Success]\nObstructs touting in front of the rival store.\nSets the rival store's Popularity to 0.
+0xd14734:100	[Failure]\nThe Fake Touting card disappears.
+0xd14734:142	[Backfire]\nGets confused and fake-touts in front of your own store.\nYour store's Popularity drops to 0.
+0xd14734:236	Nuisance Card that disrupts the rival store's "Touting".
+0xd14834:0	Fake Members
+0xd14834:16	[Success]\nTurns the rival store's Members into your store's Members. Siphons off a few of the rival store's Members each day.
+0xd14834:122	[Failure]\nThe Fake Members card disappears.
+0xd14834:160	[Backfire]\nGets confused and does Fake Members at your own store. A few of your store's Members are siphoned off each day.
+0xd14834:260	Nuisance Card that disrupts the rival store's "Members".
+0xd14948:0	Fake Selling
+0xd14948:16	[Success]\nPoses as fake staff at the rival store and gets in the customers' way.\nCuts the rival store's Funds to 1/4.
+0xd14948:118	[Failure]\nThe Fake Selling card disappears.
+0xd14948:156	[Backfire]\nGets confused and does Fake Selling at your own store.\nCuts your store's Funds to 1/4.
+0xd14948:244	Nuisance Card that disrupts the rival store's "Selling".
+0xd14a54:0	Members
+0xd14a54:12	[Effect]\nA job signing up store Members so customers come every day. The higher the level, the more Members you can add per day.
+0xd14a54:144	Job Card that adds Members who come to the store every day.
+0xd14b48:0	Mimic
+0xd14b48:16	[Success]\nCopies someone else's job. At the start of the day, decides whom to copy, and copies that person's actions exactly for the whole day.
+0xd14b48:134	[Failure]\nThe Mimic card disappears.
+0xd14b48:174	[Backfire]\nGets confused and works at the rival's store. Goes off to the rival's store while still copying a job.
+0xd14b48:272	Job Card that mimics someone else's job.
+0xd14c84:0	Selling
+0xd14c84:12	[Effect]\nA job serving the customers who come to the store and getting them to buy a lot.\nThe higher the level, the more the store's Funds increase.
+0xd14c84:128	Job Card that gets customers to buy lots of goods.
+0xd14d78:0	Akari Usada
+0xd14d78:20	Akari Usada
+0xd14d78:40	Hikaru Usada's cousin. A top idol and a great actress. Everyone in town loves her.
+0xd14d78:114	[Big Star]\nStore Popularity rises by 20.
+0xd14d78:168	Akari Usada
+0xd14d78:216	I got $2 of "$1".
+0xd14d78:260	Amazing!\nI cleared the condition "$4".
+0xd14d78:300	Got $2 of "$1".
+0xd14d78:364	I got $1 Gema Coins.
+0xd14d78:412	I only got $1 Gema Coins.
+0xd14ee8:0	BGG Member
+0xd14ee8:16	BGG Member
+0xd14ee8:32	A member of the Black Gema Gema Gang. Does evil deeds as Piyoko's hands and feet, but isn't much use.
+0xd14ee8:124	BGG Member
+0xd14ee8:140	[None]
+0xd14fbc:0	Dejiko
+0xd14fbc:14	Di Gi Charat
+0xd14fbc:40	Known as Dejiko. Princess of Planet Di Gi Charat. Came to Earth to become a great actress.
+0xd14fbc:120	[Jamming]\nAll the "×" on the roulette of Nuisance Cards Dejiko uses become "☆". Requires Dejiko Doll.
+0xd14fbc:216	Dejiko
+0xd14fbc:230	[Jamming]
+0xd14fbc:260	I got $2 of "$1", nyo!
+0xd14fbc:308	Yay, nyo!\nI cleared the condition "$4", nyo!
+0xd14fbc:356	Got $2 of "$1", nyo!
+0xd14fbc:428	I got $1 Gema Coins, nyo!
+0xd14fbc:480	I only got $1 Gema Coins, nyo...
+0xd15160:0	Gema
+0xd15160:12	Gema
+0xd15160:24	A mysterious round yellow object that's always floating around. Dejiko's minder.
+0xd15160:100	[Low Roulette]\nThe roulette slows down. Requires Gema Doll.
+0xd15160:168	Gema
+0xd15160:208	I got $2 of "$1", gema.
+0xd15160:252	Well, well! I cleared the condition "$4", gema!
+0xd15160:300	Got $2 of "$1", gema!
+0xd15160:368	I got $1 Gema Coins, gema.
+0xd15160:416	I only got $1 Gema Coins, gema.
+0xd152cc:0	Hokke Mirin
+0xd152cc:20	Hokke Mirin
+0xd152cc:40	Hokke Mirin
+0xd152cc:60	None
+0xd152cc:80	Hokke Mirin
+0xd152cc:100	None
+0xd1534c:0	Ky
+0xd1534c:32	Known as Ky. Lieutenant General of the Black Gema Gema Gang. Earnest, with a strong sense of duty. A dentist devoted to Piyoko.
+0xd1534c:116	[All-Rounder]\nRaises the level of every job by 1. Requires Ky Doll.
+0xd1534c:196	Ky
+0xd1534c:236	I got $2 of "$1".
+0xd1534c:280	I did it!\nI cleared the condition "$4".
+0xd1534c:326	$2 of "$1" obtained.
+0xd1534c:392	I got $1 Gema Coins.
+0xd1534c:440	I could only get $1 Gema Coins...
+0xd15508:0	Coo
+0xd15508:12	Coo Erhard
+0xd15508:36	Known as Coo. Major of the Black Gema Gema Gang. Piyoko's childhood friend, and close to her. An internist.
+0xd15508:114	[Turbo Charge]\nRaises Turbo Card multipliers by 1. Requires Coo Doll.
+0xd15508:188	Coo
+0xd15508:228	Got $2 of "$1"!
+0xd15508:272	Alright!\nCleared the condition "$4"!
+0xd15508:380	Got $1 Gema Coins.
+0xd15508:428	Only got $1 Gema Coins...
+0xd156a0:0	Majin Gappa
+0xd156a0:20	Majin Gappa
+0xd156a0:40	Majin Gappa
+0xd156a0:60	None
+0xd156a0:80	Majin Gappa
+0xd156a0:100	None
+0xd1570c:0	Dejiko's Mama
+0xd1570c:20	Dejiko's Mama
+0xd1570c:38	Dejiko's Mama. Queen of Planet Di Gi Charat. Never stops smiling.
+0xd1570c:112	[Magician]\nCost 2 Manager Cards can be used for Cost 1.
+0xd1570c:176	Dejiko's Mama
+0xd1570c:194	[Magician]
+0xd157ec:0	Milfeulle
+0xd157ec:20	Milfeulle
+0xd157ec:40	An angel of the Angel Brigade who races through space aboard the Lucky Star.
+0xd157ec:98	[Lucky Star]\nAll the roulette's fail spaces become success spaces.
+0xd157ec:172	Milfeulle
+0xd158d0:0	Mystery Gema
+0xd158d0:14	Mystery Gema
+0xd158d0:28	Mystery Gema
+0xd158d0:42	None
+0xd158d0:64	Mystery Gema
+0xd158d0:78	None
+0xd15948:0	Fake Dejiko
+0xd15948:18	Fake Dejiko
+0xd15948:36	A fake Dejiko. Who is she really? Where did she come from, and where is she going? Mystery upon mystery... To be continued next issue.
+0xd15948:132	[Jamming]\nAll the "×" on Nuisance Card roulettes become "☆". Requires Dejiko Doll.
+0xd15948:216	Fake Dejiko
+0xd15948:234	[Jamming]
+0xd15948:264	Got $2 of "$1", nyoh.
+0xd15948:308	Nyoh nyoh nyoh.\nI have cleared the condition "$4", nyoh.
+0xd15948:358	I have got $2 of "$1", nyoh.
+0xd15948:432	I have got $1 Gema Coins, nyoh.
+0xd15948:484	I have got $1 Gema Coins, nyoh.
+0xd15adc:0	Piyoko
+0xd15adc:38	Known as Piyoko. Leader of the Black Gema Gema Gang, which schemes to kidnap Dejiko. Her specialty is the "Mouth Bazooka".
+0xd15adc:130	[Jamming]\nAll the "×" on the roulette of Nuisance Cards Piyoko uses become "☆". Requires Piyoko Doll.
+0xd15adc:228	Piyoko
+0xd15adc:242	[Jamming]
+0xd15adc:272	I got $2 of "$1", pyo!
+0xd15adc:320	Pyo pyo pyo!\nI cleared the condition "$4", pyo!
+0xd15adc:374	Got $2 of "$1", pyo!
+0xd15adc:444	I got $1 Gema Coins, pyo!
+0xd15adc:496	I only got $1 Gema Coins, pyo...
+0xd15c9c:0	Puchiko
+0xd15c9c:14	Petit Charat
+0xd15c9c:38	Known as Puchiko. Dejiko's little-sister figure, who came to Earth with her. Now and then makes a sharp retort.
+0xd15c9c:122	[Turbo Charge]\nRaises Turbo Card multipliers by 1. Requires Puchiko Doll.
+0xd15c9c:196	Puchiko
+0xd15c9c:240	I got $2 of "$1", nyu.
+0xd15c9c:284	Nyu-nyu!\nI cleared the condition "$4", nyu.
+0xd15c9c:328	Got $2 of "$1", nyu.
+0xd15c9c:392	I got $1 Gema Coins, nyu.
+0xd15c9c:440	I only got $1 Gema Coins, nyu...
+0xd15e4c:0	Rik
+0xd15e4c:32	Known as Rik. Marshal of the Black Gema Gema Gang. Always calm and composed. Also an animal-loving veterinarian.
+0xd15e4c:110	[Good Helper]\nBoosts the synergy between jobs. Requires Rik Doll.
+0xd15e4c:180	Rik
+0xd15e4c:224	I got $2 of "$1".
+0xd15e4c:268	Heh heh heh...\nI have cleared the condition "$4".
+0xd15e4c:314	$2 of "$1", obtained.
+0xd15e4c:380	I got $1 Gema Coins.
+0xd15e4c:428	I could only get $1 Gema Coins...
+0xd15fe8:0	True Gema Gema Gang Member
+0xd15fe8:46	A member of the True Gema Gema Gang, who serve the royal family of Di Gi Charat. Their true nature is shrouded in mystery.
+0xd15fe8:136	Gema Gema Gang Member
+0xd15fe8:156	[None]
+0xd160cc:0	Usada
+0xd160cc:14	Rabi~en~Rose
+0xd160cc:42	Real name Hikaru Usada. Gets angry if you call her Usada. Always fighting with Dejiko.
+0xd160cc:126	[Good Helper]\nBoosts the synergy between jobs. Requires Usada Doll.
+0xd160cc:196	Usada
+0xd160cc:240	I got $2 of "$1".
+0xd160cc:284	Amazing, I cleared the condition "$4"!
+0xd160cc:392	I got $1 Gema Coins.
+0xd160cc:440	I only got $1 Gema Coins...
+0xd16278:8	How about that, nyo! Dejiko wins, nyo~!
+0xd16278:64	N-no way, pyo~.
+0xd16278:100	Lady Pyocola, let's retreat for now!
+0xd16278:158	Ugh, I never thought we would lose...
+0xd16278:210	We won't lose next time!
+0xd16278:248	Pyo pyo pyo!\nJust as expected, Piyoko wins, pyo!
+0xd16278:314	Nyo~~! This has to be some mistake, nyo!\nLet's have another match, nyo!
+0xd16278:394	Heh heh... That's fine by us.
+0xd16278:440	The result will be the same no matter how many times you try.
+0xd16278:490	In other words, Piyoko wins!
+0xd16438:4	Leftover Cake
+0xd16488:0	Dejiko Badge
+0xd16488:20	Dejiko's badge
+0xd16488:72	Dejiko Badge
+0xd1650c:0	Piyoko Badge
+0xd1650c:20	Piyoko's badge
+0xd1650c:72	Piyoko Badge
+0xd16590:0	Puchiko Badge
+0xd16590:20	Puchiko's badge
+0xd16590:72	Puchiko Badge
+0xd16614:0	Usada Badge
+0xd16614:20	Usada's badge
+0xd16614:72	Usada Badge
+0xd16698:0	Tasty Broccoli
+0xd16698:28	Tasty Broccoli
+0xd16720:0	Shortcake
+0xd16720:22	A tasty cake
+0xd16720:44	[Effect]\nPopularity +1
+0xd16720:72	Shortcake
+0xd167a4:0	Cheesecake
+0xd167a4:20	A tasty cake
+0xd167a4:42	[Effect]\nPopularity +1
+0xd167a4:68	Cheesecake
+0xd16824:0	Mont Blanc
+0xd16824:18	A tasty cake
+0xd16824:40	[Effect]\nPopularity +1
+0xd16824:68	Mont Blanc
+0xd168a8:0	Chocolate Cake
+0xd168a8:26	A tasty cake
+0xd168a8:48	[Effect]\nPopularity +1
+0xd168a8:76	Choco Cake
+0xd16934:0	Christmas Cake
+0xd16934:24	BGG special Christmas cake

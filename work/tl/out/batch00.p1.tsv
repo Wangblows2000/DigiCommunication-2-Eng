@@ -1,0 +1,241 @@
+0xfeb1c:8	We'll trade Fukuwarai data, nyo.
+0xfeb1c:56	Manager, are you the one sending, nyo?
+0xfeb1c:100	Pick the data to send, nyo.
+0xfeb1c:144	Then you're the one receiving, nyo!
+0xfeb1c:184	...Are you just here to browse, nyo?
+0xfeb1c:224	Browsers, go home, nyo!
+0xfeb1c:268	Receive data, nyo.
+0xfeb1c:308	Send data, nyo.
+0xfeb1c:344	Sent, nyo!
+0xfeb1c:380	The link failed, nyo~
+0xfeb1c:424	Then are you the one sending, nyo?
+0xfeb1c:464	Got it, nyo.\nPick where to save it, nyo!
+0xfeb1c:520	You're overwriting it, nyo?
+0xfeb1c:560	You're not saving it, nyo?
+0xfeb1c:600	Saved, nyo.
+0xfeb1c:632	Pick where to save it, nyo!
+0xfeb1c:676	Good grief, just browsing after all, nyo...
+0xfeb1c:728	Test, nyo~!
+0x117e54:8	What is this face supposed to be, nyo!
+0x117e54:52	Eye beams!
+0x117e54:88	What kind of joke is this, nyo...
+0x117e54:126	Do it properly next time, nyo!
+0x117e54:172	Pfff, pff-pff~
+0x117e54:200	You had the great Dejiko as your model, and this is the best you can do, nyo...
+0x117e54:268	So-so, I guess, nyo.
+0x117e54:302	Try harder next time, nyo!
+0x117e54:348	Nyo, nyo, nyo.
+0x117e54:384	With the great Dejiko as your model, this much is only natural, nyo!
+0x117e54:448	Dejiko's party trick, nyo!
+0x117e54:484	Datchuu, nyo.
+0x117e54:520	Nicely done!
+0x117fe4:12	Grrr!\nWhat's with this face?!
+0x117fe4:60	Do it properly!
+0x117fe4:100	Listen, you!
+0x117fe4:126	You'd better do it properly next time!
+0x117fe4:176	Hmmm...
+0x117fe4:200	It's not great, but I'll forgive you.
+0x117fe4:252	Ufufu...
+0x117fe4:278	Just a little more... maybe.
+0x117fe4:320	Oh-ho-ho-ho!
+0x117fe4:354	You used me as the model, so of course it's good, right?
+0x11815c:30	I don't like you, nyu.
+0x11815c:86	Don't expect a next time, nyu.
+0x11815c:128	Nyu...
+0x11815c:150	You have no taste, nyu.
+0x11815c:192	So-so, nyu.
+0x11815c:220	Work harder at it from now on, nyu.
+0x11815c:272	Nyu.
+0x11815c:296	A passing grade, nyu.
+0x118268:8	Uuu...
+0x118268:34	Mouth bazooka!
+0x118268:72	This is just wrong, pyo!
+0x118268:106	Do it properly next time, pyo!
+0x118268:152	Pyo?
+0x118268:174	Something about this bugs me, pyo...
+0x118268:220	So-so, pyo.
+0x118268:250	Try harder, much harder next time, pyo.
+0x118268:304	Pyo~
+0x118268:330	Piyoko is the best after all, pyo.
+0x1183a0:12	How awful...
+0x1183a0:36	I might get depressed...
+0x1183a0:80	Uh, um...
+0x1183a0:108	Do it right next time, okay?
+0x1183a0:144	Ahaha...
+0x1183a0:168	W-well... it can't be helped, right?
+0x1183a0:216	Looks nice.
+0x1183a0:240	Keep it up next time!
+0x1183a0:280	Oh, how lovely!
+0x1183a0:312	I'm so happy you made me look this good!
+0xd12148:0	All Puppet
+0xd12148:22	[Success]\nFor one day, all rival staff work at your store.
+0xd12148:88	[Backfire]\nFor one day, all your staff work at the rival's store.
+0xd12148:152	Manager Card that makes all rival staff work at your store.
+0xd12148:212	All of $2's staff work at $3.
+0xd1222c:0	All Slacking
+0xd1222c:20	[Success]\nFor one day, all rival staff take the day off. Staff who are "Helpers" leave that store.
+0xd1222c:132	[Backfire]\nFor one day, all your staff take the day off. Staff who are "Helpers" leave the store.
+0xd1222c:244	Manager Card that gives all rival staff the day off.
+0xd1222c:296	All of $2's staff take the day off.
+0xd1234c:0	All Turbo
+0xd1234c:20	[Success]\nFor one day, the Turbo of all your staff levels up.
+0xd1234c:90	[Backfire]\nFor one day, the Turbo of all rival staff levels up.
+0xd1234c:164	Manager Card that levels up your store's Turbo Cards.
+0xd1234c:228	$2's staff Turbo leveled up.
+0xd1234c:272	$2's staff Turbo leveled down.
+0xd1243c:0	Helper: Gema
+0xd1243c:22	[Success]\nGema comes to help at your store. Leaves if hit by "Slacking".
+0xd1243c:104	[Backfire]\nOne of your staff skips work.
+0xd1243c:148	[Low Roulette]\nGema's special ability. Activates if you have the "Gema Doll" goods. The roulette slows down.
+0xd1243c:256	Manager Card that brings Gema to help at your store.
+0xd1243c:304	$2 came to help at $3.
+0xd12588:0	Helper: Akari
+0xd12588:24	[Success]\nAkari Usada comes to help at your store. Leaves if hit by "Slacking".
+0xd12588:114	[Backfire]\nOne of your staff skips work.
+0xd12588:158	[Big Star]\nAkari Usada's special ability. Store Popularity rises by 20.
+0xd12588:236	Manager Card that brings Akari Usada to help at your store.
+0xd126b0:0	Helper: Dejiko's Mama
+0xd126b0:28	[Success]\nDejiko's Mama comes to help at your store. Leaves if hit by "Slacking".
+0xd126b0:116	[Backfire]\nOne of your staff skips work.
+0xd126b0:160	[Magician]\nDejiko's Mama's special ability. Cost 2 Manager Cards can be used for Cost 1.
+0xd126b0:248	Manager Card that brings Dejiko's Mama to help at your store.
+0xd126b0:300	Dejiko's Mama came to help at $1.
+0xd126b0:340	A staff member at $1 takes the day off.
+0xd12804:0	Helper: Milfeulle
+0xd12804:30	[Success]\nMilfeulle comes to help at your store. Leaves if hit by "Slacking".
+0xd12804:120	[Backfire]\nOne of your staff skips work.
+0xd12804:164	[Lucky Star]\nMilfeulle's special ability. All the roulette's fail spaces "×" become success spaces "☆".
+0xd12804:272	Manager Card that brings Milfeulle to help at your store.
+0xd12804:328	Milfeulle came to help at $1.
+0xd12804:372	A staff member at $1 takes the day off.
+0xd12970:0	Helper: Piyoko
+0xd12970:24	[Success]\nPiyoko comes to help at your store. Leaves if hit by "Slacking".
+0xd12970:108	[Backfire]\nOne of your staff skips work.
+0xd12970:152	[Jamming]\nPiyoko's special ability. Activates if you have the "Piyoko Doll". Fail spaces "×" on Nuisance roulettes become success "☆".
+0xd12970:280	Manager Card that brings Piyoko to help at your store.
+0xd12970:328	Piyoko came to help at $1.
+0xd12970:364	A staff member at $1 takes the day off.
+0xd12ae8:0	Curse
+0xd12ae8:12	[Success]\nCan be used just before the rival spins the roulette. Swaps the success and backfire spaces on the rival's roulette.
+0xd12ae8:122	[Backfire]\nFor both you and the rival, the roulette spaces stay swapped for good.
+0xd12ae8:212	Manager Card that swaps the success and backfire spaces on the rival's roulette.
+0xd12ae8:276	The success and backfire spaces on $2's $3 roulette are swapped.
+0xd12ae8:332	From now on, the roulette's success and backfire spaces stay swapped.
+0xd12c18:0	Exodus
+0xd12c18:16	[Success]\nSets the rival's Members to 0.
+0xd12c18:54	[Backfire]\nYour Members drop to 0.
+0xd12c18:96	Manager Card that sets the rival store's Members to 0.
+0xd12c18:144	$2's Members dropped to 0.
+0xd12cd8:0	Returns
+0xd12cd8:12	[Success]\nFor one day, the rival store's Funds go negative.
+0xd12cd8:72	[Backfire]\nFor one day, your store's Funds go negative.
+0xd12cd8:136	Manager Card that makes the rival store's Funds go negative.
+0xd12cd8:188	$2's Funds went negative.
+0xd12da4:0	Event
+0xd12da4:16	[Success]\nFor one day, doubles the number of customers.
+0xd12da4:68	[Backfire]\nFor one day, the number of customers drops to 1/2.
+0xd12da4:124	Manager Card that doubles the number of customers.
+0xd12da4:168	$2's customer count is now $3 the usual.
+0xd12e74:0	Hand Change
+0xd12e74:20	[Success]\nSwaps out your whole hand. Can be played to cut in when the rival uses a Manager Card.
+0xd12e74:132	[Backfire]\nYour hand is not refilled the next day.
+0xd12e74:184	Manager Card that swaps out your whole hand on the spot.
+0xd12e74:232	$2's whole hand was swapped out.
+0xd12e74:268	$2's hand won't be refilled next turn.
+0xd12fac:0	Forgetful
+0xd12fac:16	[Success]\nDiscards the Job and Nuisance Cards of one rival staff member.
+0xd12fac:92	[Backfire]\nThe Job and Nuisance Cards of one of your staff are discarded.
+0xd12fac:172	Manager Card that discards a rival staff member's Job Cards.
+0xd12fac:232	$2 forgot their job.
+0xd13098:18	[Success]\nIncreases sales by 1,000,000 yen.
+0xd13098:62	[Backfire]\nSales drop by 1,000,000 yen.
+0xd13098:108	Manager Card that adds 1,000,000 yen to your store's sales.
+0xd13098:160	$2's sales rose by 1,000,000 yen.
+0xd13098:200	$2's sales dropped by 1,000,000 yen.
+0xd13168:0	Customer Swap
+0xd13168:18	[Success]\nFor one day, swaps the customers of both stores.
+0xd13168:78	[Backfire]\nFor one day, all of your store's customers go to the rival's store.
+0xd13168:152	Manager Card that swaps the customers of both stores.
+0xd13168:204	$2 and $3 swap customers.
+0xd13168:244	Only $2's customers switch over.
+0xd1325c:0	Big Sale
+0xd1325c:16	[Success]\nFor one day, doubles sales.
+0xd1325c:64	[Backfire]\nFor one day, sales drop to 1/2.
+0xd1325c:116	Manager Card that doubles your store's sales.
+0xd1325c:164	$2's sales are now $3 the usual.
+0xd1332c:0	Dud
+0xd1332c:12	[Success]\nCan be used when the rival's Manager Card roulette lands on success "☆". Makes the rival's Manager Card count as a failure.
+0xd1332c:138	[Backfire]\nThat Manager Card backfires on your own store.
+0xd1332c:204	Manager Card that forces the rival's Manager Card to fail.
+0xd1332c:260	$2's $3 failed.
+0xd1344c:0	Infinite Cost
+0xd1344c:24	[Success]\nFor one day, your store can use Manager Cards without paying Cost.
+0xd1344c:110	[Backfire]\nFor one day, the rival store can use Manager Cards without paying Cost.
+0xd1344c:200	Manager Card that lets you use Manager Cards without paying Cost.
+0xd1344c:264	$2 can now use Manager Cards without paying Cost.
+0xd1353c:0	Non-Turbo
+0xd1353c:18	[Success]\nFor one day, cancels the effect of Turbo Cards on rival staff.
+0xd1353c:96	[Backfire]\nFor one day, Turbo Cards on your staff lose their effect.
+0xd1353c:180	Manager Card that cancels the effect of the rival store's Turbo Cards.
+0xd1353c:240	The Turbo Cards on $2's staff lost their effect.
+0xd13634:0	Manager Card Ban
+0xd13634:28	[Success]\nFor one day, neither your store nor the rival's can use Manager Cards.
+0xd13634:106	[Backfire]\nFor one day, only your store can't use Manager Cards.
+0xd13634:176	Manager Card that stops Manager Cards from being used.
+0xd13634:220	Manager Cards can no longer be used.
+0xd13634:256	Only $2 can no longer use Manager Cards.
+0xd13720:0	Puppet
+0xd13720:16	[Success]\nFor one day, one rival staff member works at your store.
+0xd13720:80	[Backfire]\nFor one day, one of your staff works at the rival's store.
+0xd13720:144	Manager Card that makes a rival staff member work at your store.
+0xd13720:196	$2 works at $3.
+0xd137fc:0	Purify
+0xd137fc:12	[Success]\nCancels the effects of all active Manager Cards (the cards shown on the left and right of the store screen).
+0xd137fc:114	[Backfire]\nThe effects of the active "Event" and "Big Sale" are doubled.
+0xd137fc:192	Manager Card that cancels the effects of all active Manager Cards.
+0xd137fc:256	The effects of all active Manager Cards were canceled.
+0xd137fc:312	The effects of the active Manager Cards were doubled.
+0xd13920:0	Retry
+0xd13920:16	[Effect]\nCan be used when a Manager Card's roulette fails "×". Spins that roulette again.
+0xd13920:136	Manager Card that retries a Manager Card roulette when it fails.
+0xd13920:208	The failed $2 succeeds.
+0xd13920:244	The failed $2 backfires.
+0xd13a1c:0	No Count
+0xd13a1c:20	[Success]\nWipes out all sales since morning and starts over from the beginning.
+0xd13a1c:102	[Backfire]\nThe day becomes twice as long.
+0xd13a1c:144	Manager Card that wipes out the day's sales and starts the day over.
+0xd13a1c:216	Today's sales so far were wiped out.
+0xd13a1c:272	The day becomes twice as long.
+0xd13b38:0	Plunder
+0xd13b38:16	[Success]\nFor one day, steals the rival store's sales.
+0xd13b38:72	[Backfire]\nFor one day, the rival store steals your sales.
+0xd13b38:136	Steals the rival store's sales.
+0xd13b38:176	$3 steals $2's sales.
+0xd13bfc:0	Slow Roulette
+0xd13bfc:24	[Success]\nFor one day, the roulette slows down.
+0xd13bfc:72	[Backfire]\nFor one day, the roulette speeds up.
+0xd13bfc:124	Manager Card that slows down the roulette.
+0xd13bfc:164	$2's roulette speed is now $3 the usual.
+0xd13cd4:0	Slacking
+0xd13cd4:14	[Success]\nFor one day, one rival staff member takes the day off. If that staff member is a "Helper", they leave the store.
+0xd13cd4:126	[Backfire]\nFor one day, one of your staff takes the day off. If that staff member is a "Helper", they leave the store.
+0xd13cd4:244	Manager Card that gives a rival staff member the day off.
+0xd13cd4:288	$2 takes the day off.
+0xd13cd4:312	The Helper got fired.
+0xd13e08:0	Siphon
+0xd13e08:16	[Success]\nTakes the Job and Nuisance Cards of one rival staff member.
+0xd13e08:84	[Backfire]\nThe Job and Nuisance Cards of one of your staff are taken.
+0xd13e08:156	Manager Card that siphons a rival staff member's Job Cards over to you.
+0xd13e08:220	$2's job was siphoned off by $3.
+0xd13e08:260	$2's job was thrown away.
+0xd13f08:0	Manager Card
+0xd13f08:18	TV Ad
+0xd13f08:36	[Success] For one turn, both stores get 8 times the customers.\n[Backfire] For one turn, both stores get 1/8 the customers.
+0xd13f08:168	Manager Card\n"TV Ad", gema!
+0xd13f08:208	Both stores get 8 times the customers.
+0xd13f08:256	Both stores get 1/8 the customers.
+0xd13ff4:0	Rowdy
+0xd13ff4:18	[Success]\nA Rowdy runs wild in the store, and the rival store's goods effects vanish. Has a 50% chance of leaving at the end of each day.
+0xd13ff4:134	[Backfire]\nA Rowdy runs wild in the store, and your store's goods effects vanish. Has a 50% chance of leaving at the end of each day.
+0xd13ff4:252	Manager Card where a Rowdy runs wild and cancels goods effects.
+0xd13ff4:312	$2's goods effects vanished.
