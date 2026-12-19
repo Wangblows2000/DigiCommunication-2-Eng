@@ -82,7 +82,8 @@ def check(nn):
                 errs.append(f'{i}: bad chars {"".join(sorted(set(bad)))}')
             # per utterance tic check: every JP segment ending in a tic needs the tic in EN
             need = {}
-            for seg in re.split(r'[！？!?。\n]+', ja):
+            # the name ぴよこ split by a box-fitting break is not the ぴよ tic
+            for seg in re.split(r'[！？!?。\n]+', ja.replace('ぴよ\nこ', 'ぴよこ')):
                 e = ends_tic(seg)
                 if e:
                     need[e] = need.get(e, 0) + 1

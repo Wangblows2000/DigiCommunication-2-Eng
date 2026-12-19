@@ -1,0 +1,15 @@
+0xd2bf40:148	Important	I'm sorry, nyo~\nI've learned my lesson, nyo~	反省してる = "I've learned my lesson"; "reflecting on it" unnatural.
+0xd2db54:120	Important	I'm sorry, nyoh~\nI've learned my lesson, nyoh~	Same as 0xd2bf40:148 (fake-Dejiko parody of it).
+0xd2e164:232	Important	There's no mercy in this world, nyu...	神も仏もない is an idiom (life is merciless); literal "no god or Buddha" reads as theology.
+0xd2e164:268	Important	There's no mercy in this world, nyu...	Identical JP to 0xd2e164:232.
+0xd2ef10:136	Important	Well, I'll let this much slide. Just. For. You.	み・の・が・し・あ・げ・る stresses the coy "doing you a favour" あげる; "l-e-t" loses it and reads as a typo.
+0xd2d3a0:176	Minor	That's wonderful.	よかったですねえ is sincere; "How nice for you" reads sarcastic in English.
+0xd2bc98:196	Minor	Nyo~~~! Dejiko has totally snapped now, nyo~!	ぶち切れだ = has snapped; "is really snapping" awkward.
+0xd2bc98:412	Minor	Looks like you haven't been behaving yourself, nyo?	日頃の行い idiom; "everyday conduct" stiff.
+0xd2c6a8:8	Minor	Come on, please work...	うまくいってくださいよ addressed to the roulette; "please go well" unnatural.
+0xd2d4cc:104	Minor	There's a delicious cake fresh out of the oven.	Flag: agree it's a deliberate non sequitur (ditzy baker voice, cf. 0xd2d3a0:48 tea offer); smoother phrasing.
+0xd2dc40:124	Minor	How's that? See that, pyo!	見たか = "See that?!" boast; smoother.
+0xd2f194:8	Minor	Starting the roulette!	ルーレット開始よ; "Roulette, start!" reads as a command to the wheel.
+0xd2f60c:656	Uncertain	From there, choose "Profile Card" and then "Card Trade with DigiCommunication", pyo.	Menu labels not in any text batch; batch01 renders でじこミとめいしをこうかん as "Trade profile cards with DigiCommunication" (0xd19e74:964), so use DigiCommunication not "DigiComi". Must match final menu graphics.
+0xd2f60c:1514	Uncertain	Become a God Manager in the stories of Big Sis Dejiko, Big Sis Usada and Puchiko,	Reordered for flow. 神様店長 rank title unverified vs ranking screen. Note other batches mix "Big Sister Dejiko" (batch02) and "Big Sis Dejiko" (batch03): pick one project-wide.
+0xd2f60c:1650	Uncertain	and enter the name "Kuromame" on your profile card, pyo!	Flag: agree with romanization, but in DC1 JP the input is kana くろまめ; if the DC1 English patch has ASCII entry the required string is unknown. Verify before release.

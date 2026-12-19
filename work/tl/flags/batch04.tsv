@@ -15,6 +15,7 @@
 0xd24f4c:200	通訳すると: Gema "translating" for the sobbing trio; rendered "to translate".
 0xd256d8:812	Proverb/song line ボロは着てても心は錦 -> "We may wear rags, but our hearts are brocade!".
 0xd261e0:546	Lines 546/586 quote the children's song "Yuki" (dog runs in the yard, cat curls up in the kotatsu); kept literal, "kotatsu" left untranslated.
+0xd266c0:1138	tlcheck false positive: "ぴよ\nこたち" is the name Piyoko split by a box-fit break (Dejiko speaking), not the reborn-Piyoko ぴよ tic; no "piyo" added.
 0xd266c0:504	負け犬 / 遠吠え idiom (a beaten dog's howl = empty bluster) -> "every beaten dog needs to know how".
 0xd26aec:1330	でべそ taunt (your mom has an outie belly button) kept literal as "outie belly button"/"outie".
 0xd26aec:3954	Pun 厄介になる (impose on) / 厄介ごと (trouble) at 4030 kept via "burden".

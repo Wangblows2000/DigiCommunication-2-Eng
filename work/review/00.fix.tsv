@@ -1,0 +1,10 @@
+0xfeb1c:224	Minor	Window-shoppers, go home, nyo!	"Browsers" reads as web browsers in a data-link menu; ひやかし = window-shopping
+0x117fe4:278	Minor	Could use a little more... maybe.	"Just a little more" unclear as a rating; もうちょっと = needs a bit more
+0xd1234c:228	Minor	The Turbo of $2's staff leveled up.	"$2's staff Turbo" awkward; match 0xd1234c:20 wording
+0xd1234c:272	Minor	The Turbo of $2's staff leveled down.	same as :228
+0xd13ff4:252	Minor	Manager Card that sends a Rowdy to run wild and cancel goods effects.	"Manager Card where..." unnatural
+0xd15948:358	Minor	I have obtained $2 of "$1", nyoh.	"I have got" unnatural; keeps fake Dejiko's polite ましたによ
+0xd15948:432	Minor	I have obtained $1 Gema Coins, nyoh.	same as :358
+0xd15948:484	Minor	I have obtained $1 Gema Coins, nyoh.	identical JP to :432
+0xd15fe8:0	Important	Orthodox Gema Gema Gang Member	正統 = orthodox/legitimate; "True Gema Gema Gang" is glossary's 真ゲマゲマ団 (different JP term), avoid collision. Resolves flag
+0xd15fe8:46	Important	A member of the Orthodox Gema Gema Gang, who serve the royal family of Di Gi Charat. Their true nature is shrouded in mystery.	same as :0

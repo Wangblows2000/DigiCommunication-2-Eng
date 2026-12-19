@@ -1,0 +1,20 @@
+0xd1f098:1400	Important	Hmm, isn't there anything we can do?	"isn't there some good way" unnatural English; same JP as 1774
+0xd1f098:1774	Important	Hmm, isn't there anything we can do?	same JP as 1400; natural English
+0xd1f4f0:84	Important	Hmm, isn't there anything we can do, gema...	unnatural English; matches 1400/1774
+0xd1f4f0:2846	Minor	Honestly, Dejiko just can't be honest about her feelings...	素直じゃない = won't show her real feelings (she is moved but acts bossy)
+0xd20598:404	Minor	Th-that's a harsh joke... Deep down, you want it so badly you can't stand it, right?	冗談がキツい = "harsh joke"; "joking a bit harshly" stilted; 本当は = deep down
+0xd20598:794	Minor	I'll sell the toys I made myself, with my own hands!	original ambiguous (made vs sell with own hands); JP: sell with own hands
+0xd20ba8:168	Minor	This time for sure, I'll put Big Sis Dejiko in her place, pyo!	"cry uncle" is US slang; ぎゃふんと言わせる = put in her place
+0xd20ba8:530	Important	Let's see...\n"Congratulations. As the result of an impartial drawing, you have won	厳正なる抽選 = fair/impartial drawing, set phrase; "strict drawing" unnatural
+0xd20ba8:2328	Important	somehow it looks like we've lit a fire under Black Gamers' fighting spirit, gema!	JP has なんだか ("somehow") as in identical 2844/3372; dropped here
+0xd213a8:2124	Minor	Say, Dejiko, is it all right if I sing now?	そろそろ歌っていいかしら = asking permission to start; "is it about time I sang" off
+0xd213a8:3290	Important	Now then, Dejiko will convince you that black is white, nyoh!	黒を白と言いくるめる idiom; "talk black into white" unnatural
+0xd213a8:4666	Minor	Well, a contest of running Gamers will settle once and for all which one is the fake, nyoh!	はっきり白黒つく = settle clearly; "black or white" tacked on reads oddly
+0xd213a8:6386	Minor	No way... You mean this Gamers lost...?	Akari reacting to the loss; "this Gamers loses" awkward tense
+0xd22334:618	Minor	Feel free to go, nyu.	心おきなく行ってくれ = go ahead, no hesitation (gag: nobody stops her); "without a care" off
+0xd22334:2366	Minor	Oh dear, oh dear!	いやいやいや = apologetic entrance exclamation before "sorry I'm late"; "Well, well, well" implies catching someone; same JP as 2598
+0xd22334:2598	Minor	Oh dear, oh dear!	same JP as 2366
+0xd22334:3058	Minor	Just as I thought, we must crush the Black Gema Gema Gang thoroughly, nyoh!	やはり here = just as I thought; "As expected" stilted
+0xd22334:3210	Minor	Yes, Miss Usada! What is it, nyoh?	fake Dejiko politely says うさださん (real Dejiko never does); keep the tell
+0xd22334:3954	Minor	Meooow!	にゃお～ん; "Meow~n" not English
+0xd22334:4024	Minor	Meooooow!	にゃおお～ん, longer version of 3954

@@ -32,9 +32,12 @@ only translation source. The Korean patch is a technical reference, never a text
 | ぴよ (reborn Piyoko's tic) | "piyo" | distinct from ぴょ "pyo" |
 | ぷちこ焼き | Puchiko-yaki | |
 | あんころ堂 | Ankorodo | sweet shop |
+| でじこ大仏 | Great Dejiko Buddha | |
+| 超巨ロボ | Super-Robo | |
 | 元帥 | Marshal | |
 | ブラゲマ (short form in dialogue) | Black Gema Gema Gang; "BGG" only in speaker labels / short UI | never "BG Gang" |
-| 真ゲマゲマ団 | True Gema Gema Gang | |
+| 正統ゲマゲマ団 | Orthodox Gema Gema Gang | |
+| お姉さま / おねえちゃん (to Dejiko, Akari, Usada) | Big Sis <name> | one form everywhere |
 
 ## Game terms
 | Japanese | English |
