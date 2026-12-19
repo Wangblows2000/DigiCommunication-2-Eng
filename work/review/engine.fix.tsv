@@ -1,0 +1,49 @@
+0xd22334:852	Important	................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd22334:2504	Important	................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd22334:4348	Important	..............	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd22334:4636	Important	..............	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd22de4:20	Important	..............	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd22de4:42	Important	..............	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd235a4:2036	Important	..............	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd23f10:400	Important	..............	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd23f10:1250	Important	..............	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd23f10:1760	Important	..............	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd23f10:1846	Important	..............	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd23f10:2438	Important	..............	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd23f10:3462	Important	..............	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd256d8:1566	Important	..............	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd261e0:1250	Important	..............	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd261e0:2246	Important	..............	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd26aec:3562	Important	..............	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd26aec:3766	Important	..............	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd303fc:134	Important	................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd624d8:708	Important	........................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd624d8:748	Important	........................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd624d8:4164	Important	........................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd624d8:6424	Important	........................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd624d8:7368	Important	....................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd624d8:7404	Important	....................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd624d8:7440	Important	....................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd624d8:7600	Important	....................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd647d0:488	Important	........................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd647d0:528	Important	........................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd647d0:2054	Important	........................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd647d0:2094	Important	........................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd704fc:936	Important	........................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd704fc:976	Important	........................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd704fc:1338	Important	........................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd704fc:1370	Important	........................\n........................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd704fc:1426	Important	........................\n........................\n........................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd704fc:3044	Important	........................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd704fc:3644	Important	........................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd704fc:7448	Important	................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd704fc:7814	Important	..............!?	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd704fc:7848	Important	........................	dot-only rule (flag 0xd1b388:942) is ellipsis x n -> 2n dots; 7+ ellipses were shortened (7->10 < 6->12, inconsistent). 2n fits: 24 dots = 48px, bubble is 96px
+0xd277c8:4100	Minor	Ugh...	text line, not dot-only: brief rule ... (4 dots looks like a typo)
+0xd18d64:52	Uncertain	It's ????, you know?	"..." invented and final ？ (よ？ rising tone) dropped; parallels next line It's "$0"!. Speaker intent unclear (unknown name)
+0xd31d54:2712	Minor	This time, let's just have Dejiko try "{c7}Members{/c}", gema!	"For now ... this time" redundant; 今回はとりあえず...やらせてみる = this time just try
+0xd31d54:10260	Minor	For example, if Dejiko is doing the "{c7}Members{/c}" job at level 3 and you attach this card,	Japanese ends 、 and 10356 continues the sentence (same as 5884 uses comma); "attach this card and..." reads as an order
+0xd2f428:14	Minor	What's "$0" supposed to be, gema?!	何ゲマ！ = indignant question at the entered word (next: use a different word); needs ?!
+0xd2f428:66	Minor	Change "$0" to a different word, gema!	ちがう言葉にする = make it a different word; "Please" adds politeness Gema lacks
+0xd2f428:620	Minor	Tell me your favorite food, gema	US spelling, rest of script uses "Color"
+0xd2f428:660	Minor	Tell me your favorite animal, gema	US spelling, as 0xd2f428:620
