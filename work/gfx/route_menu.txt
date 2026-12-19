@@ -1,0 +1,11 @@
+wait 200
+mash A 40 20
+mash B 12 10
+mash A 3 10
+tap START 60
+mash A 9 50
+wait 600
+shot title.png
+tap START 90
+tap A 90
+shot menu.png

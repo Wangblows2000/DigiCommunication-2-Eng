@@ -20,7 +20,7 @@ def load_named(name):
     files = sorted(glob.glob(f'work/tl/out/{name}*.tsv'))
     out, order = {}, []
     for f in files:
-        fix = f.endswith('.zfix.tsv')
+        fix = f.endswith('fix.tsv')  # .zfix (review), .zzfix (consistency pass)
         for ln in open(f, encoding='utf-8').read().split('\n'):
             if not ln.strip():
                 continue

@@ -52,7 +52,7 @@ only translation source. The Korean patch is a technical reference, never a text
 | よびこみ | Touting |
 | にせよびこみ | Fake Touting |
 | イベントカード | Event Card |
-| あかり姉様 | Big Sister Akari |
+| あかり姉様 | Big Sis Akari |
 | 販売 | Selling |
 | 整とん | Tidying |
 | 会員 | Members |

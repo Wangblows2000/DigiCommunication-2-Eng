@@ -1,0 +1,24 @@
+ui:0x958b8	Important	Win Points	no abbreviations; matches neighbour "Lead Points"
+ui:0x9598c	Minor	Bankrupt Win	parallel with 0x95998 "Bankrupt Loss"; "Win by Ruin" unclear
+ui:0x95ef4	Important	The Black Gema Gema Gang Plot	glossary: full name unless space forces it (dialogue uses full form); check slot fit
+ui:0x96148	Minor	Supervision	role-as-activity like other credit headings (監修)
+ui:0x96274	Minor	  Music Mode Programming	consistent with other "... Programming" roles
+ui:0x96398	Uncertain	        Nobunaga Fujita	agree with flag: 延長 as given name unverified; Nobunaga is the likely reading
+ui:0x9661c	Minor	  Recording Assistant	no abbreviations (line already relocated/over slot)
+ui:0x9663c	Minor	  Recording Studio	no abbreviations
+ui:0xab1174	Important	Thank You, Big Sis Akari	dialogue renders あかり姉さま as "Big Sis Akari" everywhere
+ui:0xab13c0	Important	Black Gema Gema Arc	dialogue calls ＜ブラゲマ編＞ the "Black Gema Gema" arc
+ui:0xab13cc	Important	Shopping Street Arc	dialogue calls ＜商店街編＞ the "Shopping Street" arc
+ui:0xab1434	Uncertain	Super-Robo for Short	dialogue: 略して『超巨ロボ』 = "Super-Robo" for short; title drops 超 (joke or truncation?); "Big Robo" breaks the glossary name
+ui:0xab14b0	Minor	Maneki Neko Street	no abbreviation; matches chapter title 0x95f08
+ui:0xab1528	Minor	Akihabara	JP uses the formal 秋葉原, not アキバ
+ui:0xab1530	Minor	Snowy Akihabara	same as 0xab1528
+ui:0xab2444	Minor	Original Puchiko's	元祖 = "the original"; "First" reads as a ranking
+ui:0xd340c0	Important	BGG Member	identical ＢＧ団員 speaker label in dialogue is "BGG Member"
+ui:0xd452c4	Minor	Orthodox Gamers	glossary 正統 = "Orthodox" (正統ゲマゲマ団); "Legitimate" not used elsewhere
+ui:0xd54258	Minor	True Orthodox Gamers	follows 0xd452c4
+ui:0xd47a6c	Important	Enter the Great Dejiko Buddha!	glossary: でじこ大仏 = Great Dejiko Buddha
+ui:0xd2f4eb	Uncertain	memories\nbe sure	agree with flag: mid-word fragment (に思い出\nをぜ[ひ]); likely not displayed alone; keep guess
+ui:0xd71ecc	Minor	Make a nuisance with Fake Touting, nyo!	"Nuisance with..." has no verb
+ui:0xd73fc0	Minor	Get popular with Members Cards, nyo!	more natural; 人気者 = become popular
+ui:0xd75e94	Minor	Rake it in with Selling Cards, nyo!	the player rakes it in, not the cards
