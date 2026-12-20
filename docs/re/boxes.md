@@ -50,6 +50,12 @@ Reached in the card phase: SELECT (mission goal banner), then A. Cold-boot route
   file now only holds `0xd160cc:14 Rabi~en~\nRose` (label break at the name's own joint instead
   of the hard split "Rabi~en~Ros/e").
 
+## Story bubbles: engine wrap only (engine9)
+bubble16 has `"engine_wrap": true` (text/boxes.json, tools/mkboxes.py): fit.py measures but
+inserts no line breaks; the renderer wraps at spaces for whatever bubble the scene opens.
+fit.py's 96-px breaks had left orphans in the 84-px bubbles ("Keep playing / right / to the
+end"). Same result in 108-px bubbles (same test: x + w + 12 > 108).
+
 ## Story bubbles are not all 108 px (engine8)
 Some scenes open smaller bubbles (84-px surface, 3 lines; see engine.md "Dialogue renderer"); the
 size comes from the bubble image, not from the text, so fit.py cannot know it per message. The
@@ -65,9 +71,33 @@ Every card seen from a cold boot in work/qa/engine8/cwall/sh*.png (progress.py d
 deck A. Card ids 37/43 are empty record slots and id 34 (TV Ad) freezes on R, in the Japanese ROM
 too (forged save only).
 
-## Results / money / points (engine7)
-Bonus rows `%-12s%10s` (tools/money.py), Shop Points in 8 fixed 12-px cells (tools/points.py:
-"118.95M" / "9.99B" / "990,000"); the detail pager (tools/pager.py) is described above.
+## Results / money / points (engine7, engine9)
+- **Bonus rows** ("Today's Rating" list, 0x0800B3FC callers 0xB660/0xB8BE): `%-12s%10s`
+  (tools/money.py; the Japanese `%-8s  %10s` value ran past the panel). Values are full yen
+  with commas ("8,000,000"), h5x10 grid cells 5 px.
+- **Shop Points** (0x0800B9D4, value [obj+0xA0] in 10,000s, capped 999,999): drawn by the text
+  grid class (0x08071310 set / 0x08071348 draw, vtable 0x08FBEAC4: fixed cells, diff-redraw
+  against a second buffer) in font g12x16 (MFM 0xD823EC), 8 cells of 12 px. That grid draws
+  only codes 0x20 and 0x30..0x3B of this font: ',' '.' '<' '=' drew nothing even with glyphs
+  in their slots (engine9 poke test). tools/points.py + tools/asm/points.asm: always millions,
+  `%d.%02dM` ("118.95M", max "9999.99M", "0.99M"; 0 -> "0") with '.' = code 0x3A and 'M' =
+  0x3B; `points.glyphs()` copies the '.'/'M' bitmaps (slots 0x2E/0x3C, tools/gfx/g12x16.py)
+  over the unused 万/億 slots after the graphics insert. Proof work/qa/engine9/points_c.png.
+- **Profile card money** (0x080093A0): `3,000,000 yen`; 0 prints nothing (as in Japanese).
+- **Manager Ranking score** (0x080524A4, mode 3): `3,000,000` then `%s` (no unit: the score
+  sprite is 64 px; "300,000,000 pts" was cut after "p"); the list title names the unit.
+- **Mission goals** (0x08090500 / 0x080900F4 / 0x080902F8): `Earn %s yen!`,
+  `Earn %s yen a day, %d times!`.
+- **Detail pager** (tools/pager.py, add_page 0x080414B0 hook at 0xFC1400): splits a string on
+  0x0C into window pages, "<-1/2->" drawn by the game; fit.py context detail20 (100 px, 5 lines,
+  last line <= 60 px beside the indicator) and effect90 (tools/effpager.py, 90 px, own
+  indicator surface, sentence-end page breaks).
+
+## Card window title (engine9)
+The title bar ("Touting", "Helper:Gema") and the left column ("Manager / Cost 2") are text grids
+(same class as Shop Points) in h5x10 with fixed 6-px cells, not the VWF drawer: ": " took two
+cells ("Helper:  Gema"). The five Helper card names drop the space (batch00.zzzzzfix.tsv); the
+colon's own cell leaves a one-space gap. A proportional grid would need the diff redraw reworked.
 
 Remaining `PAGES` (22): 3 bubble16 (the bubble pages by itself, measured), 15 card18 and 4 name12
 from card records: their windows are not reached yet (card effect text in deck edit / card detail).

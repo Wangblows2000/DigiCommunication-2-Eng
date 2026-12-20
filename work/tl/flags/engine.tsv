@@ -40,3 +40,4 @@
 0xd277c8:4100	engine-written: う…… -> Ugh....
 0xd1b388:942	dot-only lines (… x n -> '.' x 2n, same pixel width), ？ -> ?, ！ -> !; all remaining 0xd1..0xd7 dot rows in engine.tsv
 0xd2f428:14	engine-written profile-card record (op 9 interpreter); all 17 lines + 2 inline choice lists (0xd2f428:184, :282) are new English. りれきしょ = Resume
+0xd1243c:0	engine9: card window title is a fixed 6-px grid; ": " took two cells ("Helper:  Gema"), so the five Helper names drop the space (batch00.zzzzzfix.tsv; docs/re/boxes.md "Card window title")

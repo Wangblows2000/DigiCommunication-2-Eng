@@ -88,12 +88,30 @@ are built by tools/gbarun/build.sh against an mGBA source tree (`MGBA=`, default
    (c) **dialogue renderer word wrap** (tools/bubblewrap.py): small story bubbles (84 px) broke
    mid-word ("Just leave me a|lone,"); now break at spaces (docs/re/engine.md). Story samples
    ch1/ch6/ch11 (work/qa/engine8/ch*/sheet.png) clean.
-   **Open (next run)**: story samples ch16/21/26/31/33 on the bubblewrap build (tours exist in
-   engine8 from before the hook: ch*/st, re-run `progress.py story --chapter N --then
-   work/qa/engine8/story_then.txt`); staff roll; minigame results; Manager Ranking "pts" unit;
-   "0times" HUD (ui:0x1458d0 "times" -> " times"? check HUD shot first; ui:0x1458cc "ppl",
-   0x1458dc "days" likewise); tools/qa/tour_all.py (not written yet); "Helper:  Gema" card title
-   shows a wide gap after ':' (h5x10 ':' advance), "1,000,000 yen" title digits wider than letters.
+3e. **Engine9 done** (work/qa/engine9/, build c.gba sha1 80ddf09d):
+   (a) story ch16/21/26/31/33 on the bubblewrap build (engine9/ch*/sheet.png): no clipping, no
+   Japanese, names right; small bubbles showed orphans ("Keep playing / right / to the end"):
+   bubble16 is now `engine_wrap` (fit.py inserts no breaks; docs/re/boxes.md).
+   (b) **Shop Points "118.95M" on screen** (engine9/points_c.png): the results grid draws only
+   codes 0x20/0x30..0x3B of g12x16, so '.'/'M' go into the 万/億 slots (points.glyphs after gfx).
+   (c) "Helper:Gema" titles (grid font, fixed cells; batch00.zzzzzfix.tsv, reason in
+   flags/engine.tsv). (d) tools/qa/tour_all.py OUTDIR [--rom] [--only] [--list]: 59 shots,
+   17 cold-boot segments in parallel, sheet*.png (engine9/tour on b.gba).
+   **Open from the tour (engine9/tour, look before fixing)**:
+   - `in_stage()` ([0x03001150] game object) is true in story scenes too: segments board,
+     results, credits mis-time (07-16 show story/shop, credits never reached; results loop in
+     the shop goods prompt: A picks No and returns to it; needs START at the goods list). Find a
+     real stage/phase flag (e.g. diff RAM between story bubble and card phase) and fix the
+     `until` tests; then shoot HUD "0times" (ui:0x1458d0) and detail window.
+   - opening: the name-entry test fires during the wipe in (02 is the wipe): wait ~150 frames
+     after it, re-shoot "Kai".
+   - title segment has no menu writes (main menu shows ??? items): use stages=True.
+   - album with --cg still shows "????" (48-50); Manager Ranking 24/25 caught mid-scroll
+     (wait longer); ranking score still has no unit ("pts" would be cut at 64 px: consider
+     the results' "%d.%02dM" + " pts" in money.py ranking site 0x080524A4).
+   - petit games 0-2: game over reached by waiting (32/37/42), results/ranking after it not
+     yet looked at (33/38/43 in sheet_3.png).
+   - staff roll still not reached.
 4. **Done**: Latin name "Kai" typed (nm/n1.png), saved (EEPROM, bytes reversed per 8-byte block:
    "iaK"), cold boot > Continue resumes the card phase (nm/q1.png), profile card shows Kai (p2.png).
 5. Minigames (engine6/u/pg, fw): Petit Games menus, ranking ("80 pts"), Pocket Ring Ring /

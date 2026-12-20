@@ -227,6 +227,11 @@ def fit(mid: str, en: str, boxes: Boxes) -> tuple[str, list[str]]:
                 return "\f".join("\n".join(p) for p in pg), warn
         pages = [lines[i:i + k] for i in range(0, len(lines), k)]
         return "\f".join("\n".join(p) for p in pages), warn
+    if g.get("engine_wrap"):
+        # the dialogue renderer word-wraps itself (tools/bubblewrap.py) for the bubble size the
+        # scene picks; breaks fitted for 108 px left orphan words in the 84-px bubbles
+        # ("Keep playing / right / to the end"). Only the translator's own newlines are kept.
+        return normalize(en), warn
     return "\n".join(lines), warn
 
 

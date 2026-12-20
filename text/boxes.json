@@ -9,6 +9,7 @@
   "bubble16": {
    "width": 16,
    "lines": 6,
+   "engine_wrap": true,
    "note": "story speech bubble, measured 16 cells x 6 lines"
   },
   "card18": {

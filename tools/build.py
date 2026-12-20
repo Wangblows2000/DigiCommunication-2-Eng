@@ -353,6 +353,7 @@ def main():
             from tools.gfx import insert as gfx_insert  # type: ignore
         for line in gfx_insert.apply(rom):
             print("gfx:", line)
+    print(points.glyphs(rom))  # after gfx: '.'/'M' into the slots the results grid draws
     if len(rom) > 0x1000000:
         rom.extend(bytes(0x2000000 - len(rom)))
     out = ROOT / a.out

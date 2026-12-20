@@ -44,4 +44,22 @@ def apply(rom: bytearray) -> str:
     rom[HOOK:HOOK + len(code)] = code
     # 0xB9F2: ldr r0,[pc,#4]; bx r0; (pad); .word hook|1   (literal at 0xB9F8, word aligned)
     rom[SITE:SITE + 10] = struct.pack("<HHHI", 0x4801, 0x4700, 0x46C0, ROM_BASE + HOOK | 1)
-    return f"points: shop points as M/B, {len(code)} bytes at {HOOK:#x}"
+    return f"points: shop points as millions, {len(code)} bytes at {HOOK:#x}"
+
+
+G12 = 0xD823EC               # MFM g12x16: data pointer at +0x10, n at +8, cell size at +0xA
+COPY = {0x3A: 0x2E, 0x3B: 0x3C}  # drawn code <- glyph slot ('.' as 万 0x3A, 'M' as 億 0x3B)
+
+
+def glyphs(rom: bytearray) -> str:
+    """After the graphics insert: copy the '.' and 'M' bitmaps into the 万/億 slots, the only
+    non-digit codes the results grid draws in this font (tools/asm/points.asm)."""
+    n, sz = struct.unpack_from("<HH", rom, G12 + 8)
+    data = struct.unpack_from("<I", rom, G12 + 0x10)[0] - ROM_BASE
+    slot = {struct.unpack_from(">H", rom, data + i * sz)[0]: data + i * sz for i in range(n)}
+    blank = []
+    for dst, src in COPY.items():
+        if not any(rom[slot[src] + 2:slot[src] + sz]):
+            blank.append(chr(src))
+        rom[slot[dst] + 2:slot[dst] + sz] = rom[slot[src] + 2:slot[src] + sz]
+    return "points: g12x16 '.'/'M' copied to 0x3A/0x3B" + (f" (blank: {''.join(blank)})" if blank else "")

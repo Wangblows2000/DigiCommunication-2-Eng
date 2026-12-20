@@ -124,7 +124,10 @@ Entries are replaced by `ldr r2,=hook; bx r2`; the two mid-function sites call a
 veneer at 0x1457E4 (old banner format space, in BL range). The banner's own numbers: docs/re/graphics-banner.md.
 Formats translated by translators (ui.json, `%d` heads kept): `%d日間でより多く稼げ！`, `%d人のお客さんを入れろ！`,
 `%10d点`. Mission records hold goals as plain text ("300万円かせぐ" -> "Earn 3,000,000 yen", uix.tsv).
-Not yet seen on screen: profile card money, results bonus list, ranking (screens not reached).
+| 0x0800B9D4 results Shop Points (g12x16 grid, 8 cells) | `%d億%d万` | `118.95M` (tools/points.py; '.'/'M' as codes 0x3A/0x3B) |
+Seen on screen: results bonus list + Shop Points (work/qa/engine9/points_c.png), ranking
+(engine9/tour 24-25), profile card (money 0 prints nothing). Details: docs/re/boxes.md
+"Results / money / points".
 
 ## Word wrap (tools/wordwrap.py, applied by build.py; `--no-wordwrap` skips it)
 Stage select (sprintf 0x94E04 at 0x080050E0) is drawn by the **bitmap drawer 0x08051914** (same

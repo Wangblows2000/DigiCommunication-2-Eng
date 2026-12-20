@@ -19,7 +19,10 @@ HANG = set("、。，．！？…」』）～ー")
 SIZES = [12, 16, 18, 20, 24]
 CONTEXTS = {
     "name12": {"width": 12, "lines": 2, "note": "card name label (goods/manager/job card)"},
-    "bubble16": {"width": 16, "lines": 6, "note": "story speech bubble, measured 16 cells x 6 lines"},
+    # engine_wrap: fit.py checks but inserts no line breaks; the renderer 0x08070EB0 word-wraps
+    # at run time (tools/bubblewrap.py) for the bubble the scene opens (84 or 108 px)
+    "bubble16": {"width": 16, "lines": 6, "engine_wrap": True,
+                 "note": "story speech bubble, measured 16 cells x 6 lines"},
     "card18": {"width": 18, "lines": 6, "note": "card effect text (job/manager cards)"},
     "talk20": {"width": 20, "lines": 6, "note": "mission talk / goods description"},
     "wide24": {"width": 24, "lines": 6, "note": "tutorial and minigame window"},
