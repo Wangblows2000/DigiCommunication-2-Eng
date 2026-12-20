@@ -94,3 +94,8 @@ are built by tools/gbarun/build.sh against an mGBA source tree (`MGBA=`, default
 - Profile card view (Collection > Profile Cards > View Cards > A): "Total W/L  0勝  0敗" is font text
   drawn into OBJ VRAM (oam.py: no ROM source) from SJIS "%6d勝%6d敗" at ROM 0x95588 (not in
   text/ja/ui.json); name row "A店長" = player name + 店長. Proof work/gfx/proof/profile_card_en.png.
+- (2026-12-20, open) Collection > Cards & Shop bubble: third line "friends, nyo" is font text and is
+  covered by the selected menu label sprite (work/qa/engine6/u/shopcoll.png). The bubble has room
+  for two lines above the label row: shorten or rewrap that line to two lines (not art).
+- Not a bug: Fukuwarai "Pick a Character, nyo" is a right-to-left marquee in Japanese too
+  (work/gfx/proof/fukuwarai_marquee_ja_en.png); single frames catch it cut at the edge.

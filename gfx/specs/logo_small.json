@@ -1,7 +1,0 @@
-[
- {"name": "009cde4_240x56", "ops": [
-  {"op": "erase", "rect": [38, 4, 208, 52], "ink": [7, 11, 12, 9, 8, 13, 6, 5, 10, 14], "grow": 1},
-  {"op": "text", "text": "DigiCommunication", "font": "ttf:Inter-Black.otf:16:1.0:1.3", "sp": 0,
-   "rect": [40, 8, 206, 48], "i": 7, "o": 12, "s": 6, "sdx": 2, "sdy": 2, "wave": [0, -1, -2, -1, 0, 1, 2, 1]}
- ]}
-]
