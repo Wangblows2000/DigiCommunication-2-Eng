@@ -6,6 +6,8 @@
   0x0801ECFC  Fukuwarai saved-data slot: 点 drawn as one SJIS glyph (code literal 0x935F at
               0x1EE44, x = 0x84 on a 144-px row); now the string "pt" through the row's own
               string drawer 0x0801EBCC (6 px per ASCII char, ends at x = 144)
+  0x080279CA  default deck names: copies "０" (ui:0x11a69c, 3 bytes) and sets byte 1 = 0x50 + i
+              (SJIS Ａ..Ｅ = 82 60..64); now byte 0 = 'A' + i, so "Deck %s" + "A\\0" -> "Deck A".."Deck E"
 """
 from __future__ import annotations
 
@@ -20,6 +22,7 @@ ORIG = {
     0x0088D8: "0d22",
     0x01ECFC: "0d9a10688468683400" "23e15e4018396b02ab84221a8000225a80029a4a4b646855f060fc",
     0x01EE44: "5f930000",
+    0x0279CA: "50306870",
 }
 
 
@@ -50,4 +53,6 @@ def apply(rom: bytearray) -> str:
     raw = PTS.encode("ascii") + b"\0"
     rom[STR_AT:STR_AT + len(raw)] = raw
     struct.pack_into("<I", rom, 0x01EE44, ROM_BASE + STR_AT)
-    return "codefix: profile-card list label length, Fukuwarai slot unit 'pt'"
+    # default deck name letter: adds r0,#0x41; strb r0,[r5,#0]
+    rom[0x0279CA:0x0279CE] = struct.pack("<HH", 0x3041, 0x7028)
+    return "codefix: profile-card list label length, Fukuwarai slot unit 'pt', deck names A-E"

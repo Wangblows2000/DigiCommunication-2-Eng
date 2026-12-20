@@ -81,8 +81,19 @@ are built by tools/gbarun/build.sh against an mGBA source tree (`MGBA=`, default
    [--stages] [--cards S] [--cardrow HEX] [--friend] [--cg] [--win] [--then FILE] --rom R --out D`;
    DEST title/menu/game/story/stage/coll/profile/cards/deck/mini/memories. `story --chapter 6 --win`
    + A every 90 frames reaches Victory (~74) and Today's Rating (90/91).
-   Open: staff roll, minigame results, story sampling per arc, Manager Ranking "pts" unit,
-   "0times" HUD spacing, default deck names "Deck OP..OT".
+3d. **Engine8 done**: (a) all card explanation windows seen (`progress.py deck --cards 5
+   --deckrow ""` + `cardwin.py cw --cards 54 --pages 4 --row-len 6`; work/qa/engine8/cwall/sh*.png):
+   grid is 6 wide, ids 34/37/43 excluded (docs/re/boxes.md), deck route waits for the bubble.
+   (b) default deck names "Deck A".."Deck E" (codefix 0x080279CA; were "Deck 0P..0T").
+   (c) **dialogue renderer word wrap** (tools/bubblewrap.py): small story bubbles (84 px) broke
+   mid-word ("Just leave me a|lone,"); now break at spaces (docs/re/engine.md). Story samples
+   ch1/ch6/ch11 (work/qa/engine8/ch*/sheet.png) clean.
+   **Open (next run)**: story samples ch16/21/26/31/33 on the bubblewrap build (tours exist in
+   engine8 from before the hook: ch*/st, re-run `progress.py story --chapter N --then
+   work/qa/engine8/story_then.txt`); staff roll; minigame results; Manager Ranking "pts" unit;
+   "0times" HUD (ui:0x1458d0 "times" -> " times"? check HUD shot first; ui:0x1458cc "ppl",
+   0x1458dc "days" likewise); tools/qa/tour_all.py (not written yet); "Helper:  Gema" card title
+   shows a wide gap after ':' (h5x10 ':' advance), "1,000,000 yen" title digits wider than letters.
 4. **Done**: Latin name "Kai" typed (nm/n1.png), saved (EEPROM, bytes reversed per 8-byte block:
    "iaK"), cold boot > Continue resumes the card phase (nm/q1.png), profile card shows Kai (p2.png).
 5. Minigames (engine6/u/pg, fw): Petit Games menus, ranking ("80 pts"), Pocket Ring Ring /

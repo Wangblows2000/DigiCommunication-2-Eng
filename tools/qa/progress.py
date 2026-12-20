@@ -17,7 +17,9 @@ Options:
   --chapter N   story position (save +0x0C); also clears the tutorial flag (+0x7E7 bit 16)
   --stages      all stage bits seen/cleared/EX (+0x776/+0x77E/+0x786) and every menu item
   --cards N     one more of each card of CARD_SETS[N] (0: ids 0-25, 1: 26-31, 2: 32-38, 3: 39-45,
-                4: 46-52) in the card box (save +0xB3, a nibble per card id; 53 cards)
+                4: 46-52, 5: all) in the card box (save +0xB3, a nibble per card id; ids 0-52,
+                37 and 43 unused)
+  --deckrow HEX deck A counts (27 bytes, nibble per card; "" = empty deck)
   --friend      friend card in slot 0 ("Mika", Gamers, 12W 3L) next to your own ("Kai")
   --cg          every Memories/CG bit (+0x78E, 64 bits)
   --win         in a story stage: set your money to 99,999,999 every 30 frames so the stage's
@@ -56,9 +58,14 @@ CHAPTERS = {1: "Prologue", 6: "PKO's Challenge", 11: "The BGG Gang Plot", 16: "M
 
 # card box of a new game (= the starter deck, the same in decks A-E)
 STARTER = bytes.fromhex("707717000000000400000211200000000000000000000000000000")
-# --cards N adds one of each card in set N. Too many new cards at once (all 53, or 13 of ids 26+)
-# and the deck editor never fades in (Japanese ROM too); these sets open it.
-CARD_SETS = [range(0, 26), range(26, 32), range(32, 39), range(39, 46), range(46, 53)]
+# --cards N adds one of each card in set N (5: every card). Ids 37 and 43 are not cards (card
+# record table 0xAB1E4C has empty slots 37/43): owning one leaves the deck editor black (Japanese
+# ROM too), so the sets skip them. A single extra card does not open the editor (it backs out);
+# five or more do. Id 34 (manager card "TV Ad"): R on it in the editor freezes the game, Japanese
+# ROM too (forged save; never seen in play), so set 5 leaves it out.
+VALID = [i for i in range(53) if i not in (34, 37, 43)]
+CARD_SETS = [range(0, 26), range(26, 32), [32, 33, 34, 35, 36, 38], [39, 40, 41, 42, 44, 45],
+             range(46, 53), VALID]
 
 BOOT = """wait 200
 mash A 40 20
@@ -80,9 +87,11 @@ ROUTES = {
     "coll": COLL,
     "profile": COLL + "tap A 150\n",
     "cards": COLL + D + "tap A 150\n",
-    # Deck B (DOWN), cell Edit (RIGHT, DOWN); the cells are Name/Copy over Use/Edit
-    "deck": COLL + D + "tap A 150\ntap A 120\ntap DOWN 30\ntap A 150\ntap RIGHT 40\ntap DOWN 40\n"
-            "tap A 4\nwait 300\n",
+    # Deck A, cell Edit (RIGHT, DOWN); the cells are Name/Copy over Use/Edit. Wait for the Cards &
+    # Shop bubble first: an A while it types was sometimes eaten, and the old DOWN then hit "Use
+    # This Deck" (save + back out to the title).
+    "deck": COLL + D + "tap A 150\nwait 240\ntap A 150\nwait 60\ntap A 120\nwait 60\ntap RIGHT 40\n"
+            "wait 30\ntap DOWN 40\nwait 30\ntap A 20\nwait 400\n",
     "mini": COLL + D + D + "tap A 150\n",
     "memories": COLL + D + D + D + "tap A 150\n",
 }
@@ -158,6 +167,8 @@ def writes(e, a):
         e.wbytes(BASE + 0x11 + 27 * 6, bytes(row))
     if a.cardrow:
         e.wbytes(BASE + 0x11 + 27 * 6, bytes.fromhex(a.cardrow))
+    if a.deckrow is not None:
+        e.wbytes(BASE + 0x11, bytes.fromhex(a.deckrow.ljust(54, "0")))
     if a.cg:
         e.wbytes(BASE + 0x78E, b"\xff" * 8)
     if a.friend:
@@ -186,6 +197,8 @@ def main():
     ap.add_argument("--stages", action="store_true")
     ap.add_argument("--cards", type=int)
     ap.add_argument("--cardrow", help="card box row as 27 hex bytes (nibble per card)")
+    ap.add_argument("--deckrow", help="deck A as 27 hex bytes (\"\" = empty deck: the editor's "
+                    "cursor then reaches every owned card; with a full deck it skips the grey ones)")
     ap.add_argument("--friend", action="store_true")
     ap.add_argument("--cg", action="store_true")
     ap.add_argument("--win", action="store_true")

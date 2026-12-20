@@ -136,7 +136,19 @@ measures the following word (bytes 0x21..0x7F, font vtable +0x1C, + spacing [obj
 returns width 0 (= break) if it does not fit; the space then gets width 0 (no indent). A single
 word wider than the line still breaks inside (original rule). Proof: work/qa/engine6/u/st/sheet*.png
 (48 stage-select cells, none split, all <= 6 lines with "Goal:" / "EX Goal:").
-The dialogue renderer 0x08070EB0 is not hooked (dialogue is pre-wrapped by fit.py).
+**Dialogue renderer 0x08070EB0 (tools/bubblewrap.py, engine8).** fit.py wraps for the 108-px
+bubble, but bubble size is per scene: op 1 -> 0x08049EFC picks the bubble image from table
+0x08AB1C6C (+ style*96 + size*32 + direction*4; style from the speaker slot, direction from the
+speaker offset); text surface = image size minus margins (168x144 -> 108x87; 128x88 -> 84x42, 3
+lines: chapter 11 bed scene; narrower ones in the name-entry farewell). Test per glyph:
+`x + w [+ [obj+0x26] when 0x08094510(char) == 0] > surface width` (0x08070F90..FC8; margin 12, in
+the test only). Queue: [obj+0x28] -> u16 chars still to draw, count u16 [obj+0x2E]. The width read
+at 0x08070F8A now calls (veneer 0x08040150, inside the dead banner builder) bubblewrap.asm: at a
+space it measures the next word (to a char <= 0x20; SJIS like the ~ glyph counts) with the
+renderer's own test and returns width 0 (= break) if it does not fit; the space gets width 0.
+The engine pages by itself when lines run past the surface. Proof: work/qa/engine8/ch11/sheet.png
+("Just leave me / alone, / nyo~", "I've got zero / motivation, / nyo~"), ch6/sheet.png.
+Side effect: more pages in small bubbles shift input timing; tools/qa/progress.py routes still work.
 
 ## Colour {cN}
 No window seen so far draws colour codes: story/opening bubble, shop Gema box, tutorial record,

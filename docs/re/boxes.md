@@ -50,6 +50,25 @@ Reached in the card phase: SELECT (mission goal banner), then A. Cold-boot route
   file now only holds `0xd160cc:14 Rabi~en~\nRose` (label break at the name's own joint instead
   of the hard split "Rabi~en~Ros/e").
 
+## Story bubbles are not all 108 px (engine8)
+Some scenes open smaller bubbles (84-px surface, 3 lines; see engine.md "Dialogue renderer"); the
+size comes from the bubble image, not from the text, so fit.py cannot know it per message. The
+renderer now breaks at spaces itself (tools/bubblewrap.py), so fit.py keeps wrapping for 96 px and
+the small bubbles re-wrap at word boundaries and page by themselves. Some story records are
+classed wide24 by mkboxes (0xD1DD78, 0xD29A08: hand breaks at 12 full-width); harmless now.
+
+## Card explanation window (`effect90`, engine7/8)
+Deck edit, R on a card: 90x94 surface, h5x10, pages on 0x0C (tools/effpager.py) with "<-n/m->".
+Every card seen from a cold boot in work/qa/engine8/cwall/sh*.png (progress.py deck --cards 5
+--deckrow "" + cardwin.py --cards 54 --row-len 6): no overflow, no Japanese. The editor grid has
+6 columns; with a full deck the cursor skips cards not in the deck (grey), so the tour empties
+deck A. Card ids 37/43 are empty record slots and id 34 (TV Ad) freezes on R, in the Japanese ROM
+too (forged save only).
+
+## Results / money / points (engine7)
+Bonus rows `%-12s%10s` (tools/money.py), Shop Points in 8 fixed 12-px cells (tools/points.py:
+"118.95M" / "9.99B" / "990,000"); the detail pager (tools/pager.py) is described above.
+
 Remaining `PAGES` (22): 3 bubble16 (the bubble pages by itself, measured), 15 card18 and 4 name12
 from card records: their windows are not reached yet (card effect text in deck edit / card detail).
 Japanese card18 effect texts already use up to 8 lines, so card18 is not a 6-line box.
