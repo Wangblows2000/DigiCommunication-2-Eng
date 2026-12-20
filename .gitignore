@@ -10,3 +10,6 @@ work/showcase/
 __pycache__/
 tools/gbarun/gbarun
 tools/gbarun/gbadbg
+*.st
+work/gfx/proof/
+work/gfx/sheets/
