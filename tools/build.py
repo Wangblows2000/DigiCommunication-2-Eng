@@ -41,8 +41,9 @@ ROM_BASE = 0x08000000
 # free space for text (graphics owns 0x1800000..0x1FFFFFF, docs/graphics-brief.md)
 # 0xFC0000..0xFC0100 holds the VWF hook (tools/vwf.py), 0xFC0100..0xFC1000 the Latin name entry
 # (tools/nameentry.py: hook, relocated 8x8 grid font, kana grid copy) up to 0xFC1400,
-# 0xFC1400..0xFC1500 the detail-window pager (tools/pager.py)
-FREE = [(0xFC1500, 0x1000000), (0x1000000, 0x1800000)]
+# 0xFC1400..0xFC1500 the detail-window pager (tools/pager.py), 0xFC1500..0xFC1900 the big-banner
+# composer (tools/banner.py)
+FREE = [(0xFC1900, 0x1000000), (0x1000000, 0x1800000)]
 
 H6X12 = 0xDD58E0
 H5X10 = 0xDD514C
@@ -308,6 +309,8 @@ def main():
         vwf.align_h5x10(rom)  # after nameentry: it copies h5x10 glyphs with their bearing
     import pager
     print(pager.apply(rom))
+    import banner
+    print(banner.apply(rom))
     known, en, rec_en = load_sources()
     for extra in a.extra or []:  # test overrides: id<TAB>text
         for ln in Path(extra).read_text("utf-8").splitlines():
