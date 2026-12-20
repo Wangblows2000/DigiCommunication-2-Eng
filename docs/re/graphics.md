@@ -87,6 +87,10 @@ large 243 on sweep_l_00..15.
 - Done 2026-12-20 (gfx/specs/scenery.json, tools/gfx/evil.py): 0xCF1F6C, 0xCE9FE8, 0xCE2C94,
   0xCE6FC0, 0xCDF54C, 0xCFFB4C, 0xD037A8, 0xD07628, CG 0xC9DC28. Big banner 0xD7CBC4 done
   (tools/gfx/bannerfont.py). Remaining: see docs/status-gfx.md Next.
+- Done 2026-12-20 (tools/gfx/signs2.py jobs, sfx()): CG 0xC50100 red SFX arc -> LOOM! / WHIRRR
+  (red B / yellow S kept), CG 0xCB141C awning ブラックゲーマーズ -> BLACK GAMERS.
+- Open: result screen shop points "1億1895万" big BG digits keep 億 / 万 (source not found; maybe
+  g12x16 MFM 0xD823EC, codes 0x20..0x3F). In-game: work/gfx/proof/result_after_en.png.
 - todo list as surveyed (scenery / CG lettering, 240x160 8bpp linear, no tile budget): 0xCD5488 / 0xCDA5B4 side
   vertical sign "..ーマーズ" (cut at the right edge) and top-left fragment; 0xCDF54C (shop sign
   スーパー..おでんちゃん?), 0xCE2C94 (shop board ぷちこ.. + あ), 0xCE6FC0 (building sign, partly

@@ -121,16 +121,41 @@ Proof (JA ROM): work/gfx/proof/unlock_routes_ja.png.
   JA (proof fukuwarai_marquee_ja_en.png). Cards & Shop bubble 3rd line = font text: docs/status.md.
 - build.py rc 0 (sha1 069d6da8..), cold-boot title ok.
 
+## Session 9 (2026-12-20)
+- signs2.py: new `sfx()` helper (CG sound effects in picture space: erase ink + black drop shadow +
+  AA edges, harmonic backdrop fill quantized to the grey ramp, text drawn only over backdrop, keep-out
+  and keep rects), `grown()` (dilate without wrapping round the picture), unwrap/rewrap (row 24).
+  Jobs: 0xC50100 red SFX arc -> LOOM! (left) / WHIRRR (top), Bangers, red with black drop shadow,
+  red "B" and yellow "S" kept (Latin); 0xCB141C awning ブラックゲーマーズ -> BLACK GAMERS (Permanent
+  Marker like 0xCDA5B4; "ACK .. ERS" visible around her head). Readings flagged in work/gfx/flags.tsv.
+- Smudges fixed: 0xCA7490 white blob between SLURP / RAMEN + grey dot under RAMEN; 0xCD5488 grey
+  blob left of the GAMERS side sign (white tile + grout lines continued).
+- QA pass: tools/gfx/finalsheets.py -> work/gfx/sheets/final_{screens,captions,wide,small,obj}_NN.png
+  (every redraw as JA | EN). Read and fixed: titles list 0xB452A4 now bold h6x12 (h5x10 bold when
+  too wide), background = column-0 cell per row (stray dither dots gone), budget ok 296/454;
+  redraw.py bold W/w no longer fills the 1-px gaps (was a barred "W"): name cards 12 "Total W/L",
+  W/L strips 12 regenerated (9 px each). tools/gfx/cmpcrop.py = JA | EN crop (--pic = unwrapped).
+  Read: wide_00/01, small_00/01, obj_00, screens_07. NOT yet read: final_screens (21 other
+  sheets), final_captions_00..08, final_obj_01..06.
+- In-game proofs (cold boot, tools/qa/progress.py from the engine agent, build sha1 efe703d7..):
+  work/gfx/proof/victory_en.png (+ _pre/_post), result_rating_en.png, result_after_en.png,
+  saving_story_en.png, board_story_en.png (story --chapter 6 --win, A every 90 frames: Saving ~40,
+  board ~50, VICTORY step 74, Today's Rating 90/91), album_thumbs_en.png (memories --cg, then A),
+  memories_menu_en.png, profile_card_own_en.png, friend_card_wl_vs_you_en.png ("W/L vs. You" row:
+  profile --friend, then "DOWN, A, DOWN, A"), sound_test_en.png (memories, DOWN, A).
+- FOUND: result screen shop-points value "1億1895万" (big digits, BG layer, no OAM) still shows
+  億 / 万: source not found yet (not 0xDD7070/0xDD7228; g12x16 MFM 0xD823EC has 32 glyphs, codes
+  0x20..0x3F: likely digits + 億 万; check with vramfind on work/gfx/proof/p3/result91.st).
+
 ## Next (in order)
-1. CG sound-effect lettering 0xC50100 (diagonal red/yellow katakana behind the four members,
-   probably グランドオープン: erase + smooth redraw under the people, like evil.py) and 0xCB141C
-   (black brush katakana on the orange awning, cut by the image edge): add signs2.py jobs.
-2. Re-check 0xCA7490 small grey dash left of RAMEN (x~208 y~35) and 0xCD5488 side-sign smudge
-   (x~229 y~84) at 3x.
-3. Proofs still missing: Victory/Defeat, result screens, a caption in-game, titles list 0xB452A4
-   (screen not found: not the profile card, whose title is font text), W/L strip (needs a traded
-   friend card), gallery thumbnails (Album shows ???? until CGs are unlocked: find the CG unlock
-   bits for unlock.py), the redrawn storefronts (story scenes).
+1. Result screen 億/万 digits (above): find the source (vramfind / poison), redraw as e.g.
+   "118,950,000" is impossible in tiles -> keep the digit glyphs and replace 億 -> "00M"? decide
+   with the coordinator: the value format is engine code (億/万 split), so the clean fix may be a
+   text-format change by the engine agent.
+2. Read the rest of the final sheets (screens, captions, obj 01..06) at 2-3x; fix what is amateur.
+3. Proofs still missing: Defeat banner, a caption in-game, titles list 0xB452A4 (screen not found),
+   win/loss big banner digits, each redrawn storefront / CG in its story scene (story --chapter N:
+   CGs 0xC50100 / 0xCB141C / 0xC9DC28 show the BGG gang: probably "The BGG Gang Plot", 11-15).
 Tile budget: tilemapped images may not grow their tile count; run tools/gfx/tilebudget.py NAME
 after every edit (insert.py fails loudly otherwise). Copy whole 8x8 cells for background repair so
 tiles dedupe (see specs/stagesel.json).
