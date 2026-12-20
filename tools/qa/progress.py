@@ -39,7 +39,7 @@ Save mirror (EEPROM 8 KiB, 2 slots; mirror object [0x030011A4], data base [obj+4
   +0x844 own profile card (0x4C bytes: u32 id, name[17], +0x15/+0x16 store), +0x890 + 0x4C*i
          friend cards 0..9 (valid when name[0] != 0)
 In a stage: game object [0x03001150]; player i = [game+0x38+4i], money = [player+0x8C] (yen);
-mission = [game+0x48] (+4 decided, +6 draw, +8 winner, +0x14 goal).
+day = s16 [game+0x4C]; mission = [game+0x48] (+4 decided, +6 draw, +8 winner, +0x14 goal).
 """
 import argparse
 import subprocess
@@ -146,6 +146,13 @@ def win_tick(e):
         p = e.r32(g + 0x38)
         if 0x02000000 <= p < 0x02040000:
             e.w32(p + 0x8C, 99999999)
+            # "earn more than the rival in N days" (goal vtable 0x08FBC094, final episode):
+            # decided only once day [game+0x4C] (s16) reaches N = [mission+0x14]
+            m = e.r32(g + 0x48)
+            if 0x02000000 <= m < 0x02040000 and e.r32(m + 0x10) == 0x08FBC094:
+                n = e.r32(m + 0x14)
+                if 0 < n < 100 and (e.r32(g + 0x4C) & 0xFFFF) < n:
+                    e.cmd(f"w16 {g + 0x4C:#x} {n}")
 
 
 def writes(e, a):

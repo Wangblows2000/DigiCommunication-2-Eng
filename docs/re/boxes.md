@@ -96,8 +96,11 @@ too (forged save only).
 ## Card window title (engine9)
 The title bar ("Touting", "Helper:Gema") and the left column ("Manager / Cost 2") are text grids
 (same class as Shop Points) in h5x10 with fixed 6-px cells, not the VWF drawer: ": " took two
-cells ("Helper:  Gema"). The five Helper card names drop the space (batch00.zzzzzfix.tsv); the
-colon's own cell leaves a one-space gap. A proportional grid would need the diff redraw reworked.
+cells ("Helper:  Gema"): glyphs are left-aligned in their cell, so a narrow ':' already leaves a
+4-px gap and the space cell doubled it. Engine10: the text keeps "Helper: Gema" (right in the
+VWF windows) and tools/gridcolon.py rewrites the grid set-string 0x08071310 in place (same 54
+bytes) to drop a space that follows ':' in every grid. Seen: work/qa/engine10/tour/23_*.png.
+A proportional grid would need the diff redraw reworked.
 
 Remaining `PAGES` (22): 3 bubble16 (the bubble pages by itself, measured), 15 card18 and 4 name12
 from card records: their windows are not reached yet (card effect text in deck edit / card detail).

@@ -7,8 +7,11 @@ numbered PNG shots (NN_label.png) to OUTDIR.
 Every segment starts from its own cold boot (fresh save; progress.py writes for warps) and runs
 in parallel. Waits that depend on text length (opening, story chapters, stage start, results)
 poll RAM instead of counting taps:
-  name entry  heap scene object 0x02006268 holds the name-entry update fn 0x080478D9
-  in a stage  game object [0x03001150] -> player [game+0x38] is an EWRAM pointer
+  name entry  heap scene object 0x02006268 holds the name-entry update fn 0x080478D9 and
+              [0x0200626C] == 0 (the yes/no choice before it has the same fn, +4 set)
+  scene       u8 [0x03000248] = current BGM id: 0x20 story, 0x16 stage board, 0x29 victory/
+              results, 0x1C shop, 0x04 staff roll (tests stage / nostage / scene=N / notscene=N; the log prints each segment's
+              scene trace and the scene of every shot)
 Then OUTDIR/sheet*.png (sheet.py, if the skill is found) for a quick look.
 """
 from __future__ import annotations
@@ -30,12 +33,32 @@ R = "hold RIGHT 8\nwait 40\n"
 NAME_SCENE = (0x02006268, 0x080478D9)
 
 
+SCENE = 0x03000248       # u8 current BGM id (IWRAM), a scene proxy: 0x20 story (and the final
+SC_STAGE = 0x16          # battle board), 0x16 stage board, 0x29 victory/results, 0x1C shop, 0x04
+SC_RESULTS = 0x29        # ending/staff roll, 0x03 menus, 0xFF silence. The game object
+SC_CREDITS = 0x04        # [0x03001150] stays set in story scenes too, so it is no stage test.
+
+
+def scene(e) -> int:
+    return e.r32(SCENE) & 0xFF
+
+
 def in_stage(e) -> bool:
-    g = e.r32(0x03001150)
-    if not 0x02000000 <= g < 0x02040000:
-        return False
-    p = e.r32(g + 0x38)
-    return 0x02000000 <= p < 0x02040000
+    return scene(e) == SC_STAGE
+
+
+def met(e, test) -> bool:
+    """until tests: name, stage, nostage, scene=N, notscene=N (N hex or dec)."""
+    if test == "name":
+        # the yes/no choice before it holds the same fn, with [+4] set (0 in the name entry)
+        return e.r32(NAME_SCENE[0]) == NAME_SCENE[1] and e.r32(NAME_SCENE[0] + 4) == 0
+    if test == "stage":
+        return in_stage(e)
+    if test == "nostage":
+        return not in_stage(e)
+    k, _, v = test.partition("=")
+    n = int(v, 0)
+    return (scene(e) == n) if k == "scene" else (scene(e) != n)
 
 
 # Segment = (name, progress dest or None for a fresh-save opening, progress options, steps).
@@ -43,7 +66,7 @@ def in_stage(e) -> bool:
 SEGMENTS = [
     ("opening", None, {}, [
         "wait 300", ("shot", "first_dialogue"),
-        ("until", "name", "A", 40, 200), "wait 60",
+        ("until", "name", "A", 40, 200), "wait 120",
         "tap B 20", "tap B 20", "tap B 20", "tap B 20", "tap B 20", "tap B 20",
         D + D + "tap A 30",                         # K
         "hold UP 8\nwait 30\nhold UP 8\nwait 30\n" + R * 5 + "tap A 30",  # a
@@ -51,7 +74,7 @@ SEGMENTS = [
         ("shot", "name_entry_kai"),
         "tap START 40", "tap A 60", "mash A 4 50", ("shot", "name_in_dialogue"),
     ]),
-    ("title", "title", {}, [
+    ("title", "title", {"stages": True}, [
         ("shot", "title"), "tap START 90", ("shot", "main_menu"), "tap A 120", ("shot", "play_games_menu"),
     ]),
     ("board", "story", {"chapter": 6}, [
@@ -62,9 +85,12 @@ SEGMENTS = [
     ]),
     ("results", "story", {"chapter": 6, "win": True}, [
         ("until", "stage", "A", 90, 160), "wait 120",
-        ("until", "nostage", "A", 90, 200), ("shot", "stage_end"),
-        "tap A 90", ("shot", "victory"), "tap A 90", "tap A 90", ("shot", "results_1"),
-        "tap A 90", "tap A 90", ("shot", "results_2"), "tap A 90", "tap A 90", ("shot", "results_3"),
+        ("until", f"scene={SC_RESULTS}", "A", 90, 200), "wait 30", ("shot", "victory"),
+        "tap A 90", "tap A 90", ("shot", "results_1"),
+        "tap A 90", "tap A 90", ("shot", "results_2"), "tap A 90", ("shot", "results_3"),
+        ("until", f"notscene={SC_RESULTS}", "A", 90, 40), "wait 240", ("shot", "shop_after_stage"),
+        "tap B 120", ("shot", "shop_quit"), "tap A 120", ("shot", "shop_quit_a"),
+        "mash A 6 90", ("shot", "shop_next"),
     ]),
     ("deck", "deck", {"cards": 5, "deckrow": ""}, [
         ("shot", "deck_editor"), "tap R 60", ("shot", "card_window"), "tap RIGHT 40",
@@ -77,7 +103,8 @@ SEGMENTS = [
         ("shot", "profile_card"),
     ]),
     ("ranking", "profile", {}, [
-        D + D + "tap A 150", ("shot", "manager_ranking"), D, ("shot", "manager_ranking_2"),
+        D + D + "tap A 150\nwait 300", ("shot", "manager_ranking"), D + "wait 240",
+        ("shot", "manager_ranking_2"), D * 8 + "wait 240", ("shot", "manager_ranking_3"),
     ]),
     ("cards", "cards", {}, [
         "wait 240", ("shot", "cards_shop_menu"),
@@ -105,20 +132,25 @@ SEGMENTS = [
         "tap A 150", ("shot", "fukuwarai_1"), "tap A 150", ("shot", "fukuwarai_2"),
     ]),
     ("album", "memories", {"cg": True}, [
-        ("shot", "memories_menu"), D + "tap A 150", ("shot", "album"), "tap A 150", ("shot", "album_cg"),
+        # "Memories" is the menu title; items Album / Music (cursor wraps), CG bits +0x78E
+        ("shot", "memories_menu"), "tap A 200", ("shot", "album"), "tap A 150", ("shot", "album_cg"),
+        "tap B 150\ntap RIGHT 60\ntap DOWN 60", ("shot", "album_2"),
     ]),
     ("sound", "memories", {}, [
-        D + D + "tap A 150", ("shot", "sound_test"), "tap A 90", ("shot", "sound_test_play"),
+        D + "tap A 150", ("shot", "sound_test"), "tap A 90", ("shot", "sound_test_play"),
     ]),
     ("stage", "stage", {"stages": True}, [
         ("shot", "stage_select"), "tap RIGHT 60", ("shot", "stage_select_2"),
         "tap DOWN 60", ("shot", "stage_select_3"),
     ]),
     ("credits", "story", {"chapter": 35, "win": True}, [
-        ("until", "stage", "A", 90, 200), "wait 120",
-        ("until", "nostage", "A", 90, 200),
-        "mash A 60 90", ("shot", "ending_1"), "wait 1800", ("shot", "credits_1"),
-        "wait 1800", ("shot", "credits_2"), "wait 1800", ("shot", "credits_3"),
+        # final battle board plays under BGM 0x20; --win also pushes the day to the goal's N
+        ("until", f"scene={SC_RESULTS}", "A", 90, 300), "wait 30", ("shot", "ending_victory"),
+        ("until", f"scene={SC_CREDITS}", "A", 90, 80), "wait 120", ("shot", "ending_1"),
+        "wait 600", ("shot", "credits_1"), "wait 900", ("shot", "credits_2"),
+        "wait 900", ("shot", "credits_3"), "wait 900", ("shot", "credits_4"),
+        "wait 900", ("shot", "credits_5"), "wait 900", ("shot", "credits_6"),
+        "wait 900", ("shot", "credits_7"), "wait 900", ("shot", "credits_8"),
     ]),
 ]
 
@@ -155,7 +187,7 @@ def run_segment(seg, rom, outdir: Path, nums, log):
                 e.sync()
                 progress.win_tick(e)
         e.sync()
-    msgs = []
+    msgs, trace, last = [], [], -1
     for s in steps:
         if isinstance(s, str):
             for line in s.splitlines():
@@ -167,21 +199,24 @@ def run_segment(seg, rom, outdir: Path, nums, log):
         if s[0] == "shot":
             e.cmd(f"shot {nums[(name, s[1])]:02d}_{s[1]}.png")
             e.sync()
+            trace.append(f"[{s[1]}@{scene(e):02x}]")
         elif s[0] == "until":
             _, test, keys, gap, mx = s
             for i in range(mx):
                 e.sync()
                 if a.win:
                     progress.win_tick(e)
-                if test == "name" and e.r32(NAME_SCENE[0]) == NAME_SCENE[1]:
+                sc = scene(e)
+                if sc != last:
+                    trace.append(f"{sc:02x}")
+                    last = sc
+                if met(e, test):
                     break
-                if test == "stage" and in_stage(e):
-                    break
-                if test == "nostage" and not in_stage(e):
-                    break
-                e.cmd(f"tap {keys} {gap}")
+                e.cmd(f"tap {keys} {gap}" if keys else f"wait {gap}")
             else:
                 msgs.append(f"{name}: until {test} not met after {mx} taps")
+    if trace:
+        msgs.append("scenes " + " ".join(trace))
     e.cmd(f"save _seg/{name}/end.st")
     e.sync()
     rc = e.close()
@@ -221,7 +256,7 @@ def main():
     bad = 0
     for name, rc, msgs in sorted(log):
         print(f"{name}: rc={rc}" + "".join("\n  " + m for m in msgs))
-        bad += rc != 0 or bool(msgs)
+        bad += rc != 0 or any(not m.startswith("scenes ") for m in msgs)
     missing = [f"{n:02d}_{l}.png" for (seg, l), n in nums.items()
                if (not a.only or seg in a.only.split(",")) and not (outdir / f"{n:02d}_{l}.png").exists()]
     for m in missing:

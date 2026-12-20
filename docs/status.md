@@ -112,6 +112,40 @@ are built by tools/gbarun/build.sh against an mGBA source tree (`MGBA=`, default
    - petit games 0-2: game over reached by waiting (32/37/42), results/ranking after it not
      yet looked at (33/38/43 in sheet_3.png).
    - staff roll still not reached.
+3f. **Engine10** (work/qa/engine10/, final build f.gba sha1 3df8e3ba; full tour on c.gba in
+   engine10/tour, sheet*.png, 75 shots, all segments rc=0):
+   - tour_all.py: phase test = u8 [0x03000248], the current **BGM id** (0x20 story + final-battle
+     board, 0x16 stage board, 0x29 victory/results, 0x1C shop, 0x04 staff roll, 0x03 menus);
+     tests stage/nostage/scene=N/notscene=N, log prints the BGM trace and each shot's id.
+     Name entry = fn 0x080478D9 at 0x02006268 **and** [0x0200626C]==0 (the yes/no choice before
+     it has the same fn): "Kai" typed (02). Title uses stages=True (all menu items). Memories
+     menu: "Memories" is the title, items Album/Music (cursor wraps); --cg bits +0x78E work
+     (album thumbnails, CG view). Results: victory, card-get, Today's Rating "118.95M", shop.
+   - **Staff roll reached** (tour 65-72): progress.py --win now also sets day [game+0x4C] to the
+     goal's N for goal vtable 0x08FBC094 ("earn more than the rival in N days", ch35), so ch35
+     ends, ending, credits in English.
+   - "Helper: Gema": tools/gridcolon.py (+asm) rewrites grid set-string 0x08071310 in place to
+     skip a space after ':'; text back to "Helper: Gema" (engine9 override removed). Seen tour/23.
+   - "1 Gema Coins": all 23 coin lines -> "Gema Coins earned: $1" (batch00/07.zzzzzfix.tsv).
+   - Story ch21/ch26 on the bubble-wrap build: clean (engine10/ch21, ch26/sheet*.png).
+   - Album titles: all 48 cells fit (cut-off was the typewriter mid-line; wait 200 frames).
+   **Open**:
+   - Manager Ranking unit: "%s pts" draws "140,000,000 p": the value line is a ~72 px surface
+     (JA "%10s点" = 12 cells); x = 0x1A - width at 0x08052532 (moving it left does not help).
+     Needs millions like points.asm ("140M pts" / "%d.%02dM pts") at money.py's ranking site
+     0x080524A4 (r5 = value / 10,000). Not done: ranking shows bare "140,000,000".
+   - HUD "0times" (ui:0x1458d0): not on screen yet. Composer 0x0804F51C writes number then unit
+     with no space ("3times"); units from getters 0x08090A88 (回, goal vtable 0x08FBC3B0),
+     0x08090A04 (残り/日, vtable 0x08FBC388), 0x080908xx (人). Find a stage with those goal
+     classes, look, then consider " times"/" ppl"/" days" units.
+   - Post-stage shop HUD rows "2(  2)" / "¥1,000(  +0)" (tour/19): gaps look odd; JP tour of
+     ch6 never wins by A-mash (JP gets stuck in a card-explanation loop), compare needed.
+   - W/L composer 0x0807FA6C: state fn 0x080072CC is in the link-battle state table 0x08095380
+     (none of its states run in a single-player stage end; Play with Friends > Battle waits for
+     a link partner): not reachable with one emulator.
+   - "Ranking 位/億/万 still Japanese": ROM scan finds no live format with 位; 億/万 formats are
+     all bypassed (money.py). Need the screen name from graphics to look further.
+   - Minigame results: petit 0 game over -> A restarts (no results screen); 1/2 not over in 2 min.
 4. **Done**: Latin name "Kai" typed (nm/n1.png), saved (EEPROM, bytes reversed per 8-byte block:
    "iaK"), cold boot > Continue resumes the card phase (nm/q1.png), profile card shows Kai (p2.png).
 5. Minigames (engine6/u/pg, fw): Petit Games menus, ranking ("80 pts"), Pocket Ring Ring /

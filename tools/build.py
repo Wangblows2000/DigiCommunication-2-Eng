@@ -318,6 +318,8 @@ def main():
     print(effpager.apply(rom))
     import points
     print(points.apply(rom))
+    import gridcolon
+    print(gridcolon.apply(rom))
     import banner
     print(banner.apply(rom))
     import money
