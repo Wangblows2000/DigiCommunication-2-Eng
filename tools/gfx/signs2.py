@@ -171,11 +171,32 @@ def job_cd5488():
     H, W = idx.shape
     rgb = pal[idx]
     # right-edge vertical sign ..ーマーズ (yellow, cut by the screen edge) -> stacked GAMERS
-    rgb, m = erase(idx, pal, rgb, (223, 36, 239, 95), yellowink, grow=1, grow_pred=lambda c: sat(c) > 40)
+    # grow over the ink's brown outline (a48b83, b49c83) and dark edge (6a6a73), not the grey grout
+    rgb, m = erase(idx, pal, rgb, (219, 36, 239, 95), yellowink, grow=2,
+                   grow_pred=lambda c: (sat(c) > 25) | (c.max(-1) < 130))
     # bottom-left wrapped strip (image rows 0..23): 大バー.. (big bargain) -> BIG / SALE
     rgb, m2 = erase(idx, pal, rgb, (29, 0, 43, 23), lambda c: red(c) | (c.max(-1) < 120), grow=1,
                     grow_pred=lambda c: c.min(-1) < 225)
     idx = commit(idx, pal, rgb, m | m2)
+    # the ズ's left leg crossed the wall's grout: the harmonic fill left a grey blob there, so
+    # repaint it white tile and continue the grout lines (measured on the JA picture)
+    blob = m.copy()
+    blob[:74] = False
+    blob[96:] = False
+    idx[blob] = nearest(pal, (246, 246, 246))
+    gr = nearest(pal, (164, 164, 164))
+    for (ax, ay), (bx, by) in (((227, 75), (226, 83)), ((224, 85), (219, 102)), ((214, 82), (226, 84))):
+        n = max(abs(bx - ax), abs(by - ay))
+        for t in range(n + 1):
+            x, y = round(ax + (bx - ax) * t / n), round(ay + (by - ay) * t / n)
+            if blob[y, x] or pal[idx[y, x]].mean() > 225:
+                idx[y, x] = gr
+    wt = nearest(pal, (246, 246, 246))
+    for y in range(74, 97):  # stray grey specks left between the strokes
+        for x in range(219, 232):
+            nb = idx[y - 1:y + 2, x - 1:x + 2]
+            if pal[idx[y, x]].mean() < 225 and (pal[nb].mean(-1) > 225).sum() >= 7:
+                idx[y, x] = wt
     idx = draw(idx, pal, fit_layer(W, H, 'GAMERS', 'Fredoka-Bold.woff', (230, 38, 239, 93),
                                    [(0.6, (139, 131, 0), (0, 0)), (0, (255, 238, 0), (0, 0))], vertical=True))
     idx = draw(idx, pal, fit_layer(W, H, 'BIG', 'Fredoka-Bold.woff', (30, 1, 42, 9), [(0, (230, 0, 0), (0, 0))]))
@@ -216,8 +237,8 @@ def job_ca7490():
     H, W = idx.shape
     rgb = pal[idx]
     orange = lambda c: (c[..., 0] > 200) & (c[..., 2] < 150) & (sat(c) > 60)
-    rgb, m1 = erase(idx, pal, rgb, (213, 20, 239, 35), bright_lowsat, grow=1, grow_pred=lambda c: ~orange(c))
-    rgb, m2 = erase(idx, pal, rgb, (206, 30, 239, 52), lambda c: (sat(c) < 60) & (c.max(-1) < 170), grow=1,
+    rgb, m1 = erase(idx, pal, rgb, (213, 20, 239, 39), bright_lowsat, grow=1, grow_pred=lambda c: ~orange(c))
+    rgb, m2 = erase(idx, pal, rgb, (206, 30, 239, 55), lambda c: (sat(c) < 60) & (c.max(-1) < 170), grow=1,
                     grow_pred=lambda c: ~orange(c))
     rgb, m3 = erase(idx, pal, rgb, (204, 62, 239, 90), bright_lowsat, grow=1, grow_pred=lambda c: ~red(c))
     rgb, m4 = erase(idx, pal, rgb, (9, 58, 25, 72), yellowink, grow=1, grow_pred=lambda c: ~red(c))
@@ -271,7 +292,123 @@ def job_c16058():
     return name, idx, pal
 
 
-JOBS = [job_cd5488, job_cda5b4, job_ca7490, job_c16058]
+TOP = 24  # 240x160 scenery/CG pictures wrap: picture row 0 = image row 24
+
+
+def unwrap(idx):
+    return np.roll(idx, -TOP, axis=0)
+
+
+def rewrap(idx):
+    return np.roll(idx, TOP, axis=0)
+
+
+def grown(reg, r):
+    """sm.dilate without wrapping round the picture edges (np.roll would pull the bottom rows'
+    colours into a fill at the top)."""
+    d = sm.dilate(reg, r)
+    ys, xs = np.nonzero(reg)
+    d[:max(0, ys.min() - r)] = False
+    d[ys.max() + r + 1:] = False
+    d[:, :max(0, xs.min() - r)] = False
+    d[:, xs.max() + r + 1:] = False
+    return d
+
+
+def sfx(idx, pal, regions, ink, bgp, texts, keep=()):
+    """Comic sound effect in a CG (picture space): erase ink (pred) inside regions plus the black
+    drop shadow next to it, rebuild the backdrop (harmonic), then draw each (text, font, rect,
+    angle, sx, layers) only over backdrop pixels, so the characters stay in front."""
+    H, W = idx.shape
+    rgb = pal[idx]
+    reg = np.zeros(idx.shape, bool)
+    m = np.zeros(idx.shape, bool)
+    for x0, y0, x1, y1, *p in regions:  # optional 5th item: this region's own ink predicate
+        r = np.zeros(idx.shape, bool)
+        r[y0:y1 + 1, x0:x1 + 1] = True
+        reg |= r
+        m |= (p[0] if p else ink)(rgb) & r
+    blue = rgb[..., 2] > rgb[..., 0] + 20
+    # black drop shadow and the lettering's anti-aliased edges (browns, oranges) next to the ink
+    m |= sm.dilate(m, 3) & reg & ((rgb.max(-1) < 90) | ((sat(rgb) > 30) & ~blue))
+    m |= sm.dilate(m, 2) & reg & (rgb.max(-1) < 90)  # shadow pixels a little further out
+    m |= sm.dilate(m, 1) & reg & (bgp(rgb) | ink(rgb) | (rgb.max(-1) < 90))
+    for x0, y0, x1, y1 in keep:  # lettering that stays (e.g. a Latin emblem letter)
+        m[y0:y1 + 1, x0:x1 + 1] = False
+    known = grown(reg, 2) & ~m & bgp(rgb)
+    rgb = sm.inpaint(rgb, known, m, 800)
+    grey_ids = {i for i in range(1, len(pal)) if pal[i].max() - pal[i].min() < 16}
+    idx = commit(idx, pal, rgb, m, grey_ids)  # backdrop is white/grey: no coloured speckles
+    back = bgp(pal[idx]) | m
+    for text, fnt, rect, angle, sx, layers, *clip in texts:
+        cv = fit_layer(W, H, text, fnt, rect, layers, angle=angle, sx=sx)
+        lr, la = sm.downscale(cv, W, H)
+        la[~back] = 0
+        for x0, y0, x1, y1 in clip:  # keep-out boxes (a character's hair that reads as backdrop)
+            la[max(0, y0):y1 + 1, max(0, x0):x1 + 1] = 0
+        # blend edges only into the grey ramp and the lettering's own hue (pinks would otherwise
+        # quantize to stray browns/yellows)
+        hue = {i for i in range(1, len(pal)) if ink(pal[i][None])[0]}
+        idx = sm.compose(idx, pal, pal[idx], lr, la, grey_ids | hue, thr=0.2)
+    return idx
+
+
+SHADOW_RED = [(0, (16, 16, 16), (1.6, 1.6)), (0, (232, 0, 0), (0, 0))]
+
+
+def job_c50100():
+    """CG: the four Black Gema Gema Gang members leaning in. Red block katakana with black drop
+    shadows arc around them: ズイッ (left, the lean-in) and ウィーン (top). The red "B" and the
+    yellow "S" are Latin (gang emblem) and stay; the yellow dashes of the long vowel go with ウィーン.
+    -> LOOM! / WHIRR (flag: work/gfx/flags.tsv)."""
+    name = '0c50100_240x160'
+    idx, pal = base(name)
+    idx = unwrap(idx)
+    whiteish = lambda c: (sat(c) < 40) & (c.mean(-1) > 120)
+    ink = lambda c: red(c) | yellowink(c)
+    # keep the B emblem (picture x 6..24, y 4..22) and the S (y >= 104)
+    idx = sfx(idx, pal, [(0, 23, 38, 100), (14, 0, 30, 20, yellowink), (30, 0, 46, 6, yellowink),
+                         (50, 0, 150, 34)], ink, whiteish,
+              [('LOOM!', 'Bangers.woff', (0, 22, 36, 76), 70, 1.0, SHADOW_RED),
+               ('WHIRRR', 'Bangers.woff', (60, -12, 140, 40), 18, 1.0, SHADOW_RED, (0, 0, 58, 44))],
+              keep=[(0, 0, 20, 15)])
+    return name, rewrap(idx), pal
+
+
+def job_cb141c():
+    """CG: the Black Gema Gema boss in front of the Black Gamers store. The orange awning carries the
+    black brush name ブラックゲーマーズ, cut by both picture edges and hidden behind her head ->
+    BLACK GAMERS in the brush marker used for the same store's sign (0xCDA5B4)."""
+    name = '0cb141c_240x160'
+    idx, pal = base(name)
+    idx = unwrap(idx)
+    H, W = idx.shape
+    rgb = pal[idx]
+    # awning (246,197,131) vs her hair (246,230,156)
+    orange = lambda c: (c[..., 0] > 200) & (c[..., 0] - c[..., 2] > 60) & (c[..., 1] < 215)
+    reg = np.zeros(idx.shape, bool)
+    reg[0:37, 0:73] = True
+    reg[0:12, 73:88] = True
+    reg[0:37, 186:240] = True
+    reg[0:6, 176:186] = True
+    m = (rgb.max(-1) < 150) & reg
+    m |= sm.dilate(m, 2) & reg & ~orange(rgb) & (rgb.mean(-1) > 150)  # the brush's pale rim
+    m |= sm.dilate(m, 1) & reg & ~orange(rgb)
+    known = grown(reg, 2) & orange(rgb) & ~m
+    rgb = sm.inpaint(rgb, known, m, 600)
+    allow = {i for i in range(1, len(pal)) if orange(pal[i][None])[0] and pal[i][1] > 150}
+    idx = commit(idx, pal, rgb, m, allow)
+    back = orange(pal[idx]) & (np.arange(H)[:, None] < 38)  # awning only, behind her
+    ink = {i for i in range(1, len(pal)) if pal[i].max() < 110 and sat(pal[i][None])[0] < 30}
+    for text, rect in (('BLACK', (-44, 1, 68, 37)), ('GAMERS', (100, 1, 236, 37))):
+        cv = fit_layer(W, H, text, 'PermanentMarker.woff', rect, [(0, (66, 66, 66), (0, 0))], sx=0.9)
+        lr, la = sm.downscale(cv, W, H)
+        la[~back] = 0
+        idx = sm.compose(idx, pal, pal[idx], lr, la, allow | ink, thr=0.2)
+    return name, rewrap(idx), pal
+
+
+JOBS = [job_cd5488, job_cda5b4, job_ca7490, job_c16058, job_c50100, job_cb141c]
 
 
 def main():
