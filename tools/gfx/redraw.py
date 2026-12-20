@@ -118,7 +118,7 @@ def render_line(text, font, sp=1, bold=0, kern=None):
     for k, (rows, a) in enumerate(gl):
         # W / w: bolding would fill the 1-px gaps between the diagonals (reads as a barred W);
         # those pixels stay thin
-        smart = bold and text[k] in 'Ww'
+        smart = bold and text[k] in 'WwM'  # M: bolded diagonals read as "Il" (titles list)
         for y in range(H):
             for xx, v in enumerate(rows[y]):
                 if v:

@@ -50,6 +50,33 @@ def inpaint(rgb, known, fill, iters=600):
     return out
 
 
+def nearest_fill(rgb, known, fill, smooth=0):
+    """Fill rgb[fill] with the colour of the nearest known pixel (flat regions with sharp borders,
+    no muddy blends between differently coloured shapes); optional light harmonic smoothing."""
+    out = rgb.copy()
+    have = known.copy()
+    todo = fill & ~known
+    nb = ((1, 0), (-1, 0), (0, 1), (0, -1), (1, 1), (1, -1), (-1, 1), (-1, -1))
+    while todo.any():
+        acc = np.zeros_like(out)
+        cnt = np.zeros(out.shape[:2])
+        for dy, dx in nb:
+            sh = np.roll(np.roll(out, dy, 0), dx, 1)
+            sm_ = np.roll(np.roll(have, dy, 0), dx, 1)
+            acc += sh * sm_[..., None]
+            cnt += sm_
+        upd = todo & (cnt > 0)
+        if not upd.any():
+            break
+        # majority-ish: average of known neighbours, then snapped later by quantize
+        out[upd] = acc[upd] / cnt[upd][:, None]
+        have |= upd
+        todo &= ~upd
+    if smooth:
+        out = inpaint(out, ~fill & (known | fill), fill, smooth)
+    return out
+
+
 def inpaint_rows(rgb, known, fill):
     """Fill rgb[fill] by linear interpolation along each row between the nearest known pixels
     (keeps horizontal structure such as music staff lines or stripes)."""

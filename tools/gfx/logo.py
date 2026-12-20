@@ -53,10 +53,17 @@ def background(idx, pal):
             if band[y, x]:
                 i = idx[y, x]
                 bg = (i in Y or i in G) if x < 128 else (i in G or i in C) if x < 160 else i in C
-                known[y, x] = bg or edge[y, x]
+                known[y, x] = bg or (edge[y, x] and i not in RING_I)
+    # olive / grey indices are the kana's rings and shadow, not the squares: never seed from them;
+    # nearest-colour fill keeps the squares flat (harmonic inpaint blended them into olive mud)
+    known &= ~np.isin(idx, MUD)
     fill = band & ~known
-    out = sm.inpaint(rgb, known, fill)
+    out = sm.nearest_fill(rgb, known, fill)
     return out, band, fill
+
+
+MUD = [27, 36, 15, 22, 30, 11, 7, 2, 23]
+RING_I = {33, 38, 44, 54, 60, 57, 62, 63, 58}  # the kana's white / light-grey rings
 
 
 def ribbon_clear(idx, pal, rgb):
@@ -98,23 +105,28 @@ TILT = [4, -3, 3, -4, 3, -3, 4, -2, 3, -4, 2, -3, 4, -3, 3, -2, 3]
 
 def title_layers(t):
     c = sm.lerp(FILL, t)
-    top = tuple(min(255, v + (255 - v) * 0.35) for v in c)
+    top = tuple(min(255, v + (255 - v) * 0.22) for v in c)
 
     def grad(u):
         u = min(max(u, 0), 1)
-        return tuple(int(top[j] + (c[j] - top[j]) * min(1, u * 1.6)) for j in range(3))
-    return [(int(1.8 * S), SHADOW, (int(0.9 * S), int(1.0 * S))),
-            (int(1.8 * S), RING, (0, 0)),
-            (int(0.85 * S), WHITE, (0, 0)),
+        return tuple(int(top[j] + (c[j] - top[j]) * min(1, u * 2.5)) for j in range(3))
+    return [(int(2.2 * S), SHADOW, (int(1.0 * S), int(1.1 * S))),
+            (int(2.2 * S), RING, (0, 0)),
+            (int(1.15 * S), WHITE, (0, 0)),
             (0, grad, (0, 0))]
 
 
 def title_layer(W, H):
-    return word(W, H, 26.0, 171.0, 121.0, title_layers)
+    return word(W, H, *TITLE_FIT, **TITLE_KW)
+
+
+# x0, x1, baseline (1x), layers; word() kwargs below
+TITLE_FIT = (27.0, 170.0, 118.5, title_layers)
+TITLE_KW = dict(k_big=1.45, SX=0.74, track=-0.03, slope=0.0)
 
 
 def word(W, H, x0, x1, base, layers_at, text='DigiCommunication', big=(0, 4), k_big=1.7, track=-0.06,
-         SX=0.86, fb='Fredoka-Bold.woff', wave=WAVE, tilt=TILT):
+         SX=0.86, fb='Fredoka-Bold.woff', wave=WAVE, tilt=TILT, slope=0.0):
     """Bouncing per-glyph title word fitted to x0..x1 (1x), baseline base; layers_at(t) -> glyph
     layers for the glyph at relative position t (0..1). Returns (hi-res canvas, em size at 1x)."""
     def adv(L):
@@ -138,7 +150,7 @@ def word(W, H, x0, x1, base, layers_at, text='DigiCommunication', big=(0, 4), k_
     for i, ch in enumerate(text):
         f = sm.font(fb, L * S * (k_big if i in big else 1))
         img, ox, oy = sm.glyph(ch, f, layers_at((x / S - x0) / (x1 - x0)), S, tilt[i], SX)
-        gy = (base + wave[i]) * S
+        gy = (base + wave[i] + slope * (x / S - x0)) * S
         glyphs.append((img, int(x - ox), int(gy - oy)))
         x += f.getlength(ch) * SX + track * L * S
     for img, px, py in glyphs:
@@ -159,6 +171,71 @@ def text_layer(W, H, text, fnt, size, pos, layers, anchor='ls', angle=0.0, sx=1.
         pos = (pos[0] - (r - l) * sx / 2 / S, pos[1])
     canvas.alpha_composite(img, (int(pos[0] * S - ox), int(pos[1] * S - oy)))
     return canvas
+
+
+RIBF = {
+    'B': ["##.", "#.#", "##.", "#.#", "#.#", "##."],
+    'L': ["#..", "#..", "#..", "#..", "#..", "###"],
+    'A': [".#.", "#.#", "#.#", "###", "#.#", "#.#"],
+    'C': [".##", "#..", "#..", "#..", "#..", ".##"],
+    'K': ["#.#", "#.#", "##.", "##.", "#.#", "#.#"],
+    'G': [".##", "#..", "#..", "#.#", "#.#", ".##"],
+    'E': ["###", "#..", "##.", "#..", "#..", "###"],
+    'M': ["#...#", "##.##", "#.#.#", "#.#.#", "#...#", "#...#"],
+    'N': ["#..#", "##.#", "#.##", "#..#", "#..#", "#..#"],
+}
+RIBF.update({
+    'D': ["##.", "#.#", "#.#", "#.#", "#.#", "##."],
+    'F': ["###", "#..", "##.", "#..", "#..", "#.."],
+    'T': ["###", ".#.", ".#.", ".#.", ".#.", ".#."],
+    '!': ["#", "#", "#", "#", ".", "#"],
+})
+TAB = (66, 123, 31, 133)  # x0, y0 (top border), width, y1 (exclusive; runs into the ribbon)
+BORDER_I, FILL_I = 1, 6
+
+
+def tab_plate(out, x0, y0, w, y1):
+    for y in range(y0, y1):
+        for x in range(x0, x0 + w):
+            edge_x = x in (x0, x0 + w - 1)
+            if y == y0 and edge_x:
+                continue  # rounded corner
+            if y == y0 or edge_x or (y == y0 + 1 and x in (x0 + 1, x0 + w - 2)):
+                out[y, x] = BORDER_I if (y == y0 or edge_x) else FILL_I
+            else:
+                out[y, x] = FILL_I
+
+
+NYO = [["##+", "#.#", "#.#", "#.#", "#.#"],
+       ["#..#", "#..#", "#..#", "+###", "...#", "###+"],
+       ["+##+", "#..#", "#..#", "#..#", "+##+"]]
+NYO_X, NYO_Y = 197, 128
+
+RIB_X = 70
+# top row of the 6-row text per x (ribbon interior is lower at both ends)
+RIB_Y = [(0, 134), (78, 133), (138, 134), (148, 135)]
+WHITE_I, AA_I = 63, 40  # white, pale pink (AA on the pink ribbon)
+
+
+def ribbon_text(out, text, x0, ys):
+    x = x0
+    for ch in text:
+        if ch == ' ':
+            x += 3
+            continue
+        g = RIBF[ch]
+        y0 = max(y for xx, y in ys if xx <= x)
+        for r, row in enumerate(g):
+            for c, v in enumerate(row):
+                if v == '#':
+                    out[y0 + r, x + c] = WHITE_I
+        # soften the round letters' corners
+        if ch in 'BCG':
+            for r, c in ((0, 0), (5, 0)) if ch in 'CG' else ((0, 2), (5, 2)):
+                if g[r][c] == '.':
+                    out[y0 + r, x + c] = AA_I
+        x += len(g[0]) + 1
+    return x
 
 
 def build():
@@ -183,23 +260,22 @@ def build():
                 region[y, x] = False
     out = sm.compose(out, pal, pal[out], lr, la, allow, region)
     # subtitle on the ribbon
-    rib = text_layer(W, H, 'BLACK GEMA GEMA GANG', 'Fredoka-SemiBold.woff', 7.4, (107, 139.2),
-                     [(int(0.9 * S), (150, 20, 80), (0, 0)), (0, (255, 250, 240), (0, 0))],
-                     anchor='ms', angle=-1.5, sx=0.86)
-    r_rgb, r_a = sm.downscale(rib, W, H)
-    out = sm.compose(out, pal, pal[out], r_rgb, r_a, allow, tiles)
+    # white kana on the ribbon have no outline: crisp 1-px white caps (AA corners), 6 rows,
+    # following the ribbon's curve (interior rows 132..139 mid, lower at both ends)
+    ribbon_text(out, 'BLACK GEMA GEMA GANG', RIB_X, RIB_Y)
     # "Defeat!" tab over the squares, just above the ribbon start
-    tab = text_layer(W, H, 'Defeat!', 'Fredoka-Bold.woff', 9.6, (66, 129.6),
-                     [(int(1.25 * S), (200, 10, 100), (int(0.5 * S), int(0.5 * S))),
-                      (int(1.25 * S), (225, 20, 115), (0, 0)),
-                      (0, (255, 250, 236), (0, 0))], angle=4)
-    t_rgb, t_a = sm.downscale(tab, W, H)
-    out = sm.compose(out, pal, pal[out], t_rgb, t_a, allow, tiles)
+    # (a pink tab growing out of the ribbon's top edge, same pixel caps as the ribbon)
+    tab_plate(out, *TAB)
+    ribbon_text(out, 'DEFEAT!', TAB[0] + 3, [(0, TAB[1] + 2)])
     # nyo
-    ny = text_layer(W, H, 'nyo', 'Fredoka-Bold.woff', 8.4, (201.8, 132.8),
-                    [(0, (238, 70, 60), (0, 0))], anchor='ms', angle=6)
-    n_rgb, n_a = sm.downscale(ny, W, H)
-    out = sm.compose(out, pal, pal[out], n_rgb, n_a, allow, tiles)
+    # nyo: crisp 1-px strokes in the badge's red-orange (idx 18) with AA (35) like the kana
+    x = NYO_X
+    for g in NYO:
+        for r, row in enumerate(g):
+            for c, v in enumerate(row):
+                if v != '.':
+                    out[NYO_Y + r, x + c] = 18 if v == '#' else 35
+        x += len(g[0]) + 1
     sm.save(NAME, out, pal)
     return L
 
@@ -209,7 +285,10 @@ SM_TEXT = {5, 7, 8, 9, 10, 11, 12, 13, 14}
 
 
 def small_layers(t):
-    return [(int(1.3 * S), (65, 8, 8), (int(1.0 * S), int(1.0 * S))),
+    # soft blue glow behind the letters like the kana's (palette 2/3/4)
+    return [(int(4.2 * S), (156, 180, 180), (0, 0)),
+            (int(3.0 * S), (139, 164, 180), (0, 0)),
+            (int(1.3 * S), (65, 8, 8), (int(1.0 * S), int(1.0 * S))),
             (int(1.3 * S), (98, 90, 41), (int(0.5 * S), int(0.5 * S))),
             (int(1.35 * S), (238, 255, 180), (0, 0)),
             (0, None, (0, 0))]
@@ -223,7 +302,7 @@ def build_small():
     rgb = pal[idx]
     reg = np.zeros(idx.shape, bool)
     reg[2:54, 34:214] = True
-    txt = sm.dilate(np.isin(idx, list(SM_TEXT)) & reg, 2) & reg
+    txt = sm.dilate(np.isin(idx, list(SM_TEXT)) & reg, 4) & reg  # incl. the kana's blue glow
     known = ~txt & (idx != 0)
     rgb = sm.inpaint_rows(rgb, known, txt)
     allow = set(range(1, 16))
@@ -231,9 +310,21 @@ def build_small():
     out = idx.copy()
     q = sm.quantize(rgb, pal, bgset)
     out[txt] = q[txt]
-    canvas, L = word(W, H, 40.0, 205.0, 38.5, small_layers, k_big=1.6, track=0.05, SX=0.84)
-    lr, la = sm.downscale(canvas, W, H)
-    out = sm.compose(out, pal, pal[out], lr, la, allow, reg)
+    # glow blended; ring, drop edge and hollow interior as crisp 1-px lines like the kana
+    def lay(layers):
+        c, L = word(W, H, 38.0, 207.0, 41.0, lambda t: layers, k_big=1.45, track=0.03, SX=0.72)
+        r_, a_ = sm.downscale(c, W, H)
+        a_[~reg] = 0
+        return r_, a_, L
+    gr, ga, L = lay(small_layers(0)[:2] + [(0, None, (0, 0))])
+    out = sm.compose(out, pal, pal[out], gr, ga, allow, reg)
+    _, a_in, _ = lay([(0, (0, 0, 0), (0, 0))])
+    _, a_sh, _ = lay([(int(1.3 * S), (0, 0, 0), (int(1.0 * S), int(1.0 * S)))])
+    _, a_rg, _ = lay([(int(1.35 * S), (0, 0, 0), (0, 0))])
+    inner = a_in >= 0.5
+    out[(a_sh >= 0.45) & ~inner] = 14
+    out[(a_rg >= 0.2) & (a_rg < 0.5) & ~inner & (out != 14)] = 13
+    out[(a_rg >= 0.5) & ~inner] = 7
     sm.save(SMALL, out, pal)
     return L
 

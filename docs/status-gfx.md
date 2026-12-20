@@ -235,6 +235,36 @@ Proof (JA ROM): work/gfx/proof/unlock_routes_ja.png.
 - Seen, not graphics (engine): banner "0times" (no space), fukuwarai save list 点 / "Mana",
   ranking 位/億/万, result values overflowing the panel ("99,990,000" past the right edge).
 
+## Session 15 (2026-12-20, final professional pass: logos first)
+- Title logo 0xB36C60 (tools/gfx/logo.py): wordmark taller/condensed (SX 0.74, caps x1.45,
+  baseline 118.5) so it fills the squares like the kana; crisper white + grey rings, more saturated
+  fill; squares under the erased kana rebuilt by nearest-colour fill (new smooth.nearest_fill; the
+  harmonic inpaint left olive mud) with the kana's ring/shadow indices never used as seeds.
+  Ribbon: crisp 1-px pixel caps "BLACK GEMA GEMA GANG" following the ribbon curve (AA blur was
+  unreadable), "DEFEAT!" on a pink tab growing out of the ribbon (same caps, no mixed fonts),
+  "nyo" badge as crisp 1-px strokes in the kana's red. Budget 118/118.
+- Small logo 0x09CDE4: taller wordmark, the kana's blue glow erased and redrawn behind the English,
+  ring / drop edge as crisp 1-px lines (palette 7 / 13 / 14). Budget 107/108. Not seen in-game
+  (screen unknown; not the sound test).
+- Title START bell FA686C: taller letters (Inter Black 15, sx 0.8) + hand R (tools/gfx/startfix.py,
+  run after redraw.py titlestart.json): the bell is an affine OBJ that pulses, and the font R read
+  as "K" when a column dropped. Proof frames work/gfx/sheets/f15/start_frames2.png.
+- VICTORY / DEFEAT banners 0xB388F4 / 0xB0DFEC: new tools/gfx/banners2.py (Fredoka Bold, rounded
+  like the maru-gothic kanji, as tall as the kanji, ring + rim / extrusion, staggered DEFEAT; index
+  choice keeps the original's per-row duplicate indices). gfx/specs/banners.json deleted.
+- Manager titles list 0xB452A4: titles.py SMOOTH mode (Fredoka Bold 8x, outline + drop shadow in
+  each band's own colours); the bold pixel "M" read as "Il". redraw.py bold M keeps its gap.
+- Before/after: work/gfx/sheets/f15/logo_before.png -> logo_after.png, small.png -> small7.png,
+  banners.png -> banners4.png, titles.png -> titles3.png / titles4.png, start2.png -> start3.png.
+- In-game (cold boot, work/gfx/build/nyo_gfx15.gba via build.py --out, rc 0): work/gfx/proof/
+  title_f15_en.png, title_f15_{ja,en}_4x.png, title_sound_f15_en.png, victory_f15_en.png
+  (+ Today's Rating), defeat_f15_en.png (progress.py / lose.py story --chapter 6 --win, taps.py
+  A every 90 frames: banner at step 99 this build).
+- Title VRAM (docs/re/graphics.md): logo BG2 8bpp tiles end at 0x5800 (BG1 map), start computed
+  from the tile count; up to ~26 more tiles would fit above BG2's map. Not used (budget kept).
+- Not redone this pass (read earlier, judged ok): cards, stage tiles, menu labels, captions, HUD.
+  Weak spots left: card FORGET-FUL hyphen; START A counter tiny.
+
 ## Next (in order)
 0. DONE 2026-12-20: 3x re-read of all 684 unchanged non-240x160 MBMs (tools/gfx/sweep3x.py, 35
    sheets, docs/re/graphics.md): no Japanese to redraw; costume emblems (grunts' ゲ, mascot belly

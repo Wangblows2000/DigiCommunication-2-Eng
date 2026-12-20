@@ -19,6 +19,46 @@ TITLES = ['God Manager', 'Miracle Manager', 'Perfect Manager', 'Hyper Manager', 
 FONT = {'Poverty God Manager': 'h5x10'}
 
 
+SMOOTH = True  # rounded bold face drawn at 8x and scaled down (like the kana); False = pixel font
+
+
+def smooth_title(px, pal, text, cy, light, out, sh, bg):
+    """Fredoka Bold, outline + soft drop shadow at 8x, bilinear downscale, quantized to the band's
+    own ink colours (fill / outline / shadow) over the background indices of its rows."""
+    import numpy as np
+    from PIL import Image
+    import smooth as sm
+    S = 8
+    P = np.array(pal[:768], dtype=np.float64).reshape(-1, 3)
+    col = lambda i: tuple(int(v) for v in P[i])
+    layers = [(int(1.5 * S), col(sh), (int(1.0 * S), int(1.0 * S))),
+              (int(1.5 * S), col(out), (0, 0)),
+              (0, col(light), (0, 0))]
+    size, sx = 15.0, 1.0
+    while True:  # fit 90 px: condense first (down to 0.78), then shrink
+        f = sm.font('Fredoka-Bold.woff', size * S)
+        w = f.getlength(text) * sx / S + 3
+        if w <= 90:
+            break
+        if sx > 0.78:
+            sx -= 0.02
+        else:
+            size -= 0.25
+    H, W = len(px), len(px[0])
+    canvas = Image.new('RGBA', (W * S, H * S), (0, 0, 0, 0))
+    img, ox, oy = sm.glyph(text, f, layers, S, 0.0, sx)
+    l, t, r, b = f.getbbox('M', anchor='ls')
+    base = cy + (b - t) / S / 2 - 0.5  # cap height centred on the band
+    x = (W - (f.getlength(text) * sx / S)) / 2
+    canvas.alpha_composite(img, (int(x * S - ox), int(base * S - oy)))
+    lr, la = sm.downscale(canvas, W, H)
+    idx = np.array(px, dtype=np.int32)
+    allow = set(bg) | {light, out, sh}
+    new = sm.compose(idx, P, P[idx], lr, la, allow, thr=0.15)
+    for y in range(H):
+        px[y] = [int(v) for v in new[y]]
+
+
 def lum(pal, i):
     return pal[3 * i] * 3 + pal[3 * i + 1] * 6 + pal[3 * i + 2]
 
@@ -51,6 +91,10 @@ def main():
         top.sort(key=lambda i: -c[i] * (L - lum(pal, i)))
         out, sh = top[0], top[1]
         cy = (y0 + y1) // 2
+        if SMOOTH:
+            smooth_title(px, pal, t, cy, light, out, sh, {v for y in range(y0 - 3, y1 + 4) for v in bgset[y]})
+            print('%-20s rows %3d-%3d smooth' % (t, y0, y1))
+            continue
         # bold like the original; tighter spacing before a smaller font
         for font, bold, sp in (('h6x12', True, 1), ('h6x12', True, 0), ('h5x10', True, 1),
                                ('h5x10', True, 0), ('h5x10', False, 1)):

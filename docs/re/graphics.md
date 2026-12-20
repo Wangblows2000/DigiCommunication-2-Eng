@@ -19,6 +19,15 @@
 - gfx_only build: 43 chains relocated to 0x1800000+ (0xAD093C among them, cold-boot shot
   work/gfx/proof/boot_backup_init.png), boots through name entry, title and main menu.
 
+## Title screen VRAM (JA ROM, title state, 2026-12-20)
+- DISPCNT 0x1750 (mode 0, BG0-2 + OBJ). BG2 = logo 0xB36C60: 8bpp, char base 0, map 0x2000; its map
+  uses tiles 186..351, i.e. the logo tiles end exactly at 0x5800 (BG1's map) and the loader places
+  them at 0x5800 - count*64; palette indices are loaded +64 (bytes in VRAM = index + 64).
+  BG1 = characters (8bpp, char 0x4000, map 0x5800, tiles 128..767); BG0 4bpp tiles 64..190.
+  So the logo could take up to ~26 more tiles (down to BG2's map end 0x2800) if the MBM tile count
+  and MCM size were raised; untested, insert.py does not do it.
+- The START bell (OBJ FA686C) is affine and pulses in size: thin strokes drop out at runtime.
+
 ## Raw OBJ labels (no container)
 - Menu labels: 128x32 = two 64x32 4bpp sprites (1D order), u32 header before each, stride 0x404,
   0xF8CB18..0xF9F844, OBJ palette bank 15 (work/gfx/pal/menu.pal = palette RAM dump at main menu).
