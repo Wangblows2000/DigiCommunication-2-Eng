@@ -236,7 +236,9 @@ Proof (JA ROM): work/gfx/proof/unlock_routes_ja.png.
   ranking 位/億/万, result values overflowing the panel ("99,990,000" past the right edge).
 
 ## Next (in order)
-0. Zoomed re-read of the unchanged non-240x160 MBMs (list in docs/re/graphics.md); in-game shot of
+0. DONE 2026-12-20: 3x re-read of all 684 unchanged non-240x160 MBMs (tools/gfx/sweep3x.py, 35
+   sheets, docs/re/graphics.md): no Japanese to redraw; costume emblems (grunts' ゲ, mascot belly
+   mark) kept as character design. build.py rc 0, sha1 879ba516.. Still open: in-game shot of
    0xCCC144 (CG album, memories --cg) and of the real 0xCD5488 scene (Fake Dejiko arc climax).
 1. Shop Points "118.95M": '.' and 'M' render blank although the glyphs are in the font (see
    docs/re/graphics.md): engine handoff (or remap to codes the draw path shows).

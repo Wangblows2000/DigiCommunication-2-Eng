@@ -150,8 +150,18 @@ Scope: every extracted image with no English redraw = byte-identical to the JA o
   kana on a red panel and kanji on a lantern -> fixed (signs2.py job_ccc144: LU/CK, "RA", fragments
   erased). Rest clean: 0xC08170 sign = GAMERS logo, 0xC3B5F4 cake plate / 0xC111B4 bus plate /
   0xC80F08 GBA HUD / 0xC60378 note = unreadable marks, 0x118674 "Pocket Ring Ring" English.
-- Not re-read at zoom (read at 1x/2x in the session-5/6 sweep only): 91 portraits 120x160, 92 mid
+- (Done 2026-12-20, see the 3x re-read below) Formerly not re-read at zoom: 91 portraits 120x160, 92 mid
   (65..95 px), 430 small (<=64 px), 71 other large sizes (128x88, 256x256, 168x144, ..).
+  Kept by ruling: Broccoli logo 0x1197A8 / 0xADBA94.
+- 3x re-read of the 684 unchanged non-240x160 MBMs (2026-12-20): tools/gfx/sweep3x.py ->
+  work/gfx/sheets/sweep3x/s3_00..s3_34.png (list.txt = images per sheet). All 35 sheets read
+  (s3_00..34), suspects zoomed 6-10x. No Japanese lettering to redraw. Checked and clean: 0xDD7228 /
+  0xDD7070 parchment panels (faint grain is sparse 1-step dots, not text), 32x24 CG-album thumbnails
+  0xADCBFC..0xAE9978 (signs are colour blobs at that size), shop rooms 0xB3A1E0/0xB3C290/0xB3E4BC/
+  0xB40B78 (wall poster = greeked lines, pillar "G"), GB-style strips 0x09AFC0 ("GF" sign) /
+  0x09C548 ("DIGICHARAT" stage), lucky bags 0xAB8FF0.. (unreadable 5x4 mark), mugs/armbands "B".
+  Kept as character design (costume emblems, like an anime costume): Gema Gema Gang grunts' red ゲ
+  chest emblem 0xB79B6C / 0xB7A24C / 0xBD56A0 / 0xBD5E48, green mascot's black belly mark 0xB50E0C.
   Kept by ruling: Broccoli logo 0x1197A8 / 0xADBA94.
 - Storefront 0xCD5488 seen in a scene via a test ROM (MBM id table entry 0xAB18FC = 0xCFFB4C
   repointed to 0xCD5488, story --chapter 11, 14 A-taps): work/gfx/proof/storefront_gamers_cd5488_en.png.
