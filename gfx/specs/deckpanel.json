@@ -82,7 +82,7 @@
    {
     "op": "text",
     "text": "Turbo",
-    "font": "h5x10",
+    "font": "h4x8",
     "sp": 1,
     "rect": [
      1,
@@ -115,8 +115,8 @@
    {
     "op": "text",
     "text": "Manager",
-    "font": "h5x10",
-    "sp": 0,
+    "font": "h4x8",
+    "sp": 1,
     "rect": [
      1,
      1,
@@ -133,10 +133,10 @@
  },
  {"name": "F59BF4_32x16", "dir": "obj", "_note": "Job tab, unselected (small) variant",
   "ops": [{"op": "fill", "rect": [0, 0, 31, 13], "i": 0},
-          {"op": "text", "text": "Job", "font": "h5x10", "sp": 1, "rect": [1, 1, 31, 13], "align": "l", "valign": "b", "i": 5, "o": 1, "o8": true}]},
+          {"op": "text", "text": "Job", "font": "h4x8", "sp": 1, "rect": [1, 1, 31, 13], "align": "l", "valign": "b", "i": 5, "o": 1, "o8": true}]},
  {"name": "F59CF8_32x16", "dir": "obj", "_note": "Nuisance tab, selected (large) variant",
   "ops": [{"op": "fill", "rect": [0, 0, 31, 13], "i": 0},
-          {"op": "text", "text": "Nuisance", "font": "h4x8", "sp": 1, "rect": [0, 1, 31, 13], "align": "l", "valign": "b", "i": 5, "o": 1, "o8": true}]},
+          {"op": "text", "text": "Nuisance", "font": "h5x10", "sp": 0, "rect": [0, 1, 31, 13], "align": "l", "valign": "b", "i": 5, "o": 1, "o8": true}]},
  {"name": "F59F00_32x16", "dir": "obj", "_note": "Turbo tab, selected (large) variant",
   "ops": [{"op": "fill", "rect": [0, 0, 31, 13], "i": 0},
           {"op": "text", "text": "Turbo", "font": "h6x12", "sp": 1, "rect": [1, 1, 31, 13], "align": "l", "valign": "b", "i": 5, "o": 1, "o8": true}]},

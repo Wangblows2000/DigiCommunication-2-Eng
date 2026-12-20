@@ -24,7 +24,7 @@ LABELS = {  # left-half offset -> English (list = two lines); None = no Japanese
     0xF93380: ['Trade with', 'DigiCommunication'], 0xF93B88: 'View Cards', 0xF94390: 'Memories',
     0xF94B98: 'Stage Select', 0xF953A0: None, 0xF95BA8: 'Manager Ranking', 0xF963B0: 'View Shop',
     0xF96BB8: 'Music', 0xF973C0: 'Minigames', 0xF97BC8: 'View Saved Data',
-    0xF983D0: ['Not Even Good', 'to Eat, nyo'], 0xF98BD8: 'Exchange Data', 0xF993E0: 'Fukuwarai',
+    0xF983D0: ['Not Even Good', 'to Eat, nyo'], 0xF98BD8: 'Trade Data', 0xF993E0: 'Fukuwarai',
     0xF99BE8: 'How to Play', 0xF9A3F0: 'How to Play', 0xF9ABF8: 'Party Games',
     0xF9B400: 'Petit Games', 0xF9BC08: 'Piyoko', 0xF9C410: ['Cherry Blossoms &', 'Caterpillars, nyu'],
     0xF9CC18: 'Ranking', 0xF9D420: 'Concentration', 0xF9DC28: 'Start Game',
@@ -89,12 +89,15 @@ def text_colours(px, m):
 
 def fit(text):
     lines = text if isinstance(text, list) else [text]
-    for font, sp in (('k12', 1), ('k12', 0), ('k10', 1), ('k10', 0), ('h5x10', 1)):
+    # ('k10', 1, +2): one more px each side (x 3..124) beats sp 0, which glues i/l/l into a block
+    # ("Caterpillars" read "Caterp?ars")
+    for font, sp, extra in (('k12', 1, 0), ('k12', 0, 0), ('k10', 1, 0), ('k10', 1, 2), ('k10', 0, 0),
+                            ('h5x10', 1, 0)):
         if len(lines) > 1 and font == 'k12':
             continue
         w = max(len(redraw.render_line(t, font, sp, 1)[0][0]) for t in lines) + 3
-        if w <= XMAX:
-            return lines, font, sp
+        if w <= XMAX + extra:
+            return lines, font, sp, extra
     raise SystemExit('does not fit: %r' % text)
 
 
@@ -102,8 +105,9 @@ def draw(off, text, tpl, px):
     m = roles_of(px, REF_PX, off)
     fill, outline = text_colours(px, m)
     out = [[0 if tpl[y][x] == '0' else m[tpl[y][x]] for x in range(128)] for y in range(32)]
-    lines, font, sp = fit(text)
-    o = {'lines': lines, 'font': font, 'sp': sp, 'bold': 1, 'rect': [4, 2, 123, 29], 'i': fill, 'o': outline,
+    lines, font, sp, extra = fit(text)
+    e = extra // 2
+    o = {'lines': lines, 'font': font, 'sp': sp, 'bold': 1, 'rect': [4 - e, 2, 123 + e, 29], 'i': fill, 'o': outline,
          's': outline, 'sdx': 1, 'sdy': 1, 'dy': 0}
     if len(lines) > 1:
         o['lh'] = 13

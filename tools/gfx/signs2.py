@@ -151,6 +151,9 @@ RED = [(1.0, (164, 41, 41), (0.6, 0.6)), (0, (240, 0, 0), (0, 0))]
 WHITE_GREY = [(1.0, (139, 131, 123), (0.4, 0.4)), (0, (246, 246, 246), (0, 0))]
 
 
+GAMES_RECT, GAMES_ANGLE = (165, 27, 199, 45), -10
+
+
 def panes(name, pred, style, grow_pred=None):
     idx, pal = base(name)
     H, W = idx.shape
@@ -159,7 +162,9 @@ def panes(name, pred, style, grow_pred=None):
     rgb, m2 = erase(idx, pal, rgb, (167, 33, 195, 53), pred, grow=2, grow_pred=grow_pred)
     idx = commit(idx, pal, rgb, m1 | m2)
     idx = draw(idx, pal, fit_layer(W, H, 'VIDEO', 'Fredoka-Bold.woff', (95, 26, 148, 45), style, angle=-2, sx=0.9))
-    idx = draw(idx, pal, fit_layer(W, H, 'GAMES', 'Fredoka-Bold.woff', (168, 35, 195, 52), style, angle=-4, sx=0.6))
+    # GAMES as tall as VIDEO: tilted up so its right end clears the head in the pane's lower right
+    idx = draw(idx, pal, fit_layer(W, H, 'GAMES', 'Fredoka-Bold.woff', GAMES_RECT, style,
+                                   angle=GAMES_ANGLE, sx=0.8))
     return idx, pal
 
 

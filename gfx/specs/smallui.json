@@ -7,11 +7,11 @@
   {"op": "text", "text": "Choose & Play Songs", "font": "h5x10", "sp": 0, "rect": [0, 0, 95, 15], "i": 14, "o": 3, "o8": true}]},
  {"name": "00a2c18_64x128", "ops": [
   {"op": "fill", "rect": [3, 34, 44, 48], "i": 4},
-  {"op": "text", "text": "SFX", "font": "h6x12", "bold": 1, "rect": [3, 34, 44, 47], "i": 8, "o": 6, "o8": true},
+  {"op": "text", "text": "SFX", "font": "h6x12", "bold": 1, "rect": [3, 34, 44, 47], "i": 8, "o": 2, "o8": true, "grad": [[6, 7], [8, 9]]},
   {"op": "fill", "rect": [3, 66, 44, 79], "i": 4},
-  {"op": "text", "text": "Voices", "font": "h6x12", "rect": [3, 66, 44, 79], "i": 8, "o": 6, "o8": true},
+  {"op": "text", "text": "VOICES", "font": "h6x12", "bold": 1, "rect": [3, 66, 44, 79], "i": 8, "o": 2, "o8": true, "grad": [[6, 7], [8, 9]]},
   {"op": "fill", "rect": [9, 98, 37, 112], "i": 4},
-  {"op": "text", "text": "Exit", "font": "h6x12", "rect": [9, 98, 37, 111], "i": 8, "o": 6, "o8": true}]},
+  {"op": "text", "text": "EXIT", "font": "h6x12", "bold": 1, "rect": [8, 98, 38, 111], "i": 8, "o": 2, "o8": true, "grad": [[6, 7], [8, 9]]}]},
  {"name": "0ab9718_64x32", "ops": [
   {"op": "fill", "rect": [0, 0, 63, 19], "i": 0},
   {"op": "ellipse", "c": [31, 23], "r": [29.5, 8.4], "i": 15},

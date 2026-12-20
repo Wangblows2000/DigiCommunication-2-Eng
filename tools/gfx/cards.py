@@ -32,7 +32,7 @@ CARDS = {
     0xE6D658: ('M', ['HAND', 'CHANGE'], '1'),
     0xE6D85C: ('M', ['FORGET-', 'FUL'], '1'),
     0xE6DA60: ('M', ['MILLION', 'YEN'], '2'),
-    0xE6DC64: ('M', ['CUSTOMER', 'SWAP'], '1'),  # script: Customer Swap (27 px, KERN)
+    0xE6DC64: ('M', ['CUSTOMER', 'SWAP'], '1'),  # script: Customer Swap (26 px, KERN)
     0xE6DE68: ('M', ['BIG', 'SALE'], '1'),
     0xE6E06C: ('M', ['DUD'], '1'),
     0xE6E270: ('M', ['CURSE'], '1'),
@@ -64,8 +64,9 @@ CARDS = {
 }
 
 
-# per-line kerning (glyph index -> extra advance): CUSTOMER in tinyc is 28 px; T-O touch-free at -1
-KERN = {0xE6DC64: [{3: -1}, None]}
+# per-line kerning (glyph index -> extra advance): CUSTOMER in tinyc is 28 px; T-O touch-free at -1,
+# S-T at -1 joins the top bars (ST ligature) -> 26 px, inside the frame x 3..28
+KERN = {0xE6DC64: [{2: -1, 3: -1}, None]}
 # extra ink indices to erase in the name area (the ban card's red X: the English name says "BAN")
 EXTRA_INK = {0xE6E87C: [4]}
 
@@ -104,8 +105,9 @@ def spec(off, ban, name, cost):
             name = [n.replace('TT', 'Ŧ') for n in name]
         kern = KERN.get(off, [None] * len(name))
         w = max(len(redraw.render_line(n, font, kern=k)[0][0]) for n, k in zip(name, kern))
-        # 27 px (CUSTOMER, kerned): one column into the transparent margin left of the frame
-        assert w <= 27, (name, w)
+        # 26 px max inside the frame x 3..28; helper cards (off < 0xE6D04C) break the frame in JA
+        # too (kana name over both borders), so MILFEULLE (27 px) may start one column left
+        assert w <= 26 or (w == 27 and off < 0xE6D04C), (name, w)
         x0 = 2 if w == 27 else 3
         if off < 0xE6D04C:  # colourful art behind the kana: an inpaint smears it, use a flat fill
             ops += [{'op': 'fill', 'rect': [4, 9, 27, 23], 'i': flat(off)}]
