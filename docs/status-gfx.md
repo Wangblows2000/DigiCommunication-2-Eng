@@ -147,13 +147,39 @@ Proof (JA ROM): work/gfx/proof/unlock_routes_ja.png.
   億 / 万: source not found yet (not 0xDD7070/0xDD7228; g12x16 MFM 0xD823EC has 32 glyphs, codes
   0x20..0x3F: likely digits + 億 万; check with vramfind on work/gfx/proof/p3/result91.st).
 
+## Session 10 (2026-12-20)
+- Results 0xAB43A4 / 0xAB5C4C: the lavender blob behind "Today's Rating" / "Record So Far" had
+  bar stubs from the row erase; new redraw.py op `blob` (convex hull of the backdrop colours,
+  `clear` px away from lettering AA that shares them) rebuilds it; `snaptiles` (changed tile ->
+  most similar original tile when <= max px differ, `avoid` ink colours) keeps the 4bpp tile
+  budget (was "MBM 0xAB43A4 out of tiles": now 97/101 and 107/107).
+- Name cards (tools/gfx/cardlabels.py -> specs/namecards.json): the whole-row pfill copied
+  background motifs 48 px left ("amesames", doubled bows, "IIIMERS"). Now op `mfill` = label
+  footprint only (ink colours dilated), with a tile-budget search (periods 48/8/16/24/96, grow
+  1/0, then one pfill row, PF_ORDER per card). 0b1815c ("All games gather here." script): erase
+  of dark outline only + hidden "A" redrawn with new op `aaline` (AA strokes) + first "l" copied.
+  All 12 cards within budget.
+- g12x16 digit font (MFM 0xD823EC) is 16x16 4bpp ROW-LINEAR cells (font4.LINEAR): extracted to
+  work/gfx/ja/font4/D823EC.png; tools/gfx/g12x16.py draws ',' '.' 'M' 'B' (codes 0x2C 0x2E 0x3C
+  0x3D) in the digits' style (fill 4, outline e, shadow d, light c) -> gfx/en/font4/D823EC.png;
+  insert.py applies it ("4 glyphs changed"). Not yet seen in-game (results route is long).
+- Deck editor panel (raw OBJs, palette deck.pal banks 12/13, specs/deckpanel.json): tabs
+  0xF59AF0 Job (h6x12), 0xF59DFC Nuisance (h4x8: 8 letters in 32 px, small like the JA kana),
+  0xF5A004 Turbo, 0xF5A20C Manager (h5x10); buttons 0xF603C0 A Add / B Drop / R Info / SELECT
+  List (h5x10; "Remove" does not fit the 21 px beside the B icon in any readable font). Proof
+  work/gfx/proof/deck_panel_en.png (progress.py deck --cards 5).
+- FOUND, not fixed: card banners NUISANCE (31 px) and MANAGER (30 px) in tools/gfx/cards.py are
+  wider than the card frame (x 3..28) and touch the next card ("NUISANCENUISANCE" in the deck
+  grid). Needs narrower letterforms or a ruling on the banner word.
+- Read: screens_00..11 (fixed above; Stage Select h5x10 title kept: JA 12 px glyphs need 2 more
+  tiles than the 1 free). build.py rc 0, sha1 4065d681.., deck route ok.
+
 ## Next (in order)
-1. Result screen 億/万 digits (above): find the source (vramfind / poison), redraw as e.g.
-   "118,950,000" is impossible in tiles -> keep the digit glyphs and replace 億 -> "00M"? decide
-   with the coordinator: the value format is engine code (億/万 split), so the clean fix may be a
-   text-format change by the engine agent.
-2. Read the rest of the final sheets (screens, captions, obj 01..06) at 2-3x; fix what is amateur.
-3. Proofs still missing: Defeat banner, a caption in-game, titles list 0xB452A4 (screen not found),
+1. Read final_screens_12..21, final_captions_00..08, final_obj_01..06 (regenerated this session)
+   at 2-3x; fix what is amateur. Card banner width (above).
+2. Re-check flags.tsv readings at zoom (0xC50100 SFX ズイッ/ウィーン -> LOOM!/WHIRRR first).
+3. In-game proofs: results Shop Points "118.95M" with the new glyphs (story --chapter 6 --win, A
+   every 90 frames, step 90/91), Defeat banner, a caption in-game, titles list 0xB452A4 (screen not found),
    win/loss big banner digits, each redrawn storefront / CG in its story scene (story --chapter N:
    CGs 0xC50100 / 0xCB141C / 0xC9DC28 show the BGG gang: probably "The BGG Gang Plot", 11-15).
 Tile budget: tilemapped images may not grow their tile count; run tools/gfx/tilebudget.py NAME

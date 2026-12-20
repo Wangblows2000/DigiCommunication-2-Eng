@@ -1,14 +1,17 @@
 [
  {"name": "0ab43a4_240x160", "ops": [
-  {"op": "erase", "rect": [8, 15, 98, 81], "ink": [15, 1, 2], "grow": 1},
+  {"op": "erase", "rect": [8, 17, 98, 81], "ink": [15, 1, 2], "grow": 1},
+  {"op": "blob", "rect": [8, 16, 104, 84], "blob": [6, 7, 8, 9], "clear": 1, "ink": [15, 1, 2, 3, 12], "edges": [10, 12]},
   {"op": "text", "lines": ["Today's", "Rating"], "font": "ttf:Inter-ExtraBold.otf:17", "sp": 1, "rect": [6, 16, 104, 80],
    "lh": 26, "i": 15, "o": 1, "s": 1, "sdx": 1, "sdy": 1},
+  {"op": "snaptiles", "rect": [8, 8, 111, 87], "max": 2, "avoid": [1, 2, 15]},
   {"op": "erase", "rect": [108, 104, 178, 120], "ink": [15, 1, 2], "grow": 1},
   {"op": "text", "text": "Shop Points", "font": "k10", "bold": 1, "rect": [110, 105, 200, 119], "align": "l",
    "i": 15, "o": 1}
  ]},
  {"name": "0ab5c4c_240x160", "ops": [
   {"op": "erase", "rect": [8, 24, 106, 76], "ink": [15, 1, 2], "grow": 1},
+  {"op": "blob", "rect": [8, 12, 108, 84], "blob": [6, 7, 8], "clear": 2, "ink": [15, 1, 2, 3, 11], "edges": [9, 11], "erased_only": 1, "flat": 7},
   {"op": "text", "lines": ["Record", "So Far"], "font": "ttf:Inter-ExtraBold.otf:17", "sp": 1, "rect": [6, 22, 108, 78],
    "lh": 26, "i": 15, "o": 1, "s": 1, "sdx": 1, "sdy": 1},
   {"op": "erase", "rect": [108, 104, 178, 120], "ink": [15, 1, 2], "grow": 1},

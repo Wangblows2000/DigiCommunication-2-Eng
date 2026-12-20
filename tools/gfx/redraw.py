@@ -380,6 +380,25 @@ def op_aafit(px, pal, o):
         print('  WARN aafit %r overflows %s' % (lines, o['rect']))
 
 
+def _hull(pts):
+    """Convex hull (monotone chain), counter-clockwise in image coords (y down: left turns > 0)."""
+    if len(pts) < 3:
+        return pts
+
+    def cr(o, a, b):
+        return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0])
+    lo, up = [], []
+    for p in pts:
+        while len(lo) >= 2 and cr(lo[-2], lo[-1], p) <= 0:
+            lo.pop()
+        lo.append(p)
+    for p in reversed(pts):
+        while len(up) >= 2 and cr(up[-2], up[-1], p) <= 0:
+            up.pop()
+        up.append(p)
+    return lo[:-1] + up[:-1]
+
+
 def apply(spec):
     px, pal = load(spec.get('src', spec['name']), dirs(spec)[0])
     orig = [r[:] for r in px]
@@ -452,6 +471,20 @@ def apply(spec):
                     while xs <= x1:
                         xs += P
                     px[y][x] = orig[y][xs]
+        elif k == 'mfill':
+            # label footprint only: pixels in rect with idx in `ink` (dilated by grow) <- original pixel
+            # `period` to the right (then 2x, then to the left) that is outside the footprint
+            x0, y0, x1, y1 = R(o['rect'], px)
+            ink, g, P = set(o['ink']), o.get('grow', 1), o['period']
+            hit = {(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1) if orig[y][x] in ink}
+            mask = {(x + dx, y + dy) for x, y in hit for dx in range(-g, g + 1) for dy in range(-g, g + 1)
+                    if x0 <= x + dx <= x1 and y0 <= y + dy <= y1}
+            W = len(px[0])
+            for x, y in mask:
+                for sx in (x + P, x + 2 * P, x - P, x + 3 * P):
+                    if 0 <= sx < W and (sx, y) not in mask:
+                        px[y][x] = orig[y][sx]
+                        break
         elif k == 'tilefill':
             # periodic background: rect filled from the original by period [pw,ph] anchored at sample [sx,sy]
             x0, y0, x1, y1 = R(o['rect'], px)
@@ -460,6 +493,55 @@ def apply(spec):
             for y in range(y0, y1 + 1):
                 for x in range(x0, x1 + 1):
                     px[y][x] = orig[sy + (y - sy) % ph][sx + (x - sx) % pw]
+        elif k == 'blob':
+            # rebuild a convex backdrop blob behind erased lettering: hull of the original pixels in
+            # rect with idx in `blob`; inside -> nearest original blob pixel in the row, outside ->
+            # nearest original non-blob/non-ink pixel; hull rim pixels -> `edge` idx if given
+            x0, y0, x1, y1 = R(o['rect'], px)
+            B = set(o['blob'])
+            T = set(o.get('ink', []))
+            cl = o.get('clear', 0)  # hull points at least `clear` px away from lettering ink (its AA
+            # can share the blob colours)
+            near = {(x + dx, y + dy) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1) if orig[y][x] in T
+                    for dx in range(-cl, cl + 1) for dy in range(-cl, cl + 1)} if cl else set()
+            pts = sorted({(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1)
+                          if orig[y][x] in B and (x, y) not in near})
+            hull = _hull(pts)
+
+            def inside(x, y):
+                n = len(hull)
+                for i in range(n):
+                    (ax, ay), (bx, by) = hull[i], hull[(i + 1) % n]
+                    if (bx - ax) * (y - ay) - (by - ay) * (x - ax) < 0:
+                        return False
+                return True
+            ins = {(x, y) for y in range(y0, y1 + 1) for x in range(x0, x1 + 1) if inside(x, y)}
+            for y in range(y0, y1 + 1):
+                for x in range(x0, x1 + 1):
+                    want_blob = (x, y) in ins
+                    if (px[y][x] in B) == want_blob and px[y][x] not in T:
+                        continue
+                    if o.get('erased_only') and px[y][x] == orig[y][x] and orig[y][x] not in T:
+                        # untouched backdrop stays (keeps unchanged tiles shared: tile budget)
+                        continue
+                    if want_blob and 'flat' in o:  # flat blob colour: identical tiles dedupe
+                        px[y][x] = o['flat']
+                        continue
+                    ok = (lambda v, xx, yy: v in B and (xx, yy) in ins) if want_blob else \
+                        (lambda v, xx, yy: v not in B and v not in T and v not in o.get('edges', []))
+                    for dd in range(1, 128):
+                        hit = [orig[y][cx] for cx in (x - dd, x + dd)
+                               if x0 <= cx <= x1 and ok(orig[y][cx], cx, y)]
+                        if not hit:
+                            hit = [orig[cy][x] for cy in (y - dd, y + dd)
+                                   if y0 <= cy <= y1 and ok(orig[cy][x], x, cy)]
+                        if hit:
+                            px[y][x] = hit[0]
+                            break
+            if 'edge' in o:
+                for x, y in ins:
+                    if any((x + dx, y + dy) not in ins for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
+                        px[y][x] = o['edge']
         elif k == 'ellipse':
             # filled axis-aligned ellipse: c [cx, cy], r [a, b], i
             (cx, cy), (ea, eb) = o['c'], o['r']
@@ -511,6 +593,61 @@ def apply(spec):
                 for x in range(len(px[0])):
                     if m.getpixel((x, y)):
                         px[y][x] = o['i']
+        elif k == 'keeptiles':
+            # tile budget: 8x8 tiles where at most `max` pixels changed go back to the original tile
+            for ty in range(0, len(px), 8):
+                for tx in range(0, len(px[0]), 8):
+                    d = [(x, y) for y in range(ty, ty + 8) for x in range(tx, tx + 8) if px[y][x] != orig[y][x]]
+                    if 0 < len(d) <= o['max']:
+                        for x, y in d:
+                            px[y][x] = orig[y][x]
+        elif k == 'snaptiles':
+            # tile budget: a changed 8x8 tile in rect becomes the most similar tile of the original
+            # picture (flips allowed) when at most `max` pixels differ, so it dedupes
+            x0, y0, x1, y1 = R(o['rect'], px)
+            H, W = len(px), len(px[0])
+            lib = set()
+            for ty in range(0, H, 8):
+                for tx in range(0, W, 8):
+                    t = tuple(tuple(orig[ty + y][tx:tx + 8]) for y in range(8))
+                    if any(v in o.get('avoid', ()) for r in t for v in r):
+                        continue
+                    for v in (t, t[::-1], tuple(r[::-1] for r in t), tuple(r[::-1] for r in t[::-1])):
+                        lib.add(v)
+            for ty in range(y0 // 8 * 8, y1 + 1, 8):
+                for tx in range(x0 // 8 * 8, x1 + 1, 8):
+                    cur = tuple(tuple(px[ty + y][tx:tx + 8]) for y in range(8))
+                    if cur in lib:
+                        continue
+                    best = min(lib, key=lambda t: sum(a != b for r, q in zip(t, cur) for a, b in zip(r, q)))
+                    if sum(a != b for r, q in zip(best, cur) for a, b in zip(r, q)) <= o['max']:
+                        for y in range(8):
+                            px[ty + y][tx:tx + 8] = list(best[y])
+        elif k == 'aaline':
+            # anti-aliased strokes (hidden letter parts of thin script lettering): {paths: [[[x,y]..]..],
+            # w: stroke px at 1x, i: colour idx, allow: [idx..] quantize set (default all but 0)}
+            from PIL import Image, ImageDraw
+            S = 8
+            H, W = len(px), len(px[0])
+            m = Image.new('L', (W * S, H * S), 0)
+            d = ImageDraw.Draw(m)
+            for p in o['paths']:
+                pts = [((x + .5) * S, (y + .5) * S) for x, y in p]
+                d.line(pts, fill=255, width=round(o['w'] * S), joint='curve')
+                for q in pts:
+                    r = o['w'] * S / 2
+                    d.ellipse([q[0] - r, q[1] - r, q[0] + r, q[1] + r], fill=255)
+            m = m.resize((W, H), Image.BOX)
+            col = pal[3 * o['i']:3 * o['i'] + 3]
+            allow = o.get('allow') or list(range(1, len(pal) // 3))
+            for y in range(H):
+                for x in range(W):
+                    a = m.getpixel((x, y)) / 255
+                    if a < .15:
+                        continue
+                    b = pal[3 * px[y][x]:3 * px[y][x] + 3]
+                    c = [b[j] + (col[j] - b[j]) * a for j in range(3)]
+                    px[y][x] = min(allow, key=lambda i: sum((pal[3 * i + j] - c[j]) ** 2 for j in range(3)))
         elif k == 'map':
             # recolour: {from: [..], to: idx} within rect
             x0, y0, x1, y1 = R(o['rect'], px)

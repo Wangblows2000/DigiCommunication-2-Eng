@@ -89,8 +89,11 @@ large 243 on sweep_l_00..15.
   (tools/gfx/bannerfont.py). Remaining: see docs/status-gfx.md Next.
 - Done 2026-12-20 (tools/gfx/signs2.py jobs, sfx()): CG 0xC50100 red SFX arc -> LOOM! / WHIRRR
   (red B / yellow S kept), CG 0xCB141C awning ブラックゲーマーズ -> BLACK GAMERS.
-- Open: result screen shop points "1億1895万" big BG digits keep 億 / 万 (source not found; maybe
-  g12x16 MFM 0xD823EC, codes 0x20..0x3F). In-game: work/gfx/proof/result_after_en.png.
+- Result screen Shop Points: g12x16 MFM 0xD823EC (16x16 4bpp row-linear cells, codes 0x20..0x3F;
+  engine prints "%d.%02dM", tools/asm/points.asm). Glyphs , . M B added by tools/gfx/g12x16.py
+  (gfx/en/font4/D823EC.png).
+- Deck editor panel (raw OBJ, specs/deckpanel.json): tabs 0xF59AF0 / 0xF59DFC / 0xF5A004 /
+  0xF5A20C (32x16, bank 12), buttons 0xF603C0 (32x64, bank 13).
 - todo list as surveyed (scenery / CG lettering, 240x160 8bpp linear, no tile budget): 0xCD5488 / 0xCDA5B4 side
   vertical sign "..ーマーズ" (cut at the right edge) and top-left fragment; 0xCDF54C (shop sign
   スーパー..おでんちゃん?), 0xCE2C94 (shop board ぷちこ.. + あ), 0xCE6FC0 (building sign, partly
