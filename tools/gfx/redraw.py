@@ -112,7 +112,7 @@ def glyph(font, ch):
 def render_line(text, font, sp=1, bold=0, kern=None):
     gl = [glyph(font, c) for c in text]
     H = len(gl[0][0])
-    W = sum(a + bold for _, a in gl) + sp * (len(gl) - 1)
+    W = sum(a + bold for _, a in gl) + sp * (len(gl) - 1) + sum((kern or {}).values())
     m = [[0] * W for _ in range(H)]
     x = 0
     for k, (rows, a) in enumerate(gl):
@@ -134,7 +134,10 @@ def render_line(text, font, sp=1, bold=0, kern=None):
 def op_text(px, o):
     lines = o.get('lines') or [o['text']]
     font = o['font']
-    rend = [render_line(t, font, o.get('sp', 1), o.get('bold', 0)) for t in lines]
+    # 'kern': per-line {glyph index: extra advance} (JSON keys are strings)
+    kerns = [{int(k): v for k, v in (kd or {}).items()} for kd in o.get('kern', [None] * len(lines))]
+    rend = [render_line(t, font, o.get('sp', 1), o.get('bold', 0), kerns[i] or None)
+            for i, t in enumerate(lines)]
     x0, y0, x1, y1 = o['rect']
     pad = max([1 if o.get('o') is not None else 0] + [r for _, r in o.get('rings', [])])
     if o.get('trim', True):

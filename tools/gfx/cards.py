@@ -14,19 +14,31 @@ ROOT = redraw.ROOT
 BAN = {'M': 'MANAGER', 'T': 'TURBO', 'J': 'JOB', 'N': 'NUISANCE'}
 # offset: (banner, name lines or None = keep, cost digit or None = keep bottom)
 CARDS = {
+    # 10 more slots before 0xE6D04C (missed by the first survey; seen in the deck editor):
+    # オール.. and the お手伝い helper cards (the card face shows only the character's name)
+    0xE6BC24: ('M', ['ALL', 'PUPPET'], '2'),
+    0xE6BE28: ('M', ['ALL', 'SLACKING'], '1'),
+    0xE6C02C: ('M', ['ALL', 'TURBO'], '2'),
+    0xE6C230: ('M', ['GEMA'], '2'),
+    0xE6C434: ('M', ['AKARI', 'USADA'], '2'),
+    0xE6C638: ('M', ["DEJIKO'S", 'MAMA'], '2'),
+    0xE6C83C: ('M', ['MILFEULLE'], '2'),
+    0xE6CA40: ('M', ['PIYOKO'], '2'),
+    0xE6CC44: ('M', ['LOSE A', 'TURN'], '2'),  # 一回やすみ (no script string)
+    0xE6CE48: ('M', ['CURSE'], '1'),
     0xE6D04C: ('M', ['EXODUS'], '1'),
     0xE6D250: ('M', ['RETURNS'], '2'),
     0xE6D454: ('M', ['EVENT'], '1'),
     0xE6D658: ('M', ['HAND', 'CHANGE'], '1'),
     0xE6D85C: ('M', ['FORGET-', 'FUL'], '1'),
     0xE6DA60: ('M', ['MILLION', 'YEN'], '2'),
-    0xE6DC64: ('M', ['CROWD', 'SWAP'], '1'),
+    0xE6DC64: ('M', ['CUSTOMER', 'SWAP'], '1'),  # script: Customer Swap (27 px, KERN)
     0xE6DE68: ('M', ['BIG', 'SALE'], '1'),
     0xE6E06C: ('M', ['DUD'], '1'),
     0xE6E270: ('M', ['CURSE'], '1'),
     0xE6E474: ('M', ['INFINITE', 'COST'], '2'),
     0xE6E678: ('M', ['NON-', 'TURBO'], '0'),
-    0xE6E87C: ('M', ['MANAGER', 'CARD'], '1'),
+    0xE6E87C: ('M', ['CARD', 'BAN'], '1'),  # 店長カード×(きんし) = Manager Card Ban
     0xE6EA80: ('M', ['PUPPET'], '1'),
     0xE6EC84: ('M', ['PURIFY'], '2'),
     0xE6EE88: ('M', ['RETRY'], '1'),
@@ -52,6 +64,22 @@ CARDS = {
 }
 
 
+# per-line kerning (glyph index -> extra advance): CUSTOMER in tinyc is 28 px; T-O touch-free at -1
+KERN = {0xE6DC64: [{3: -1}, None]}
+# extra ink indices to erase in the name area (the ban card's red X: the English name says "BAN")
+EXTRA_INK = {0xE6E87C: [4]}
+
+
+def flat(off):
+    """Commonest non-ink colour index in the JA card's name area (x 4..27, y 9..23)."""
+    from collections import Counter
+    from PIL import Image
+    im = Image.open(os.path.join(ROOT, 'work', 'gfx', 'ja', 'obj', '%06X_32x32.png' % off))
+    px = im.load()
+    c = Counter(px[x, y] for x in range(4, 28) for y in range(9, 24) if px[x, y] not in (0, 5, 15))
+    return c.most_common(1)[0][0]
+
+
 def banner(word):
     """Navy plate (rows 2..8) inside the card frame x 3..28 like the JA plate, white text; long
     words (NUISANCE / MANAGER, 26 px) use the condensed tinyc face and fill the frame width."""
@@ -74,12 +102,20 @@ def spec(off, ban, name, cost):
         font = 'tiny' if max(tiny.width(n) for n in name) <= 24 else 'tinyc'
         if font == 'tinyc':
             name = [n.replace('TT', 'Ŧ') for n in name]
-        w = max(len(redraw.render_line(n, font)[0][0]) for n in name)
-        assert w <= 26, (name, w)
-        ops += [{'op': 'erase', 'rect': [4, 9, 27, 23], 'ink': [5, 15, 13], 'grow': 0},
-                {'op': 'text', 'lines': name, 'font': font, 'rect': [3, 9, 28, 23], 'i': 15, 'o': 5,
-                 'lh': 7},
-                {'op': 'copy', 'rect': [0, 9, 2, 23]}, {'op': 'copy', 'rect': [29, 9, 31, 23]}]
+        kern = KERN.get(off, [None] * len(name))
+        w = max(len(redraw.render_line(n, font, kern=k)[0][0]) for n, k in zip(name, kern))
+        # 27 px (CUSTOMER, kerned): one column into the transparent margin left of the frame
+        assert w <= 27, (name, w)
+        x0 = 2 if w == 27 else 3
+        if off < 0xE6D04C:  # colourful art behind the kana: an inpaint smears it, use a flat fill
+            ops += [{'op': 'fill', 'rect': [4, 9, 27, 23], 'i': flat(off)}]
+        else:
+            ops += [{'op': 'erase', 'rect': [4, 9, 27, 23],
+                     'ink': [5, 15, 13] + EXTRA_INK.get(off, []), 'grow': 0}]
+        ops += [
+                {'op': 'text', 'lines': name, 'font': font, 'rect': [x0, 9, x0 + 25 + (w == 27), 23],
+                 'i': 15, 'o': 5, 'lh': 7, 'kern': kern},
+                {'op': 'copy', 'rect': [0, 9, x0 - 1, 23]}, {'op': 'copy', 'rect': [29, 9, 31, 23]}]
     if cost is not None:
         big = off in (0xE6E270, 0xE6FAA0)  # wider frame, tall cost digit
         ops += [{'op': 'fill', 'rect': [3, 22, 28, 29] if big else [4, 24, 27, 28], 'i': 15},

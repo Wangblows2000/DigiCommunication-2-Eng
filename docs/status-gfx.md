@@ -187,14 +187,40 @@ Proof (JA ROM): work/gfx/proof/unlock_routes_ja.png.
 - Proofs: deck_grid_en.png, cg_evil_en.png (album), result_points_blank_en.png (bug below).
 - build.py rc 0, sha1 b8362c95.., cold boot to title ok.
 
+## Session 12 (2026-12-20)
+- final_captions_02..08 read: no issues (glossary tics nyo/pyo/nyu/gema, Lady Pyocola, Piyoko ok).
+- CG album route: memories --cg, A (grid), A (viewer), then R / L step through every CG
+  (R x4 = 0xC50100, x11 = 0xC16058, x18 = 0xCB141C). New tools/gfx/qa/st.py (load a state + run a
+  gbarun script), tools/gfx/qa/lose.py (progress.py with the rival's money maxed: Defeat route).
+- 0xC50100: dark quantize specks around LOOM! / WHIRRR removed (signs2.py despeckle() in sfx()).
+- Cards (tools/gfx/cards.py): CROWD SWAP -> CUSTOMER SWAP (script name; tinyc 27 px with T-O kern,
+  redraw.py text op `kern`), MANAGER CARD -> CARD BAN (店長カード×(きんし) = Manager Card Ban; red X
+  erased). SURVEY MISS fixed: 10 card slots 0xE6BC24..0xE6CE48 (stride 0x204) were still Japanese
+  in the deck editor: ALL PUPPET / ALL SLACKING / ALL TURBO, helper cards GEMA, AKARI USADA,
+  DEJIKO'S MAMA, MILFEULLE, PIYOKO (the JA face shows only the name), LOSE A TURN (一回やすみ, no
+  script string), CURSE (2nd copy). tinyc F is now 2 wide.
+- SURVEY MISS fixed: deck panel tabs come in pairs (+0x104 = other size): F59BF4 Job (small),
+  F59CF8 Nuisance, F59F00 Turbo, F5A108 Manager (large) added to specs/deckpanel.json.
+- Proofs (cold boot, build sha1 d958154d.., build.py rc 0), work/gfx/proof/: defeat_en.png
+  (lose.py story --chapter 6 --win, A every 90 frames, step 75), caption_soundtest_en.png (song
+  title + voice caption), cg_c50100_en.png, cg_c16058_en.png, cg_cb141c_scene_en.png (story ch. 21
+  opening), storefront_black_gamers_en.png (ch. 11 opening, 0xCDA5B4), beach_street_en.png (ch. 26),
+  shop_interior_cffb4c_en.png, deck_helpers_en.png / deck_ban_swap_en.png (deck --cards 5
+  --deckrow "", DOWN x6/x8), titles_cell_forced_en.png (see below).
+- Titles list 0xB452A4 = MBM table 0xAB0004 id 0x31 (getter 0x08056BF4). The result screen draws
+  its rank pill from id [obj+0x74] at 0x0800AD88 (0x33 = rank strip 0xB43258); a test ROM with
+  `movs r0,#0x31` there shows the titles list in the pill (Useless Manager .. God Manager roulette):
+  renders fine. The real screen (probably これまでの成績 0xAB5C4C, id 0x30) was not reached.
+- Found, not graphics: "1 Gema Coins" plural; album titles cut in the bubble ("Dejiko Is Sick", ny;
+  "Black Gema Gema Gan"); Manager Ranking 位/億/万 still Japanese (known); Shop Points "118 95".
+
 ## Next (in order)
 1. Shop Points "118.95M": '.' and 'M' render blank although the glyphs are in the font (see
    docs/re/graphics.md): engine handoff (or remap to codes the draw path shows).
-2. Read final_captions_02..08 once (same renderer; low risk).
-3. In-game proofs still missing: Defeat banner, a caption in-game, titles list 0xB452A4 (screen not
-   found), win/loss big banner digits, storefronts / CGs C50100 / CB141C / C16058 in scene (album
-   navigation: B from a CG returns to the grid, then RIGHT; DOWN after a row left the album in my
-   script: needs a better route).
+2. W/L big-banner cells: composer 0x0807FA6C from screen 0x080072CC (menu state table 0x0809533C);
+   not reached. 0xCD5488 Gamers storefront not yet seen in a scene.
+3. Consistency sweep left: only cards checked against all.final.tsv; still to check menu labels,
+   stage tiles, scenery words, howto screens against glossary/script terms.
 Tile budget: tilemapped images may not grow their tile count; run tools/gfx/tilebudget.py NAME
 after every edit (insert.py fails loudly otherwise). Copy whole 8x8 cells for background repair so
 tiles dedupe (see specs/stagesel.json).

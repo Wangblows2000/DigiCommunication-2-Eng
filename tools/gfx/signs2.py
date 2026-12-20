@@ -325,6 +325,26 @@ def grown(reg, r):
     return d
 
 
+def despeckle(idx, pal, m, d=40, passes=2):
+    """Inside the rebuilt area m: a pixel much darker than its 8 neighbours' median (a quantize
+    speck from the inpaint) takes the commonest neighbour index."""
+    idx = idx.copy()
+    H, W = idx.shape
+    for _ in range(passes):
+        lum = pal[idx].mean(-1)
+        for y, x in np.argwhere(m):
+            if y in (0, H - 1) or x in (0, W - 1):
+                continue
+            nb = idx[y - 1:y + 2, x - 1:x + 2].ravel()
+            nb = np.delete(nb, 4)
+            nl = pal[nb].mean(-1)
+            grey = (pal[nb].max(-1) - pal[nb].min(-1) < 24).sum() >= 6
+            if grey and lum[y, x] < np.median(nl) - d and (nl < lum[y, x] + 20).sum() <= 2:
+                v, c = np.unique(nb, return_counts=True)
+                idx[y, x] = v[c.argmax()]
+    return idx
+
+
 def sfx(idx, pal, regions, ink, bgp, texts, keep=()):
     """Comic sound effect in a CG (picture space): erase ink (pred) inside regions plus the black
     drop shadow next to it, rebuild the backdrop (harmonic), then draw each (text, font, rect,
@@ -349,6 +369,7 @@ def sfx(idx, pal, regions, ink, bgp, texts, keep=()):
     rgb = sm.inpaint(rgb, known, m, 800)
     grey_ids = {i for i in range(1, len(pal)) if pal[i].max() - pal[i].min() < 16}
     idx = commit(idx, pal, rgb, m, grey_ids)  # backdrop is white/grey: no coloured speckles
+    idx = despeckle(idx, pal, grown(reg, 2) & ~sm.dilate(ink(pal[idx]), 1))
     back = bgp(pal[idx]) | m
     for text, fnt, rect, angle, sx, layers, *clip in texts:
         cv = fit_layer(W, H, text, fnt, rect, layers, angle=angle, sx=sx)

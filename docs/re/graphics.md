@@ -22,7 +22,12 @@
 ## Raw OBJ labels (no container)
 - Menu labels: 128x32 = two 64x32 4bpp sprites (1D order), u32 header before each, stride 0x404,
   0xF8CB18..0xF9F844, OBJ palette bank 15 (work/gfx/pal/menu.pal = palette RAM dump at main menu).
-- Card labels: 32x32, table 0xE6D04C..0xE72B00 stride 0x204 (46 slots).
+- Card labels: 32x32, table 0xE6BC24..0xE72B00 stride 0x204 (the first survey started at
+  0xE6D04C and missed 10: オール x3, helper cards x5, 一回やすみ, 呪い 2nd copy).
+- Deck panel tabs: 32x16 pairs (large = selected, small = unselected): 仕事 F59AF0/F59BF4,
+  おジャマ F59CF8/F59DFC, ターボ F59F00/F5A004, 店長 F5A108/F5A20C (bank 12, deck.pal).
+- MBM id table 0xAB0004 (getter 0x08056BF4, id*4): 0x22..0x25 howto, 0x30 これまでの成績,
+  0x31 titles list, 0x32 今回の評価, 0x33 rank strip (pill id at [obj+0x74], 0x0800AD88).
 - Extract: tools/gfx/objlabels.py -> work/gfx/ja/obj/. Insert: gfx/en/obj/<OFF>_<w>x<h>.png.
 
 - Menu label oval: all 37 labels share one oval shape (rim, inner rim + dot pattern, fill); only
