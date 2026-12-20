@@ -1,0 +1,85 @@
+[
+ {"name": "0cf1f6c_240x160", "ops": [
+  {"op": "bgfill", "rect": [1, 45, 70, 62], "bg": [111, 116, 104, 99, 94, 91, 86]},
+  {"op": "bgfill", "rect": [1, 63, 52, 63], "bg": [111, 116, 104, 99, 94, 91, 86]},
+  {"op": "text", "text": "FOOD PARTIES ROOMS", "font": "tiny", "rect": [1, 45, 70, 51], "i": 8},
+  {"op": "aafit", "text": "NAKATAYA INN", "font": "LiberationSerif-Bold.ttf", "rect": [2, 53, 68, 62], "color": 11, "allow": [111, 116, 104, 99, 94, 91, 86, 11, 23, 60, 65]},
+  {"op": "bgfill", "rect": [78, 46, 137, 64], "bg": [14, 12, 9]},
+  {"op": "text", "text": "BEACH HUT", "font": "tiny", "rect": [79, 46, 120, 51], "i": 1, "align": "l"},
+  {"op": "aafit", "text": "NAKATAYA", "font": "LiberationSerif-Bold.ttf", "rect": [80, 53, 135, 63], "color": 127},
+  {"op": "bgfill", "rect": [140, 46, 176, 64], "bg": [100, 96, 88, 72]},
+  {"op": "text", "lines": ["SQUID", "SOBA ODEN", "SNACKS"], "font": "tiny", "rect": [140, 46, 176, 64], "i": 10, "lh": 6},
+  {"op": "tilefill", "rect": [73, 84, 159, 92], "sample": [117, 84], "period": [10, 100]},
+  {"op": "bgfill", "rect": [73, 67, 158, 83], "bg": [124, 127, 120, 107, 114]},
+  {"op": "aafit", "text": "BEACH HUT", "font": "PermanentMarker.woff", "rect": [76, 68, 156, 87], "color": 1},
+  {"op": "bgfill", "rect": [53, 64, 69, 88], "bg": [123, 125, 116, 120, 127, 111]},
+  {"op": "aafit", "text": "RENT", "vertical": true, "lh": 0.85, "font": "Inter-Black.otf", "rect": [56, 66, 66, 87], "color": 3},
+  {"op": "fill", "rect": [164, 104, 176, 136], "i": 100},
+  {"op": "aafit", "text": "BEER", "vertical": true, "lh": 0.8, "font": "Inter-Black.otf", "rect": [165, 107, 175, 134], "color": 8},
+  {"op": "bgfill", "rect": [181, 108, 190, 117], "bg": [127, 124, 123, 120]},
+  {"op": "aafit", "text": "ICE", "font": "Inter-Black.otf", "rect": [181, 110, 190, 116], "color": 14},
+  {"op": "bgfill", "rect": [187, 89, 234, 97], "bg": [127, 124, 123, 120]},
+  {"op": "aafit", "text": "SHAVED ICE", "font": "Inter-Black.otf", "rect": [188, 89, 233, 97], "color": 14},
+  {"op": "fill", "rect": [173, 140, 189, 155], "i": 123},
+  {"op": "erase", "rect": [173, 154, 189, 159], "ink": [14, 46, 66, 32, 92, 76, 108], "grow": 0},
+  {"op": "aafit", "text": "ICE", "font": "Inter-Black.otf", "rect": [176, 142, 189, 155], "color": 14}
+ ]},
+ {"name": "0ce9fe8_240x160", "ops": [
+  {"op": "fill", "rect": [9, 75, 21, 87], "i": 14},
+  {"op": "text", "text": "LUCK", "font": "tiny", "rect": [8, 78, 22, 84], "i": 116, "s": 7, "sdx": 0, "sdy": 1},
+  {"op": "poly", "pts": [[219, 29], [239, 27], [239, 60], [203, 70], [200, 57], [212, 37]], "i": 74},
+  {"op": "aafit", "text": "SLURP", "font": "Inter-Black.otf", "rect": [212, 31, 239, 46], "angle": 10, "color": 126},
+  {"op": "aafit", "text": "RAMEN", "font": "Kalam-Bold.woff", "rect": [202, 45, 239, 62], "angle": 12, "color": 3},
+  {"op": "bgfill", "rect": [181, 85, 229, 103], "bg": [14, 13, 7]},
+  {"op": "poly", "pts": [[183, 91], [226, 86], [226, 102], [183, 105]], "i": 14},
+  {"op": "aafit", "text": "SLURP!", "font": "Bangers.woff", "rect": [185, 86, 227, 102], "color": 126},
+  {"op": "poly", "pts": [[233, 84], [239, 84], [239, 110], [234, 110], [232, 104], [232, 88]], "i": 14},
+  {"op": "aafit", "text": "RAMEN", "vertical": true, "lh": 0.85, "font": "Inter-Black.otf", "rect": [233, 86, 243, 109], "color": 3},
+  {"op": "bgfill", "rect": [170, 68, 200, 90], "bg": [99, 57, 92, 36]},
+  {"op": "aafit", "text": "CLEANING", "font": "Inter-Black.otf", "rect": [170, 70, 199, 89], "angle": 24, "color": 125, "outline": 36, "ow": 0.7},
+  {"op": "poly", "pts": [[176, 109], [181, 109], [186, 144], [180, 144]], "i": 116},
+  {"op": "aafit", "text": "SALE", "vertical": true, "lh": 0.85, "font": "Inter-Black.otf", "rect": [177, 113, 183, 140], "angle": -6, "color": 14}
+ ]},
+ {"name": "0ce2c94_240x160", "ops": [
+  {"op": "bgfill", "rect": [62, 0, 92, 5], "bg": [109, 104, 84, 96]},
+  {"op": "bgfill", "rect": [60, 134, 100, 159], "bg": [109, 104, 84]},
+  {"op": "aafit", "text": "PUCHIKO", "font": "Inter-Black.otf", "rect": [65, 140, 95, 148], "color": 21},
+  {"op": "aafit", "text": "-YAKI", "font": "Inter-Black.otf", "rect": [66, 150, 94, 159], "color": 21},
+  {"op": "bgfill", "rect": [110, 84, 164, 121], "bg": [23, 18, 14, 32]},
+  {"op": "aafit", "text": "Ankorodo", "font": "Kalam-Bold.woff", "rect": [119, 92, 158, 114], "color": 124},
+  {"op": "bgfill", "rect": [108, 130, 130, 152], "bg": [7, 20, 5, 13]},
+  {"op": "aafit", "text": "A", "font": "Kalam-Bold.woff", "rect": [113, 132, 125, 149], "color": 124}
+ ]},
+ {"name": "0ce6fc0_240x160", "ops": [
+  {"op": "bgfill", "rect": [103, 147, 172, 159], "bg": [95, 126, 120, 99, 85, 123, 114, 127, 91]},
+  {"op": "bgfill", "rect": [103, 0, 172, 13], "bg": [95, 126, 120, 99, 85, 123, 114, 127, 91]},
+  {"op": "aafit", "text": "Charisma", "font": "PermanentMarker.woff", "rect": [106, 149, 170, 171], "color": 9},
+  {"op": "aafit", "text": "Charisma", "font": "PermanentMarker.woff", "rect": [106, -11, 170, 11], "color": 9}
+ ]},
+ {"name": "0cdf54c_240x160", "ops": [
+  {"op": "bgfill", "rect": [99, 64, 136, 77], "bg": [123, 115, 110, 97, 125, 119]},
+  {"op": "bgfill", "rect": [99, 78, 156, 95], "bg": [123, 115, 110, 97, 125, 119]},
+  {"op": "aafit", "text": "SUPER", "font": "Inter-Black.otf", "rect": [100, 64, 136, 77], "color": 118, "outline": 30, "ow": 0.8},
+  {"op": "aafit", "text": "OMOCHAN", "only": [0, 3], "font": "Inter-Black.otf", "sx": 0.8, "rect": [98, 78, 157, 95], "color": 27, "outline": 30, "ow": 0.8},
+  {"op": "aafit", "text": "OMOCHAN", "only": [3, 7], "font": "Inter-Black.otf", "sx": 0.8, "rect": [98, 78, 157, 95], "color": 32, "outline": 30, "ow": 0.8}
+ ]},
+ {"name": "0cffb4c_240x160", "ops": [
+  {"op": "bgfill", "rect": [92, 73, 141, 93], "bg": [43]},
+  {"op": "aafit", "text": "GAMERS", "font": "Bangers.woff", "rect": [94, 75, 139, 92], "color": 7, "outline": 39, "ow": 1.0},
+  {"op": "fill", "rect": [212, 40, 239, 57], "i": 63},
+  {"op": "aafit", "text": "SUPER", "font": "Kalam-Bold.woff", "rect": [214, 40, 247, 57], "color": 6, "align": "l"},
+  {"op": "bgfill", "rect": [181, 126, 196, 137], "bg": [63, 58]},
+  {"op": "text", "text": "SALE", "font": "tiny", "rect": [181, 127, 196, 136], "i": 6},
+  {"op": "bgfill", "rect": [100, 133, 121, 146], "bg": [3, 11]},
+  {"op": "text", "lines": ["LOVE", "LOVE!"], "lh": 7, "font": "tiny", "rect": [100, 133, 122, 147], "i": 39}
+ ]},
+ {"name": "0d037a8_240x160", "ops": [
+  {"op": "fill", "rect": [189, 122, 207, 130], "i": 33},
+  {"op": "text", "text": "GAME", "font": "tiny", "rect": [189, 123, 208, 130], "i": 21}
+ ]},
+ {"name": "0d07628_240x160", "ops": [
+  {"op": "bgfill", "rect": [196, 88, 212, 135], "bg": [63]},
+  {"op": "fill", "rect": [196, 89, 208, 135], "i": 63},
+  {"op": "aafit", "text": "NYASO", "vertical": true, "lh": 0.9, "font": "PermanentMarker.woff", "rect": [197, 90, 208, 134], "color": 1}
+ ]}
+]

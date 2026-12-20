@@ -81,9 +81,38 @@ Proof (JA ROM): work/gfx/proof/unlock_routes_ja.png.
   album_locked_en.png, profile_card_en.png. Routes: unlock.py + --then scripts, e.g. puchi then
   "tap A; DOWN x2; A" = how-to; card then "DOWN; A; A" = own profile card.
 
+## Session 7 (2026-12-20)
+- Big banner sheet 0xD7CBC4 done (tools/gfx/bannerfont.py): A-Z / ",!-.?+" hand-drawn 6x12 masks
+  doubled to 6x24 in the digits' style (navy outline, digits' per-row gradient), W / L 14x28 in
+  the old 勝 / 敗 cells. Tile budget 79 new / 140 free. Cold-boot proof work/gfx/proof/banner_en.png
+  ("300 PEOPLE / TO GO"; route: tools/qa/cardphase_route.txt lines 1-26, 31 x "tap A 40", ~80 frames).
+- New redraw.py ops: `aafit` (TTF rendered large, bilinear downscale, blended + quantized to the
+  image palette; outline, shadow, gradient, vertical, angle, `only` [a,b) per-colour runs,
+  `under` = draw behind), `poly`. Fonts in gfx/fonts (Bangers, Permanent Marker, Kalam: OFL/Apache,
+  from npm @fontsource; Liberation Serif Bold). tools/gfx/gridzoom.py (coordinate grid zoom).
+- Scenery signs (gfx/specs/scenery.json, sheet work/gfx/sheets/scenery_en.png): beach street
+  0xCF1F6C (NAKATAYA INN, BEACH HUT/NAKATAYA, SQUID/SOBA ODEN/SNACKS, BEACH HUT banner, RENT,
+  BEER, SHAVED ICE, ICE x2), street 0xCE9FE8 (LUCK, SLURP/RAMEN, SLURP!, RAMEN lantern, CLEANING,
+  SALE), Ankorodo 0xCE2C94 (Ankorodo, A noren, PUCHIKO-YAKI incl. the wrapped top rows), Charisma
+  0xCE6FC0 (刈巣魔 = ui:0xab14a8, drawn across the row-0 wrap), Super Omochan 0xCDF54C, shop interior
+  0xCFFB4C (GAMERS logo, SUPER, SALE, LOVE poster), B shop 0xD037A8 (GAME box), scroll 0xD07628
+  (NYASO). CG 0xC9DC28 悪 -> "EVIL" behind the three members (tools/gfx/evil.py). Uncertain
+  readings: work/gfx/flags.tsv. Note: 240x160 scenery wraps (picture row 0 = image row 24).
+- build.py rc 0 (sha1 3b9689bc..), cold boot to title ok. Not yet seen in-game (story scenes).
+
 ## Next (in order)
-1. Scenery/CG lettering todo list in docs/re/graphics.md §Sweep (beach street 0xCF1F6C first).
-2. Banner glyph sheet 0xD7CBC4 once docs/re/graphics-banner.md exists.
+1. Owner direction (2026-12-20): logos / large art must look professional and match the original's
+   anti-aliased look: re-render the title-logo ribbon lines ("DEFEAT!", "BLACK GEMA GEMA GANG",
+   specs/logo.json, now 5-row tiny caps) with `aafit` (large TTF, bilinear downscale, quantize to
+   the logo palette; tile budget 165 slots: check tilebudget.py), same for the small logo
+   0x09CDE4 and the VIDEO GAMES panes on 0xCD5488 / 0xCDA5B4 (now thresholded pixel text: redo with
+   aafit, slanted Bangers like テレビゲーム).
+2. Scenery left: 0xCA7490 (same street as 0xCE9FE8 with people in front: reuse the 0xCE9FE8 sign
+   ops, offsets differ), 0xCD5488 / 0xCDA5B4 right-edge vertical yellow sign (..ーマーズ -> GAMERS,
+   cut at the edge) and top-left 大バ.. fragment, 0xC16058 (blue sign, zoom first), CG sound-effect
+   lettering 0xC50100 (diagonal red/yellow katakana behind the four members, probably
+   グランドオープン: needs an `under` redraw like evil.py) and 0xCB141C (black brush katakana
+   on the orange awning across the top, cut by the image edge).
 3. Proofs still missing: Victory/Defeat, result screens, a caption in-game, titles list 0xB452A4
    (screen not found: not the profile card, whose title is font text), W/L strip (needs a traded
    friend card), gallery thumbnails (Album shows ???? until CGs are unlocked: find the CG unlock

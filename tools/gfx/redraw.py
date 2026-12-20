@@ -287,8 +287,14 @@ def op_aafit(px, pal, o):
             w, h = r - l + 4, b - tp + 4
             ma = Image.new('L', (w, h), 0)
             mf = Image.new('L', (w, h), 0)
-            ImageDraw.Draw(ma).text((2 - l, 2 - tp), t, font=font, fill=255, stroke_width=sw, stroke_fill=255)
-            ImageDraw.Draw(mf).text((2 - l, 2 - tp), t, font=font, fill=255)
+            ts, ox = t, 0
+            if o.get('only'):  # draw chars [a, b) of the line only, laid out as the whole line
+                a_, b_ = o['only']
+                ts, ox = t[a_:b_], font.getlength(t[:a_])
+                ma.putpixel((2, 2), 1)  # keep the full line's ink box for cropping
+                ma.putpixel((w - 3, h - 3), 1)
+            ImageDraw.Draw(ma).text((2 - l + ox, 2 - tp), ts, font=font, fill=255, stroke_width=sw, stroke_fill=255)
+            ImageDraw.Draw(mf).text((2 - l + ox, 2 - tp), ts, font=font, fill=255)
             ims.append((ma, mf))
         asc, desc = font.getmetrics()
         lh = int((asc + desc) * o.get('lh', 1.0)) if not o.get('vertical') else int(hi * o.get('lh', 1.0))
@@ -360,6 +366,8 @@ def op_aafit(px, pal, o):
             a, f = A.getpixel((x, y)) / 255, F.getpixel((x, y)) / 255
             X, Y = tx + x, ty + y
             if a <= thr or not (0 <= X < Ww and 0 <= Y < Hh):
+                continue
+            if o.get('under') and px[Y][X] not in o['under']:  # draw behind: only over these indices
                 continue
             b = base[Y][X]
             c = tuple(b[i] * (1 - a) + oc[i] * (a - f) + fill[i] * f for i in range(3))
@@ -491,6 +499,14 @@ def apply(spec):
             op_aatext(px, o)
         elif k == 'aafit':
             op_aafit(px, pal, o)
+        elif k == 'poly':  # filled polygon {pts: [[x,y]..], i}
+            from PIL import Image, ImageDraw
+            m = Image.new('L', (len(px[0]), len(px)), 0)
+            ImageDraw.Draw(m).polygon([tuple(p) for p in o['pts']], fill=255)
+            for y in range(len(px)):
+                for x in range(len(px[0])):
+                    if m.getpixel((x, y)):
+                        px[y][x] = o['i']
         elif k == 'map':
             # recolour: {from: [..], to: idx} within rect
             x0, y0, x1, y1 = R(o['rect'], px)
