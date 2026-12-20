@@ -52,14 +52,34 @@ CARDS = {
 }
 
 
+def banner(word):
+    """Navy plate (rows 2..8) inside the card frame x 3..28 like the JA plate, white text; long
+    words (NUISANCE / MANAGER, 26 px) use the condensed tinyc face and fill the frame width."""
+    import tiny
+    font = 'tiny' if tiny.width(word) <= 24 else 'tinyc'
+    w = len(redraw.render_line(word, font)[0][0])
+    assert w <= 26, (word, w)
+    tx = 3 + (26 - w) // 2
+    return [{'op': 'fill', 'rect': [max(3, tx - 2), 2, min(28, tx + w + 1), 8], 'i': 5},
+            {'op': 'text', 'text': word, 'font': font, 'rect': [tx, 3, tx + w - 1, 7], 'i': 15}]
+
+
 def spec(off, ban, name, cost):
-    ops = [  # banner ribbon rows 2..8 across the whole sprite: navy band, white text
-        {'op': 'fill', 'rect': [0, 2, 31, 8], 'i': 5},
-        {'op': 'text', 'text': BAN[ban], 'font': 'tiny', 'rect': [0, 3, 31, 7], 'i': 15}]
+    ops = banner(BAN[ban])  # banner plate rows 2..8 inside the frame
     if name:
+        # ink incl. the navy outline stays inside the frame x 3..28 (deck grid: no bleed into the
+        # next card); too wide in 'tiny' -> condensed 'tinyc' for the whole card, and a 25-26 px
+        # line gets its outline clipped at the frame (copy the original columns back)
+        import tiny
+        font = 'tiny' if max(tiny.width(n) for n in name) <= 24 else 'tinyc'
+        if font == 'tinyc':
+            name = [n.replace('TT', 'Ŧ') for n in name]
+        w = max(len(redraw.render_line(n, font)[0][0]) for n in name)
+        assert w <= 26, (name, w)
         ops += [{'op': 'erase', 'rect': [4, 9, 27, 23], 'ink': [5, 15, 13], 'grow': 0},
-                {'op': 'text', 'lines': name, 'font': 'tiny', 'rect': [0, 9, 31, 23], 'i': 15, 'o': 5,
-                 'lh': 7}]
+                {'op': 'text', 'lines': name, 'font': font, 'rect': [3, 9, 28, 23], 'i': 15, 'o': 5,
+                 'lh': 7},
+                {'op': 'copy', 'rect': [0, 9, 2, 23]}, {'op': 'copy', 'rect': [29, 9, 31, 23]}]
     if cost is not None:
         big = off in (0xE6E270, 0xE6FAA0)  # wider frame, tall cost digit
         ops += [{'op': 'fill', 'rect': [3, 22, 28, 29] if big else [4, 24, 27, 28], 'i': 15},

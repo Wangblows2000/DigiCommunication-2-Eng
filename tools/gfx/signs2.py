@@ -272,6 +272,7 @@ def job_c16058():
     picture top and the heads -> white "G" / "A" (sign letters, same cut)."""
     name = '0c16058_240x160'
     idx, pal = base(name)
+    idx0 = idx.copy()
     H, W = idx.shape
     rgb = pal[idx]
     blue = lambda c: (c[..., 2] > c[..., 0] + 60) & (c[..., 2] < 200)
@@ -283,12 +284,21 @@ def job_c16058():
     idx = commit(idx, pal, rgb, m)
     tile = lambda c: (c[..., 2] > 150) & (c[..., 0] < 40)  # draw only on the blue tiles
     keep = tile(pal[idx])
-    for ch, rect in (('G', (84, 22, 112, 48)), ('A', (128, 34, 156, 60))):
+    for ch, rect in (('G', (84, 22, 112, 48)), ('A', (122, 32, 150, 58))):
         cv = fit_layer(W, H, ch, 'Fredoka-Bold.woff', rect,
                        [(0, (0, 0, 106), (1.2, 1.2)), (0, (255, 255, 255), (0, 0))], angle=-28)
         lr, la = sm.downscale(cv, W, H)
         la[~keep] = 0
         idx = sm.compose(idx, pal, pal[idx], lr, la, set(range(1, 256)))
+    # right tile's edge runs (167,25) -> (156,45): the white gap past it is background, not kana
+    # (the inpaint turned it blue); restore it and redraw the navy edge line on the tile side
+    navy = int(idx0[30, 164])
+    for y in range(24, 73):
+        e = 167 - 0.55 * (y - 25)
+        for x in range(int(e) + 1, 171):
+            idx[y, x] = idx0[y, x]
+        if tile(pal[idx[y, int(e) - 1:int(e)]]).any():
+            idx[y, int(e)] = navy
     return name, idx, pal
 
 
@@ -371,7 +381,7 @@ def job_c50100():
                          (50, 0, 150, 34)], ink, whiteish,
               [('LOOM!', 'Bangers.woff', (0, 22, 36, 76), 70, 1.0, SHADOW_RED),
                ('WHIRRR', 'Bangers.woff', (60, -12, 140, 40), 18, 1.0, SHADOW_RED, (0, 0, 58, 44))],
-              keep=[(0, 0, 20, 15)])
+              keep=[(0, 0, 20, 15), (28, 76, 40, 92)])  # 2nd: yellow hair clip, not SFX
     return name, rewrap(idx), pal
 
 
@@ -394,10 +404,30 @@ def job_cb141c():
     m = (rgb.max(-1) < 150) & reg
     m |= sm.dilate(m, 2) & reg & ~orange(rgb) & (rgb.mean(-1) > 150)  # the brush's pale rim
     m |= sm.dilate(m, 1) & reg & ~orange(rgb)
-    known = grown(reg, 2) & orange(rgb) & ~m
-    rgb = sm.inpaint(rgb, known, m, 600)
+    # the awning's own bottom outline and the dog ears are as dark as the brush: keep every
+    # non-orange component that reaches below the awning (row >= 37)
+    non = ~orange(rgb) & (rgb.max(-1) < 225) & (rgb[..., 0] - rgb[..., 2] < 40)
+    non[:28] = False  # the brush strokes touch the hat outline higher up: erase those
+    non[:33, :66] = False  # a stroke tail reaches the awning hem at x 17..22
+    low = np.zeros(idx.shape, bool)
+    low[37:] = non[37:]
+    while True:
+        g = sm.dilate(low, 1) & non
+        if (g == low).all():
+            break
+        low = g
+    m &= ~low
+    # the awning is one flat orange (index 93 = 246,197,131 on ~90% of its pixels): a harmonic
+    # inpaint quantized into mottled patches with box edges, so fill the flat colour
     allow = {i for i in range(1, len(pal)) if orange(pal[i][None])[0] and pal[i][1] > 150}
-    idx = commit(idx, pal, rgb, m, allow)
+    flat = nearest(pal, (246, 197, 131))
+    idx = idx.copy()
+    idx[m] = flat
+    # lone brush-AA leftovers (other oranges) surrounded by the flat colour
+    for y, x in np.argwhere(reg & (idx != flat)):
+        nb = idx[max(0, y - 1):y + 2, max(0, x - 1):x + 2]
+        if (nb == flat).sum() >= (6 if orange(pal[idx[y, x]][None])[0] else 7):
+            idx[y, x] = flat
     back = orange(pal[idx]) & (np.arange(H)[:, None] < 38)  # awning only, behind her
     ink = {i for i in range(1, len(pal)) if pal[i].max() < 110 and sat(pal[i][None])[0] < 30}
     for text, rect in (('BLACK', (-44, 1, 68, 37)), ('GAMERS', (100, 1, 236, 37))):
@@ -408,7 +438,27 @@ def job_cb141c():
     return name, rewrap(idx), pal
 
 
-JOBS = [job_cd5488, job_cda5b4, job_ca7490, job_c16058, job_c50100, job_cb141c]
+def job_cee5c4():
+    """Scenery (hospital + panda): small wooden sign あきち (vacant lot) on the grass at the
+    picture bottom (wraps: picture rows 131..150 = image rows 155..159 + 0..14) -> VACANT / LOT
+    in the tiny caps font, ink colour of the brush kana. HOSPITAL comes from signs.json."""
+    name = '0cee5c4_240x160'
+    idx, pal = base(name)
+    idx = unwrap(idx)
+    x0, y0, x1, y1 = 39, 132, 61, 147
+    box = idx[y0:y1 + 1, x0:x1 + 1]
+    vals, cnt = np.unique(box, return_counts=True)
+    board = int(vals[cnt.argmax()])
+    dark = pal[box].mean(-1) < pal[board].mean() - 25  # brush ink and its AA
+    ink = pal[box[dark]][pal[box[dark]].mean(-1).argmin()]
+    box[dark] = board
+    idx[y0:y1 + 1, x0:x1 + 1] = box
+    idx = pixtext(idx, pal, 'VACANT', (38, 133, 62, 138), ink)
+    idx = pixtext(idx, pal, 'LOT', (38, 140, 62, 145), ink)
+    return name, rewrap(idx), pal
+
+
+JOBS = [job_cd5488, job_cda5b4, job_ca7490, job_c16058, job_c50100, job_cb141c, job_cee5c4]
 
 
 def main():

@@ -71,7 +71,29 @@ def main():
     spec = {'name': NAME, 'ops': []}
     o = {'op': 'aafit', 'text': 'EVIL', 'font': 'Inter-Black.otf', 'rect': [40, TOP + 6, 200, TOP + 132],
          'sx': 0.5, 'color': INK, 'under': [BG, CONE], 'allow': [INK, BG, CONE, 18, 31, 2]}
+    before = [r[:] for r in px]
     redraw.op_aafit(px, pal, o)
+    new = {(x, y) for y in range(H) for x in range(W) if px[y][x] != before[y][x]}
+    # kanji residue: specks (1-2 px) of non-backdrop colour left in the backdrop / cone that are
+    # not part of the new letters -> majority backdrop neighbour (character outlines are lines:
+    # fewer than 6 backdrop neighbours, kept)
+    for _ in range(3):
+        fix = []
+        for y in range(H):
+            for x in range(W):
+                v = px[y][x]
+                nb = [px[(y + dy) % H][(x + dx) % W] for dx in (-1, 0, 1) for dy in (-1, 0, 1)
+                      if dx or dy]
+                if v != INK and nb.count(INK) >= 6:  # backdrop / AA holes inside letters
+                    fix.append((x, y, INK))
+                    continue
+                if v in (BG, CONE) or (x, y) in new:
+                    continue
+                bgn = [n for n in nb if n in (BG, CONE)]
+                if len(bgn) >= 6:
+                    fix.append((x, y, max(set(bgn), key=bgn.count)))
+        for x, y, v in fix:
+            px[y][x] = v
     redraw.save(NAME, px, pal)
     print('drew', NAME, 'kanji px', len(blob), 'cone fit', len(L), len(R))
 

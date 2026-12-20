@@ -85,9 +85,9 @@ CUSTOM = {  # glyphs missing from the game fonts, drawn by hand (top-aligned to 
 
 
 def glyph(font, ch):
-    if font == 'tiny':  # tools/gfx/tiny.py 5-row caps
+    if font in ('tiny', 'tinyc'):  # tools/gfx/tiny.py 5-row caps (tinyc = condensed)
         import tiny
-        g = tiny.F[ch.upper()]
+        g = (tiny.FC if font == 'tinyc' else tiny.F)[ch.upper()]
         return [[1 if c == '#' else 0 for c in r] for r in g], len(g[0])
     if ch in CUSTOM and not font.startswith('ttf:') and not (ch == "'" and font != 'k10'):
         top, art = CUSTOM[ch]

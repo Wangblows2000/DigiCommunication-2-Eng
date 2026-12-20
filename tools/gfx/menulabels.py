@@ -45,7 +45,8 @@ def load(off):
 ROLE_FIX = {  # text covers most of the oval: read by eye from index dumps
     0xF93380: {'R': 6, 'D': 13, 'F': 10}, 0xF92370: {'R': 7, 'D': 14, 'F': 8},
     0xF92B78: {'R': 7, 'D': 13, 'F': 8}, 0xF99BE8: {'R': 5, 'D': 11, 'F': 10},
-    0xF9A3F0: {'R': 7, 'D': 13, 'F': 8}}
+    0xF9A3F0: {'R': 7, 'D': 13, 'F': 8},
+    0xF95BA8: {'R': 5, 'D': 11, 'F': 10}}  # voting picked the text outline 2 as fill (dark pill)
 
 
 def roles_of(px, ref, off=None):

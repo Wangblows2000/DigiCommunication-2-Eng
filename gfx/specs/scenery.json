@@ -37,8 +37,11 @@
   {"op": "aafit", "text": "RAMEN", "vertical": true, "lh": 0.85, "font": "Inter-Black.otf", "rect": [233, 86, 243, 109], "color": 3},
   {"op": "bgfill", "rect": [170, 68, 200, 90], "bg": [99, 57, 92, 36]},
   {"op": "aafit", "text": "CLEANING", "font": "Inter-Black.otf", "rect": [170, 70, 199, 89], "angle": 24, "color": 125, "outline": 36, "ow": 0.7},
-  {"op": "poly", "pts": [[176, 109], [181, 109], [186, 144], [180, 144]], "i": 116},
-  {"op": "aafit", "text": "SALE", "vertical": true, "lh": 0.85, "font": "Inter-Black.otf", "rect": [177, 113, 183, 140], "angle": -6, "color": 14}
+  {"op": "poly", "pts": [[174, 111], [179, 111], [185, 145], [180, 145]], "i": 116},
+  {"op": "text", "text": "S", "font": "tiny", "rect": [176, 114, 178, 118], "i": 19},
+  {"op": "text", "text": "A", "font": "tiny", "rect": [178, 122, 180, 126], "i": 19},
+  {"op": "text", "text": "L", "font": "tiny", "rect": [179, 130, 181, 134], "i": 19},
+  {"op": "text", "text": "E", "font": "tiny", "rect": [181, 138, 183, 142], "i": 19}
  ]},
  {"name": "0ce2c94_240x160", "ops": [
   {"op": "bgfill", "rect": [62, 0, 92, 5], "bg": [109, 104, 84, 96]},
@@ -59,15 +62,15 @@
  {"name": "0cdf54c_240x160", "ops": [
   {"op": "bgfill", "rect": [99, 64, 136, 77], "bg": [123, 115, 110, 97, 125, 119]},
   {"op": "bgfill", "rect": [99, 78, 156, 95], "bg": [123, 115, 110, 97, 125, 119]},
-  {"op": "aafit", "text": "SUPER", "font": "Inter-Black.otf", "rect": [100, 64, 136, 77], "color": 118, "outline": 30, "ow": 0.8},
-  {"op": "aafit", "text": "OMOCHAN", "only": [0, 3], "font": "Inter-Black.otf", "sx": 0.8, "rect": [98, 78, 157, 95], "color": 27, "outline": 30, "ow": 0.8},
-  {"op": "aafit", "text": "OMOCHAN", "only": [3, 7], "font": "Inter-Black.otf", "sx": 0.8, "rect": [98, 78, 157, 95], "color": 32, "outline": 30, "ow": 0.8}
+  {"op": "aafit", "text": "SUPER", "font": "Fredoka-Bold.woff", "rect": [101, 64, 134, 77], "color": 118, "outline": 30, "ow": 0.8},
+  {"op": "aafit", "text": "OMOCHAN", "only": [0, 3], "font": "Fredoka-Bold.woff", "sx": 0.85, "rect": [103, 78, 153, 95], "color": 27, "outline": 30, "ow": 0.8},
+  {"op": "aafit", "text": "OMOCHAN", "only": [3, 7], "font": "Fredoka-Bold.woff", "sx": 0.85, "rect": [103, 78, 153, 95], "color": 32, "outline": 30, "ow": 0.8}
  ]},
  {"name": "0cffb4c_240x160", "ops": [
   {"op": "bgfill", "rect": [92, 73, 141, 93], "bg": [43]},
   {"op": "aafit", "text": "GAMERS", "font": "Bangers.woff", "rect": [94, 75, 139, 92], "color": 7, "outline": 39, "ow": 1.0},
   {"op": "fill", "rect": [212, 40, 239, 57], "i": 63},
-  {"op": "aafit", "text": "SUPER", "font": "Kalam-Bold.woff", "rect": [214, 40, 247, 57], "color": 6, "align": "l"},
+  {"op": "aafit", "text": "SUPER", "font": "Inter-Black.otf", "rect": [214, 42, 256, 56], "color": 6, "align": "l"},
   {"op": "bgfill", "rect": [181, 126, 196, 137], "bg": [63, 58]},
   {"op": "text", "text": "SALE", "font": "tiny", "rect": [181, 127, 196, 136], "i": 6},
   {"op": "bgfill", "rect": [100, 133, 121, 146], "bg": [3, 11]},

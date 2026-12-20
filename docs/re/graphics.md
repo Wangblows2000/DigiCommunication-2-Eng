@@ -89,9 +89,17 @@ large 243 on sweep_l_00..15.
   (tools/gfx/bannerfont.py). Remaining: see docs/status-gfx.md Next.
 - Done 2026-12-20 (tools/gfx/signs2.py jobs, sfx()): CG 0xC50100 red SFX arc -> LOOM! / WHIRRR
   (red B / yellow S kept), CG 0xCB141C awning ブラックゲーマーズ -> BLACK GAMERS.
+- Session 11 (signs2.py): 0xCEE5C4 small sign あきち on the grass at the picture bottom (survey
+  miss; wraps image rows 155..159 + 0..14) -> VACANT / LOT (job_cee5c4). 0xC16058 right tile edge
+  restored (gap was inpainted blue). 0xCB141C awning = flat index 93 (fill, not inpaint; hem and
+  dog ears protected). 0xC9DC28 kanji residue specks cleaned (evil.py). 0xCE9FE8 SALE nobori
+  redrawn inside the tilted banner; 0xCFFB4C SUPER in a heavy face; 0xCDF54C Super Omochan in
+  Fredoka inside the cloud plate.
 - Result screen Shop Points: g12x16 MFM 0xD823EC (16x16 4bpp row-linear cells, codes 0x20..0x3F;
   engine prints "%d.%02dM", tools/asm/points.asm). Glyphs , . M B added by tools/gfx/g12x16.py
-  (gfx/en/font4/D823EC.png).
+  (gfx/en/font4/D823EC.png): in the ROM (codes 0x2E / 0x3C, data checked) but they render BLANK
+  in game ("118 95", proof work/gfx/proof/result_points_blank_en.png): the draw path
+  (0x08071310 -> font vtable [font+0x68]+4) shows only the JA-used codes. Engine side.
 - Deck editor panel (raw OBJ, specs/deckpanel.json): tabs 0xF59AF0 / 0xF59DFC / 0xF5A004 /
   0xF5A20C (32x16, bank 12), buttons 0xF603C0 (32x64, bank 13).
 - todo list as surveyed (scenery / CG lettering, 240x160 8bpp linear, no tile budget): 0xCD5488 / 0xCDA5B4 side

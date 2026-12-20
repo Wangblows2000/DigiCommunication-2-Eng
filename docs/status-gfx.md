@@ -174,14 +174,27 @@ Proof (JA ROM): work/gfx/proof/unlock_routes_ja.png.
 - Read: screens_00..11 (fixed above; Stage Select h5x10 title kept: JA 12 px glyphs need 2 more
   tiles than the 1 free). build.py rc 0, sha1 4065d681.., deck route ok.
 
+## Session 11 (2026-12-20)
+- Card banners: tiny.py condensed face `tinyc` (PICO-8 style 3-wide M/N, 2-wide C/E/S/L, TT
+  ligature); cards.py banner = navy plate inside the frame x 3..28 (NUISANCE / MANAGER 26 px),
+  names too wide for 24 px use tinyc for the whole card, outline clipped at the frame. Deck grid
+  proof work/gfx/proof/deck_grid_en.png: no bleed between cards.
+- Read and fixed: screens_12..21, captions_00/01 (others: same renderer, all k10), obj_01..06.
+  Fixes: C16058 tile gap, C50100 hair clip kept, C9DC28 specks, CB141C awning flat fill, CDF54C
+  Omochan font/fit, CE9FE8 SALE nobori, CFFB4C SUPER, NEW CEE5C4 VACANT / LOT sign (survey miss),
+  captions ☆ -> ★ (JA uses ★; captions.py NORM), menulabels F95BA8 Manager Ranking pill (roles fix:
+  was a dark pill with light specks). flags.tsv re-read at zoom (notes updated).
+- Proofs: deck_grid_en.png, cg_evil_en.png (album), result_points_blank_en.png (bug below).
+- build.py rc 0, sha1 b8362c95.., cold boot to title ok.
+
 ## Next (in order)
-1. Read final_screens_12..21, final_captions_00..08, final_obj_01..06 (regenerated this session)
-   at 2-3x; fix what is amateur. Card banner width (above).
-2. Re-check flags.tsv readings at zoom (0xC50100 SFX ズイッ/ウィーン -> LOOM!/WHIRRR first).
-3. In-game proofs: results Shop Points "118.95M" with the new glyphs (story --chapter 6 --win, A
-   every 90 frames, step 90/91), Defeat banner, a caption in-game, titles list 0xB452A4 (screen not found),
-   win/loss big banner digits, each redrawn storefront / CG in its story scene (story --chapter N:
-   CGs 0xC50100 / 0xCB141C / 0xC9DC28 show the BGG gang: probably "The BGG Gang Plot", 11-15).
+1. Shop Points "118.95M": '.' and 'M' render blank although the glyphs are in the font (see
+   docs/re/graphics.md): engine handoff (or remap to codes the draw path shows).
+2. Read final_captions_02..08 once (same renderer; low risk).
+3. In-game proofs still missing: Defeat banner, a caption in-game, titles list 0xB452A4 (screen not
+   found), win/loss big banner digits, storefronts / CGs C50100 / CB141C / C16058 in scene (album
+   navigation: B from a CG returns to the grid, then RIGHT; DOWN after a row left the album in my
+   script: needs a better route).
 Tile budget: tilemapped images may not grow their tile count; run tools/gfx/tilebudget.py NAME
 after every edit (insert.py fails loudly otherwise). Copy whole 8x8 cells for background repair so
 tiles dedupe (see specs/stagesel.json).

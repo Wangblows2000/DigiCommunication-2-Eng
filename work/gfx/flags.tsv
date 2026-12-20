@@ -1,14 +1,15 @@
 image	japanese	english	note
-0cf1f6c	(yellow nobori) 生ビール? + small red text	BEER	glyphs unclear at 1x (生/ラ/ベ/ル?); small red line dropped
+0cf1f6c	黒ラベル (yellow nobori) + small red text above	BEER	re-read at 8x: 黒ラベル = a beer brand (Black Label); generic BEER fits the 8 px banner; small red line dropped
 0cf1f6c	海料理、宴会、宿泊	FOOD PARTIES ROOMS	"seafood" shortened to FOOD for width (tiny font)
-0ce9fe8	(yellow nobori, unreadable)	SALE	source text unreadable
+0ce9fe8	(yellow nobori, unreadable)	SALE	re-read at 8x: still a column of 2-3 px blobs; redrawn inside the tilted banner in its dark ink
 0ce9fe8	ズルズル / らーめん / ズルズル	SLURP / RAMEN / SLURP!	shop name is slurping onomatopoeia; translated, not romanized
 0ce9fe8	(sign with maneki-neko) 福 or 招	LUCK	single kanji, 10x12 px
-0cffb4c	すっ.. (red sign cut at right edge)	SUPER	cut-off word, guessed
+0cffb4c	ずん.. or すん.. (red sign cut at right edge)	SUPER	re-read at 6x: heavy red kana, cut after 2 glyphs; word unknown, SUPER kept (shop sign); now heavy font like the JA
 0cffb4c	(pink poster title, unreadable)	LOVE / LOVE!	source unreadable; hearts poster
 0cffb4c	2割引	SALE	no % glyph in the tiny font
 0d07628	にやそ (hanging scroll)	NYASO	romanized; meaning unclear (にゃそ?)
 0ce6fc0	刈巣魔	Charisma	script ui:0xab14a8 = Charisma
 0cdf54c	スーパーおもちゃん	SUPER OMOCHAN	script ui:0xab1488 = Super Omochan
-0c50100	ズイッ / ウィーン (red SFX arc; red B and yellow S kept as Latin)	LOOM! / WHIRRR	reading uncertain: glyphs cut by the four members; B = gang emblem letter?
+0c50100	ズイッ / ウィーン (red SFX arc; red B and yellow S kept as Latin)	LOOM! / WHIRRR	re-read at 4x: left glyphs cut by the members (ズ.. イ visible), top イ ー ン clear; ズイッ = looming lean-in, ウィーン = machine whirr; kept
 0cb141c	ブラックゲーマーズ (awning, cut by her head and both edges)	BLACK GAMERS (ACK .. ERS visible)	read from the visible ク ゲ .. ズ; store = Black Gamers
+0cee5c4	あきち (small wooden sign on the grass, picture bottom; wraps to image rows 0..14)	VACANT / LOT	空き地 = vacant lot; was missed by the survey

@@ -54,6 +54,19 @@ F = {
 }
 
 
+# condensed overrides (font 'tinyc'): card banners NUISANCE / MANAGER must fit the 26 px card
+# frame (x 3..28); PICO-8 style 3-wide M / N, 2-wide C / E / S
+FC = dict(F, **{
+    'M': ['###', '###', '#.#', '#.#', '#.#'],
+    'N': ['##.', '#.#', '#.#', '#.#', '#.#'],
+    'C': ['##', '#.', '#.', '#.', '##'],
+    'E': ['##', '#.', '##', '#.', '##'],
+    'S': ['##', '#.', '##', '.#', '##'],
+    'L': ['#.', '#.', '#.', '#.', '##'],
+    'Ŧ': ['#####', '.#.#.', '.#.#.', '.#.#.', '.#.#.'],  # TT ligature (cards.py maps 'TT')
+})
+
+
 def width(text, sp=1, kern=None):
     return len(render(text, sp, kern)[0])
 
