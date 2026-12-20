@@ -484,7 +484,39 @@ def job_cee5c4():
     return name, rewrap(idx), pal
 
 
-JOBS = [job_cd5488, job_cda5b4, job_ca7490, job_c16058, job_c50100, job_cb141c, job_cee5c4]
+def job_ccc144():
+    """CG: two students on Maneki Neko Street (blurred shop signs behind them; survey miss found by
+    the 2026-12-20 zoomed re-check): red cat sign 福 -> LUCK (as on 0xCA7490), the cut らー.. on the
+    orange sign -> "RA" (RAMEN, cut by the frame), kana fragment on the white panel and kanji on the
+    red lantern (both half hidden by his head) erased."""
+    name = '0ccc144_240x160'
+    idx, pal = base(name)
+    H, W = idx.shape
+    rgb = pal[idx]
+    orange = lambda c: (c[..., 0] > 200) & (c[..., 2] < 150) & (sat(c) > 60)
+    paleyellow = lambda c: (c[..., 0] > 190) & (c[..., 1] > 180) & (c[..., 2] < 170) & (sat(c) > 40)
+    rgb, m1 = erase(idx, pal, rgb, (5, 81, 19, 96), paleyellow, grow=2, grow_pred=lambda c: ~red(c))
+    rgb, m2 = erase(idx, pal, rgb, (219, 44, 239, 70), lambda c: (sat(c) < 60) & (c.max(-1) < 170), grow=1,
+                    grow_pred=lambda c: ~orange(c))
+    # red panel: white kana strokes -> red; lantern: grey kanji strokes -> red
+    rgb, m3 = erase(idx, pal, rgb, (208, 96, 224, 110), lambda c: (sat(c) < 50) & (c.min(-1) > 200), grow=1,
+                    grow_pred=lambda c: ~red(c) & (c.min(-1) > 150))
+    rgb, m4 = erase(idx, pal, rgb, (228, 92, 239, 126), lambda c: (sat(c) < 70) & (c.max(-1) < 180), grow=1,
+                    grow_pred=lambda c: ~red(c))
+    sign = idx[81:97, 5:20]
+    flat = np.bincount(sign[red(pal[sign])]).argmax()  # the sign's flat red (inpaint left a blotch)
+    idx = commit(idx, pal, rgb, m1 | m2 | m3 | m4)
+    idx[m1] = flat
+    px = idx.tolist()
+    redraw.op_text(px, {'lines': ['LU', 'CK'], 'font': 'tiny', 'rect': [7, 82, 17, 95], 'lh': 6,
+                        'i': nearest(pal, (255, 235, 60))})
+    idx = np.array(px, dtype=np.int32)
+    idx = draw(idx, pal, fit_layer(W, H, 'RA', 'Kalam-Bold.woff', (223, 48, 239, 64),
+                                   [(0, (41, 41, 41), (0, 0))], angle=8, align='l'))
+    return name, idx, pal
+
+
+JOBS = [job_ccc144, job_cd5488, job_cda5b4, job_ca7490, job_c16058, job_c50100, job_cb141c, job_cee5c4]
 
 
 def main():

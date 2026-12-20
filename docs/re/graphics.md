@@ -136,3 +136,24 @@ EEPROM 8 KiB (8-byte blocks byte-reversed in .sav). EWRAM mirror: object [0x0300
 data base [obj+4]=0x02002198. Bit getters 0x08055B38 (+0x776), 0x08055B74 (+0x77E), 0x08055BB0
 (+0x786): stage bitsets; 0x08055CA4 (+0x7E7): menu flags (bit1 Friends/Collection/Continue, bit2
 Stage Select; main menu 0x08002DDC). tools/gfx/qa/unlock.py writes them at the title screen.
+
+## Japanese-left check on unchanged graphics (2026-12-20)
+Scope: every extracted image with no English redraw = byte-identical to the JA original in the build:
+772 MBM (work/gfx/ja/mbm minus gfx/en/mbm) + 59 raw OBJ (work/gfx/ja/obj minus gfx/en/obj).
+- OCR backstop (skill ocr_jp.py, rapidocr, --scale 3) on all 831: 1 flagged, 0x09AFC0 240x56
+  (Game Boy-green room strip; the "text" is a wall vent) = false positive. Recall check on 80 known-JA
+  originals: 27/80 flagged, so OCR alone is not proof; the visual passes below are the check.
+- 59 OBJ read at 3x: no Japanese (stage tiles PKO n / EX n, blank card stripes, SELECT / START / B
+  buttons, "?" pill F953A0/F957A4, digit "1" E3CF04; F85358/F8555C are not graphics).
+- 88 unchanged 240x160 CG/scenery re-read at 2x (the session-6 sweep read them at 1x): SURVEY MISS
+  0xCCC144 (CG, two students on Maneki Neko Street) red cat sign 福, cut らー on the orange sign,
+  kana on a red panel and kanji on a lantern -> fixed (signs2.py job_ccc144: LU/CK, "RA", fragments
+  erased). Rest clean: 0xC08170 sign = GAMERS logo, 0xC3B5F4 cake plate / 0xC111B4 bus plate /
+  0xC80F08 GBA HUD / 0xC60378 note = unreadable marks, 0x118674 "Pocket Ring Ring" English.
+- Not re-read at zoom (read at 1x/2x in the session-5/6 sweep only): 91 portraits 120x160, 92 mid
+  (65..95 px), 430 small (<=64 px), 71 other large sizes (128x88, 256x256, 168x144, ..).
+  Kept by ruling: Broccoli logo 0x1197A8 / 0xADBA94.
+- Storefront 0xCD5488 seen in a scene via a test ROM (MBM id table entry 0xAB18FC = 0xCFFB4C
+  repointed to 0xCD5488, story --chapter 11, 14 A-taps): work/gfx/proof/storefront_gamers_cd5488_en.png.
+  Its real scene (script 0xD22DE4, Fake Dejiko arc climax, id 0x5CA at 0xD23128) was not reached:
+  story --chapter 22/24/25 stay black on cold boot.

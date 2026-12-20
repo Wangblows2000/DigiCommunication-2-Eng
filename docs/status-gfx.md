@@ -214,7 +214,30 @@ Proof (JA ROM): work/gfx/proof/unlock_routes_ja.png.
 - Found, not graphics: "1 Gema Coins" plural; album titles cut in the bubble ("Dejiko Is Sick", ny;
   "Black Gema Gema Gan"); Manager Ranking 位/億/万 still Japanese (known); Shop Points "118 95".
 
+## Session 13 (2026-12-20)
+- Glossary sweep (tools/gfx/termgrep.py JA-term -> script EN): menu label データを交換する
+  "Exchange Data" -> "Trade Data" (script: trade); other menu labels, cards, scenery, howto, small UI
+  match the script/glossary. Kept: stage tile "SHOP ST." (Shopping Street Arc; "STREET" does not fit
+  21 px in tiny), card "MILLION YEN" (no script name for the card; text writes 1,000,000 yen).
+- CUSTOMER (Customer Swap card) now 26 px inside the frame (ST ligature kern); MILFEULLE stays 27 px
+  (helper cards break the frame in JA too).
+- Storefront 0xCD5488 in-game (test-ROM swap, docs/re/graphics.md): GAMES pane now as tall as VIDEO,
+  tilted clear of the head (signs2.py GAMES_RECT; also on 0xCDA5B4).
+- Polish from the proof contact sheets (tools/gfx/proofsheet.py -> work/gfx/sheets/proof_NN.png):
+  sound test SFX / VOICES / EXIT in bold caps like BGM (was mixed fonts); deck tabs: small variants
+  F59BF4/F59DFC/F5A004/F5A20C now h4x8 (Turbo/Manager small looked large and overlapped), Nuisance
+  large h5x10; "Cherry Blossoms & / Caterpillars, nyu" label k10 sp1 (sp0 glued "ill").
+  Fresh proofs: deck_tabs_en, stage_select_fresh_en, fukuwarai_menu_en, petit_games_menu_en.
+- Japanese-left check of unchanged graphics: docs/re/graphics.md §Japanese-left check; survey miss
+  0xCCC144 fixed (signs2.py job_ccc144).
+- New tools: termgrep.py, proofsheet.py, qa/taps.py (gbarun --then with absolute shot paths).
+- build.py rc 0, sha1 bd2bf282.., cold boot to title ok.
+- Seen, not graphics (engine): banner "0times" (no space), fukuwarai save list 点 / "Mana",
+  ranking 位/億/万, result values overflowing the panel ("99,990,000" past the right edge).
+
 ## Next (in order)
+0. Zoomed re-read of the unchanged non-240x160 MBMs (list in docs/re/graphics.md); in-game shot of
+   0xCCC144 (CG album, memories --cg) and of the real 0xCD5488 scene (Fake Dejiko arc climax).
 1. Shop Points "118.95M": '.' and 'M' render blank although the glyphs are in the font (see
    docs/re/graphics.md): engine handoff (or remap to codes the draw path shows).
 2. W/L big-banner cells: composer 0x0807FA6C from screen 0x080072CC (menu state table 0x0809533C);
