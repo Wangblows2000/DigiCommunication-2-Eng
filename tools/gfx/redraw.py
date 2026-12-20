@@ -9,6 +9,7 @@ Ops (rects are [x0,y0,x1,y1] inclusive):
   colfill {rect, side: t|b}
   copy {rect, to:[x,y], from: name?}    copy original pixels (from another image if given)
   erase {rect, ink:[idx..], grow:n}     pixels with ink indices (dilated by grow) -> nearest other pixel in row
+  bgfill {rect, bg:[idx..]}             per row: non-bg pixels between the first and last bg pixel -> nearest bg
   pixels {i, pts:[[x,y]..]}
   text {text, font, rect, i (fill), o (outline idx), o8 (bool), s (shadow idx), sdx, sdy,
         align: c|l|r, valign: c|t|b, sp (letter spacing), lines (list) / lh (line height),
@@ -283,6 +284,18 @@ def apply(spec):
             for y in range(y0, y1 + 1):
                 for x in range(x0, x1 + 1):
                     px[ty + y - y0][tx + x - x0] = src[y][x]
+        elif k == 'bgfill':  # sign boards: non-bg pixels between a row's first and last bg pixel
+            x0, y0, x1, y1 = R(o['rect'], px)  # -> nearest bg pixel in the row (rim outside kept)
+            bg = set(o['bg'])
+            for y in range(y0, y1 + 1):
+                xs = [x for x in range(x0, x1 + 1) if px[y][x] in bg]
+                if not xs:
+                    continue
+                row = px[y][:]
+                for x in range(xs[0], xs[-1] + 1):
+                    if row[x] not in bg:
+                        n = min(xs, key=lambda b: abs(b - x))
+                        px[y][x] = row[n]
         elif k == 'erase':
             x0, y0, x1, y1 = R(o['rect'], px)
             ink = set(o['ink'])

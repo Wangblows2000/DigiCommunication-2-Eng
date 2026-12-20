@@ -59,3 +59,15 @@ are built by tools/gbarun/build.sh against an mGBA source tree (`MGBA=`, default
 5. Minigames: unlock.py `mini`; instruction/HUD/results shots per game; list leftovers here.
 6. Colour: find a window that draws {cN} (story/opening/shop boxes and the detail window do not).
 7. emu.py --smoke needs Mesen (not installed); gbarun tours are the smoke for now.
+
+## For engine (from graphics, 2026-12-20)
+- Fukuwarai save-slot list (Fukuwarai > View Saved Data; unlock.py party + A, DOWN x2, A): font
+  strings, not art. 点 = ui:0x15d678 "%10d点" (ptrs 0x524a0 0x52630) and ui:0x15d690 "%10s点"
+  (ptr 0x52504); 店長 = ui:0xfc314 shows clipped as "Mana" (cell too narrow for "Manager").
+  Proof work/gfx/proof/fukuwarai_saves_en.png.
+- Manager Ranking (Collection > Profile Cards > Manager Ranking): rows still show 位, 億/万, and
+  store names パプリカ / ブロッコリー / カリフラワー / トマト / キャロット ("20位 Gamers パプリカ Store",
+  "2億9000万 pt"). Proof work/gfx/proof/ranking_en.png.
+- Profile card view (Collection > Profile Cards > View Cards > A): "Total W/L  0勝  0敗" is font text
+  drawn into OBJ VRAM (oam.py: no ROM source) from SJIS "%6d勝%6d敗" at ROM 0x95588 (not in
+  text/ja/ui.json); name row "A店長" = player name + 店長. Proof work/gfx/proof/profile_card_en.png.

@@ -1,0 +1,23 @@
+[
+ {"name": "00ea280_16x16", "ops": [
+  {"op": "fill", "rect": [0, 3, 15, 14], "i": 0},
+  {"op": "text", "text": "PTS", "font": "tiny", "bold": 1, "sp": 1, "rect": [0, 4, 15, 13], "i": 10, "o": 1, "o8": true}]},
+ {"name": "0ab89e0_32x64", "ops": [
+  {"op": "erase", "rect": [8, 6, 26, 44], "ink": [9, 7]},
+  {"op": "text", "text": "S", "font": "tiny", "s": 7, "sdx": 1, "sdy": 0, "rect": [16, 10, 21, 14], "i": 9},
+  {"op": "text", "text": "A", "font": "tiny", "s": 7, "sdx": 1, "sdy": 0, "rect": [16, 17, 21, 21], "i": 9},
+  {"op": "text", "text": "L", "font": "tiny", "s": 7, "sdx": 1, "sdy": 0, "rect": [16, 24, 21, 28], "i": 9},
+  {"op": "text", "text": "E", "font": "tiny", "s": 7, "sdx": 1, "sdy": 0, "rect": [16, 31, 21, 35], "i": 9}]},
+ {"name": "0ab8be0_32x64", "ops": [
+  {"op": "erase", "rect": [8, 6, 26, 44], "ink": [9, 7]},
+  {"op": "text", "text": "S", "font": "tiny", "s": 7, "sdx": 1, "sdy": 0, "rect": [16, 10, 21, 14], "i": 9},
+  {"op": "text", "text": "A", "font": "tiny", "s": 7, "sdx": 1, "sdy": 0, "rect": [16, 17, 21, 21], "i": 9},
+  {"op": "text", "text": "L", "font": "tiny", "s": 7, "sdx": 1, "sdy": 0, "rect": [17, 24, 22, 28], "i": 9},
+  {"op": "text", "text": "E", "font": "tiny", "s": 7, "sdx": 1, "sdy": 0, "rect": [17, 31, 22, 35], "i": 9}]},
+ {"name": "0ab8de4_32x64", "ops": [
+  {"op": "erase", "rect": [8, 6, 26, 44], "ink": [9, 7]},
+  {"op": "text", "text": "S", "font": "tiny", "s": 7, "sdx": 1, "sdy": 0, "rect": [16, 10, 21, 14], "i": 9},
+  {"op": "text", "text": "A", "font": "tiny", "s": 7, "sdx": 1, "sdy": 0, "rect": [16, 17, 21, 21], "i": 9},
+  {"op": "text", "text": "L", "font": "tiny", "s": 7, "sdx": 1, "sdy": 0, "rect": [17, 24, 22, 28], "i": 9},
+  {"op": "text", "text": "E", "font": "tiny", "s": 7, "sdx": 1, "sdy": 0, "rect": [17, 31, 22, 35], "i": 9}]}
+]

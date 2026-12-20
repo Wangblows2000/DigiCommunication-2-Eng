@@ -62,7 +62,9 @@
 | Big banner glyphs あと N 万円 / 人 / 日 / 破産まで / サドンデス / 勝敗 | 28 glyphs | MBM 0xD7CBC4 448x32 (16x32 cells: 0-9, あ と 円 人 日 万 億 破 産 ま で サ ド ン デ ス 勝 敗). todo: English needs the composing code (glossary writes 300万円 as 3,000,000 yen: a glyph swap cannot add the zeros) |
 | Small UI (キャラ単位で選ぶ, 選曲と再生, 効果音/セリフ/終了, セーブ中) | 4 | done: Choose by Character, Choose & Play Songs, SFX / Voices / Exit (BGM kept), Saving (specs/smallui.json) |
 | Fukuwarai part labels (ひだりめ ..) | 6 | = the phrase cells above (done) |
-| Fukuwarai save-slot list (01 ———点 / ———店長) | ? | runtime after "Save?" (unlock.py party + taps): 点 / 店長 look like font text (ui 182 "店長"): engine handoff, not checked as art |
+| Fukuwarai save-slot list (01 ———点 / ———店長) | - | font strings, not art: ui:0x15d678 "%10d点", ui:0x15d690 "%10s点", ui:0xfc314 店長 (clipped "Mana"); engine handoff in docs/status.md. Proof work/gfx/proof/fukuwarai_saves_en.png |
+| Profile card "0勝 0敗", Manager Ranking 位/億/万/store names | - | font text (OBJ VRAM, no ROM source): "%6d勝%6d敗" at 0x95588; engine handoff in docs/status.md |
+| Sweep finds (flag, PTS mark, CG thumbnails, storefront signs) | 13 done + todo list | see §Sweep |
 | Broccoli logo 0x1197A8, 0xADBA94 | 2 | company logo: kept |
 ## Sweep (tools/gfx/sweep.py -> work/gfx/sheets/sweep/, list.txt maps sheet -> images)
 798 MBMs without an EN redraw: small (<=64 px) 439 on sweep_s_00..09, mid 116 on sweep_m_00..02,
@@ -70,11 +72,26 @@ large 243 on sweep_l_00..15.
 - sweep_s_00..09 read 2026-12-19. No Japanese: props, Fukuwarai face parts, clouds, stars, items,
   GAME OVER / SCORE / TIME UP! / Perfect! / BONUS / COMBO / MAX / PUSH ST / TIME EXTEND (English
   already), CG thumbnails (art only).
-- Japanese found (todo): 0x0EA280 (16x16 red "Zん"-like mark: zoom to read); 0xAB89E0 0xAB8BE0
-  0xAB8DE4 (shop banner flag, vertical red katakana); CG gallery 64x64 thumbnails that show text
-  cards: 0xAE1464, 0xAE21C4, 0xAE4F98, 0xAE5410, 0xAE55CC (tiny Japanese, likely mirror large
-  text screens: redraw after the large ones).
-- sweep_m_00..02 and sweep_l_00..15: not read yet.
+- Done (gfx/specs/sweep.json): 0x0EA280 てん -> "PTS" (tiny caps, orange/white); shop flag 大セール
+  0xAB89E0 0xAB8BE0 0xAB8DE4 (3 wave frames) -> vertical "SALE". CG gallery 32x32 text-card
+  thumbnails 0xAE1464 システム, 0xAE21C4 サブゲーム, 0xAE4F98 0xAE5410 0xAE55CC ミッション
+  (tools/gfx/thumbs.py): white card + X rebuilt, heading SYSTEM / SUBGAME / MISSION in tiny caps,
+  body (1-2 px blur, unreadable in Japanese too) as grey greeking in the same line layout.
+- sweep_m_00..02 and sweep_l_00..15 read 2026-12-20. No Japanese: speech bubbles, portraits,
+  backgrounds, gems, rank strip 0xB43258 (SSS..C-, English), sound test 0x9E1B8 (English),
+  roulettes, shop rooms, story CGs without lettering, 0xABC7BC (line art strip).
+- Kept: Broccoli company logo 0x1197A8 / 0xADBA94 (ブロッコリー, with BROCCOLI under it).
+- Done (gfx/specs/signs.json, new redraw op `bgfill`): Black Gamers storefront 0xCDA5B4
+  ブラックゲーマーズ -> "BLACK GAMERS", テレビゲーム -> "VIDEO GAMES" (two window panes); Gamers
+  storefront 0xCD5488 テレビゲーム -> "VIDEO GAMES" (red); 0xCEE5C4 病院 -> "HOSPITAL".
+- todo (scenery / CG lettering, 240x160 8bpp linear, no tile budget): 0xCD5488 / 0xCDA5B4 side
+  vertical sign "..ーマーズ" (cut at the right edge) and top-left fragment; 0xCDF54C (shop sign
+  スーパー..おでんちゃん?), 0xCE2C94 (shop board ぷちこ.. + あ), 0xCE6FC0 (building sign, partly
+  cut), 0xCE9FE8 (street shop signs ラーメン.. vertical), 0xCF1F6C beach street (海の家, 中田屋,
+  中田屋旅館, 焼いかそば おでん, 貸, かき氷, 氷), 0xCFFB4C / 0xD037A8 shop interior signs,
+  0xD07628 vertical scroll, CGs 0xC50100 and 0xCB141C (katakana sound effects), 0xC9DC28 (big
+  kanji in the background), 0xCA7490 (street signs), 0xC16058 (blue sign: zoom to check).
+  0xCBE4F4 "GAME" is English.
 
 ## Japanese drawn by text fonts on the board (engine handoff, not graphics)
 Poison tests (tools/gfx/qa/poison.py) show these come from strings, not art: shop HUD "0人"

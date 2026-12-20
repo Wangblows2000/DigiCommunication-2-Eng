@@ -68,15 +68,26 @@ Proof (JA ROM): work/gfx/proof/unlock_routes_ja.png.
 - tools/gfx/sweep.py: contact sheets of every MBM without an EN redraw (798: 439 small, 116 mid,
   243 large) -> work/gfx/sheets/sweep/ + list.txt. build.py rc 0 (sha1 fdd9a89e..).
 
+## Session 6 (2026-12-20)
+- Sweep finished: all 29 sheets read (docs/re/graphics.md §Sweep). Redrawn: PTS mark 0x0EA280,
+  SALE flag x3, 5 CG text thumbnails (tools/gfx/thumbs.py), storefront signs BLACK GAMERS /
+  VIDEO GAMES x2 / HOSPITAL (gfx/specs/signs.json; new redraw.py op `bgfill`).
+- Fukuwarai save list 点/店長, profile card 勝/敗, Manager Ranking 位/億/万/store names = font
+  strings: offsets in docs/status.md "For engine".
+- Banner sheet 0xD7CBC4: skipped (docs/re/graphics-banner.md not written yet).
+- Proof (cold boot, build/nyo_en.gba sha1 3baf02dd.., build.py rc 0, all redraws above in):
+  work/gfx/proof/coll_mini_menus_en.png, friend_battle_en.png
+  (0xACA74C "Player entry in progress."), howto_en.png, ranking_en.png, fukuwarai_saves_en.png,
+  album_locked_en.png, profile_card_en.png. Routes: unlock.py + --then scripts, e.g. puchi then
+  "tap A; DOWN x2; A" = how-to; card then "DOWN; A; A" = own profile card.
+
 ## Next (in order)
-1. Sweep: small sheets s_00..09 read (findings in docs/re/graphics.md §Sweep: banner flag x3,
-   0x0EA280 mark, 5 CG text thumbnails). Read sweep_m_00..02 and sweep_l_00..15 next, then redraw
-   every Japanese-bearing image or list it as kept-with-reason.
-2. Big banner glyph sheet 0xD7CBC4: wait for docs/re/graphics-banner.md (engine agent), else last.
-3. Proof shots still missing: friend battle 0xACA74C, how-to, Victory/Defeat, result, caption,
-   collection, minigame menu (unlock.py friends/mini/puchi/party/coll); titles list and W/L strip
-   at runtime (find the screens).
-4. Fukuwarai save-slot list 点/店長: check art vs font (qa/oam.py at that screen).
+1. Scenery/CG lettering todo list in docs/re/graphics.md §Sweep (beach street 0xCF1F6C first).
+2. Banner glyph sheet 0xD7CBC4 once docs/re/graphics-banner.md exists.
+3. Proofs still missing: Victory/Defeat, result screens, a caption in-game, titles list 0xB452A4
+   (screen not found: not the profile card, whose title is font text), W/L strip (needs a traded
+   friend card), gallery thumbnails (Album shows ???? until CGs are unlocked: find the CG unlock
+   bits for unlock.py), the redrawn storefronts (story scenes).
 Tile budget: tilemapped images may not grow their tile count; run tools/gfx/tilebudget.py NAME
 after every edit (insert.py fails loudly otherwise). Copy whole 8x8 cells for background repair so
 tiles dedupe (see specs/stagesel.json).
