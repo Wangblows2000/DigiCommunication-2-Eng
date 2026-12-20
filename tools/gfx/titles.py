@@ -40,16 +40,9 @@ def main():
         bands.append(cur)
     assert len(bands) == len(TITLES), bands
     px = [r[:] for r in orig]
-    for ty in range(H // 8):  # each 8x8 cell with lettering -> nearest lettering-free cell in its row
-        free = [tx for tx in range(W // 8) if not any(ink[y][x] for y in range(ty * 8, ty * 8 + 8)
-                                                       for x in range(tx * 8, tx * 8 + 8))]
-        for tx in range(W // 8):
-            if tx in free:
-                continue
-            src = min(free, key=lambda f: abs(f - tx))
-            for y in range(ty * 8, ty * 8 + 8):
-                for x in range(8):
-                    px[y][tx * 8 + x] = orig[y][src * 8 + x]
+    for y in range(H):  # every 8x8 cell = the plain column-0 cell of its row (no stray dither dots)
+        for x in range(8, W):
+            px[y][x] = orig[y][x % 8]
     for (y0, y1), t in zip(bands, TITLES):
         c = collections.Counter(orig[y][x] for y in range(y0, y1 + 1) for x in range(W) if ink[y][x])
         light = c.most_common(1)[0][0]
@@ -58,9 +51,19 @@ def main():
         top.sort(key=lambda i: -c[i] * (L - lum(pal, i)))
         out, sh = top[0], top[1]
         cy = (y0 + y1) // 2
-        o = {'text': t, 'font': FONT.get(t, 'h6x12'), 'rect': [1, cy - 9, 94, cy + 9], 'i': light,
-             'o': out, 'o8': True, 's': sh, 'sdx': 1, 'sdy': 1}
-        redraw.op_text(px, o)
+        # bold like the original; tighter spacing before a smaller font
+        for font, bold, sp in (('h6x12', True, 1), ('h6x12', True, 0), ('h5x10', True, 1),
+                               ('h5x10', True, 0), ('h5x10', False, 1)):
+            o = {'text': t, 'font': font, 'bold': bold, 'sp': sp, 'rect': [1, cy - 9, 94, cy + 9],
+                 'i': light, 'o': out, 'o8': True, 's': sh, 'sdx': 1, 'sdy': 1}
+            trial = [r[:] for r in px]
+            redraw.op_text(trial, o)
+            if o['_bbox'][0] < 1 or o['_bbox'][2] > 94:
+                continue
+            px[:] = trial
+            break
+        else:
+            raise SystemExit('no fit: ' + t)
         print('%-20s rows %3d-%3d fill %02x outline %02x shadow %02x ink %s' % (t, y0, y1, light, out, sh, o['_bbox']))
     redraw.save(NAME, px, pal)
     if '--sheet' in sys.argv:

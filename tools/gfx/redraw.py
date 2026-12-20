@@ -116,10 +116,14 @@ def render_line(text, font, sp=1, bold=0, kern=None):
     m = [[0] * W for _ in range(H)]
     x = 0
     for k, (rows, a) in enumerate(gl):
+        # W / w: bolding would fill the 1-px gaps between the diagonals (reads as a barred W);
+        # those pixels stay thin
+        smart = bold and text[k] in 'Ww'
         for y in range(H):
             for xx, v in enumerate(rows[y]):
                 if v:
-                    for b in range(bold + 1):
+                    gap = smart and xx + 2 < len(rows[y]) and rows[y][xx + 2]
+                    for b in range(1 if gap else bold + 1):
                         m[y][x + xx + b] = 1
         x += a + bold + sp + (kern or {}).get(k, 0)
     # trim blank rows
