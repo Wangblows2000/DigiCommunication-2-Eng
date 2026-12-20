@@ -35,6 +35,11 @@
   and goals in every mission record (ゲーマーズ x51, ブラックゲーマーズ x44, "300万円かせぐ",
   "かせげ！" ...). The build keeps them Japanese ("kept Japanese 432") until English exists.
 
+## Release blockers
+- **Crash (black screen) entering story position 24 "Leave It to Piyoko"** in English only, after
+  "Gaba gaba gaba!?" (before the stage with mission ui:0xd5587c "10,000,000 yen" / ui:0xd55885
+  "Earn!"). Repro, bisect and leads: item 3g. Every later chapter is reached through it.
+
 ## Build dependencies (item 6)
 `python3 tools/build.py` needs only: rom/ (hash-checked), Python 3 + Pillow (gfx insert), and
 **armips on PATH** (`shutil.which("armips")` in tools/nameentry.py and tools/pager.py; here
@@ -146,6 +151,38 @@ are built by tools/gbarun/build.sh against an mGBA source tree (`MGBA=`, default
    - "Ranking 位/億/万 still Japanese": ROM scan finds no live format with 位; 億/万 formats are
      all bypassed (money.py). Need the screen name from graphics to look further.
    - Minigame results: petit 0 game over -> A restarts (no results screen); 1/2 not over in 2 min.
+3g. **Engine11** (work/qa/engine11/; a.gba = ranking build, b.gba = + " times"):
+   - **Manager Ranking "140M pts"** (done, engine11/rank/rk.png): ranking site 0x080524A4 moved from
+     money.py to points.py/points.asm `rank` ("%dM pts", "%d.%dM pts", "%d.%02dM pts", below 1M
+     "%d0,000 pts"); right-aligned, fits. points hook moved to 0xFC1F00..0xFC2100 (288 bytes;
+     0xFC1D00..0xFC1E00 now unused), build.py FREE starts 0xFC2100.
+   - HUD unit ui:0x1458d0 -> " times" (uix.zzzzzfix.tsv, reason in flags/engine.tsv). **Not yet seen
+     on screen** (built into b.gba only).
+   - **Story position 24 black screen = REAL English bug** (release blocker, below). The direct
+     warp (progress.py story --chapter 24/25) goes black in Japanese too (warp artifact: chapter 22
+     works, 24/25 do not; leave them out of warp tours). Natural route reproduces it in English
+     only: `progress.py story --chapter 23 --win` + work/qa/engine11/ch/n23e.txt (stage, then shop),
+     then the shop exit (engine11/c24/route.txt: START, wait, A, LEFT, A = sell goods Yes; START =
+     Done; B = Quit, A, LEFT, A), then mash A: ch24 story plays to "Gaba gaba gaba!?" and the next
+     scene load (Japanese: Rikku "ピヨコラさま…あなたはワガママすぎたのです…", record 0xd277c8, then
+     the stage) crashes: the task list runner 0x0805CD04 calls a node with a garbage vtable
+     (heap corrupted; wild pc, lr 0x0805CD27). Japanese ROM loaded with the English state does not
+     crash. Bisect (KEEP overrides via --extra, scratch scripts): the crash goes away only when
+     **both** mission strings ui:0xd5587c "10,000,000 yen" (JA "1000万円", 8 bytes) and ui:0xd55885
+     "Earn!" (JA "かせげ！") stay Japanese; either one English still crashes. Readers: 0x0805745C /
+     0x08057464 (mission [+4]->[+0x20]->[+8]/[+0xC]), drawn by 0x080528E6.. on the mission card
+     (surface 128 px wide, x = (w - 6*strlen)/2 = 22, so not a negative x; a clamp did not help,
+     removed). Drawer 0x080529B0 draws the string 5 times outlined via 0x080703A8 with font object
+     r1 (0x02008A30 at that point). Next: watch what 0x080703A8 writes for ASCII in that font
+     (glyph lookup of non-SJIS bytes?) or which other code copies these two strings (e.g. into a
+     fixed heap buffer sized from the Japanese length); compare with chapter 6's card
+     ("3,000,000 yen"/"Earn!", which works). States: engine11/ch/sh8/s18.st (2 taps before the
+     crash; load it on any build: tools/qa/runst.py ROM STATE OUT SCRIPT).
+   - New helpers: tools/qa/runst.py (gbarun script from a savestate: win/bgm/until/r32),
+     tools/qa/recsizes.py (record payload sizes JA vs build).
+   - Not done this run: post-stage shop HUD JA comparison (item 3), minigame results (4), full
+     tour_all review (5). The shop flow above (sell prompt LEFT = Yes, START = Done, B = Quit)
+     is what the results segment of tour_all.py needs to leave the shop.
 4. **Done**: Latin name "Kai" typed (nm/n1.png), saved (EEPROM, bytes reversed per 8-byte block:
    "iaK"), cold boot > Continue resumes the card phase (nm/q1.png), profile card shows Kai (p2.png).
 5. Minigames (engine6/u/pg, fw): Petit Games menus, ranking ("80 pts"), Pocket Ring Ring /

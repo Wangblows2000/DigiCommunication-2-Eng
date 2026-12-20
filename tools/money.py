@@ -4,7 +4,7 @@
 build.py calls apply(rom). Sites (docs/re/engine.md "Numbers"):
   0x0800B3FC(dst, v)       results bonus list "%d万" / "%d億%d万" / "%d億"  -> "3,000,000"
   0x080093A0..0x080093F1   profile card money "%2d億%04d万" / "%4d万"      -> "3,000,000 yen"
-  0x080524A4..0x080524E5   ranking (mode 3) "%d億" + "%d万" (then "%10s点")  -> "3,000,000"
+  (ranking 0x080524A4 moved to tools/points.py: "140M pts")
   0x08090500               mission goal "%d万円稼げ！"                      -> GOAL_ONCE
   0x080900F4, 0x080902F8   mission goal "1日に%d万円を、%d回稼げ！"         -> GOAL_TIMES
 """
@@ -32,7 +32,6 @@ YEN = " yen"
 ORIG = {
     0x00B3FC: "f0b54746 80b4071c",
     0x0093A0: "2a680b4f ba4217dd",
-    0x0524A4: "13488542 12dd134c",
     0x090500: "30b50c1c 064d4069",
     0x0900F4: "70b5041c 0d1c074e",
     0x0902F8: "70b5041c 0d1c074e",
@@ -101,10 +100,7 @@ def apply(rom: bytearray) -> str:
     code2 = struct.pack("<HHH", 0x4668, 0x6829, 0x4A0B) + bl(s + 6, VENEER) + b(s + 10, 0x0093F2)
     rom[s:s + len(code2)] = code2
     struct.pack_into("<I", rom, 0x0093D4, ROM_BASE + SUFFIX_AT)
-    # ranking: adds r0,r6,#0; adds r1,r5,#0; movs r2,#0; bl veneer; b 0x524E6
-    s = 0x0524A4
-    code3 = struct.pack("<HHH", 0x1C30, 0x1C29, 0x2200) + bl(s + 6, VENEER) + b(s + 10, 0x0524E6)
-    rom[s:s + len(code3)] = code3
+    # ranking 0x0524A4: millions with a unit since engine11, in tools/points.py
     # results bonus list rows (0x0800B66A / 0x0800B690): "%-12s  %6s" / "%-8s  %10s" left the
     # 10-character English value past the right edge of the panel (22 cells fit); labels are at
     # most 12 except "Bankrupt Loss" (13, its value is never 10 characters wide)
@@ -112,4 +108,4 @@ def apply(rom: bytearray) -> str:
         if rom[at:at + len(orig)] != orig:
             raise SystemExit(f"money: bonus row format at {at:#x} is not the original")
         rom[at:at + len(orig)] = b"%-12s%10s\0".ljust(len(orig), b"\0")
-    return f"money: full yen with commas at 6 sites, {len(code)} bytes at {HOOK:#x}"
+    return f"money: full yen with commas at 5 sites, {len(code)} bytes at {HOOK:#x}"
