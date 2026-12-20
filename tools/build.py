@@ -42,8 +42,9 @@ ROM_BASE = 0x08000000
 # 0xFC0000..0xFC0100 holds the VWF hook (tools/vwf.py), 0xFC0100..0xFC1000 the Latin name entry
 # (tools/nameentry.py: hook, relocated 8x8 grid font, kana grid copy) up to 0xFC1400,
 # 0xFC1400..0xFC1500 the detail-window pager (tools/pager.py), 0xFC1500..0xFC1900 the big-banner
-# composer (tools/banner.py)
-FREE = [(0xFC1900, 0x1000000), (0x1000000, 0x1800000)]
+# composer (tools/banner.py), 0xFC1900..0xFC1B00 money formatting (tools/money.py),
+# 0xFC1B00..0xFC1C00 renderer word wrap (tools/wordwrap.py)
+FREE = [(0xFC1C00, 0x1000000), (0x1000000, 0x1800000)]
 
 H6X12 = 0xDD58E0
 H5X10 = 0xDD514C
@@ -311,6 +312,10 @@ def main():
     print(pager.apply(rom))
     import banner
     print(banner.apply(rom))
+    import money
+    print(money.apply(rom))
+    # tools/wordwrap.py (renderer word wrap) is WIP: hook runs but stage select still breaks
+    # "3,000,|000"; not applied until verified (docs/status.md)
     known, en, rec_en = load_sources()
     for extra in a.extra or []:  # test overrides: id<TAB>text
         for ln in Path(extra).read_text("utf-8").splitlines():

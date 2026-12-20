@@ -48,16 +48,31 @@ are built by tools/gbarun/build.sh against an mGBA source tree (`MGBA=`, default
    each new string's font/limit (most are relocated by pointer; mission tables may need `head`
    handling like ui.zzzfix). Then build, `ui strings ... problems 0`, look at stage select (unlock.py
    `stage`), shop HUD, deck edit (`friends`), staff roll.
-2. **Banner glyph sheet 0xD7CBC4** (あと300万円 / 人 / 破産まで / サドンデス) is composed by code from
-   glyphs: find the composer (gbadbg watch on the OBJ/BG tiles when the banner shows; card-phase
-   route + SELECT shows "300人 / Draw them in a day!", work/qa/engine4/cp.state) and document glyph
-   indices in docs/re/graphics-banner.md for the graphics agent. Not started.
+2. **Banner 0xD7CBC4: engine done (engine5)**, docs/re/graphics-banner.md. tools/banner.py replaces
+   the composer (ASCII + per-char column/width table) and the text builder: "3,000,000 YEN"/"TO GO",
+   "300 PEOPLE"/"TO GO", "BANKRUPT"/"IN n DAYS", "SUDDEN"/"DEATH". Seen on screen with old glyph
+   fragments at the right places (work/qa/engine5/banner/gsheet.png, final.png). **Graphics agent:**
+   draw A-Z (cols 20-45, 8x32), `,!-.?+` (cols 46-51), W/L in old 勝/敗 cells (cols 52-55).
+   Win/loss composer 0x0807FA6C (勝/敗) not patched. Next engine run: re-shoot the banner once the
+   new sheet is in.
+2b. **Money formats (engine5)**: tools/money.py, docs/re/engine.md "Numbers": results bonus list,
+   profile card, ranking mode 3, mission-goal formats 0x14581C / 0x14582C now print full yen with
+   commas. Built and booted (work/qa/engine5/b8.gba); **not yet seen on screen**: check Manager
+   Ranking (should read "290,000,000 pt") and profile card money (routes in "For engine" below).
+   Still Japanese: "%6d勝%6d敗" 0x95588 (profile card, not in ui.json; needs a ui override or a
+   money.py-style repoint, pointer near 0x9400).
+2c. **Stage select wraps "Earn 3,000,|000 yen"** mid-word (engine wrap). tools/wordwrap.py is WIP and
+   NOT applied (docs/re/engine.md "Word wrap"). Workaround if it stays: translator puts `\n` after
+   "Win Condition:" in ui:0x94e04.
+2d. uix.tsv is in: build says `ui strings ... kept Japanese 21, problems 0` (no UI OVERFLOW).
+   Credits / mission-goal spot checks still to do (item 7 of the engine5 brief).
 3. Card effect windows (card18, 15 PAGES; name12, 4 PAGES) not reached: deck edit (unlock.py
    `friends`, Edit deck) or card detail. Japanese effect texts use up to 8 lines. If they use the
    same add_page pager (0x080414B0 callers 0x0803C9D8/0x0803CA3A only), 0x0C paging is ready.
 4. Profile card / resume (record 0xD2F428) with a Latin name; save, cold boot, load round trip.
 5. Minigames: unlock.py `mini`; instruction/HUD/results shots per game; list leftovers here.
-6. Colour: find a window that draws {cN} (story/opening/shop boxes and the detail window do not).
+6. Colour: no window seen draws {cN} (recorded in docs/re/engine.md "Colour"); markup is harmless.
+   Remaining check: card effect window (item 3).
 7. emu.py --smoke needs Mesen (not installed); gbarun tours are the smoke for now.
 
 ## For engine (from graphics, 2026-12-20)

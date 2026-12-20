@@ -110,3 +110,31 @@ remapped targets the build rebuilds them freely; 0xD303FC and the shop scripts w
 tables), 74 have none. `tools/ui.py` writes English in place when it fits, else relocates and repoints.
 Strings with no pointer that are too long are listed by the build (`UI OVERFLOW`). The font per string is
 not mapped yet ("unknown"); the map header (6x12) and staff names were checked.
+
+## Numbers (money in 万 units; tools/money.py + tools/asm/money.asm)
+The game keeps/prints money in 万 (10,000 yen) units. Code-built formats (not in ui.json):
+| site | Japanese format | English (money.py) |
+|---|---|---|
+| 0x0800B3FC(dst, v) results bonus list (callers 0xB660, 0xB8BE; then "%-12s  %6s" / "%-8s  %10s") | `%d万`, `%d億%d万`, `%d億` | `3,000,000` (v*10000, commas) |
+| 0x080093A0 profile card (自分のめいし) | `%2d億%04d万`, `    %4d万` | `3,000,000 yen` |
+| 0x080524A4 ranking, mode 3, then `%10s点` | `%d億` + `%d万` | `3,000,000` |
+| 0x08090500 mission goal (value [obj+0x14] in yen) | `%d万円稼げ！` 0x14581C | `Earn %s yen!` |
+| 0x080900F4, 0x080902F8 mission goal | `1日に%d万円を、%d回稼げ！` 0x14582C | `Earn %s yen a day, %d times!` |
+Entries are replaced by `ldr r2,=hook; bx r2`; the two mid-function sites call a Thumb->ARM
+veneer at 0x1457E4 (old banner format space, in BL range). The banner's own numbers: docs/re/graphics-banner.md.
+Formats translated by translators (ui.json, `%d` heads kept): `%d日間でより多く稼げ！`, `%d人のお客さんを入れろ！`,
+`%10d点`. Mission records hold goals as plain text ("300万円かせぐ" -> "Earn 3,000,000 yen", uix.tsv).
+Not yet seen on screen: profile card money, results bonus list, ranking (screens not reached).
+
+## Word wrap (WIP, tools/wordwrap.py, not applied)
+Renderer 0x08070EB0 breaks mid-word (check 0x08070FC8: x + w + [obj+0x26] > box). Run-time
+strings (stage select `Win Condition: %-s`) break "Earn 3,000,|000 yen". wordwrap.asm measures the
+word after each space (queue [obj+0x28], count [obj+0x2E]) and breaks at the space; the hook runs
+(box 0x9C px at stage select) but the stage-select line still broke in the same place: the
+stage-select text box may lay out elsewhere. Disabled in build.py until understood.
+
+## Colour {cN}
+No window seen so far draws colour codes: story/opening bubble, shop Gema box, tutorial record,
+detail window (codes < 0x20 skipped) all ignore them (docs/re/boxes.md, engine2 shots). The markup
+stays harmless: fit.py gives it zero width and it encodes to 0x01..0x07 / 0x1A, which these windows
+skip. Not yet checked: deck-edit card effect window (card18).
