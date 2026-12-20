@@ -1,44 +1,40 @@
-; Word wrap for the text renderer (tools/wordwrap.py; docs/re/engine.md "Word wrap").
-; The per-character draw loop (0x08070EB0) breaks a line when x + w + spacing > box width
-; (check at 0x08070FC8), i.e. in the middle of words. Dialogue is pre-wrapped by fit.py, but
-; strings built at run time (UI formats with %s/%d, names, mission goals) are not. This check
-; replaces "cmp r0,r6; ble; movs r2,#1" and returns the break flag in r0:
-;   - the original test (x + w + sp > box) still breaks;
-;   - at a space, the following word (chars > 0x20 still queued at [obj+0x28], count
-;     [obj+0x2E]) is measured with the window's font; if it does not fit, the line breaks at
-;     the space and the space gets width 0 (no indent on the new line).
-; In: r0 = x + w + sp, r5 = text object, r6 = box width, r7 = char, r8 = &glyph (w, h).
-; Keeps r5-r8 (r0-r4 are free at the call site).
+; Word wrap for the bitmap text drawer 0x08051914 (tools/wordwrap.py; docs/re/engine.md "Word wrap").
+; That loop (stage select "Win Condition: %-s", detail window, other run-time strings) breaks a
+; line when x + w > surface width, i.e. in the middle of words ("Earn 3,000,|000 yen").
+; Site 0x08051A16: "bl 0x0806F6B4 (surface width); cmp r4,r0; ble draw". The bl now comes here:
+;   r0 = surface (arg of 0x0806F6B4), r4 = x + w of this char, r7 = char.
+; Returns the width in r0, or 0 to force the line break when r7 is a space and the word after
+; it (bytes 0x21..0x7F up to the next space, newline, NUL or SJIS char) does not fit on this
+; line; the space then gets width 0 ([caller sp+0x10] = 0) so the new line has no indent.
+; Caller frame (sp at the bl): +0x10 glyph w (u16), +0x2C text object, +0x30 next byte ptr.
 .gba
 .thumb
 .create OUTFILE, BASE
 
+FRAME equ 28                    ; push 5 regs + sub sp,#8
+
 wrap:
     push {r4-r7,lr}
     sub  sp,#8
-    cmp  r0,r6
-    bgt  @@yes
+    ldr  r3,=0x0806F6B5
+    bl   callr3                 ; r0 = surface width
+    mov  r6,r0
     cmp  r7,#0x20
-    bne  @@no
-    mov  r4,r0                  ; running right edge
-    ldr  r7,[r5,#0x28]          ; queued chars (u16)
-    mov  r0,r5
-    add  r0,#0x2E
-    mov  r1,#0
-    ldsh r1,[r0,r1]
-    str  r1,[sp,#4]             ; count
+    bne  @@ret
+    cmp  r4,r6
+    bgt  @@brk                  ; the space itself does not fit: break, no indent
+    mov  r5,r4                  ; running right edge
+    ldr  r7,[sp,#FRAME+0x30]    ; next byte
 @@word:
-    ldr  r1,[sp,#4]
-    cmp  r1,#0
-    ble  @@fits
-    sub  r1,#1
-    str  r1,[sp,#4]
-    ldrh r2,[r7]
-    add  r7,#2
+    ldrb r2,[r7]
     cmp  r2,#0x20
     ble  @@fits
-    ; measure(font, out, char): font = [obj+0x14], vtable [font+4]: +0x18 adj, +0x1C fn
-    ldr  r1,[r5,#0x14]
+    cmp  r2,#0x7F
+    bhi  @@fits
+    add  r7,#1
+    ; measure(out, font + adj, char): font = [obj+0x14], vtable [font+4]: +0x18 adj, +0x1C fn
+    ldr  r0,[sp,#FRAME+0x2C]
+    ldr  r1,[r0,#0x14]
     ldr  r3,[r1,#4]
     mov  r0,#0x18
     ldsh r0,[r3,r0]
@@ -49,20 +45,22 @@ wrap:
     mov  r0,sp
     mov  r1,#0
     ldsh r0,[r0,r1]
-    add  r4,r4,r0
-    cmp  r4,r6
+    add  r5,r5,r0
+    ldr  r0,[sp,#FRAME+0x2C]
+    mov  r1,#0x18
+    ldsh r0,[r0,r1]             ; letter spacing [obj+0x18]
+    add  r5,r5,r0
+    cmp  r5,r6
     ble  @@word
-    ; the word does not fit: break at this space, which then takes no room
+    ; the word does not fit: break before it; the space takes no room
+@@brk:
     mov  r0,#0
-    mov  r1,r8
+    add  r1,sp,#FRAME+0x10
     strh r0,[r1]
-@@yes:
-    mov  r0,#1
-    b    @@ret
+    mov  r6,#0
 @@fits:
-@@no:
-    mov  r0,#0
 @@ret:
+    mov  r0,r6
     add  sp,#8
     pop  {r4-r7}
     pop  {r1}

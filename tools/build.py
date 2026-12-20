@@ -43,8 +43,9 @@ ROM_BASE = 0x08000000
 # (tools/nameentry.py: hook, relocated 8x8 grid font, kana grid copy) up to 0xFC1400,
 # 0xFC1400..0xFC1500 the detail-window pager (tools/pager.py), 0xFC1500..0xFC1900 the big-banner
 # composer (tools/banner.py), 0xFC1900..0xFC1B00 money formatting (tools/money.py),
-# 0xFC1B00..0xFC1C00 renderer word wrap (tools/wordwrap.py)
-FREE = [(0xFC1C00, 0x1000000), (0x1000000, 0x1800000)]
+# 0xFC1B00..0xFC1C00 renderer word wrap (tools/wordwrap.py), 0xFC1C00..0xFC1C20 code-fix strings
+# (tools/codefix.py)
+FREE = [(0xFC1C20, 0x1000000), (0x1000000, 0x1800000)]
 
 H6X12 = 0xDD58E0
 H5X10 = 0xDD514C
@@ -290,6 +291,7 @@ def main():
     ap.add_argument("--no-gfx", action="store_true")
     ap.add_argument("--no-ui", action="store_true")
     ap.add_argument("--extra", action="append", help="TSV of id<TAB>text overrides (tests)")
+    ap.add_argument("--no-wordwrap", action="store_true", help="skip the drawer word wrap (tools/wordwrap.py)")
     a = ap.parse_args()
 
     orig = ROM_PATH.read_bytes()
@@ -314,14 +316,18 @@ def main():
     print(banner.apply(rom))
     import money
     print(money.apply(rom))
-    # tools/wordwrap.py (renderer word wrap) is WIP: hook runs but stage select still breaks
-    # "3,000,|000"; not applied until verified (docs/status.md)
+    import codefix
+    print(codefix.apply(rom))
+    if not a.no_wordwrap:
+        import wordwrap
+        print(wordwrap.apply(rom))
     known, en, rec_en = load_sources()
-    for extra in a.extra or []:  # test overrides: id<TAB>text
+    extra_ov = {}
+    for extra in a.extra or []:  # test overrides: id<TAB>text (script ids and ui:0x.. ids)
         for ln in Path(extra).read_text("utf-8").splitlines():
             if "\t" in ln:
                 k, v = ln.split("\t", 1)
-                en[k] = v.replace("\\n", "\n")
+                en[k] = extra_ov[k] = v.replace("\\n", "\n")
     only = {int(x, 16) for x in a.only.split(",")} if a.only else None
     st = build_records(rom, orig, arena, en, rec_en, known, a.marker, only, boxes, report)
     print(f"script records rebuilt {st['records']} (in place {st['inplace']}, relocated "
@@ -329,7 +335,7 @@ def main():
           f"fixed-slot {st['fixed_slot']}")
     if not a.no_ui and (ROOT / "tools" / "ui.py").exists():
         import ui
-        for line in ui.apply(rom, orig, arena, marker=a.marker):
+        for line in ui.apply(rom, orig, arena, marker=a.marker, extra=extra_ov):
             print(line)
     if not a.no_gfx and (ROOT / "tools" / "gfx" / "insert.py").exists():
         try:

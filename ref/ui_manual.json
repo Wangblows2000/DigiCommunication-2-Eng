@@ -1,0 +1,1277 @@
+[
+ {
+  "id": "ui:0x95518",
+  "offset": 611608,
+  "ja": "%s店長",
+  "bytes": 6,
+  "limit": 7,
+  "pointers": [
+   "0x88a0"
+  ],
+  "font": "h6x12",
+  "note": "profile card name row / list label (player name + 店長)"
+ },
+ {
+  "id": "ui:0x95588",
+  "offset": 611720,
+  "ja": "%6d勝%6d敗",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0x9478"
+  ],
+  "font": "h6x12",
+  "note": "profile card Total W/L"
+ },
+ {
+  "id": "ui:0x15d664",
+  "offset": 1431140,
+  "ja": "%2d位 %s",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x523d0"
+  ],
+  "font": "h6x12",
+  "note": "Manager Ranking row: rank + store"
+ },
+ {
+  "id": "ui:0x1625e4",
+  "offset": 1451492,
+  "ja": "ブロッコリー",
+  "bytes": 12,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x162600",
+  "offset": 1451520,
+  "ja": "カリフラワー",
+  "bytes": 12,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x16261c",
+  "offset": 1451548,
+  "ja": "トマト",
+  "bytes": 6,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x162638",
+  "offset": 1451576,
+  "ja": "キャロット",
+  "bytes": 10,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x162654",
+  "offset": 1451604,
+  "ja": "セロリ",
+  "bytes": 6,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x162670",
+  "offset": 1451632,
+  "ja": "ピーマン",
+  "bytes": 8,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x16268c",
+  "offset": 1451660,
+  "ja": "エシャロット",
+  "bytes": 12,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x1626a8",
+  "offset": 1451688,
+  "ja": "パンプキン",
+  "bytes": 10,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x1626c4",
+  "offset": 1451716,
+  "ja": "オニオン",
+  "bytes": 8,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x1626e0",
+  "offset": 1451744,
+  "ja": "キャベツ",
+  "bytes": 8,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x1626fc",
+  "offset": 1451772,
+  "ja": "ラディッシュ",
+  "bytes": 12,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x162718",
+  "offset": 1451800,
+  "ja": "ポテト",
+  "bytes": 6,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x162734",
+  "offset": 1451828,
+  "ja": "ガーリック",
+  "bytes": 10,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x162750",
+  "offset": 1451856,
+  "ja": "オリーブ",
+  "bytes": 8,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x16276c",
+  "offset": 1451884,
+  "ja": "トリュフ",
+  "bytes": 8,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x162788",
+  "offset": 1451912,
+  "ja": "レタス",
+  "bytes": 6,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x1627a4",
+  "offset": 1451940,
+  "ja": "アスパラガス",
+  "bytes": 12,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x1627c0",
+  "offset": 1451968,
+  "ja": "パセリ",
+  "bytes": 6,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x1627dc",
+  "offset": 1451996,
+  "ja": "バジル",
+  "bytes": 6,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x1627f8",
+  "offset": 1452024,
+  "ja": "パプリカ",
+  "bytes": 8,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "Manager Ranking store name (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x162814",
+  "offset": 1452052,
+  "ja": "ブロッコリー",
+  "bytes": 12,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "ranking store name, second table (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x162830",
+  "offset": 1452080,
+  "ja": "カリフラワー",
+  "bytes": 12,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "ranking store name, second table (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x16284c",
+  "offset": 1452108,
+  "ja": "トマト",
+  "bytes": 6,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "ranking store name, second table (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x162868",
+  "offset": 1452136,
+  "ja": "キャロット",
+  "bytes": 10,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "ranking store name, second table (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x162884",
+  "offset": 1452164,
+  "ja": "セロリ",
+  "bytes": 6,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "ranking store name, second table (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x1628a0",
+  "offset": 1452192,
+  "ja": "ピーマン",
+  "bytes": 8,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "ranking store name, second table (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x1628bc",
+  "offset": 1452220,
+  "ja": "エシャロット",
+  "bytes": 12,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "ranking store name, second table (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x1628d8",
+  "offset": 1452248,
+  "ja": "パンプキン",
+  "bytes": 10,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "ranking store name, second table (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x1628f4",
+  "offset": 1452276,
+  "ja": "オニオン",
+  "bytes": 8,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "ranking store name, second table (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x162910",
+  "offset": 1452304,
+  "ja": "キャベツ",
+  "bytes": 8,
+  "limit": 19,
+  "pointers": [],
+  "font": "h6x12",
+  "note": "ranking store name, second table (fixed 20-byte field)"
+ },
+ {
+  "id": "ui:0x11abac",
+  "offset": 1158060,
+  "ja": "%-s\n人気%+2d 金額%+3d%3dGC",
+  "bytes": 26,
+  "limit": 27,
+  "pointers": [
+   "0x2b3c8"
+  ],
+  "font": "h6x12",
+  "note": "card shop / deck list line (ASCII head missed by the sweep)"
+ },
+ {
+  "id": "ui:0x11abc8",
+  "offset": 1158088,
+  "ja": "%-s\n人気%+2d         %3dGC",
+  "bytes": 26,
+  "limit": 27,
+  "pointers": [
+   "0x2b3ec"
+  ],
+  "font": "h6x12",
+  "note": "card shop / deck list line (ASCII head missed by the sweep)"
+ },
+ {
+  "id": "ui:0x11abe4",
+  "offset": 1158116,
+  "ja": "%-s\n       金額%+3d%3dGC",
+  "bytes": 24,
+  "limit": 27,
+  "pointers": [
+   "0x2b414"
+  ],
+  "font": "h6x12",
+  "note": "card shop / deck list line (ASCII head missed by the sweep)"
+ },
+ {
+  "id": "ui:0x11ac10",
+  "offset": 1158160,
+  "ja": "%s\n特殊効果:\n%s",
+  "bytes": 15,
+  "limit": 15,
+  "pointers": [
+   "0x2b478"
+  ],
+  "font": "h6x12",
+  "note": "card shop / deck list line (ASCII head missed by the sweep)"
+ },
+ {
+  "id": "ui:0x1430e8",
+  "offset": 1323240,
+  "ja": "%d倍",
+  "bytes": 4,
+  "limit": 7,
+  "pointers": [
+   "0x87a34",
+   "0x87ae4",
+   "0x89590",
+   "0x89654"
+  ],
+  "font": "h6x12",
+  "note": "multiplier"
+ },
+ {
+  "id": "ui:0xab25d8",
+  "offset": 11216344,
+  "ja": "%sフラワーガーデン",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0xab2924"
+  ],
+  "font": "h6x12",
+  "note": "store name format (ASCII head missed by the sweep)"
+ },
+ {
+  "id": "ui:0xab265c",
+  "offset": 11216476,
+  "ja": "%sゲーム店",
+  "bytes": 10,
+  "limit": 11,
+  "pointers": [
+   "0xab2984"
+  ],
+  "font": "h6x12",
+  "note": "store name format (ASCII head missed by the sweep)"
+ },
+ {
+  "id": "ui:0xab270c",
+  "offset": 11216652,
+  "ja": "%s文具店",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xab2a04"
+  ],
+  "font": "h6x12",
+  "note": "store name format (ASCII head missed by the sweep)"
+ },
+ {
+  "id": "ui:0xab272c",
+  "offset": 11216684,
+  "ja": "%sステーショナリー",
+  "bytes": 18,
+  "limit": 19,
+  "pointers": [
+   "0xab2a14"
+  ],
+  "font": "h6x12",
+  "note": "store name format (ASCII head missed by the sweep)"
+ },
+ {
+  "id": "ui:0xab274c",
+  "offset": 11216716,
+  "ja": "%sＨＡＮＤＳ",
+  "bytes": 12,
+  "limit": 15,
+  "pointers": [
+   "0xab2a24"
+  ],
+  "font": "h6x12",
+  "note": "store name format (ASCII head missed by the sweep)"
+ },
+ {
+  "id": "ui:0xab2764",
+  "offset": 11216740,
+  "ja": "%s青果店",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0xab2a64"
+  ],
+  "font": "h6x12",
+  "note": "store name format (ASCII head missed by the sweep)"
+ },
+ {
+  "id": "ui:0xd77c97",
+  "offset": 14122135,
+  "ja": "150万円",
+  "bytes": 7,
+  "limit": 7,
+  "pointers": [
+   "0xd77c5c"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd340d7",
+  "offset": 13844695,
+  "ja": "300万円",
+  "bytes": 7,
+  "limit": 7,
+  "pointers": [
+   "0xd340b4"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd352d3",
+  "offset": 13849299,
+  "ja": "500万円",
+  "bytes": 7,
+  "limit": 7,
+  "pointers": [
+   "0xd352b4"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd364d7",
+  "offset": 13853911,
+  "ja": "500万円",
+  "bytes": 7,
+  "limit": 7,
+  "pointers": [
+   "0xd364b8"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd376e3",
+  "offset": 13858531,
+  "ja": "500万円",
+  "bytes": 7,
+  "limit": 7,
+  "pointers": [
+   "0xd376c4"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd388d7",
+  "offset": 13863127,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd388c0"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd388e6",
+  "offset": 13863142,
+  "ja": "1000万円",
+  "bytes": 8,
+  "limit": 8,
+  "pointers": [
+   "0xd388c4"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd39b4f",
+  "offset": 13867855,
+  "ja": "300万円",
+  "bytes": 7,
+  "limit": 7,
+  "pointers": [
+   "0xd39b2c"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd3ae43",
+  "offset": 13872707,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd3ae2c"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd3ae52",
+  "offset": 13872722,
+  "ja": "1000万円",
+  "bytes": 8,
+  "limit": 8,
+  "pointers": [
+   "0xd3ae30"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd3ae64",
+  "offset": 13872740,
+  "ja": "10日以内にクリアする",
+  "bytes": 20,
+  "limit": 23,
+  "pointers": [
+   "0xd3ae38"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd3d3a9",
+  "offset": 13882281,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd3d37c"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd3e5f9",
+  "offset": 13886969,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd3e5d8"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd3f84b",
+  "offset": 13891659,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd3f828"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd3f85a",
+  "offset": 13891674,
+  "ja": "1000万円",
+  "bytes": 8,
+  "limit": 8,
+  "pointers": [
+   "0xd3f82c"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd40aad",
+  "offset": 13896365,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd40a8c"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd41d13",
+  "offset": 13901075,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd41cf4"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd41d22",
+  "offset": 13901090,
+  "ja": "1000万円",
+  "bytes": 8,
+  "limit": 8,
+  "pointers": [
+   "0xd41cf8"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd42f8d",
+  "offset": 13905805,
+  "ja": "7日で",
+  "bytes": 5,
+  "limit": 5,
+  "pointers": [
+   "0xd42f60"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd441e1",
+  "offset": 13910497,
+  "ja": "2000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd441c0"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd45621",
+  "offset": 13915681,
+  "ja": "2000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd45600"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd46847",
+  "offset": 13920327,
+  "ja": "2000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd46824"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd46856",
+  "offset": 13920342,
+  "ja": "2000万円",
+  "bytes": 8,
+  "limit": 8,
+  "pointers": [
+   "0xd46828"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd47a7d",
+  "offset": 13924989,
+  "ja": "2000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd47a5c"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd48d55",
+  "offset": 13929813,
+  "ja": "10日でより多くかせぐ",
+  "bytes": 20,
+  "limit": 20,
+  "pointers": [
+   "0xd48d3c"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd4a039",
+  "offset": 13934649,
+  "ja": "2000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd4a014"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd4b269",
+  "offset": 13939305,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd4b24c"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd4c4cd",
+  "offset": 13944013,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd4c4ac"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd4d70d",
+  "offset": 13948685,
+  "ja": "10日でより多くかせぐ",
+  "bytes": 20,
+  "limit": 20,
+  "pointers": [
+   "0xd4d6f0"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd4e947",
+  "offset": 13953351,
+  "ja": "100万円",
+  "bytes": 7,
+  "limit": 7,
+  "pointers": [
+   "0xd4e924"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd4fbfb",
+  "offset": 13958139,
+  "ja": "300万円",
+  "bytes": 7,
+  "limit": 7,
+  "pointers": [
+   "0xd4fbd0"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd5335b",
+  "offset": 13972315,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd53344"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd5336a",
+  "offset": 13972330,
+  "ja": "1000万円",
+  "bytes": 8,
+  "limit": 8,
+  "pointers": [
+   "0xd53348"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd545c9",
+  "offset": 13977033,
+  "ja": "1億円かせぐ",
+  "bytes": 11,
+  "limit": 11,
+  "pointers": [
+   "0xd54598"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd545d5",
+  "offset": 13977045,
+  "ja": "1億円",
+  "bytes": 5,
+  "limit": 5,
+  "pointers": [
+   "0xd5459c"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd545e4",
+  "offset": 13977060,
+  "ja": "20日以内にクリアする",
+  "bytes": 20,
+  "limit": 23,
+  "pointers": [
+   "0xd545a4"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd5586d",
+  "offset": 13981805,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd55848"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd56add",
+  "offset": 13986525,
+  "ja": "10日でより多くかせぐ",
+  "bytes": 20,
+  "limit": 20,
+  "pointers": [
+   "0xd56ab4"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd57d17",
+  "offset": 13991191,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd57ce4"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd57d26",
+  "offset": 13991206,
+  "ja": "1000万円",
+  "bytes": 8,
+  "limit": 8,
+  "pointers": [
+   "0xd57ce8"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd58f05",
+  "offset": 13995781,
+  "ja": "10日でより多くかせぐ",
+  "bytes": 20,
+  "limit": 20,
+  "pointers": [
+   "0xd58ed8"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd5a167",
+  "offset": 14000487,
+  "ja": "300万円",
+  "bytes": 7,
+  "limit": 7,
+  "pointers": [
+   "0xd5a144"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd5b44f",
+  "offset": 14005327,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd5b438"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd5b45e",
+  "offset": 14005342,
+  "ja": "1000万円",
+  "bytes": 8,
+  "limit": 8,
+  "pointers": [
+   "0xd5b43c"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd5d981",
+  "offset": 14014849,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd5d954"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd5ebc9",
+  "offset": 14019529,
+  "ja": "2000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd5eba8"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd5fe87",
+  "offset": 14024327,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd5fe70"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd5fe96",
+  "offset": 14024342,
+  "ja": "1000万円",
+  "bytes": 8,
+  "limit": 8,
+  "pointers": [
+   "0xd5fe74"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd61ab9",
+  "offset": 14031545,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd61a9c"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd63e9f",
+  "offset": 14040735,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd63e84"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd63eae",
+  "offset": 14040750,
+  "ja": "1000万円",
+  "bytes": 8,
+  "limit": 8,
+  "pointers": [
+   "0xd63e88"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd65575",
+  "offset": 14046581,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd65564"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd6670d",
+  "offset": 14051085,
+  "ja": "1000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd666fc"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd678a5",
+  "offset": 14055589,
+  "ja": "7日でより多くかせぐ",
+  "bytes": 19,
+  "limit": 19,
+  "pointers": [
+   "0xd67894"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd678b9",
+  "offset": 14055609,
+  "ja": "7日で",
+  "bytes": 5,
+  "limit": 5,
+  "pointers": [
+   "0xd67898"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd68a49",
+  "offset": 14060105,
+  "ja": "1億円かせぐ",
+  "bytes": 11,
+  "limit": 11,
+  "pointers": [
+   "0xd68a38"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd68a55",
+  "offset": 14060117,
+  "ja": "1億円",
+  "bytes": 5,
+  "limit": 5,
+  "pointers": [
+   "0xd68a3c"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd69bcd",
+  "offset": 14064589,
+  "ja": "5000万円かせぐ",
+  "bytes": 14,
+  "limit": 14,
+  "pointers": [
+   "0xd69bbc"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd6adad",
+  "offset": 14069165,
+  "ja": "1億円かせぐ",
+  "bytes": 11,
+  "limit": 11,
+  "pointers": [
+   "0xd6ad9c"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd6adb9",
+  "offset": 14069177,
+  "ja": "1億円",
+  "bytes": 5,
+  "limit": 5,
+  "pointers": [
+   "0xd6ada0"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd6bf4d",
+  "offset": 14073677,
+  "ja": "1億円かせぐ",
+  "bytes": 11,
+  "limit": 11,
+  "pointers": [
+   "0xd6bf3c"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd6bf59",
+  "offset": 14073689,
+  "ja": "1億円",
+  "bytes": 5,
+  "limit": 5,
+  "pointers": [
+   "0xd6bf40"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd6d0f9",
+  "offset": 14078201,
+  "ja": "10万円かせぐ",
+  "bytes": 12,
+  "limit": 12,
+  "pointers": [
+   "0xd6d0e8"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd6e859",
+  "offset": 14084185,
+  "ja": "1億円かせぐ",
+  "bytes": 11,
+  "limit": 11,
+  "pointers": [
+   "0xd6e848"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd6e865",
+  "offset": 14084197,
+  "ja": "1億円",
+  "bytes": 5,
+  "limit": 5,
+  "pointers": [
+   "0xd6e84c"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd6fa17",
+  "offset": 14088727,
+  "ja": "300人",
+  "bytes": 5,
+  "limit": 5,
+  "pointers": [
+   "0xd6f9dc"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ },
+ {
+  "id": "ui:0xd7ba53",
+  "offset": 14137939,
+  "ja": "500万円",
+  "bytes": 7,
+  "limit": 7,
+  "pointers": [
+   "0xd7ba20"
+  ],
+  "font": "h6x12",
+  "note": "mission string with an ASCII-digit head (missed by ref and the sweep)"
+ }
+]

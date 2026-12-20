@@ -1,0 +1,45 @@
+ui:0x95518	%s
+ui:0x95588	%6dW%6dL
+ui:0x15d664	%2d. %s
+ui:0x1625e4	Broccoli
+ui:0x162600	Cauliflower
+ui:0x16261c	Tomato
+ui:0x162638	Carrot
+ui:0x162654	Celery
+ui:0x162670	Green Pepper
+ui:0x16268c	Shallot
+ui:0x1626a8	Pumpkin
+ui:0x1626c4	Onion
+ui:0x1626e0	Cabbage
+ui:0x1626fc	Radish
+ui:0x162718	Potato
+ui:0x162734	Garlic
+ui:0x162750	Olive
+ui:0x16276c	Truffle
+ui:0x162788	Lettuce
+ui:0x1627a4	Asparagus
+ui:0x1627c0	Parsley
+ui:0x1627dc	Basil
+ui:0x1627f8	Paprika
+ui:0x162814	Broccoli
+ui:0x162830	Cauliflower
+ui:0x162832	KEEP
+ui:0x16284c	Tomato
+ui:0x162868	Carrot
+ui:0x162884	Celery
+ui:0x1628a0	Green Pepper
+ui:0x1628bc	Shallot
+ui:0x1628d8	Pumpkin
+ui:0x1628f4	Onion
+ui:0x162910	Cabbage
+ui:0x11abac	%-s\nPopularity %+2d  Funds %+3d  %3dGC
+ui:0x11abc8	%-s\nPopularity %+2d  %3dGC
+ui:0x11abe4	%-s\nFunds %+3d  %3dGC
+ui:0x11ac10	%s\nSpecial Effect:\n%s
+ui:0x1430e8	x%d
+ui:0xab25d8	%s Flower Garden
+ui:0xab265c	%s Game Shop
+ui:0xab270c	%s Stationer's
+ui:0xab272c	%s Stationery
+ui:0xab274c	%s HANDS
+ui:0xab2764	%s Greengrocer

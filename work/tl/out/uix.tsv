@@ -1,4 +1,4 @@
-ui:0x94e04	"%-s"\nWin Condition: %-s\nEX Win Condition: %-s
+ui:0x94e04	"%-s"\nGoal: %-s\nEX Goal: %-s
 ui:0x95504	--------
 ui:0x958c8	Victory
 ui:0x9596c	Turnaround
@@ -35,7 +35,7 @@ ui:0x96a54	  SOUND DRIVER
 ui:0x96a70	  SCM3LT (C) M2/Akiyoshi Saito
 ui:0x9714c	"PARTY☆NIGHT"
 ui:0x97168	        Lyrics: Yuki Mori
-ui:0xfc314	Manager
+ui:0xfc314	You
 ui:0xfc31c	Dejiko
 ui:0xfc324	Usada
 ui:0xfc32c	Puchiko
@@ -86,7 +86,7 @@ ui:0x1458dc	days
 ui:0x145970	←%d/%d→
 ui:0x15d670	    %s
 ui:0x15d678	%10d pts
-ui:0x15d690	%10s pts
+ui:0x15d690	%s
 ui:0xaaff00	Divine Manager
 ui:0xab1158	Great Dejiko Buddha
 ui:0xab1190	Yasushi & Kiyoshi

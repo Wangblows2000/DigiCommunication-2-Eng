@@ -30,9 +30,17 @@ def load_en():
     return d
 
 
-def apply(rom: bytearray, orig: bytes, arena, marker: bool = False, strict: bool = False):
+def apply(rom: bytearray, orig: bytes, arena, marker: bool = False, strict: bool = False,
+          extra: dict | None = None):
     ui = json.loads((ROOT / "text/ja/ui.json").read_text("utf-8"))
+    # code strings and fixed-field tables the pointer scans miss (profile card, ranking):
+    # same entry format, hand-made (docs/re/ui.md "ui_manual.json")
+    man = ROOT / "ref/ui_manual.json"
+    if man.exists():
+        have = {u["offset"] for u in ui}
+        ui += [u for u in json.loads(man.read_text("utf-8")) if u["offset"] not in have]
     en = load_en()
+    en.update({k: v for k, v in (extra or {}).items() if k.startswith("ui:")})
     inplace = moved = kept = 0
     fails = []
     merged = 0
