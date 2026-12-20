@@ -100,19 +100,33 @@ Proof (JA ROM): work/gfx/proof/unlock_routes_ja.png.
   readings: work/gfx/flags.tsv. Note: 240x160 scenery wraps (picture row 0 = image row 24).
 - build.py rc 0 (sha1 3b9689bc..), cold boot to title ok. Not yet seen in-game (story scenes).
 
+## Session 8 (2026-12-20, owner direction: smooth, faithful logos and large art)
+- New: tools/gfx/smooth.py (8x render per glyph with stacked stroke layers / hollow cut, bilinear
+  downscale, blend + quantize, harmonic and row inpaint, tile mask), tools/gfx/logo.py (title logo
+  0xB36C60 + small logo 0x09CDE4; replaces specs/logo*.json, deleted), tools/gfx/signs2.py (smooth
+  sign jobs; builds on the redraw.py spec of the same picture, so run redraw.py first).
+  Font: gfx/fonts/Fredoka-{Bold,SemiBold,Medium}.woff (OFL, npm @fontsource/fredoka).
+- Title logo: kana erased, tilted squares rebuilt by inpaint, "DigiCommunication" bouncing/tilted
+  glyphs magenta->yellow with white + grey rings and shadow (like the kana); ribbon "BLACK GEMA GEMA
+  GANG" white AA, "Defeat!" tab above the ribbon start, "nyo" on the badge. Tile budget 107/107.
+  Small logo: hollow letters (pale-yellow ring, dark drop edge) on the staff band (row inpaint keeps
+  the staff lines). Budget 102/102. Proof work/gfx/proof/title_logo_ja_en_{1x,3x}.png, title_en.png.
+- signs2.py jobs: 0xCD5488 / 0xCDA5B4 VIDEO / GAMES panes (Fredoka, red / white), BLACK GAMERS
+  brush sign in Permanent Marker (bgfill removed from signs.json), right-edge vertical GAMERS on
+  both, 大バ.. strip -> BIG / SALE; 0xCA7490 SLURP / RAMEN / SLURP! / LUCK; 0xC16058 blue letter
+  tiles -> "G" / "A" (unreadable kana fragments cut by the frame: flag).
+- Coordinator QA items: deck/shop list START buttons 決める -> Done (0xF5FD88) and コピー -> Copy
+  (0xF5FC84) in specs/viewerbuttons.json (palette work/gfx/pal/deck.pal bank 13); proof
+  work/gfx/proof/shop_list_done_en.png. Fukuwarai "Pick a Character, nyo" cut = marquee, same in
+  JA (proof fukuwarai_marquee_ja_en.png). Cards & Shop bubble 3rd line = font text: docs/status.md.
+- build.py rc 0 (sha1 069d6da8..), cold-boot title ok.
+
 ## Next (in order)
-1. Owner direction (2026-12-20): logos / large art must look professional and match the original's
-   anti-aliased look: re-render the title-logo ribbon lines ("DEFEAT!", "BLACK GEMA GEMA GANG",
-   specs/logo.json, now 5-row tiny caps) with `aafit` (large TTF, bilinear downscale, quantize to
-   the logo palette; tile budget 165 slots: check tilebudget.py), same for the small logo
-   0x09CDE4 and the VIDEO GAMES panes on 0xCD5488 / 0xCDA5B4 (now thresholded pixel text: redo with
-   aafit, slanted Bangers like テレビゲーム).
-2. Scenery left: 0xCA7490 (same street as 0xCE9FE8 with people in front: reuse the 0xCE9FE8 sign
-   ops, offsets differ), 0xCD5488 / 0xCDA5B4 right-edge vertical yellow sign (..ーマーズ -> GAMERS,
-   cut at the edge) and top-left 大バ.. fragment, 0xC16058 (blue sign, zoom first), CG sound-effect
-   lettering 0xC50100 (diagonal red/yellow katakana behind the four members, probably
-   グランドオープン: needs an `under` redraw like evil.py) and 0xCB141C (black brush katakana
-   on the orange awning across the top, cut by the image edge).
+1. CG sound-effect lettering 0xC50100 (diagonal red/yellow katakana behind the four members,
+   probably グランドオープン: erase + smooth redraw under the people, like evil.py) and 0xCB141C
+   (black brush katakana on the orange awning, cut by the image edge): add signs2.py jobs.
+2. Re-check 0xCA7490 small grey dash left of RAMEN (x~208 y~35) and 0xCD5488 side-sign smudge
+   (x~229 y~84) at 3x.
 3. Proofs still missing: Victory/Defeat, result screens, a caption in-game, titles list 0xB452A4
    (screen not found: not the profile card, whose title is font text), W/L strip (needs a traded
    friend card), gallery thumbnails (Album shows ???? until CGs are unlocked: find the CG unlock

@@ -204,7 +204,74 @@ def job_cda5b4():
     return name, idx, pal
 
 
-JOBS = [job_cd5488, job_cda5b4]
+def bright_lowsat(c):
+    return (sat(c) < 50) & (c.min(-1) > 200)
+
+
+def job_ca7490():
+    """Shopping street with the townspeople in front (same shops as 0xCE9FE8, closer view):
+    ずるり / らーめん orange sign, ズルズレ red sign, 福 on the red cat sign."""
+    name = '0ca7490_240x160'
+    idx, pal = base(name)
+    H, W = idx.shape
+    rgb = pal[idx]
+    orange = lambda c: (c[..., 0] > 200) & (c[..., 2] < 150) & (sat(c) > 60)
+    rgb, m1 = erase(idx, pal, rgb, (213, 20, 239, 35), bright_lowsat, grow=1, grow_pred=lambda c: ~orange(c))
+    rgb, m2 = erase(idx, pal, rgb, (206, 30, 239, 52), lambda c: (sat(c) < 60) & (c.max(-1) < 170), grow=1,
+                    grow_pred=lambda c: ~orange(c))
+    rgb, m3 = erase(idx, pal, rgb, (204, 62, 239, 90), bright_lowsat, grow=1, grow_pred=lambda c: ~red(c))
+    rgb, m4 = erase(idx, pal, rgb, (9, 58, 25, 72), yellowink, grow=1, grow_pred=lambda c: ~red(c))
+    idx = commit(idx, pal, rgb, m1 | m2 | m3 | m4)
+    idx = draw(idx, pal, fit_layer(W, H, 'SLURP', 'Fredoka-Bold.woff', (216, 22, 243, 34),
+                                   [(0, (255, 255, 255), (0, 0))], angle=8))
+    idx = draw(idx, pal, fit_layer(W, H, 'RAMEN', 'Kalam-Bold.woff', (208, 37, 246, 50),
+                                   [(0, (41, 41, 41), (0, 0))], angle=8))
+    idx = draw(idx, pal, fit_layer(W, H, 'SLURP!', 'Bangers.woff', (206, 64, 238, 88),
+                                   [(0, (255, 255, 255), (0, 0))], angle=6))
+    idx = pixtext(idx, pal, 'LUCK', (8, 62, 26, 68), (255, 230, 0), (140, 20, 20))
+    return name, idx, pal
+
+
+def nearest(pal, c):
+    return int(((pal[1:] - np.array(c)) ** 2).sum(-1).argmin()) + 1
+
+
+def pixtext(idx, pal, text, rect, color, shadow=None, font='tiny'):
+    """Small crisp label with redraw.py's pixel fonts (smooth text is illegible below ~7 px)."""
+    px = idx.tolist()
+    o = {'text': text, 'font': font, 'rect': list(rect), 'i': nearest(pal, color)}
+    if shadow:
+        o.update({'s': nearest(pal, shadow), 'sdx': 0, 'sdy': 1})
+    redraw.op_text(px, o)
+    return np.array(px, dtype=np.int32)
+
+
+def job_c16058():
+    """CG: two tilted blue letter tiles of a shop sign behind the boys, white katakana cut by the
+    picture top and the heads -> white "G" / "A" (sign letters, same cut)."""
+    name = '0c16058_240x160'
+    idx, pal = base(name)
+    H, W = idx.shape
+    rgb = pal[idx]
+    blue = lambda c: (c[..., 2] > c[..., 0] + 60) & (c[..., 2] < 200)
+    reg = np.zeros(idx.shape, bool)
+    reg[24:73, 60:171] = True
+    m = sm.dilate((rgb.min(-1) > 250) & reg, 5) & reg & ((rgb[..., 2] > rgb[..., 0] + 12) | (rgb.min(-1) > 140))
+    known = sm.dilate(reg, 2) & (rgb[..., 2] > 190) & (rgb[..., 0] < 40) & ~m
+    rgb = sm.inpaint(rgb, known, m, 500)
+    idx = commit(idx, pal, rgb, m)
+    tile = lambda c: (c[..., 2] > 150) & (c[..., 0] < 40)  # draw only on the blue tiles
+    keep = tile(pal[idx])
+    for ch, rect in (('G', (84, 22, 112, 48)), ('A', (128, 34, 156, 60))):
+        cv = fit_layer(W, H, ch, 'Fredoka-Bold.woff', rect,
+                       [(0, (0, 0, 106), (1.2, 1.2)), (0, (255, 255, 255), (0, 0))], angle=-28)
+        lr, la = sm.downscale(cv, W, H)
+        la[~keep] = 0
+        idx = sm.compose(idx, pal, pal[idx], lr, la, set(range(1, 256)))
+    return name, idx, pal
+
+
+JOBS = [job_cd5488, job_cda5b4, job_ca7490, job_c16058]
 
 
 def main():
