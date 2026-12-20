@@ -44,8 +44,9 @@ ROM_BASE = 0x08000000
 # 0xFC1400..0xFC1500 the detail-window pager (tools/pager.py), 0xFC1500..0xFC1900 the big-banner
 # composer (tools/banner.py), 0xFC1900..0xFC1B00 money formatting (tools/money.py),
 # 0xFC1B00..0xFC1C00 renderer word wrap (tools/wordwrap.py), 0xFC1C00..0xFC1C20 code-fix strings
-# (tools/codefix.py)
-FREE = [(0xFC1C20, 0x1000000), (0x1000000, 0x1800000)]
+# (tools/codefix.py), 0xFC1C20..0xFC1D00 the card explanation window pager (tools/effpager.py),
+# 0xFC1D00..0xFC1E00 results shop points (tools/points.py)
+FREE = [(0xFC1E00, 0x1000000), (0x1000000, 0x1800000)]
 
 H6X12 = 0xDD58E0
 H5X10 = 0xDD514C
@@ -312,6 +313,10 @@ def main():
         vwf.align_h5x10(rom)  # after nameentry: it copies h5x10 glyphs with their bearing
     import pager
     print(pager.apply(rom))
+    import effpager
+    print(effpager.apply(rom))
+    import points
+    print(points.apply(rom))
     import banner
     print(banner.apply(rom))
     import money

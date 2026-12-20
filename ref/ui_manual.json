@@ -399,6 +399,42 @@
   "note": "multiplier"
  },
  {
+  "id": "ui:0x1453f0",
+  "offset": 1332208,
+  "ja": "ﾀ-ﾎﾞｶ-ﾄﾞ",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x39ad0"
+  ],
+  "font": "h6x12",
+  "note": "card explanation window type label (turbo), 44 px column"
+ },
+ {
+  "id": "ui:0x145498",
+  "offset": 1332376,
+  "ja": "   ｶ-ﾄﾞ",
+  "bytes": 7,
+  "limit": 7,
+  "pointers": [
+   "0x3c718"
+  ],
+  "font": "h6x12",
+  "note": "card explanation window 2nd label row under the nuisance type"
+ },
+ {
+  "id": "ui:0x1454a0",
+  "offset": 1332384,
+  "ja": "   ｺｽﾄ%d",
+  "bytes": 8,
+  "limit": 11,
+  "pointers": [
+   "0x3c71c"
+  ],
+  "font": "h6x12",
+  "note": "card explanation window 2nd label row: turbo / manager cost"
+ },
+ {
   "id": "ui:0xab25d8",
   "offset": 11216344,
   "ja": "%sフラワーガーデン",

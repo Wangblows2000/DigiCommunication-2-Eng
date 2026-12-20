@@ -41,6 +41,9 @@ for base, cnt, note in ((0x1625e4, 20, 'Manager Ranking store name (fixed 20-byt
 for o in (0x11abac, 0x11abc8, 0x11abe4, 0x11ac10):
     ent(o, note='card shop / deck list line (ASCII head missed by the sweep)')
 ent(0x1430e8, note='multiplier')
+ent(0x1453f0, ['0x39ad0'], note='card explanation window type label (turbo), 44 px column')
+ent(0x145498, ['0x3c718'], note='card explanation window 2nd label row under the nuisance type')
+ent(0x1454a0, ['0x3c71c'], note='card explanation window 2nd label row: turbo / manager cost')
 for o in (0xab25d8, 0xab265c, 0xab270c, 0xab272c, 0xab274c, 0xab2764):
     ent(o, note='store name format (ASCII head missed by the sweep)')
 MISSION = [0xd77c97, 0xd340d7, 0xd352d3, 0xd364d7, 0xd376e3, 0xd388d7, 0xd388e6, 0xd39b4f, 0xd3ae43,

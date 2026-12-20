@@ -105,4 +105,11 @@ def apply(rom: bytearray) -> str:
     s = 0x0524A4
     code3 = struct.pack("<HHH", 0x1C30, 0x1C29, 0x2200) + bl(s + 6, VENEER) + b(s + 10, 0x0524E6)
     rom[s:s + len(code3)] = code3
+    # results bonus list rows (0x0800B66A / 0x0800B690): "%-12s  %6s" / "%-8s  %10s" left the
+    # 10-character English value past the right edge of the panel (22 cells fit); labels are at
+    # most 12 except "Bankrupt Loss" (13, its value is never 10 characters wide)
+    for at, orig in ((0x095A54, b"%-12s  %6s\0"), (0x095A60, b"%-8s  %10s\0")):
+        if rom[at:at + len(orig)] != orig:
+            raise SystemExit(f"money: bonus row format at {at:#x} is not the original")
+        rom[at:at + len(orig)] = b"%-12s%10s\0".ljust(len(orig), b"\0")
     return f"money: full yen with commas at 6 sites, {len(code)} bytes at {HOOK:#x}"

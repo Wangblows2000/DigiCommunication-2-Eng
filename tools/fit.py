@@ -159,6 +159,28 @@ class Boxes:
         return self.ctx[self.context(mid)]
 
 
+def sentence_pages(text: str, px: int, per: int, npg: int):
+    """Split text into npg pages of <= per wrapped lines, each page break at a sentence end
+    (". ", "! ", "? " or a newline). Most even split wins; None when no such split exists."""
+    if npg <= 1:
+        lines = wrap(text, px)
+        return [lines] if len(lines) <= per else None
+    best = None
+    for m in re.finditer(r"[.!?](?: |\n)|\n", text):
+        a, b = text[:m.start() + (0 if m.group() == "\n" else 1)], text[m.end():]
+        la = wrap(a, px)
+        if not b.strip() or len(la) > per:
+            continue
+        rest = sentence_pages(b, px, per, npg - 1)
+        if rest is None:
+            continue
+        cand = [la] + rest
+        score = max(len(p) for p in cand)
+        if best is None or score < best[0]:
+            best = (score, cand)
+    return best[1] if best else None
+
+
 def fit(mid: str, en: str, boxes: Boxes) -> tuple[str, list[str]]:
     """Return (wrapped text, warnings)."""
     global FONT
@@ -189,8 +211,20 @@ def fit(mid: str, en: str, boxes: Boxes) -> tuple[str, list[str]]:
             FONT = "h6x12"
         if fits:
             return "\n".join(lines), warn
-        npg = -(-len(lines) // (n - 1))
+        # the indicator shares the last row only where last_px is set (detail window); the card
+        # explanation window (effect90) draws it on its own surface, so pages there hold n lines
+        per = n - 1 if "last_px" in g else n
+        npg = -(-len(lines) // per)
         k = -(-len(lines) // npg)
+        if g.get("sentence_pages"):
+            # break pages at a sentence end (no "...customers. The | higher the level" splits)
+            FONT = g.get("font", "h6x12")
+            try:
+                pg = sentence_pages(normalize(en), px, per, npg)
+            finally:
+                FONT = "h6x12"
+            if pg:
+                return "\f".join("\n".join(p) for p in pg), warn
         pages = [lines[i:i + k] for i in range(0, len(lines), k)]
         return "\f".join("\n".join(p) for p in pages), warn
     return "\n".join(lines), warn

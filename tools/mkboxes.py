@@ -34,6 +34,12 @@ CONTEXTS = {
 CONTEXTS["label60"] = {"width": 10, "px": 60, "lines": 2, "hard": True, "font": "h5x10",
                        "note": "detail window name label: h5x10, text surface 60x22 px = 2 lines "
                                "(measured with gbadbg, docs/re/boxes.md)"}
+CONTEXTS["effect90"] = {"width": 15, "px": 90, "lines": 7, "hard": True, "pages": True, "font": "h5x10",
+                        "sentence_pages": True,
+                        "note": "card explanation window (deck edit, R on a card): h5x10, text surface "
+                                "90x94 px = 7 lines of 12 px, measured; the drawer does not stop at the "
+                                "bottom, so longer text pages on 0x0C (tools/effpager.py; "
+                                "docs/re/boxes.md)"}
 BY_W = {12: "name12", 16: "bubble16", 18: "card18", 20: "talk20", 24: "wide24"}
 # measured in the emulator (record -> context); wins over the guess
 MEASURED = {
@@ -109,6 +115,14 @@ def main():
                     prev = [m for m in all_ids.get(rec, []) if 0 < m < d]
                     if first == i and prev and off < 0xD18000:
                         ids[f"{rec}:{max(prev)}"] = "label60"
+    # measured: every page of a deck card (script 0, TEXT 1..) shows in the explanation window
+    import subprocess
+    import sys
+    pages = subprocess.run([sys.executable, str(ROOT / "tools/qa/cardtexts.py"), "--ids"], check=True,
+                           capture_output=True, text=True).stdout.split()
+    for mid in pages:
+        if ids.get(mid) != "name12":   # "TV Commercial" (0xd13f08:18) is a one-line page
+            ids[mid] = "effect90"
     out = {"default": "bubble16", "contexts": CONTEXTS, "records": records, "ids": ids}
     (ROOT / "text/boxes.json").write_text(json.dumps(out, indent=1) + "\n", "utf-8")
     print(Counter(records.values()), Counter(ids.values()))

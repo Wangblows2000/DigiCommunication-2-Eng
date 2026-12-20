@@ -67,11 +67,22 @@ are built by tools/gbarun/build.sh against an mGBA source tree (`MGBA=`, default
 2c. **Done**: word wrap in the drawer 0x08051914 (docs/re/engine.md "Word wrap"); stage select
    labels "Goal:" / "EX Goal:" so every stage fits 6 lines.
 2d. Staff roll not reached (ending only); static check: 134 staff strings, widest 156 px of 240.
-3. Card effect windows (card18, 15 PAGES; name12, 4 PAGES) still not reached. Tried: deck edit
-   (Cards & Shop > Build Battle Deck: Edit does nothing on a fresh save, no cards owned), card
-   phase SELECT cursor (only the two character cards are selectable on day 1). If card18 texts
-   turn out to show in the detail window (h5x10, 100 px, 4 lines/page), reclass them detail20 in
-   tools/mkboxes.py: >5 lines there draws past the surface (docs/re/boxes.md).
+3. **Done (engine7)**: card explanation window (deck edit, R on a card). English effect text
+   ran past the 90x94 surface and wrecked the screen: tools/effpager.py + tools/asm/effpager.asm
+   page it on 0x0C, context effect90 (86 ids, mkboxes via tools/qa/cardtexts.py --ids,
+   fit.py `sentence_pages`). Type labels: Turbo / Manager + "Cost %d", Nuisance + "Card"
+   (ui:0x1453f0 / 0x145498 / 0x1454a0 in ref/ui_manual.json, uim.tsv; 0x1453fc "Manager").
+   Shots work/qa/engine7/cw0..cw5 (tools/qa/cardwin.py tours).
+3b. **Done (engine7)**: results "Today's Rating": bonus rows "%-12s%10s" (money.py; the value ran
+   past the panel), Shop Points "118.95M" / "9.99B" / "990,000" (tools/points.py,
+   tools/asm/points.asm; 8 fixed 12 px cells, so full digits cannot fit). Needs glyphs (For
+   graphics). Shot work/qa/engine7/res/b4r.png (from res/s89.st, `tap A 90` x2, wait 900).
+3c. **Debug warp: tools/qa/progress.py** (docstring = save layout). `progress.py DEST [--chapter N]
+   [--stages] [--cards S] [--cardrow HEX] [--friend] [--cg] [--win] [--then FILE] --rom R --out D`;
+   DEST title/menu/game/story/stage/coll/profile/cards/deck/mini/memories. `story --chapter 6 --win`
+   + A every 90 frames reaches Victory (~74) and Today's Rating (90/91).
+   Open: staff roll, minigame results, story sampling per arc, Manager Ranking "pts" unit,
+   "0times" HUD spacing, default deck names "Deck OP..OT".
 4. **Done**: Latin name "Kai" typed (nm/n1.png), saved (EEPROM, bytes reversed per 8-byte block:
    "iaK"), cold boot > Continue resumes the card phase (nm/q1.png), profile card shows Kai (p2.png).
 5. Minigames (engine6/u/pg, fw): Petit Games menus, ranking ("80 pts"), Pocket Ring Ring /
@@ -99,3 +110,10 @@ are built by tools/gbarun/build.sh against an mGBA source tree (`MGBA=`, default
   for two lines above the label row: shorten or rewrap that line to two lines (not art).
 - Not a bug: Fukuwarai "Pick a Character, nyo" is a right-to-left marquee in Japanese too
   (work/gfx/proof/fukuwarai_marquee_ja_en.png); single frames catch it cut at the edge.
+
+## For graphics (from engine, 2026-12-20)
+- Results Shop Points (tools/points.py): font g12x16 (MFM 0xD823EC, 12x16 fixed cells) now gets
+  ',' 0x2C, '.' 0x2E, 'M' 0x3C, 'B' 0x3D: all four slots are blank, so "118.95M" shows as
+  "118 95". Draw them like the digits (white fill, dark outline). 億 0x3B / 万 0x3A unused there now.
+- Deck editor still shows Japanese art: 仕事 / おジャマ / ターボ / 店長 tabs, A入れる, B出す, 説明,
+  SELECT一覧 (work/qa/engine7/cw0/deck.png).
