@@ -55,27 +55,35 @@ are built by tools/gbarun/build.sh against an mGBA source tree (`MGBA=`, default
    draw A-Z (cols 20-45, 8x32), `,!-.?+` (cols 46-51), W/L in old 勝/敗 cells (cols 52-55).
    Win/loss composer 0x0807FA6C (勝/敗) not patched. Next engine run: re-shoot the banner once the
    new sheet is in.
-2b. **Money formats (engine5)**: tools/money.py, docs/re/engine.md "Numbers": results bonus list,
-   profile card, ranking mode 3, mission-goal formats 0x14581C / 0x14582C now print full yen with
-   commas. Built and booted (work/qa/engine5/b8.gba); **not yet seen on screen**: check Manager
-   Ranking (should read "290,000,000 pt") and profile card money (routes in "For engine" below).
-   Still Japanese: "%6d勝%6d敗" 0x95588 (profile card, not in ui.json; needs a ui override or a
-   money.py-style repoint, pointer near 0x9400).
-2c. **Stage select wraps "Earn 3,000,|000 yen"** mid-word (engine wrap). tools/wordwrap.py is WIP and
-   NOT applied (docs/re/engine.md "Word wrap"). Workaround if it stays: translator puts `\n` after
-   "Win Condition:" in ui:0x94e04.
-2d. uix.tsv is in: build says `ui strings ... kept Japanese 21, problems 0` (no UI OVERFLOW).
-   Credits / mission-goal spot checks still to do (item 7 of the engine5 brief).
-3. Card effect windows (card18, 15 PAGES; name12, 4 PAGES) not reached: deck edit (unlock.py
-   `friends`, Edit deck) or card detail. Japanese effect texts use up to 8 lines. If they use the
-   same add_page pager (0x080414B0 callers 0x0803C9D8/0x0803CA3A only), 0x0C paging is ready.
-4. Profile card / resume (record 0xD2F428) with a Latin name; save, cold boot, load round trip.
-5. Minigames: unlock.py `mini`; instruction/HUD/results shots per game; list leftovers here.
+2b. **Done (engine6)**, cold-boot shots work/qa/engine6/u/: Manager Ranking "1. Gamers Broccoli
+   Store / 300,000,000" (s_pc.png, mr3.png), profile card "Kai / Gamers / Rookie Manager /
+   0W 0L" (nm/p2.png), list label "My Profile Card", Fukuwarai slots "--- pt / You" (fk3.png),
+   mission goal banner (engine6/cp/c1.png), stage select (st/sheet*.png). New: ref/ui_manual.json
+   (115 strings the scans missed: profile card, ranking rows + 30 store names, card-shop lines,
+   store formats, 67 mission strings with digit heads that showed Japanese in stage select),
+   38 lost tails restored (ui.zzzzfix.tsv), tools/codefix.py. docs/re/ui.md has all of it and
+   the 22 kept-Japanese strings with reasons. **Not seen**: results bonus list (needs a stage
+   clear) and profile-card money (value 0 prints nothing, as in Japanese).
+2c. **Done**: word wrap in the drawer 0x08051914 (docs/re/engine.md "Word wrap"); stage select
+   labels "Goal:" / "EX Goal:" so every stage fits 6 lines.
+2d. Staff roll not reached (ending only); static check: 134 staff strings, widest 156 px of 240.
+3. Card effect windows (card18, 15 PAGES; name12, 4 PAGES) still not reached. Tried: deck edit
+   (Cards & Shop > Build Battle Deck: Edit does nothing on a fresh save, no cards owned), card
+   phase SELECT cursor (only the two character cards are selectable on day 1). If card18 texts
+   turn out to show in the detail window (h5x10, 100 px, 4 lines/page), reclass them detail20 in
+   tools/mkboxes.py: >5 lines there draws past the surface (docs/re/boxes.md).
+4. **Done**: Latin name "Kai" typed (nm/n1.png), saved (EEPROM, bytes reversed per 8-byte block:
+   "iaK"), cold boot > Continue resumes the card phase (nm/q1.png), profile card shows Kai (p2.png).
+5. Minigames (engine6/u/pg, fw): Petit Games menus, ranking ("80 pts"), Pocket Ring Ring /
+   Aerial Acrobatics / Cherry Blossoms HUDs, Fukuwarai how-to and play: no Japanese seen. Results
+   screens not reached (games run past 50 s of mashing). **Graphics**: Fukuwarai "Pick a
+   Character, nyo" phrase strip is cut at the screen edge ("Pick a Charac", fw/f1.png); deck/shop
+   list START button still shows kana; Cards & Shop bubble 3rd line clipped (u/shopcoll.png).
 6. Colour: no window seen draws {cN} (recorded in docs/re/engine.md "Colour"); markup is harmless.
    Remaining check: card effect window (item 3).
 7. emu.py --smoke needs Mesen (not installed); gbarun tours are the smoke for now.
 
-## For engine (from graphics, 2026-12-20)
+## For engine (from graphics, 2026-12-20) — all three fixed in engine6 (item 2b)
 - Fukuwarai save-slot list (Fukuwarai > View Saved Data; unlock.py party + A, DOWN x2, A): font
   strings, not art. 点 = ui:0x15d678 "%10d点" (ptrs 0x524a0 0x52630) and ui:0x15d690 "%10s点"
   (ptr 0x52504); 店長 = ui:0xfc314 shows clipped as "Mana" (cell too narrow for "Manager").

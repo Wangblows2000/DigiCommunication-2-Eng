@@ -126,12 +126,17 @@ Formats translated by translators (ui.json, `%d` heads kept): `%d日間でより
 `%10d点`. Mission records hold goals as plain text ("300万円かせぐ" -> "Earn 3,000,000 yen", uix.tsv).
 Not yet seen on screen: profile card money, results bonus list, ranking (screens not reached).
 
-## Word wrap (WIP, tools/wordwrap.py, not applied)
-Renderer 0x08070EB0 breaks mid-word (check 0x08070FC8: x + w + [obj+0x26] > box). Run-time
-strings (stage select `Win Condition: %-s`) break "Earn 3,000,|000 yen". wordwrap.asm measures the
-word after each space (queue [obj+0x28], count [obj+0x2E]) and breaks at the space; the hook runs
-(box 0x9C px at stage select) but the stage-select line still broke in the same place: the
-stage-select text box may lay out elsewhere. Disabled in build.py until understood.
+## Word wrap (tools/wordwrap.py, applied by build.py; `--no-wordwrap` skips it)
+Stage select (sprintf 0x94E04 at 0x080050E0) is drawn by the **bitmap drawer 0x08051914** (same
+loop as the card detail window), not by the dialogue renderer 0x08070EB0 (a breakpoint there saw
+one character during the whole stage-select screen). Drawer: [sp+0x30] next byte, [sp] x/y,
+[sp+0x10] glyph w; at 0x08051A16 `bl 0x0806F6B4` (surface width), `cmp r4,r0` (r4 = x + w),
+`ble draw`, else newline. The bl now goes (veneer 0x1457F4) to wordwrap.asm: at a space it
+measures the following word (bytes 0x21..0x7F, font vtable +0x1C, + spacing [obj+0x18]) and
+returns width 0 (= break) if it does not fit; the space then gets width 0 (no indent). A single
+word wider than the line still breaks inside (original rule). Proof: work/qa/engine6/u/st/sheet*.png
+(48 stage-select cells, none split, all <= 6 lines with "Goal:" / "EX Goal:").
+The dialogue renderer 0x08070EB0 is not hooked (dialogue is pre-wrapped by fit.py).
 
 ## Colour {cN}
 No window seen so far draws colour codes: story/opening bubble, shop Gema box, tutorial record,
