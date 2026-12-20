@@ -78,7 +78,8 @@ SEGMENTS = [
         ("shot", "title"), "tap START 90", ("shot", "main_menu"), "tap A 120", ("shot", "play_games_menu"),
     ]),
     ("board", "story", {"chapter": 6}, [
-        ("until", "stage", "A", 90, 160), "wait 240", ("shot", "board_hud"),
+        # stage BGM starts on the two store overviews; A pages them, then the goal banner, cards
+        ("until", "stage", "A", 90, 160), "mash A 8 45", "wait 300", ("shot", "board_hud"),
         "tap SEL 60", ("shot", "goal_banner"), "tap A 30", "wait 30", ("shot", "detail_window"),
         "tap RIGHT 30", ("shot", "detail_window_p2"), "tap B 30", "tap B 30",
         "tap A 120", ("shot", "board_after_a"),

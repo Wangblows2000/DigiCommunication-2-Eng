@@ -8,6 +8,8 @@
               string drawer 0x0801EBCC (6 px per ASCII char, ends at x = 144)
   0x080279CA  default deck names: copies "０" (ui:0x11a69c, 3 bytes) and sets byte 1 = 0x50 + i
               (SJIS Ａ..Ｅ = 82 60..64); now byte 0 = 'A' + i, so "Deck %s" + "A\\0" -> "Deck A".."Deck E"
+  0x08027D1A  default shop names: the same code for "Shop %s" (copies ui:0x11a7d0, now "A"); was
+              "Shop 0P".."Shop 0T" (final16), now "Shop A".."Shop E"
 """
 from __future__ import annotations
 
@@ -23,6 +25,7 @@ ORIG = {
     0x01ECFC: "0d9a10688468683400" "23e15e4018396b02ab84221a8000225a80029a4a4b646855f060fc",
     0x01EE44: "5f930000",
     0x0279CA: "50306870",
+    0x027D1A: "50306870",
 }
 
 
@@ -55,4 +58,5 @@ def apply(rom: bytearray) -> str:
     struct.pack_into("<I", rom, 0x01EE44, ROM_BASE + STR_AT)
     # default deck name letter: adds r0,#0x41; strb r0,[r5,#0]
     rom[0x0279CA:0x0279CE] = struct.pack("<HH", 0x3041, 0x7028)
-    return "codefix: profile-card list label length, Fukuwarai slot unit 'pt', deck names A-E"
+    rom[0x027D1A:0x027D1E] = struct.pack("<HH", 0x3041, 0x7028)  # shop names, same code
+    return "codefix: profile-card list label length, Fukuwarai slot unit 'pt', deck/shop names A-E"

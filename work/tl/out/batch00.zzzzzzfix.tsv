@@ -1,0 +1,42 @@
+0xd12148:152	Manager Card that makes all rival staff work at your store
+0xd1222c:244	Manager Card that gives all rival staff the day off
+0xd1234c:164	Manager Card that levels up your store's Turbo Cards
+0xd1243c:256	Manager Card that brings Gema to help at your store
+0xd12588:236	Manager Card that brings Akari Usada to help at your store
+0xd126b0:248	Manager Card that brings Dejiko's Mama to help at your store
+0xd12804:272	Manager Card that brings Milfeulle to help at your store
+0xd12970:280	Manager Card that brings Piyoko to help at your store
+0xd12ae8:212	Manager Card that swaps the success and backfire spaces on the rival's roulette
+0xd12c18:96	Manager Card that sets the rival store's Members to 0
+0xd12cd8:136	Manager Card that makes the rival store's Funds go negative
+0xd12da4:124	Manager Card that doubles the number of customers
+0xd12e74:184	Manager Card that swaps out your whole hand on the spot
+0xd12fac:172	Manager Card that discards a rival staff member's Job Cards
+0xd13098:108	Manager Card that adds 1,000,000 yen to your store's sales
+0xd13168:152	Manager Card that swaps the customers of both stores
+0xd1325c:116	Manager Card that doubles your store's sales
+0xd1332c:204	Manager Card that forces the rival's Manager Card to fail
+0xd1344c:200	Manager Card that lets you use Manager Cards without paying Cost
+0xd1353c:180	Manager Card that cancels the effect of the rival store's Turbo Cards
+0xd13634:176	Manager Card that stops Manager Cards from being used
+0xd13720:144	Manager Card that makes a rival staff member work at your store
+0xd137fc:192	Manager Card that cancels the effects of all active Manager Cards
+0xd13920:136	Manager Card that retries a Manager Card roulette when it fails
+0xd13a1c:144	Manager Card that wipes out the day's sales and starts the day over
+0xd13bfc:124	Manager Card that slows down the roulette
+0xd13cd4:244	Manager Card that gives a rival staff member the day off
+0xd13e08:156	Manager Card that siphons a rival staff member's Job Cards over to you
+0xd13ff4:252	Manager Card that sends a Rowdy to run wild and cancel goods effects
+0xd140fc:152	Turbo Card that doubles a job's level
+0xd141dc:152	Turbo Card that triples a job's level
+0xd142bc:152	Turbo Card that quadruples a job's level
+0xd1439c:152	Turbo Card that multiplies a job's level by 5
+0xd1447c:156	Job Card that tidies the store to slowly raise Popularity and Funds
+0xd14588:120	Job Card that calls customers into the store
+0xd1465c:124	Nuisance Card that guards against the rival's nuisance jobs
+0xd14734:236	Nuisance Card that disrupts the rival store's "Touting"
+0xd14834:260	Nuisance Card that disrupts the rival store's "Members"
+0xd14948:244	Nuisance Card that disrupts the rival store's "Selling"
+0xd14a54:144	Job Card that adds Members who come to the store every day
+0xd14b48:272	Job Card that mimics someone else's job
+0xd14c84:128	Job Card that gets customers to buy lots of goods

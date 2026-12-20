@@ -43,3 +43,4 @@
 0xd1243c:0	engine10: card window title is a fixed 6-px grid; ": " took two cells ("Helper:  Gema"). Text keeps "Helper: Gema" (VWF windows); tools/gridcolon.py skips the space after ':' in grids (docs/re/boxes.md "Card window title"; engine9's batch00.zzzzzfix.tsv removed)
 0xd14d78:364	engine10: "$1 Gema Coins" read "1 Gema Coins" for one coin; all 23 coin-count lines (batch00/batch07.zzzzzfix.tsv) now "Gema Coins earned: $1" (number last, no plural agreement)
 ui:0x1458d0	HUD unit after a number: composer 0x0804F51C writes number then unit with no space ("0times"); leading space gives "0 times" (engine11)
+ui:0x11a7d0	default shop-name letter seed (JA "０"): "A", codefix 0x08027D1A writes 'A'+i over byte 0 -> "Shop A".."Shop E" (was "Shop 0P", final16)

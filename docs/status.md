@@ -209,6 +209,35 @@ are built by tools/gbarun/build.sh against an mGBA source tree (`MGBA=`, default
      ("4(" then spaces, n23j_30 vs n23e_24 in engine11/ch); left as is.
    - Working tree build fails on the graphics agent's uncommitted WIP (gfx/en/mbm/009cde4_240x56
      "out of tiles"); HEAD builds (clean worktree, 39 s).
+3i. **Final QA 16** (2026-12-20, work/qa/final16/, git-ignored):
+   - START bell (gfx/en/obj/FA686C_64x64.png, tools/gfx/startfix.py): A and R redrawn with 2-px
+     strokes and 3x3 white counters, top band colour 4 (5 was almost the outline white, so the
+     A's apex vanished and it read "H"). 30 cold-boot frames of the pulse, zoomed:
+     work/gfx/sheets/f15/start_frames3.png, reads START on every frame. Fixes the "STAKT" R and
+     the tiny A counter.
+   - Card FORGET-FUL: kept. "FORGETFUL" is 31 px in tinyc (35 in tiny); the frame holds 26 px,
+     so no unhyphenated one-line fit; the hyphen sits at the syllable break.
+   - Card-get line: '"Slacking" is Manager Card that ... day off., nyo!' -> '"$1" is a $3, nyo!'
+     (rec.zzzfix.tsv, rec:015-023) and the 42 short "X Card that ..." descriptions lose their final
+     period (batch00.zzzzzzfix.tsv); reasons in flags. Seen: t2/14-15.
+   - Default shop names "Shop 0P".."Shop 0T" -> "Shop A".."Shop E": codefix 0x08027D1A (same code
+     as the deck names) + ui:0x11a7d0 "A" (uix.zzzzzfix.tsv). Seen: sc/v1.png, v3.png.
+   - tour_all.py board segment: the stage BGM starts on the two store overviews; now mashes A
+     through them (board shots 07-11 were overview/fade frames).
+   - Checked on the final build (cold boot / fresh warps): full tour_all (tour3, 70 shots, all
+     segments rc 0), story ch11/16/21/26/33 (storyshots.sh; ch11-33 story + ch11 stage), stage
+     select all 40 stage texts (st/, s5.png), Fukuwarai saved data "01 --- --- pt / You" (fk/),
+     Petit Games ranking "4004 pts" + how-to (rk/), Manager Ranking "140M pts" rows, Today's
+     Rating "118.95M", deck/shop lists, card windows, album, sound test, credits. No Japanese, no
+     overflow, no garbled glyphs, glossary names right (Ky, Rik, Lady Pyocola, Big Sis Akari, Black
+     Gema Gema Gang).
+   - Not reached: HUD " times" unit (no stage goal tried uses the 回 getter; money/customers/days
+     only: "ppl" unit seen), Nuisance Card played on the board (story decks ignore --deckrow),
+     minigame results beyond game over (A restarts; ranking list seen instead).
+   - New helpers: tools/qa/storyshots.sh (chapter shot run), tools/qa/showcase.py (20 showcase
+     PNGs to work/showcase/, git-ignored).
+   - Final build (plain `python3 tools/build.py`): build/nyo_en.gba sha1 6806e90cce41d590a5964dae3035ca6b36946467,
+     rc 0, ui problems 0, 0 lines Japanese; cold-boot tour3 17/17 segments rc 0.
 4. **Done**: Latin name "Kai" typed (nm/n1.png), saved (EEPROM, bytes reversed per 8-byte block:
    "iaK"), cold boot > Continue resumes the card phase (nm/q1.png), profile card shows Kai (p2.png).
 5. Minigames (engine6/u/pg, fw): Petit Games menus, ranking ("80 pts"), Pocket Ring Ring /

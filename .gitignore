@@ -6,6 +6,7 @@ rom/
 build/
 work/qa/
 work/scratch/
+work/showcase/
 __pycache__/
 tools/gbarun/gbarun
 tools/gbarun/gbadbg

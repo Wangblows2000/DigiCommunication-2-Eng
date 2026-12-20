@@ -264,6 +264,9 @@ Proof (JA ROM): work/gfx/proof/unlock_routes_ja.png.
   from the tile count; up to ~26 more tiles would fit above BG2's map. Not used (budget kept).
 - Not redone this pass (read earlier, judged ok): cards, stage tiles, menu labels, captions, HUD.
   Weak spots left: card FORGET-FUL hyphen; START A counter tiny.
+- Session 16 (final QA 16): START bell A and R redrawn (startfix.py: 2-px strokes, 3x3 counters,
+  top band colour 4); reads START on all 30 cold-boot pulse frames (sheets/f15/start_frames3.png).
+  FORGET-FUL kept: FORGETFUL is 31 px in tinyc, the card frame holds 26.
 
 ## Next (in order)
 0. DONE 2026-12-20: 3x re-read of all 684 unchanged non-240x160 MBMs (tools/gfx/sweep3x.py, 35
