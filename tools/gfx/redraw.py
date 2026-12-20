@@ -255,6 +255,119 @@ def op_aatext(px, o):
                     px[yy + y][tx + x] = ramp[min(len(ramp) - 1, v * len(ramp) // 256)]
 
 
+def fontpath(f):
+    for d in (FONTDIR, os.path.join(ROOT, 'gfx', 'fonts')):
+        if os.path.exists(os.path.join(d, f)):
+            return os.path.join(d, f)
+    raise FileNotFoundError(f)
+
+
+def op_aafit(px, pal, o):
+    """Big TTF lettering rendered at high resolution, scaled down bilinearly into rect, blended over
+    the image and quantized to the nearest palette colour (8bpp art; anti-aliased like the original).
+    o: lines|text, font (file in fonts/ or gfx/fonts/), rect, color (idx|[r,g,b]), grad [[rgb top],
+    [rgb bottom]] (fill gradient over the text height), outline (idx|rgb), ow (outline px at 1x),
+    shadow (idx|rgb), sdx, sdy, sx (width factor), lh (line gap factor, 1.0), vertical (one char per
+    line), angle (deg), align l|c|r, valign t|c|b, dx, dy, allow [idx..] (quantize set, default all
+    but 0), thr (alpha below = untouched, 0.12), scale (fixed 1x px per high-res px, else fit), hi (64)."""
+    from PIL import Image, ImageDraw, ImageFont
+    hi = o.get('hi', 64)
+    font = ImageFont.truetype(fontpath(o['font']), hi)
+    lines = o.get('lines') or [o['text']]
+    if o.get('vertical'):
+        lines = [c for t in lines for c in t]
+
+    def rgb(v):
+        return tuple(pal[3 * v:3 * v + 3]) if isinstance(v, int) else tuple(v)
+
+    def render(sw):
+        ims = []
+        for t in lines:
+            l, tp, r, b = font.getbbox(t, stroke_width=sw)
+            w, h = r - l + 4, b - tp + 4
+            ma = Image.new('L', (w, h), 0)
+            mf = Image.new('L', (w, h), 0)
+            ImageDraw.Draw(ma).text((2 - l, 2 - tp), t, font=font, fill=255, stroke_width=sw, stroke_fill=255)
+            ImageDraw.Draw(mf).text((2 - l, 2 - tp), t, font=font, fill=255)
+            ims.append((ma, mf))
+        asc, desc = font.getmetrics()
+        lh = int((asc + desc) * o.get('lh', 1.0)) if not o.get('vertical') else int(hi * o.get('lh', 1.0))
+        W = max(a.getbbox()[2] - a.getbbox()[0] for a, _ in ims)
+        H = lh * (len(ims) - 1) + ims[-1][0].height + 2 * sw
+        A = Image.new('L', (W + 2 * sw + 8, H + 8), 0)
+        F = Image.new('L', A.size, 0)
+        for k, (ma, mf) in enumerate(ims):
+            bb = ma.getbbox()
+            lw = bb[2] - bb[0]
+            al = o.get('align', 'c')
+            x = 4 + (0 if al == 'l' else (W - lw if al == 'r' else (W - lw) // 2)) - bb[0]
+            y = 4 + k * lh
+            A.paste(255, (x, y), ma)
+            F.paste(255, (x, y), mf)
+        if o.get('angle'):
+            A = A.rotate(o['angle'], Image.BICUBIC, expand=True)
+            F = F.rotate(o['angle'], Image.BICUBIC, expand=True)
+        bb = A.getbbox()
+        return A.crop(bb), F.crop(bb)
+
+    x0, y0, x1, y1 = o['rect']
+    rw, rh = x1 - x0 + 1, y1 - y0 + 1
+    sx = o.get('sx', 1.0)
+    ow = o.get('ow', 1.0) if o.get('outline') is not None else 0
+    A, F = render(0)
+    s = o.get('scale') or min(rw / (A.width * sx + 2 * ow * 0 + 1e-9), rh / A.height)
+    if ow:
+        s0 = min((rw - 2 * ow) / (A.width * sx), (rh - 2 * ow) / A.height) if not o.get('scale') else s
+        A, F = render(max(1, round(ow / s0)))
+        s = o.get('scale') or min(rw / (A.width * sx), rh / A.height)
+    tw, th = max(1, round(A.width * sx * s)), max(1, round(A.height * s))
+    A = A.resize((tw, th), Image.BILINEAR, reducing_gap=None)
+    F = F.resize((tw, th), Image.BILINEAR, reducing_gap=None)
+    va, al = o.get('valign', 'c'), o.get('align', 'c')
+    tx = x0 + (0 if al == 'l' else (rw - tw if al == 'r' else (rw - tw) // 2)) + o.get('dx', 0)
+    ty = y0 + (0 if va == 't' else (rh - th if va == 'b' else (rh - th) // 2)) + o.get('dy', 0)
+    allow = o.get('allow') or sorted({v for r in px for v in r} - {0} - set(o.get('deny', [])))
+    pc = [(i, rgb(i)) for i in allow]
+    cache = {}
+
+    def q(c):
+        c = tuple(int(round(v)) for v in c)
+        if c not in cache:
+            cache[c] = min(pc, key=lambda t: (t[1][0] - c[0]) ** 2 * 3 + (t[1][1] - c[1]) ** 2 * 4 + (t[1][2] - c[2]) ** 2 * 2)[0]
+        return cache[c]
+
+    Hh, Ww = len(px), len(px[0])
+    thr = o.get('thr', 0.12)
+    fill = rgb(o.get('color', 1))
+    grad = o.get('grad')
+    oc = rgb(o['outline']) if o.get('outline') is not None else fill
+    base = [[rgb(v) for v in r] for r in px]
+    if o.get('shadow') is not None:
+        scol = rgb(o['shadow'])
+        for y in range(th):
+            for x in range(tw):
+                a = A.getpixel((x, y)) / 255
+                X, Y = tx + x + o.get('sdx', 1), ty + y + o.get('sdy', 1)
+                if a > thr and 0 <= X < Ww and 0 <= Y < Hh:
+                    b = base[Y][X]
+                    base[Y][X] = tuple(b[i] * (1 - a) + scol[i] * a for i in range(3))
+                    px[Y][X] = q(base[Y][X])
+    for y in range(th):
+        if grad:
+            t = y / max(1, th - 1)
+            fill = tuple(grad[0][i] * (1 - t) + grad[1][i] * t for i in range(3))
+        for x in range(tw):
+            a, f = A.getpixel((x, y)) / 255, F.getpixel((x, y)) / 255
+            X, Y = tx + x, ty + y
+            if a <= thr or not (0 <= X < Ww and 0 <= Y < Hh):
+                continue
+            b = base[Y][X]
+            c = tuple(b[i] * (1 - a) + oc[i] * (a - f) + fill[i] * f for i in range(3))
+            px[Y][X] = q(c)
+    if tx < x0 or ty < y0 or tx + tw - 1 > x1 or ty + th - 1 > y1:
+        print('  WARN aafit %r overflows %s' % (lines, o['rect']))
+
+
 def apply(spec):
     px, pal = load(spec.get('src', spec['name']), dirs(spec)[0])
     orig = [r[:] for r in px]
@@ -376,6 +489,8 @@ def apply(spec):
             op_text(px, o)
         elif k == 'aatext':
             op_aatext(px, o)
+        elif k == 'aafit':
+            op_aafit(px, pal, o)
         elif k == 'map':
             # recolour: {from: [..], to: idx} within rect
             x0, y0, x1, y1 = R(o['rect'], px)
