@@ -9,11 +9,9 @@ import progress  # noqa: E402
 
 
 def lose_tick(e):
-    g = e.r32(0x03001150)
-    if 0x02000000 <= g < 0x02040000:
-        p = e.r32(g + 0x3C)
-        if 0x02000000 <= p < 0x02040000:
-            e.w32(p + 0x8C, 99999999)
+    gp = progress.live_player(e, 0x3C)   # stale pointers after a stage corrupt the heap
+    if gp:
+        e.w32(gp[1] + 0x8C, 99999999)
 
 
 progress.win_tick = lose_tick

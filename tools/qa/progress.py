@@ -139,20 +139,49 @@ class Emu:
         return self.p.wait()
 
 
-def win_tick(e):
-    """Money goal met: player 0 money = 99,999,999 (only inside a stage, else no-op)."""
+PLAYER_CHUNK = 0x1C0   # heap chunk size of a live player object (header [p-4] & ~3)
+
+
+def live_chunk(e, a, size=None) -> bool:
+    """a is the data pointer of an allocated heap chunk (game allocator, dlmalloc-like: header
+    [a-8] prev size, [a-4] size | prev-in-use; in-use = next chunk's bit 0), of `size` if given."""
+    if not 0x02000008 <= a < 0x02040000:
+        return False
+    sz = e.r32(a - 4) & ~3
+    if sz < 16 or sz > 0x20000 or (size is not None and sz != size):
+        return False
+    nx = a - 8 + sz
+    return 0x02000000 <= nx < 0x02040000 and e.r32(nx + 4) & 1 == 1
+
+
+def live_player(e, off):
+    """(game, player) for player slot off (0x38 you, 0x3C rival), or None when stale.
+    [0x03001150] and [game+off] stay set after a stage ends (shop, next chapter's story), and the
+    player chunk gets freed and reused: writing money there corrupted the heap (engine12: the
+    "chapter 24 crash" after `win` ticks in the story was this, not the build)."""
     g = e.r32(0x03001150)
-    if 0x02000000 <= g < 0x02040000:
-        p = e.r32(g + 0x38)
-        if 0x02000000 <= p < 0x02040000:
-            e.w32(p + 0x8C, 99999999)
-            # "earn more than the rival in N days" (goal vtable 0x08FBC094, final episode):
-            # decided only once day [game+0x4C] (s16) reaches N = [mission+0x14]
-            m = e.r32(g + 0x48)
-            if 0x02000000 <= m < 0x02040000 and e.r32(m + 0x10) == 0x08FBC094:
-                n = e.r32(m + 0x14)
-                if 0 < n < 100 and (e.r32(g + 0x4C) & 0xFFFF) < n:
-                    e.cmd(f"w16 {g + 0x4C:#x} {n}")
+    if not live_chunk(e, g):
+        return None
+    p = e.r32(g + off)
+    if not live_chunk(e, p, PLAYER_CHUNK):
+        return None
+    return g, p
+
+
+def win_tick(e):
+    """Money goal met: player 0 money = 99,999,999 (only with a live player object, else no-op)."""
+    gp = live_player(e, 0x38)
+    if not gp:
+        return
+    g, p = gp
+    e.w32(p + 0x8C, 99999999)
+    # "earn more than the rival in N days" (goal vtable 0x08FBC094, final episode):
+    # decided only once day [game+0x4C] (s16) reaches N = [mission+0x14]
+    m = e.r32(g + 0x48)
+    if live_chunk(e, m) and e.r32(m + 0x10) == 0x08FBC094:
+        n = e.r32(m + 0x14)
+        if 0 < n < 100 and (e.r32(g + 0x4C) & 0xFFFF) < n:
+            e.cmd(f"w16 {g + 0x4C:#x} {n}")
 
 
 def writes(e, a):

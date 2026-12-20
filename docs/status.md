@@ -36,9 +36,9 @@
   "かせげ！" ...). The build keeps them Japanese ("kept Japanese 432") until English exists.
 
 ## Release blockers
-- **Crash (black screen) entering story position 24 "Leave It to Piyoko"** in English only, after
-  "Gaba gaba gaba!?" (before the stage with mission ui:0xd5587c "10,000,000 yen" / ui:0xd55885
-  "Earn!"). Repro, bisect and leads: item 3g. Every later chapter is reached through it.
+- None open. The "chapter 24 crash" (item 3g) was a **QA-tool bug, not the build** (item 3h):
+  `progress.win_tick` wrote 99,999,999 through stale stage pointers during story scenes and
+  smashed a heap chunk header. Fixed in tools/qa/progress.py; ch23 -> 24 -> 25 -> 26 -> 27 play.
 
 ## Build dependencies (item 6)
 `python3 tools/build.py` needs only: rom/ (hash-checked), Python 3 + Pillow (gfx insert), and
@@ -183,6 +183,32 @@ are built by tools/gbarun/build.sh against an mGBA source tree (`MGBA=`, default
    - Not done this run: post-stage shop HUD JA comparison (item 3), minigame results (4), full
      tour_all review (5). The shop flow above (sell prompt LEFT = Yes, START = Done, B = Quit)
      is what the results segment of tour_all.py needs to leave the shop.
+3h. **Engine12** (work/qa/engine12/): **the 3g "crash" was the QA tool.** `win_tick` (progress.py,
+   runst.py `win`, tour_all.py, gfx/qa/lose.py) wrote money through [0x03001150]->[+0x38]+0x8C
+   whenever the pointers were in EWRAM. They stay set after a stage ends; in ch24's story the old
+   player chunk is freed and reused, so the write put 0x05F5E0FF into the next chunk's size field
+   (0x020065C4 in sh8/s10); a later free binned a 100 MB "chunk", malloc(0x1000) for an RL
+   decompress (svc 0x14 at 0x08074000) handed out 0x020065B8 over live task nodes, and the task
+   runner 0x0805CD04 jumped into pixel data. Mission strings only shifted the heap layout (why
+   the bisect pointed at them and why Japanese "worked"). Traced with gbadbg watch/bp: DMA and
+   bus writes (w32) are invisible to watchpoints, so watch the allocator, not the victim.
+   - Fix: progress.live_chunk/live_player: write only when the game object is an in-use heap
+     chunk and the player is an in-use 0x1C0-byte chunk (else no-op). lose.py uses it too.
+   - Proof (b.gba = HEAD strings): from sh8 states without `win` ticks, ch24 plays past "Gaba
+     gaba gaba!?" into the deck edit (engine12/nowin/sheet.png, from c24/s23.st); with the fixed tick,
+     cold boot ch23 -> stage -> shop -> ch24 story -> deck (41/40: B drops the extra card, START,
+     A) -> stage -> profile prompt (LEFT, A) -> menu; reset + Continue -> ch25 -> 26 -> 27:
+     engine12/c24b/sheet*.png, c25/sheet.png, c25e-f, c26, c27/sheet.png. HEAD build
+     (sha1 069c7b17) cold boot: engine12/cold/sheet.png (ch23 -> ch25 deck), cold22/sheet.png.
+     Route file: engine12/cold/then.txt (progress.py story --chapter 23 --win --then it).
+   - The mission strings stay English; nothing in the mission-card code copies or parses them
+     (reads: strlen + glyph draw at 0x080528E6.., only).
+   - Still a warp artifact: progress.py story --chapter 24/25 is black with or without --win (JA
+     too). Reach 24+ by the natural route above.
+   - Shop HUD "0(  2)" / "¥1,000(  +0)": JA draws the same fixed-width "%d(%3d)"-style padding
+     ("4(" then spaces, n23j_30 vs n23e_24 in engine11/ch); left as is.
+   - Working tree build fails on the graphics agent's uncommitted WIP (gfx/en/mbm/009cde4_240x56
+     "out of tiles"); HEAD builds (clean worktree, 39 s).
 4. **Done**: Latin name "Kai" typed (nm/n1.png), saved (EEPROM, bytes reversed per 8-byte block:
    "iaK"), cold boot > Continue resumes the card phase (nm/q1.png), profile card shows Kai (p2.png).
 5. Minigames (engine6/u/pg, fw): Petit Games menus, ranking ("80 pts"), Pocket Ring Ring /
